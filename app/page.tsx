@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
+import Link from "next/link";
 import InteractiveMap from "./components/InteractiveMap";
 
 type CuisineId = "pizza" | "american" | "italian" | "kebab" | "asian" | "polish" | "vege";
@@ -17,6 +18,8 @@ export type Restaurant = {
   latitude: number;
   longitude: number;
   openingHours?: string;
+  phone?: string;
+  website?: string;
   priceTier: "$" | "$$" | "$$$";
   priceSource: "osm" | "estimate";
   source: "OpenStreetMap" | "Wikidata" | "Nominatim";
@@ -122,10 +125,20 @@ export default function Home() {
   }
 
   return (
-    <main className="app-shell browse-app">
+    <main className="app-shell browse-app" aria-busy={loading}>
+      {loading && <div className="search-loading-overlay" role="status" aria-live="polite" aria-label="Trwa wyszukiwanie lokali">
+        <div className="search-loading-card">
+          <div className="search-loading-visual" aria-hidden="true"><span>⌖</span></div>
+          <p className="eyebrow">PRZESZUKUJĘ BAZĘ LOKALI</p>
+          <h2>Szukam najlepszych miejsc</h2>
+          <p>Sprawdzam kuchnię <strong>{cuisineMeta(selected).label.toLowerCase()}</strong> w promieniu do <strong>{radius} km</strong>.</p>
+          <div className="search-loading-progress" aria-hidden="true"><span /></div>
+          <small>To może potrwać kilka sekund…</small>
+        </div>
+      </div>}
       <header className="topbar">
         <div className="brand"><span className="brand-mark" aria-hidden="true">🍴</span><span>Co dziś jemy?</span></div>
-        <p className="header-note">Znajdź dobre jedzenie w swojej okolicy</p>
+        <nav className="mode-nav" aria-label="Tryb aplikacji"><Link className="active" href="/">Lokale w okolicy</Link><Link href="/glosowanie">Głosowanie grupowe</Link></nav>
       </header>
 
       <section className="search-hero" aria-labelledby="main-title">
@@ -193,7 +206,7 @@ export default function Home() {
               return <article className={`place-card ${focused?.id === restaurant.id ? "focused" : ""}`} key={restaurant.id} onClick={() => setFocusedId(restaurant.id)}>
                 <button className="place-main" type="button" onClick={() => setFocusedId(restaurant.id)} aria-label={`Pokaż ${restaurant.name} na mapie`}>
                   <span className="place-index">{index + 1}</span><span className="place-icon" aria-hidden="true">{meta.icon}</span>
-                  <span className="place-copy"><strong>{restaurant.name}</strong><small>{restaurant.cuisineLabel} • {restaurant.address}</small><small className="source-label">Źródło: {restaurant.source}</small>{restaurant.openingHours && <small>Godziny: {restaurant.openingHours}</small>}</span>
+                  <span className="place-copy"><strong>{restaurant.name}</strong><small>{restaurant.cuisineLabel} • {restaurant.address}</small></span>
                 </button>
                 <div className="place-side">
                   <span className="price-tier" title={restaurant.priceSource === "osm" ? "Poziom cen na podstawie danych lokalu w OpenStreetMap" : "Orientacyjny poziom cen oszacowany na podstawie typu lokalu"}>{restaurant.priceTier}<small>{restaurant.priceSource === "estimate" ? " orientacyjnie" : ""}</small></span>
@@ -210,10 +223,13 @@ export default function Home() {
             <InteractiveMap results={results} focusedId={focused?.id ?? null} onSelect={selectRestaurant} />
             {!results.length && <div className="map-placeholder map-overlay"><span>🗺️</span><p>Wybierz kategorię, aby zobaczyć punkty na mapie.</p></div>}
           </div>
-          {focused && <div className="map-selection"><span className="place-icon" aria-hidden="true">{cuisineMeta(focused.cuisine).icon}</span><div><small>WYBRANY LOKAL</small><strong>{focused.name}</strong><span>{focused.distanceKm.toFixed(1).replace(".", ",")} km • {focused.address}</span></div></div>}
-          <p className="map-credit">Mapa OpenFreeMap • dane mapowe © OpenStreetMap contributors</p>
+          {focused && <div className="map-selection"><span className="place-icon" aria-hidden="true">{cuisineMeta(focused.cuisine).icon}</span><div className="map-selection-copy"><small>WYBRANY LOKAL</small>{focused.website ? <a className="map-selection-name" href={focused.website} target="_blank" rel="noreferrer">{focused.name} <span aria-hidden="true">↗</span></a> : <strong>{focused.name}</strong>}<span className="map-selection-address">{focused.distanceKm.toFixed(1).replace(".", ",")} km • {focused.address}</span><div className="map-selection-details">{focused.openingHours && <span title="Godziny otwarcia">🕒 {focused.openingHours}</span>}{focused.phone && <a href={`tel:${focused.phone.replace(/[^\d+]/g, "")}`}>☎ {focused.phone}</a>}{focused.website && <a href={focused.website} target="_blank" rel="noreferrer">Strona lokalu ↗</a>}{!focused.openingHours && !focused.phone && !focused.website && <span>Brak dodatkowych danych kontaktowych</span>}</div></div></div>}
         </aside>
       </section>
+      <footer className="data-attribution" aria-label="Źródła mapy i danych">
+        <p>Mapa: <a href="https://openfreemap.org/" target="_blank" rel="noreferrer">OpenFreeMap</a> i <a href="https://maplibre.org/" target="_blank" rel="noreferrer">MapLibre</a> • kafelki <a href="https://openmaptiles.org/" target="_blank" rel="noreferrer">OpenMapTiles</a> • dane mapowe © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">OpenStreetMap contributors</a></p>
+        <p>Informacje o lokalach: <a href="https://www.openstreetmap.org/" target="_blank" rel="noreferrer">OpenStreetMap</a>, <a href="https://nominatim.org/" target="_blank" rel="noreferrer">Nominatim</a> i <a href="https://www.wikidata.org/" target="_blank" rel="noreferrer">Wikidata</a>. Strony, telefony i godziny są pokazywane tylko wtedy, gdy udostępniono je w źródle.</p>
+      </footer>
     </main>
   );
 }

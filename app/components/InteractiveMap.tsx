@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import maplibregl, { LngLatBounds, Map, Marker, Popup } from "maplibre-gl";
 import type { Restaurant } from "../page";
 
@@ -14,16 +14,23 @@ export default function InteractiveMap({ results, focusedId, onSelect }: Props) 
   const containerRef = useRef<HTMLDivElement | null>(null);
   const mapRef = useRef<Map | null>(null);
   const markersRef = useRef<Array<{ id: string; marker: Marker; element: HTMLButtonElement }>>([]);
+  const [mapUnavailable, setMapUnavailable] = useState(false);
 
   useEffect(() => {
     if (!containerRef.current || mapRef.current) return;
-    const map = new maplibregl.Map({
-      container: containerRef.current,
-      style: "https://tiles.openfreemap.org/styles/liberty",
-      center: [21.0013, 52.1847],
-      zoom: 12,
-      attributionControl: true,
-    });
+    let map: Map;
+    try {
+      map = new maplibregl.Map({
+        container: containerRef.current,
+        style: "https://tiles.openfreemap.org/styles/liberty",
+        center: [21.0013, 52.1847],
+        zoom: 12,
+        attributionControl: false,
+      });
+    } catch {
+      window.setTimeout(() => setMapUnavailable(true), 0);
+      return;
+    }
     map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "top-right");
     mapRef.current = map;
     return () => {
@@ -68,5 +75,6 @@ export default function InteractiveMap({ results, focusedId, onSelect }: Props) 
     if (selected && mapRef.current) mapRef.current.easeTo({ center: [selected.longitude, selected.latitude], zoom: Math.max(mapRef.current.getZoom(), 14), duration: 450 });
   }, [focusedId, results]);
 
+  if (mapUnavailable) return <div className="map-unavailable" role="status"><span aria-hidden="true">🗺️</span><p>Mapa nie jest dostępna w tej przeglądarce. Lista lokali nadal działa.</p></div>;
   return <div ref={containerRef} className="interactive-map" aria-label="Interaktywna mapa znalezionych lokali" />;
 }
