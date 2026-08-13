@@ -3,8 +3,9 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import InteractiveMap from "./components/InteractiveMap";
+import CategoryIcon from "./components/CategoryIcon";
 
-type CuisineId = "pizza" | "american" | "italian" | "kebab" | "asian" | "polish" | "vege";
+type CuisineId = "pizza" | "american" | "italian" | "kebab" | "asian" | "indian" | "georgian" | "polish" | "vege";
 type LocationSuggestion = { id: string; name: string; label: string; kind: string; lat: number; lon: number };
 
 export type Restaurant = {
@@ -25,15 +26,29 @@ export type Restaurant = {
   source: "OpenStreetMap" | "Wikidata" | "Nominatim";
 };
 
-const CUISINES: Array<{ id: CuisineId; label: string; icon: string; description: string }> = [
-  { id: "pizza", label: "Pizza", icon: "🍕", description: "Pizzerie i lokale z pizzą" },
-  { id: "american", label: "Amerykańska", icon: "🍔", description: "Burgery, BBQ, steki i wings" },
-  { id: "italian", label: "Włoska", icon: "🍝", description: "Pasta, trattorie i kuchnia włoska" },
-  { id: "kebab", label: "Kebab", icon: "🌯", description: "Kebab, gyros i kuchnia bliskowschodnia" },
-  { id: "asian", label: "Azjatycka", icon: "🍜", description: "Sushi, ramen, tajska i inne" },
-  { id: "polish", label: "Polska", icon: "🥟", description: "Kuchnia polska i regionalna" },
-  { id: "vege", label: "Wege", icon: "🥬", description: "Kuchnia roślinna i wegetariańska" },
+const CUISINES: Array<{ id: CuisineId; label: string; description: string }> = [
+  { id: "pizza", label: "Pizza", description: "Pizzerie i lokale z pizzą" },
+  { id: "american", label: "Amerykańska", description: "Burgery, BBQ, steki i wings" },
+  { id: "italian", label: "Włoska", description: "Pasta, trattorie i kuchnia włoska" },
+  { id: "kebab", label: "Kebab", description: "Kebab, gyros i kuchnia bliskowschodnia" },
+  { id: "asian", label: "Azjatycka", description: "Sushi, ramen, tajska i inne" },
+  { id: "indian", label: "Hinduska / indyjska", description: "Curry, tandoori, masala i biryani" },
+  { id: "georgian", label: "Gruzińska", description: "Chinkali, chaczapuri i kuchnia gruzińska" },
+  { id: "polish", label: "Polska", description: "Kuchnia polska i regionalna" },
+  { id: "vege", label: "Wege", description: "Kuchnia roślinna i wegetariańska" },
 ];
+
+const FOOD_LOADING_COPY: Record<CuisineId, string[]> = {
+  pizza: ["Rozgrzewamy piec do pizzy…", "Rozciągamy ciasto…", "Czekamy, aż ser się zarumieni…", "Polujemy na ostatni plaster salami…", "Sprawdzamy, czy ananas się nie zakradł…", "Kroimy pizzę na matematycznie równe kawałki…"],
+  american: ["Smażymy kotleta do burgera…", "Podpiekamy bułkę…", "Dokładamy frytki i sos…", "Budujemy burgera wyższego niż rozsądek…", "Pilnujemy, żeby bekon chrupał…", "Szukamy miejsca z frytkami bez dna…"],
+  italian: ["Gotujemy makaron al dente…", "Mieszamy sos pomidorowy…", "Ścieramy parmezan…", "Pytamy nonnę, czy sos jest już gotowy…", "Liczymy listki bazylii…", "Udawajmy, że jedna porcja tiramisu wystarczy…"],
+  kebab: ["Ścinamy mięso z rożna…", "Podgrzewamy pitę…", "Dodajemy warzywa i sos…", "Rozstrzygamy spór: łagodny czy ostry…", "Zawijamy kebaba, żeby nic nie uciekło…", "Szukamy największego kebaba w promieniu…"],
+  asian: ["Rozgrzewamy wok…", "Gotujemy ryż…", "Doprawiamy odrobiną chili…", "Ćwiczymy jedzenie pałeczkami…", "Liczymy pierożki, zanim znikną…", "Szukamy ramenu, który naprawia dzień…"],
+  indian: ["Prażymy aromatyczne przyprawy…", "Mieszamy curry, aż pachnie na całą ulicę…", "Wyciągamy naan prosto z pieca…", "Sprawdzamy poziom ostrości bez brawury…", "Szukamy biryani z idealnym ryżem…", "Dorzucamy jeszcze odrobinę garam masala…"],
+  georgian: ["Lepimy chinkali z odpowiednią liczbą zakładek…", "Czekamy, aż chaczapuri wypłynie serem…", "Mieszamy lobio w glinianym garnku…", "Liczymy chinkali — jednego zawsze brakuje…", "Pilnujemy, żeby żółtko zostało na środku…", "Szukamy gruzińskiej uczty dla całej ekipy…"],
+  polish: ["Lepimy pierogi…", "Smażymy kotleta…", "Nakładamy domowe dodatki…", "Sprawdzamy, czy rosół ma złote oczka…", "Bronimy ostatniego placka ziemniaczanego…", "Szukamy porcji jak u babci…"],
+  vege: ["Siekamy świeże warzywa…", "Prażymy pestki…", "Mieszamy roślinne składniki…", "Przekonujemy tofu, żeby miało charakter…", "Szukamy hummusu bez końca…", "Sprawdzamy, czy burger naprawdę jest z roślin…"],
+};
 
 function cuisineMeta(id: CuisineId) {
   return CUISINES.find((item) => item.id === id) ?? CUISINES[0];
@@ -52,10 +67,32 @@ export default function Home() {
   const [suggestions, setSuggestions] = useState<LocationSuggestion[]>([]);
   const [suggesting, setSuggesting] = useState(false);
   const [showSuggestions, setShowSuggestions] = useState(false);
+  const [loadingMessage, setLoadingMessage] = useState(0);
   const skipNextSuggestion = useRef(false);
+  const searchController = useRef<AbortController | null>(null);
 
   const focused = results.find((item) => item.id === focusedId) ?? results[0];
   const selectRestaurant = useCallback((id: string) => setFocusedId(id), []);
+  const cancelSearch = useCallback(() => {
+    searchController.current?.abort();
+    searchController.current = null;
+    setLoading(false);
+  }, []);
+
+  useEffect(() => {
+    if (!loading) return;
+    const timer = window.setInterval(() => {
+      setLoadingMessage((current) => (current + 1) % FOOD_LOADING_COPY[selected].length);
+    }, 3800);
+    return () => window.clearInterval(timer);
+  }, [loading, selected]);
+
+  useEffect(() => {
+    if (!loading) return;
+    const handleEscape = (event: KeyboardEvent) => { if (event.key === "Escape") cancelSearch(); };
+    window.addEventListener("keydown", handleEscape);
+    return () => window.removeEventListener("keydown", handleEscape);
+  }, [cancelSearch, loading]);
 
   useEffect(() => {
     if (skipNextSuggestion.current) { skipNextSuggestion.current = false; return; }
@@ -67,7 +104,8 @@ export default function Home() {
       try {
         const response = await fetch(`/api/geocode?q=${encodeURIComponent(query)}`, { signal: controller.signal });
         const payload = await response.json() as { suggestions?: LocationSuggestion[] };
-        setSuggestions(payload.suggestions ?? []);
+        const nextSuggestions = payload.suggestions ?? [];
+        setSuggestions(nextSuggestions);
         setShowSuggestions(true);
       } catch { if (!controller.signal.aborted) setSuggestions([]); }
       finally { if (!controller.signal.aborted) setSuggesting(false); }
@@ -100,15 +138,20 @@ export default function Home() {
   }
 
   async function findRestaurants(cuisine: CuisineId = selected) {
+    searchController.current?.abort();
+    const controller = new AbortController();
+    searchController.current = controller;
     setSelected(cuisine);
-    setLoading(true);
     setError("");
     setFocusedId(null);
+    setLoadingMessage(0);
+    setLoading(true);
     try {
       const response = await fetch("/api/restaurants", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ location, coordinates, radiusKm: radius, cuisines: [cuisine] }),
+        signal: controller.signal,
       });
       if (!response.ok) throw new Error("search_failed");
       const payload = (await response.json()) as { results: Restaurant[]; demoMode?: boolean };
@@ -116,29 +159,36 @@ export default function Home() {
       setSearched(true);
       if (payload.demoMode) setError("Usługa map chwilowo nie odpowiedziała. Spróbuj ponownie.");
     } catch {
-      setResults([]);
-      setSearched(true);
-      setError("Nie udało się pobrać lokali. Spróbuj ponownie lub zmień adres.");
+      if (!controller.signal.aborted) {
+        setResults([]);
+        setSearched(true);
+        setError("Nie udało się pobrać lokali. Spróbuj ponownie lub zmień adres.");
+      }
     } finally {
-      setLoading(false);
+      if (searchController.current === controller) {
+        searchController.current = null;
+        setLoading(false);
+      }
     }
   }
 
   return (
     <main className="app-shell browse-app" aria-busy={loading}>
-      {loading && <div className="search-loading-overlay" role="status" aria-live="polite" aria-label="Trwa wyszukiwanie lokali">
-        <div className="search-loading-card">
-          <div className="search-loading-visual" aria-hidden="true"><span>⌖</span></div>
+      {loading && <div className="search-loading-overlay cancellable" role="dialog" aria-modal="true" aria-labelledby="food-search-status" onClick={cancelSearch}>
+        <div className="search-loading-card" onClick={(event) => event.stopPropagation()}>
+          <button className="search-loading-close" type="button" onClick={cancelSearch} aria-label="Anuluj wyszukiwanie">×</button>
+          <div className="search-loading-visual" aria-hidden="true"><CategoryIcon name={selected} /></div>
           <p className="eyebrow">PRZESZUKUJĘ BAZĘ LOKALI</p>
-          <h2>Szukam najlepszych miejsc</h2>
+          <h2 id="food-search-status" aria-live="polite">{FOOD_LOADING_COPY[selected][loadingMessage]}</h2>
           <p>Sprawdzam kuchnię <strong>{cuisineMeta(selected).label.toLowerCase()}</strong> w promieniu do <strong>{radius} km</strong>.</p>
           <div className="search-loading-progress" aria-hidden="true"><span /></div>
-          <small>To może potrwać kilka sekund…</small>
+          <small>To może potrwać chwilę — zbieramy pełną listę.</small>
+          <span className="search-cancel-hint">Kliknij poza oknem lub naciśnij Esc, aby anulować.</span>
         </div>
       </div>}
       <header className="topbar">
         <div className="brand"><span className="brand-mark" aria-hidden="true">🍴</span><span>Co dziś jemy?</span></div>
-        <nav className="mode-nav" aria-label="Tryb aplikacji"><Link className="active" href="/">Lokale w okolicy</Link><Link href="/glosowanie">Głosowanie grupowe</Link></nav>
+        <nav className="mode-nav" aria-label="Tryb aplikacji"><Link className="active" href="/">Lokale w okolicy</Link><Link href="/glosowanie">Głosowanie grupowe</Link><Link className="drink-nav-link" href="/drinki">na drinka? - nayebka</Link></nav>
       </header>
 
       <section className="search-hero" aria-labelledby="main-title">
@@ -147,6 +197,7 @@ export default function Home() {
           <h1 id="main-title">Na co masz dziś ochotę?</h1>
           <p>Wybierz kuchnię, a pokażemy wszystkie znalezione miejsca w wybranym promieniu.</p>
         </div>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
         <img className="food-stickers" src="/food-stickers.png" alt="Ilustracje różnych rodzajów jedzenia" />
       </section>
 
@@ -187,7 +238,7 @@ export default function Home() {
         <div className="section-title"><div><p className="eyebrow">WYBIERZ KATEGORIĘ</p><h2 id="category-title">Rodzaj kuchni</h2></div><span>Kliknięcie od razu odświeży wyniki</span></div>
         <div className="category-strip">
           {CUISINES.map((item) => <button type="button" key={item.id} className={`category-card ${selected === item.id ? "selected" : ""}`} onClick={() => findRestaurants(item.id)} disabled={loading} aria-pressed={selected === item.id}>
-            <span className="food-icon" aria-hidden="true">{item.icon}</span><strong>{item.label}</strong><small>{item.description}</small>
+            <CategoryIcon name={item.id} /><strong>{item.label}</strong><small>{item.description}</small>
           </button>)}
         </div>
       </section>
@@ -205,7 +256,7 @@ export default function Home() {
               const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${restaurant.latitude},${restaurant.longitude}`;
               return <article className={`place-card ${focused?.id === restaurant.id ? "focused" : ""}`} key={restaurant.id} onClick={() => setFocusedId(restaurant.id)}>
                 <button className="place-main" type="button" onClick={() => setFocusedId(restaurant.id)} aria-label={`Pokaż ${restaurant.name} na mapie`}>
-                  <span className="place-index">{index + 1}</span><span className="place-icon" aria-hidden="true">{meta.icon}</span>
+                  <span className="place-index">{index + 1}</span><CategoryIcon name={meta.id} className="place-icon" />
                   <span className="place-copy"><strong>{restaurant.name}</strong><small>{restaurant.cuisineLabel} • {restaurant.address}</small></span>
                 </button>
                 <div className="place-side">
@@ -223,7 +274,7 @@ export default function Home() {
             <InteractiveMap results={results} focusedId={focused?.id ?? null} onSelect={selectRestaurant} />
             {!results.length && <div className="map-placeholder map-overlay"><span>🗺️</span><p>Wybierz kategorię, aby zobaczyć punkty na mapie.</p></div>}
           </div>
-          {focused && <div className="map-selection"><span className="place-icon" aria-hidden="true">{cuisineMeta(focused.cuisine).icon}</span><div className="map-selection-copy"><small>WYBRANY LOKAL</small>{focused.website ? <a className="map-selection-name" href={focused.website} target="_blank" rel="noreferrer">{focused.name} <span aria-hidden="true">↗</span></a> : <strong>{focused.name}</strong>}<span className="map-selection-address">{focused.distanceKm.toFixed(1).replace(".", ",")} km • {focused.address}</span><div className="map-selection-details">{focused.openingHours && <span title="Godziny otwarcia">🕒 {focused.openingHours}</span>}{focused.phone && <a href={`tel:${focused.phone.replace(/[^\d+]/g, "")}`}>☎ {focused.phone}</a>}{focused.website && <a href={focused.website} target="_blank" rel="noreferrer">Strona lokalu ↗</a>}{!focused.openingHours && !focused.phone && !focused.website && <span>Brak dodatkowych danych kontaktowych</span>}</div></div></div>}
+          {focused && <div className="map-selection"><CategoryIcon name={focused.cuisine} className="place-icon" /><div className="map-selection-copy"><small>WYBRANY LOKAL</small>{focused.website ? <a className="map-selection-name" href={focused.website} target="_blank" rel="noreferrer">{focused.name} <span aria-hidden="true">↗</span></a> : <strong>{focused.name}</strong>}<span className="map-selection-address">{focused.distanceKm.toFixed(1).replace(".", ",")} km • {focused.address}</span><div className="map-selection-details">{focused.openingHours && <span title="Godziny otwarcia">🕒 {focused.openingHours}</span>}{focused.phone && <a href={`tel:${focused.phone.replace(/[^\d+]/g, "")}`}>☎ {focused.phone}</a>}{focused.website && <a href={focused.website} target="_blank" rel="noreferrer">Strona lokalu ↗</a>}{!focused.openingHours && !focused.phone && !focused.website && <span>Brak dodatkowych danych kontaktowych</span>}</div></div></div>}
         </aside>
       </section>
       <footer className="data-attribution" aria-label="Źródła mapy i danych">

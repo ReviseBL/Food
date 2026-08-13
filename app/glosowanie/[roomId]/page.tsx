@@ -4,21 +4,24 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useParams, useSearchParams } from "next/navigation";
 import Link from "next/link";
 import InteractiveMap from "../../components/InteractiveMap";
+import CategoryIcon from "../../components/CategoryIcon";
 import type { Restaurant } from "../../page";
 
-type CuisineId = "pizza" | "american" | "italian" | "kebab" | "asian" | "polish" | "vege";
+type CuisineId = "pizza" | "american" | "italian" | "kebab" | "asian" | "indian" | "georgian" | "polish" | "vege";
 type Room = { id: string; location: string; coordinates: { lat: number; lon: number } | null; radiusKm: number; createdAt: number; expiresAt: number };
 type RankingItem = { cuisine: CuisineId; score: number; firstVotes: number; secondVotes: number };
 type RoomPayload = { room: Room; votesCount: number; participantNames: string[]; ranking: RankingItem[]; leaders: CuisineId[]; ownVote: { participantName: string; firstChoice: CuisineId; secondChoice: CuisineId | null } | null };
 
-const CUISINES: Array<{ id: CuisineId; label: string; icon: string; description: string }> = [
-  { id: "pizza", label: "Pizza", icon: "🍕", description: "Pizzerie i lokale z pizzą" },
-  { id: "american", label: "Amerykańska", icon: "🍔", description: "Burgery, BBQ i steki" },
-  { id: "italian", label: "Włoska", icon: "🍝", description: "Pasta i trattorie" },
-  { id: "kebab", label: "Kebab", icon: "🌯", description: "Kebab, gyros i doner" },
-  { id: "asian", label: "Azjatycka", icon: "🍜", description: "Sushi, ramen i tajska" },
-  { id: "polish", label: "Polska", icon: "🥟", description: "Kuchnia polska i regionalna" },
-  { id: "vege", label: "Wege", icon: "🥬", description: "Roślinna i wegetariańska" },
+const CUISINES: Array<{ id: CuisineId; label: string; description: string }> = [
+  { id: "pizza", label: "Pizza", description: "Pizzerie i lokale z pizzą" },
+  { id: "american", label: "Amerykańska", description: "Burgery, BBQ i steki" },
+  { id: "italian", label: "Włoska", description: "Pasta i trattorie" },
+  { id: "kebab", label: "Kebab", description: "Kebab, gyros i doner" },
+  { id: "asian", label: "Azjatycka", description: "Sushi, ramen i tajska" },
+  { id: "indian", label: "Hinduska / indyjska", description: "Curry, tandoori i biryani" },
+  { id: "georgian", label: "Gruzińska", description: "Chinkali, chaczapuri i lobio" },
+  { id: "polish", label: "Polska", description: "Kuchnia polska i regionalna" },
+  { id: "vege", label: "Wege", description: "Roślinna i wegetariańska" },
 ];
 
 function cuisineMeta(id: CuisineId) { return CUISINES.find((item) => item.id === id) ?? CUISINES[0]; }
@@ -173,7 +176,7 @@ export default function VotingRoomPage() {
   if (!data) return <main className="app-shell voting-shell"><header className="topbar"><Link className="brand brand-link" href="/"><span className="brand-mark">🍴</span><span>Co dziś jemy?</span></Link></header><section className="expired-room"><span>⌛</span><h1>To głosowanie wygasło</h1><p>{error || "Pokój nie istnieje albo jego dane zostały już usunięte."}</p><Link href="/glosowanie">Utwórz nowe głosowanie</Link></section></main>;
 
   return <main className="app-shell voting-shell">
-    <header className="topbar"><Link className="brand brand-link" href="/"><span className="brand-mark" aria-hidden="true">🍴</span><span>Co dziś jemy?</span></Link><nav className="mode-nav" aria-label="Tryb aplikacji"><Link href="/">Lokale w okolicy</Link><Link className="active" href="/glosowanie">Głosowanie grupowe</Link></nav></header>
+    <header className="topbar"><Link className="brand brand-link" href="/"><span className="brand-mark" aria-hidden="true">🍴</span><span>Co dziś jemy?</span></Link><nav className="mode-nav" aria-label="Tryb aplikacji"><Link href="/">Lokale w okolicy</Link><Link className="active" href="/glosowanie">Głosowanie grupowe</Link><Link className="drink-nav-link" href="/drinki">na drinka? - nayebka</Link></nav></header>
 
     <section className="room-topline">
       <div><p className="eyebrow"><span className="live-dot" aria-hidden="true" /> GŁOSOWANIE NA ŻYWO</p><h1>Na co dziś idziemy?</h1><p>📍 {data.room.location} <b>• do {data.room.radiusKm} km</b></p></div>
@@ -188,7 +191,7 @@ export default function VotingRoomPage() {
         <label className="voter-name"><span>Jak masz na imię?</span><input value={name} maxLength={40} placeholder="Imię lub pseudonim" onChange={(event) => { setName(event.target.value); setSavedMessage(""); }} /></label>
         <div className="vote-cuisine-grid">{CUISINES.map((item) => {
           const position = firstChoice === item.id ? 1 : secondChoice === item.id ? 2 : null;
-          return <button type="button" key={item.id} className={`vote-cuisine-card ${position ? "chosen" : ""} choice-${position ?? 0}`} onClick={() => chooseCuisine(item.id)} aria-pressed={Boolean(position)}><span className="food-icon" aria-hidden="true">{item.icon}</span><span><strong>{item.label}</strong><small>{item.description}</small></span>{position && <b className="choice-badge">{position}</b>}</button>;
+          return <button type="button" key={item.id} className={`vote-cuisine-card ${position ? "chosen" : ""} choice-${position ?? 0}`} onClick={() => chooseCuisine(item.id)} aria-pressed={Boolean(position)}><CategoryIcon name={item.id} /><span><strong>{item.label}</strong><small>{item.description}</small></span>{position && <b className="choice-badge">{position}</b>}</button>;
         })}</div>
         {error && <p className="inline-alert vote-alert" role="alert">{error}</p>}
         {savedMessage && <p className="vote-saved" role="status">✓ {savedMessage}</p>}
@@ -201,7 +204,7 @@ export default function VotingRoomPage() {
         <div className="ranking-list">{data.ranking.map((item, index) => {
           const meta = cuisineMeta(item.cuisine);
           const isLeader = data.leaders.includes(item.cuisine);
-          return <div className={`ranking-row ${isLeader ? "leader" : ""}`} key={item.cuisine}><span className="ranking-position">{index + 1}</span><span className="ranking-icon" aria-hidden="true">{meta.icon}</span><div><strong>{meta.label}{isLeader && <small> PROWADZI</small>}</strong><span className="ranking-track"><i style={{ width: `${item.score ? Math.max(8, item.score / maxScore * 100) : 0}%` }} /></span></div><b>{item.score} pkt</b></div>;
+          return <div className={`ranking-row ${isLeader ? "leader" : ""}`} key={item.cuisine}><span className="ranking-position">{index + 1}</span><CategoryIcon name={meta.id} className="ranking-icon" /><div><strong>{meta.label}{isLeader && <small> PROWADZI</small>}</strong><span className="ranking-track"><i style={{ width: `${item.score ? Math.max(8, item.score / maxScore * 100) : 0}%` }} /></span></div><b>{item.score} pkt</b></div>;
         })}</div>
         {data.participantNames.length > 0 && <div className="participant-list"><small>ZAGŁOSOWALI</small><div>{data.participantNames.map((participant, index) => <span key={`${participant}-${index}`}>{participant.slice(0, 1).toUpperCase()}<em>{participant}</em></span>)}</div></div>}
         <p className="room-expiry">🧹 Głosowanie i zapisane dane wygasną {expiresLabel}.</p>
@@ -209,10 +212,10 @@ export default function VotingRoomPage() {
     </section>
 
     {data.leaders.length > 0 && <section className="winning-restaurants">
-      <div className="winning-heading"><div><p className="eyebrow">{data.leaders.length > 1 ? "REMIS NA PROWADZENIU" : "AKTUALNIE WYGRYWA"}</p><h2>{data.leaders.map((id) => `${cuisineMeta(id).icon} ${cuisineMeta(id).label}`).join(" + ")}</h2><p>{data.leaders.length > 1 ? "Pokazujemy lokale ze wszystkich remisujących kategorii." : "Oto lokale z kuchnią, która obecnie prowadzi."}</p></div><span className="live-results-note"><i /> lista zmienia się razem z wynikiem</span></div>
+      <div className="winning-heading"><div><p className="eyebrow">{data.leaders.length > 1 ? "REMIS NA PROWADZENIU" : "AKTUALNIE WYGRYWA"}</p><h2 className="winning-cuisines">{data.leaders.map((id, index) => <span className="winning-cuisine" key={id}>{index > 0 && <b aria-hidden="true">+</b>}<CategoryIcon name={id} />{cuisineMeta(id).label}</span>)}</h2><p>{data.leaders.length > 1 ? "Pokazujemy lokale ze wszystkich remisujących kategorii." : "Oto lokale z kuchnią, która obecnie prowadzi."}</p></div><span className="live-results-note"><i /> lista zmienia się razem z wynikiem</span></div>
       {restaurantsLoading ? <div className="room-results-loading" role="status"><span className="mini-loader" aria-hidden="true"/><strong>Szukam lokali prowadzącej kuchni…</strong></div> : <div className="room-results-grid">
-        <div className="places-column room-places"><div className="places-heading"><div><p className="eyebrow">LOKALE W OKOLICY</p><h2>{restaurants.length} znalezionych miejsc</h2></div><span>do {data.room.radiusKm} km</span></div>{!restaurants.length && <div className="empty-state"><span>⌖</span><h3>Brak lokali w tej kategorii</h3><p>Ranking działa — spróbuj zwiększyć promień w nowym pokoju.</p></div>}<div className="long-result-list">{restaurants.map((restaurant, index) => <article className={`place-card ${focused?.id === restaurant.id ? "focused" : ""}`} key={restaurant.id} onClick={() => setFocusedId(restaurant.id)}><button className="place-main" type="button" onClick={() => setFocusedId(restaurant.id)}><span className="place-index">{index + 1}</span><span className="place-icon" aria-hidden="true">{cuisineMeta(restaurant.cuisine).icon}</span><span className="place-copy"><strong>{restaurant.name}</strong><small>{restaurant.cuisineLabel} • {restaurant.address}</small></span></button><div className="place-side"><span className="price-tier">{restaurant.priceTier}</span><strong>{restaurant.distanceKm.toFixed(1).replace(".", ",")} km</strong><a href={`https://www.google.com/maps/search/?api=1&query=${restaurant.latitude},${restaurant.longitude}`} target="_blank" rel="noreferrer">Trasa ↗</a></div></article>)}</div></div>
-        <aside className="map-column room-map" aria-label="Mapa lokali"><div className="map-heading"><div><strong>Interaktywna mapa lokali</strong><span>{restaurants.length} punktów na mapie</span></div><span aria-hidden="true">⌖</span></div><div className="map-stage"><InteractiveMap results={restaurants} focusedId={focused?.id ?? null} onSelect={selectRestaurant} /></div>{focused && <div className="map-selection"><span className="place-icon" aria-hidden="true">{cuisineMeta(focused.cuisine).icon}</span><div className="map-selection-copy"><small>WYBRANY LOKAL</small>{focused.website ? <a className="map-selection-name" href={focused.website} target="_blank" rel="noreferrer">{focused.name} ↗</a> : <strong>{focused.name}</strong>}<span className="map-selection-address">{focused.distanceKm.toFixed(1).replace(".", ",")} km • {focused.address}</span><div className="map-selection-details">{focused.openingHours && <span>🕒 {focused.openingHours}</span>}{focused.phone && <a href={`tel:${focused.phone.replace(/[^\d+]/g, "")}`}>☎ {focused.phone}</a>}{focused.website && <a href={focused.website} target="_blank" rel="noreferrer">Strona lokalu ↗</a>}{!focused.openingHours && !focused.phone && !focused.website && <span>Brak dodatkowych danych kontaktowych</span>}</div></div></div>}</aside>
+        <div className="places-column room-places"><div className="places-heading"><div><p className="eyebrow">LOKALE W OKOLICY</p><h2>{restaurants.length} znalezionych miejsc</h2></div><span>do {data.room.radiusKm} km</span></div>{!restaurants.length && <div className="empty-state"><span>⌖</span><h3>Brak lokali w tej kategorii</h3><p>Ranking działa — spróbuj zwiększyć promień w nowym pokoju.</p></div>}<div className="long-result-list">{restaurants.map((restaurant, index) => <article className={`place-card ${focused?.id === restaurant.id ? "focused" : ""}`} key={restaurant.id} onClick={() => setFocusedId(restaurant.id)}><button className="place-main" type="button" onClick={() => setFocusedId(restaurant.id)}><span className="place-index">{index + 1}</span><CategoryIcon name={restaurant.cuisine} className="place-icon" /><span className="place-copy"><strong>{restaurant.name}</strong><small>{restaurant.cuisineLabel} • {restaurant.address}</small></span></button><div className="place-side"><span className="price-tier">{restaurant.priceTier}</span><strong>{restaurant.distanceKm.toFixed(1).replace(".", ",")} km</strong><a href={`https://www.google.com/maps/search/?api=1&query=${restaurant.latitude},${restaurant.longitude}`} target="_blank" rel="noreferrer">Trasa ↗</a></div></article>)}</div></div>
+        <aside className="map-column room-map" aria-label="Mapa lokali"><div className="map-heading"><div><strong>Interaktywna mapa lokali</strong><span>{restaurants.length} punktów na mapie</span></div><span aria-hidden="true">⌖</span></div><div className="map-stage"><InteractiveMap results={restaurants} focusedId={focused?.id ?? null} onSelect={selectRestaurant} /></div>{focused && <div className="map-selection"><CategoryIcon name={focused.cuisine} className="place-icon" /><div className="map-selection-copy"><small>WYBRANY LOKAL</small>{focused.website ? <a className="map-selection-name" href={focused.website} target="_blank" rel="noreferrer">{focused.name} ↗</a> : <strong>{focused.name}</strong>}<span className="map-selection-address">{focused.distanceKm.toFixed(1).replace(".", ",")} km • {focused.address}</span><div className="map-selection-details">{focused.openingHours && <span>🕒 {focused.openingHours}</span>}{focused.phone && <a href={`tel:${focused.phone.replace(/[^\d+]/g, "")}`}>☎ {focused.phone}</a>}{focused.website && <a href={focused.website} target="_blank" rel="noreferrer">Strona lokalu ↗</a>}{!focused.openingHours && !focused.phone && !focused.website && <span>Brak dodatkowych danych kontaktowych</span>}</div></div></div>}</aside>
       </div>}
     </section>}
 

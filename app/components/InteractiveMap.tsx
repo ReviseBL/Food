@@ -2,10 +2,18 @@
 
 import { useEffect, useRef, useState } from "react";
 import maplibregl, { LngLatBounds, Map, Marker, Popup } from "maplibre-gl";
-import type { Restaurant } from "../page";
+
+type MapPlace = {
+  id: string;
+  name: string;
+  distanceKm: number;
+  latitude: number;
+  longitude: number;
+  priceTier: "$" | "$$" | "$$$";
+};
 
 type Props = {
-  results: Restaurant[];
+  results: MapPlace[];
   focusedId: string | null;
   onSelect: (id: string) => void;
 };
