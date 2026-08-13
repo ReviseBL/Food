@@ -1,0 +1,51 @@
+{
+  "$schema": "https://developer.microsoft.com/en-us/json-schemas/teams/v1.20/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.20",
+  "version": "1.0.0",
+  "id": "b703574f-c27a-4315-a6ea-c07350372e25",
+  "developer": {
+    "name": "Wewnętrzny zespół IT",
+    "websiteUrl": "https://co-dzis-jemy.mmxrvs.chatgpt.site",
+    "privacyUrl": "https://co-dzis-jemy.mmxrvs.chatgpt.site",
+    "termsOfUseUrl": "https://co-dzis-jemy.mmxrvs.chatgpt.site"
+  },
+  "icons": {
+    "outline": "outline.png",
+    "color": "color.png"
+  },
+  "name": {
+    "short": "Co dziś jemy?",
+    "full": "Co dziś jemy? — wspólny wybór lunchu"
+  },
+  "description": {
+    "short": "Wspólnie wybierzcie miejsce na lunch.",
+    "full": "Zbiera preferencje dotyczące kuchni, budżetu i odległości, wyszukuje lokale w okolicy i pomaga zespołowi wyłonić dzisiejszą propozycję."
+  },
+  "accentColor": "#FFD84D",
+  "staticTabs": [
+    {
+      "entityId": "lunchHome",
+      "name": "Co dziś jemy?",
+      "contentUrl": "https://co-dzis-jemy.mmxrvs.chatgpt.site",
+      "websiteUrl": "https://co-dzis-jemy.mmxrvs.chatgpt.site",
+      "scopes": [
+        "personal",
+        "groupChat",
+        "team"
+      ],
+      "context": [
+        "personalTab",
+        "privateChatTab",
+        "channelTab",
+        "meetingChatTab"
+      ]
+    }
+  ],
+  "devicePermissions": [
+    "geolocation"
+  ],
+  "validDomains": [
+    "co-dzis-jemy.mmxrvs.chatgpt.site"
+  ],
+  "defaultInstallScope": "groupChat"
+}

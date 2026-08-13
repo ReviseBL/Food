@@ -13,6 +13,7 @@ Aplikacja do wyszukiwania lokali gastronomicznych oraz grupowego głosowania na 
 - ranking aktualizowany na żywo,
 - wyświetlanie lokali ze wszystkich zwycięskich kategorii przy remisie,
 - automatyczne wygaszanie głosowań po 48 godzinach.
+- osobna zakładka „na drinka? - nayebka” z pubami, cocktail barami, winem i sklepami alkoholowymi.
 
 ## Wymagania
 
@@ -30,16 +31,7 @@ npm run dev
 
 ## Konfiguracja Cloudflare D1
 
-1. W Cloudflare otwórz **Storage & databases → D1 SQL Database**.
-2. Utwórz bazę o nazwie `co-dzis-jemy-db`.
-3. Skopiuj identyfikator utworzonej bazy.
-4. Otwórz plik `wrangler.jsonc` i zastąp wartość:
-
-   ```text
-   00000000-0000-4000-8000-000000000000
-   ```
-
-   prawdziwym identyfikatorem bazy D1.
+Paczka jest przygotowana dla istniejącej bazy `co-dzis-jemy-db` i zawiera jej obecny identyfikator w `wrangler.jsonc`. Nie zmieniaj tego identyfikatora, dopóki aplikacja korzysta z tej samej bazy na tym samym koncie Cloudflare.
 
 Nazwa powiązania musi pozostać dokładnie `DB`, ponieważ pod taką nazwą aplikacja odwołuje się do bazy. Tabele i indeksy zostaną utworzone automatycznie przy pierwszym użyciu głosowania — nie trzeba ręcznie importować pliku SQL.
 
@@ -56,6 +48,8 @@ W Cloudflare wejdź w Worker → **Settings → Builds** i ustaw:
 - Root directory: `/`
 
 Po zapisaniu konfiguracji każde wysłanie zmian do gałęzi `main` automatycznie zbuduje i wdroży aplikację.
+
+Istniejąca domena `cojemy.reviselab.pl` jest przypisana do Workera `co-dzis-jemy`, dlatego po poprawnym wdrożeniu nie trzeba jej dodawać ponownie.
 
 ## Przydatne polecenia
 
