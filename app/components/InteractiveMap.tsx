@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import maplibregl, { LngLatBounds, Map, Marker, Popup } from "maplibre-gl";
+import maplibregl, { LngLatBounds, Map, Marker } from "maplibre-gl";
 
 type MapPlace = {
   id: string;
@@ -16,9 +16,15 @@ type Props = {
   results: MapPlace[];
   focusedId: string | null;
   onSelect: (id: string) => void;
+  variant?: "light" | "dark";
 };
 
-export default function InteractiveMap({ results, focusedId, onSelect }: Props) {
+const STYLES = {
+  light: "https://tiles.openfreemap.org/styles/positron",
+  dark: "https://tiles.openfreemap.org/styles/dark",
+};
+
+export default function InteractiveMap({ results, focusedId, onSelect, variant = "light" }: Props) {
   const containerRef = useRef<HTMLDivElement | null>(null);
   const mapRef = useRef<Map | null>(null);
   const markersRef = useRef<Array<{ id: string; marker: Marker; element: HTMLButtonElement }>>([]);
@@ -30,23 +36,30 @@ export default function InteractiveMap({ results, focusedId, onSelect }: Props) 
     try {
       map = new maplibregl.Map({
         container: containerRef.current,
-        style: "https://tiles.openfreemap.org/styles/liberty",
-        center: [21.0013, 52.1847],
+        style: STYLES[variant === "dark" || window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"],
+        center: [21.0122, 52.2297],
         zoom: 12,
         attributionControl: false,
+        cooperativeGestures: window.matchMedia("(pointer: coarse)").matches,
       });
     } catch {
       window.setTimeout(() => setMapUnavailable(true), 0);
       return;
     }
     map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "top-right");
+    map.addControl(new maplibregl.AttributionControl({ compact: true }), "bottom-right");
     mapRef.current = map;
+    const resize = new ResizeObserver(() => map.resize());
+    resize.observe(containerRef.current);
     return () => {
+      resize.disconnect();
       markersRef.current.forEach(({ marker }) => marker.remove());
       markersRef.current = [];
       map.remove();
       mapRef.current = null;
     };
+    // The style is fixed for the lifetime of a page.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   useEffect(() => {
@@ -57,32 +70,36 @@ export default function InteractiveMap({ results, focusedId, onSelect }: Props) 
     if (!results.length) return;
 
     const bounds = new LngLatBounds();
-    results.forEach((restaurant, index) => {
+    results.forEach((place, index) => {
       const element = document.createElement("button");
       element.type = "button";
       element.className = "map-marker";
       element.textContent = String(index + 1);
-      element.setAttribute("aria-label", `Wybierz ${restaurant.name}`);
-      element.addEventListener("click", () => onSelect(restaurant.id));
-      const popup = new Popup({ offset: 20, closeButton: false }).setHTML(
-        `<strong>${restaurant.name.replace(/[<>&]/g, "")}</strong><br><small>${restaurant.distanceKm.toFixed(1).replace(".", ",")} km • ${restaurant.priceTier}</small>`,
-      );
-      const marker = new Marker({ element, anchor: "bottom" })
-        .setLngLat([restaurant.longitude, restaurant.latitude])
-        .setPopup(popup)
+      element.setAttribute("aria-label", `${index + 1}. ${place.name}`);
+      element.title = place.name;
+      element.addEventListener("click", (event) => {
+        event.stopPropagation();
+        onSelect(place.id);
+      });
+      const marker = new Marker({ element, anchor: "center" })
+        .setLngLat([place.longitude, place.latitude])
         .addTo(map);
-      markersRef.current.push({ id: restaurant.id, marker, element });
-      bounds.extend([restaurant.longitude, restaurant.latitude]);
+      markersRef.current.push({ id: place.id, marker, element });
+      bounds.extend([place.longitude, place.latitude]);
     });
-    map.fitBounds(bounds, { padding: 54, maxZoom: 15, duration: 500 });
+    map.fitBounds(bounds, { padding: { top: 60, right: 50, bottom: 170, left: 50 }, maxZoom: 15, duration: 600 });
   }, [results, onSelect]);
 
   useEffect(() => {
-    markersRef.current.forEach(({ id, element }) => element.classList.toggle("active", id === focusedId));
+    markersRef.current.forEach(({ id, element }) => element.classList.toggle("is-active", id === focusedId));
     const selected = results.find((item) => item.id === focusedId);
-    if (selected && mapRef.current) mapRef.current.easeTo({ center: [selected.longitude, selected.latitude], zoom: Math.max(mapRef.current.getZoom(), 14), duration: 450 });
+    const map = mapRef.current;
+    if (selected && map) {
+      const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      map.easeTo({ center: [selected.longitude, selected.latitude], zoom: Math.max(map.getZoom(), 14), duration: reduce ? 0 : 450, offset: [0, -50] });
+    }
   }, [focusedId, results]);
 
-  if (mapUnavailable) return <div className="map-unavailable" role="status"><span aria-hidden="true">🗺️</span><p>Mapa nie jest dostępna w tej przeglądarce. Lista lokali nadal działa.</p></div>;
+  if (mapUnavailable) return <div className="map-unavailable" role="status"><p>Mapa nie działa w tej przeglądarce. Lista lokali działa normalnie.</p></div>;
   return <div ref={containerRef} className="interactive-map" aria-label="Interaktywna mapa znalezionych lokali" />;
 }
