@@ -27,7 +27,7 @@ export const OVERTURE_CODES: Record<CuisineId | DrinkCategoryId, string> = {
 };
 
 /** Overture places within the radius that belong to any of the requested categories. */
-export async function overturePlaces(point: Point, radiusKm: number, codes: string[], minConfidence = 0.6): Promise<OverturePlace[]> {
+export async function overturePlaces(point: Point, radiusKm: number, codes: string[], minConfidence = 0.7): Promise<OverturePlace[]> {
   const rows = await loadTiles<Row>("overture/v1", point, radiusKm, 10);
   if (!rows) return [];
   return rows.flatMap(([id, name, lat, lon, rowCodes, website, phone, address, confidence]) => {
