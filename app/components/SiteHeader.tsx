@@ -2,11 +2,11 @@ import Link from "next/link";
 
 type Section = "food" | "near" | "vote" | "drinks";
 
-const LINKS: Array<{ id: Section; href: string; label: string; short: string }> = [
-  { id: "food", href: "/", label: "Lokale w okolicy", short: "Lokale" },
-  { id: "near", href: "/blisko", label: "Blisko mnie", short: "Blisko" },
-  { id: "vote", href: "/glosowanie", label: "Głosowanie grupowe", short: "Głosowanie" },
-  { id: "drinks", href: "/drinki", label: "na drinka? - nayebka", short: "Na drinka" },
+const LINKS: Array<{ id: Section; href: string; label: string; short: string; joke: string }> = [
+  { id: "food", href: "/", label: "Lokale w okolicy", short: "Lokale", joke: "dla zdecydowanych" },
+  { id: "near", href: "/blisko", label: "Blisko mnie", short: "Blisko", joke: "dla niezdecydowanych" },
+  { id: "vote", href: "/glosowanie", label: "Głosowanie grupowe", short: "Głosowanie", joke: "gdy nikt nie chce wybierać" },
+  { id: "drinks", href: "/drinki", label: "na drinka? - nayebka", short: "Na drinka", joke: "tylko jeden, obiecuję" },
 ];
 
 export default function SiteHeader({ active }: { active?: Section }) {
@@ -23,7 +23,7 @@ export default function SiteHeader({ active }: { active?: Section }) {
           <nav className="segmented" aria-label="Tryb aplikacji">
             {LINKS.map((link) => (
               <Link key={link.id} href={link.href} className={link.id === active ? "is-active" : undefined} aria-current={link.id === active ? "page" : undefined}>
-                <span className="seg-long">{link.label}</span>
+                <span className="seg-long">{link.label}<small className="seg-joke">{link.joke}</small></span>
                 <span className="seg-short">{link.short}</span>
               </Link>
             ))}
