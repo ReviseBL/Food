@@ -28,4 +28,7 @@ export type Place<Id extends string = string> = {
 };
 
 export type Restaurant = Place<CuisineId>;
+export type NearbyCategoryId = CuisineId | DrinkCategoryId | "other";
+/** A place in the "Blisko mnie" view: `cuisine` picks the icon, `categories` drive the filters. */
+export type NearbyPlace = Place<NearbyCategoryId> & { categories: NearbyCategoryId[] };
 export type DrinkPlace = Place<DrinkCategoryId>;

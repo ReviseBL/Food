@@ -1,6 +1,6 @@
 /* eslint-disable @next/next/no-img-element */
 
-const CATEGORY_ICON_PATHS: Record<string, string> = {
+export const CATEGORY_ICON_PATHS: Record<string, string> = {
   pizza: "/category-icons/pizza.png",
   american: "/category-icons/burger.png",
   italian: "/category-icons/pasta.png",
@@ -18,6 +18,7 @@ const CATEGORY_ICON_PATHS: Record<string, string> = {
   clubs: "/category-icons/club.png",
   wine: "/category-icons/wine.png",
   "alcohol-shops": "/category-icons/alcohol-shop.png",
+  other: "/category-icons/other.png",
 };
 
 export default function CategoryIcon({ name, className = "" }: { name: string; className?: string }) {

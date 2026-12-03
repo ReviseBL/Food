@@ -30,6 +30,14 @@ export const DRINK_CATEGORIES: Array<Category<DrinkCategoryId>> = [
   { id: "alcohol-shops", label: "Sklepy", description: "Monopolowe i Żabki" },
 ];
 
+export const OTHER_CATEGORY: Category<"other"> = { id: "other", label: "Inne", description: "Kawiarnie i lokale bez kategorii" };
+
+export const NEARBY_RADIUS_OPTIONS = [0.5, 1, 2] as const;
+
+export function formatRadius(value: number) {
+  return value < 1 ? `${Math.round(value * 1000)} m` : `${String(value).replace(".", ",")} km`;
+}
+
 export const FOOD_LOADING_COPY: Record<CuisineId, string[]> = {
   pizza: ["Rozgrzewamy piec do pizzy…", "Rozciągamy ciasto…", "Czekamy, aż ser się zarumieni…", "Polujemy na ostatni plaster salami…", "Sprawdzamy, czy ananas się nie zakradł…", "Kroimy pizzę na matematycznie równe kawałki…"],
   american: ["Smażymy kotleta do burgera…", "Podpiekamy bułkę…", "Dokładamy frytki i sos…", "Budujemy burgera wyższego niż rozsądek…", "Pilnujemy, żeby bekon chrupał…", "Szukamy miejsca z frytkami bez dna…"],
