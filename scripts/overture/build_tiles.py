@@ -6,7 +6,7 @@ Output: public/overture/v1/t/<lat10>_<lon10>.json (0.1° cells) + meta.json + LI
 Each tile is a JSON array of rows:
   [id, name, lat, lon, codes, website, phone, address, confidence]
 codes: one letter per category — P pizza, A american, I italian, K kebab, S asian,
-N indian, G georgian, L polish, V vege, B pubs, C bars/cocktails, D clubs, W wine, X alcohol shops.
+N indian, G georgian, L polish, V vege, M mexican, J japanese, T vietnamese/thai, B pubs, C bars/cocktails, D clubs, W wine, X alcohol shops.
 
 Run monthly by .github/workflows/overture.yml. Needs only `pip install duckdb`.
 """
@@ -26,29 +26,37 @@ import duckdb
 
 STAC = "https://stac.overturemaps.org/catalog.json"
 POLAND = dict(xmin=14.07, xmax=24.15, ymin=49.00, ymax=54.84)
-MIN_CONFIDENCE = 0.55
+MIN_CONFIDENCE = 0.7
 
+# Keywords are matched as whole words inside taxonomy values ("pizza" matches
+# "pizza_restaurant", "american" does NOT match "latin_american_restaurant" thanks to
+# EXCLUDED_BEFORE). Only the place's own primary category and its ancestors are used:
+# Overture's "alternates" are too loose (pierogi places tagged dumpling, milk bars diner).
 FOOD_KEYWORDS = {
     "P": ["pizza"],
-    "A": ["burger", "american_restaurant", "steakhouse", "steak_house", "barbecue", "bbq", "hot_dog", "chicken_wings", "fried_chicken", "diner", "tex_mex", "smokehouse"],
+    "A": ["burger", "american", "steakhouse", "steak house", "steak", "barbecue", "bbq", "hot dog", "chicken wings", "fried chicken", "smokehouse"],
     "I": ["italian", "trattoria"],
-    "K": ["kebab", "doner", "turkish", "middle_eastern", "lebanese", "falafel", "shawarma", "syrian", "persian", "arab", "levantine"],
-    "S": ["asian", "chinese", "japanese", "sushi", "thai", "korean", "vietnamese", "ramen", "noodle", "dim_sum", "indonesian", "malaysian", "taiwanese", "poke", "dumpling", "cantonese", "szechuan", "pho", "filipino"],
-    "N": ["indian", "pakistani", "nepalese", "bangladeshi", "sri_lankan", "curry", "himalayan"],
+    "M": ["mexican", "tex mex", "latin american", "tacos", "taco", "burrito", "peruvian", "brazilian", "colombian", "venezuelan", "cuban", "argentinian"],
+    "K": ["kebab", "doner", "turkish", "middle eastern", "lebanese", "falafel", "shawarma", "syrian", "persian", "arab", "levantine"],
+    "S": ["asian", "chinese", "japanese", "sushi", "thai", "korean", "vietnamese", "ramen", "noodle", "noodles", "dim sum", "indonesian", "malaysian", "taiwanese", "poke", "cantonese", "szechuan", "pho", "filipino"],
+    "J": ["japanese", "sushi", "ramen", "izakaya", "udon", "yakitori"],
+    "T": ["vietnamese", "thai", "pho", "laotian", "cambodian"],
+    "N": ["indian", "pakistani", "nepalese", "bangladeshi", "sri lankan", "curry", "himalayan"],
     "G": ["georgian"],
     "L": ["polish"],
     "V": ["vegan", "vegetarian"],
 }
 DRINK_KEYWORDS = {
-    "B": ["pub", "beer_bar", "beer_garden", "brewery", "brewpub", "gastropub", "beer_hall"],
-    "W": ["wine_bar", "winery", "wine_store", "wine_shop"],
-    "X": ["liquor_store", "beer_wine_and_spirits", "wine_store", "beer_store", "spirits", "off_license", "liquor"],
+    "B": ["pub", "beer bar", "beer garden", "brewery", "brewpub", "gastropub", "beer hall"],
+    "W": ["wine bar", "winery", "wine store", "wine shop"],
+    "X": ["liquor store", "beer wine and spirits", "wine store", "beer store", "off license", "liquor"],
 }
-# Exact taxonomy values that make a place a "bar" (generic `bar` is also an ancestor of wine/beer bars,
-# so only the place's own primary/alternate values count here).
+EXCLUDED_BEFORE = {"american": {"latin", "south", "central", "native"}}
+# Exact primary values that make a place a "bar" (generic `bar` is also an ancestor of
+# wine and beer bars, so only the place's own primary value counts here).
 BAR_VALUES = {"bar", "cocktail_bar", "lounge", "speakeasy", "sports_bar", "dive_bar", "hotel_bar", "karaoke_bar", "piano_bar", "whiskey_bar", "tiki_bar", "rooftop_bar"}
-
 CLUB_VALUES = {"night_club", "nightclub", "dance_club", "disco", "dance_hall"}
+MILK_BAR = re.compile(r"bar mleczny|mleczarnia|milk bar", re.I)
 
 NAME_RULES = [
     ("P", r"pizz"),
@@ -56,6 +64,9 @@ NAME_RULES = [
     ("I", r"trattoria|osteria|ristorante|włosk"),
     ("K", r"kebab|kebap|döner|doner|gyros|falafel|szawarma|shawarma"),
     ("S", r"sushi|ramen|(^|\s)wok(\s|$)|thai|tajsk|azjat|chińsk|wietnam|japońsk|korea"),
+    ("J", r"sushi|ramen|izakaya|japońsk"),
+    ("T", r"(^|\s)pho(\s|$)|thai|tajsk|wietnam|vietnam"),
+    ("M", r"taco|taqueria|burrito|mexican|meksyk"),
     ("N", r"indyj|hindus|curry|tandoor|nepal|masala"),
     ("G", r"gruzi|chinkal|chaczapur|khinkal|khachapur"),
     ("L", r"pierog|bar mleczny|karczma|gospoda"),
@@ -106,23 +117,37 @@ def query(con, source, columns):
     return con.execute(sql).fetchall()
 
 
+def has_phrase(words, phrase):
+    target = phrase.split()
+    for start in range(len(words) - len(target) + 1):
+        if words[start:start + len(target)] == target:
+            before = words[start - 1] if start > 0 else None
+            if before not in EXCLUDED_BEFORE.get(phrase, set()):
+                return True
+    return False
+
+
 def codes_for(name, primary, alternates, hierarchy):
-    own = [value for value in [primary, *(alternates or [])] if value]
-    values = [value.lower() for value in own + list(hierarchy or [])]
-    joined = "|".join(values)
+    """alternates is accepted for compatibility but deliberately ignored (too noisy)."""
+    values = [value.lower() for value in [primary, *(hierarchy or [])] if value]
+    word_lists = [value.split("_") for value in values]
     codes = []
-    for code, words in {**FOOD_KEYWORDS, **DRINK_KEYWORDS}.items():
-        if any(word in joined for word in words):
+    for code, phrases in {**FOOD_KEYWORDS, **DRINK_KEYWORDS}.items():
+        if any(has_phrase(words, phrase) for words in word_lists for phrase in phrases):
             codes.append(code)
-    if any(value.lower() in BAR_VALUES for value in own):
+    own = (primary or "").lower()
+    if own in BAR_VALUES:
         codes.append("C")
-    if any(value.lower() in CLUB_VALUES for value in own):
+    if own in CLUB_VALUES:
         codes.append("D")
+    lowered = (name or "").lower()
+    if MILK_BAR.search(lowered):
+        codes = [code for code in codes if code not in "ACS"] + ["L"]
+    joined = "|".join(values)
     is_food_place = "restaurant" in joined or "eatery" in joined or "food" in joined
     if is_food_place and not any(code in FOOD_KEYWORDS for code in codes):
-        lowered = (name or "").lower()
         codes.extend(code for code, pattern in NAME_RULES if re.search(pattern, lowered))
-    order = "PAIKSNGLVBCDWX"
+    order = "PAIMKSJTNGLVBCDWX"
     return "".join(sorted(set(codes), key=order.index))
 
 

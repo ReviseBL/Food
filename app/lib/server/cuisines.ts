@@ -11,20 +11,32 @@ export const CUISINE_RULES: Record<CuisineId, { tags: string[]; names: string[] 
     names: ["pizz", "domino's", "dominos"],
   },
   american: {
-    tags: ["burger", "american", "steak_house", "steak", "barbecue", "bbq", "wings", "chicken", "fried_chicken", "hot_dog", "tex-mex", "tex_mex", "diner", "smokehouse"],
+    tags: ["burger", "american", "steak_house", "steak", "barbecue", "bbq", "wings", "chicken", "fried_chicken", "hot_dog", "diner", "smokehouse"],
     names: ["burger", "steak", "bbq", "barbecue", "smokehouse", "wings|", "kfc|", "mcdonald", "popeyes", "five guys", "max premium", "bobby burger", "pasibus", "hard rock cafe", "wingstop", "tgi friday", "hot dog"],
   },
   italian: {
     tags: ["italian", "pasta", "italian_pizza", "neapolitan_pizza"],
     names: ["trattoria", "osteria", "ristorante", "pasta", "spaghett", "risott", "italian", "włosk"],
   },
+  mexican: {
+    tags: ["mexican", "tex-mex", "tex_mex", "latin_american", "tacos", "taco", "burrito", "peruvian", "brazilian", "colombian", "venezuelan", "cuban", "argentinian"],
+    names: ["taco", "taqueria", "burrito", "quesadill", "nachos", "mexican", "meksyk", "tex-mex", "tex mex"],
+  },
   kebab: {
     tags: ["kebab", "doner", "döner", "turkish", "arab", "lebanese", "middle_eastern", "shawarma", "gyros", "falafel", "syrian", "persian", "iranian", "levantine", "israeli"],
     names: ["kebab", "kebap", "doner", "döner", "gyros", "shawarma", "szawarma", "falafel", "lebanese", "libańsk", "turkish", "turecki", "turecka"],
   },
   asian: {
-    tags: ["asian", "chinese", "japanese", "thai", "korean", "vietnamese", "ramen", "sushi", "indonesian", "malaysian", "nepalese", "tibetan", "noodle", "noodles", "dumpling", "dim_sum", "filipino", "mongolian", "taiwanese", "pho", "poke"],
+    tags: ["asian", "chinese", "japanese", "thai", "korean", "vietnamese", "ramen", "sushi", "indonesian", "malaysian", "nepalese", "tibetan", "noodle", "noodles", "dumpling", "dumplings", "dim_sum", "filipino", "mongolian", "taiwanese", "pho", "poke", "izakaya", "udon", "onigiri", "yakitori", "laotian", "cambodian"],
     names: ["sushi", "ramen", "wok|", "pho|", "bao|", "udon", "izakaya", "dim sum", "thai", "tajsk", "chińsk", "chinese", "japońsk", "japanese", "korea", "koreań", "wietnam", "vietnam", "azjat", "asia", "noodle"],
+  },
+  japanese: {
+    tags: ["japanese", "sushi", "ramen", "izakaya", "udon", "onigiri", "yakitori"],
+    names: ["sushi", "ramen", "izakaya", "udon", "japońsk", "japanese", "omakase", "yakitori"],
+  },
+  vietnamese: {
+    tags: ["vietnamese", "thai", "pho", "laotian", "cambodian"],
+    names: ["pho|", "thai", "tajsk", "wietnam", "vietnam", "banh mi", "pad thai"],
   },
   indian: {
     tags: ["indian", "pakistani", "nepalese", "bangladeshi", "sri_lankan", "curry", "tandoori", "biryani"],
@@ -79,7 +91,9 @@ function tagTokens(value: string | undefined) {
  */
 export function detectCuisines(tags: Record<string, string>): CuisineId[] {
   const found = new Set<CuisineId>();
-  const tokens = tagTokens(tags.cuisine);
+  let tokens = tagTokens(tags.cuisine);
+  // "dumpling" is used both for Asian dumplings and for Polish pierogi.
+  if (/pierog|uszka/i.test(tags.name ?? "")) tokens = tokens.map((token) => (/^dumplings?$/.test(token) ? "pierogi" : token));
   for (const id of CUISINE_IDS) {
     if (tokens.some((token) => CUISINE_RULES[id].tags.includes(token))) found.add(id);
   }

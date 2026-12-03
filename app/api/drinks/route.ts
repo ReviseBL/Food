@@ -6,7 +6,7 @@ import {
 } from "../../lib/server/osm";
 import { osmCandidates } from "../../lib/server/candidates";
 import { drinkCategories, placeFeatures } from "../../lib/server/drinks";
-import { OVERTURE_CODES, mergeOverture, overturePlaces, type OverturePlace } from "../../lib/server/overture";
+import { OVERTURE_CODES, createMatcher, mergeOverture, overturePlaces, type OverturePlace } from "../../lib/server/overture";
 
 type SearchRequest = {
   location?: string;
@@ -78,7 +78,8 @@ async function searchOsm(point: Point, radiusKm: number, category: DrinkCategory
     const place = toPlace(`osm-${id}`, tags, { lat, lon }, point, radiusKm, category, "OpenStreetMap");
     return place ? [place] : [];
   });
-  return { places, source, cacheHit };
+  const findInOsm = createMatcher(rows.map(([, lat, lon, tags]) => ({ lat, lon, name: tags.name ?? tags.brand ?? "" })));
+  return { places, source, cacheHit, findInOsm };
 }
 
 function fromOverture(place: OverturePlace, category: DrinkCategoryId): DrinkPlace {
@@ -149,7 +150,7 @@ export async function POST(request: Request) {
   try {
     const osm = await searchOsm(point, radiusKm, category);
     source = osm.source + (osm.cacheHit ? "-cache" : "");
-    results = mergeOverture(osm.places, await extraPromise, (place) => fromOverture(place, category));
+    results = mergeOverture(osm.places, await extraPromise, (place) => (osm.findInOsm(place.lat, place.lon, place.name) ? null : fromOverture(place, category)));
   } catch {
     source = "nominatim";
     partial = true;

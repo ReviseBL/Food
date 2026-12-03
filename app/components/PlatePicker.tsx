@@ -15,7 +15,7 @@ type Props<Id extends string> = {
 /** Categories served as plates: the sticker sits on a round plate, the picked one gets a saffron rim. */
 export default function PlatePicker<Id extends string>({ items, selected, onPick, badges, cookingId, disabled, label, compact }: Props<Id>) {
   return (
-    <div className={`plates${compact ? " plates-compact" : ""}`} role="group" aria-label={label} style={{ ["--count" as string]: items.length }}>
+    <div className={`plates${compact ? " plates-compact" : ""}`} role="group" aria-label={label} style={{ ["--count" as string]: items.length, ["--cols" as string]: items.length > 9 ? Math.ceil(items.length / 2) : items.length }}>
       {items.map((item, index) => {
         const isSelected = selected.includes(item.id);
         const badge = badges?.[item.id];

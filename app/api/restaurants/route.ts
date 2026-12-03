@@ -7,7 +7,7 @@ import {
 } from "../../lib/server/osm";
 import { osmCandidates } from "../../lib/server/candidates";
 import { placeFeatures } from "../../lib/server/drinks";
-import { OVERTURE_CODES, mergeOverture, overturePlaces, type OverturePlace } from "../../lib/server/overture";
+import { OVERTURE_CODES, createMatcher, mergeOverture, overturePlaces, type OverturePlace } from "../../lib/server/overture";
 
 type SearchRequest = {
   location?: string;
@@ -21,8 +21,11 @@ const LABELS: Record<CuisineId, string> = {
   pizza: "Pizza",
   american: "Burgery / amerykańska",
   italian: "Włoska",
+  mexican: "Meksykańska",
   kebab: "Kebab",
   asian: "Azjatycka",
+  japanese: "Japońska",
+  vietnamese: "Wietnamska / tajska",
   indian: "Indyjska",
   georgian: "Gruzińska",
   polish: "Polska",
@@ -33,6 +36,9 @@ const NOMINATIM_TERMS: Record<CuisineId, string[]> = {
   pizza: ["pizzeria", "pizza"],
   american: ["burger", "steakhouse"],
   italian: ["restauracja włoska", "trattoria"],
+  mexican: ["restauracja meksykańska", "tacos"],
+  japanese: ["sushi", "ramen"],
+  vietnamese: ["restauracja wietnamska", "restauracja tajska"],
   kebab: ["kebab", "falafel"],
   asian: ["sushi", "restauracja azjatycka"],
   indian: ["restauracja indyjska", "curry"],
@@ -65,23 +71,32 @@ function completeness(tags: Record<string, string>) {
   return 60 + (tags.opening_hours ? 12 : 0) + (websiteFrom(tags) ? 8 : 0) + (phoneFrom(tags) ? 6 : 0) + (addressFrom(tags) ? 6 : 0) + (tags.cuisine ? 6 : 0);
 }
 
+const ASIAN_SUBTYPES: CuisineId[] = ["japanese", "vietnamese"];
+
+/** "Japońska" rather than "Azjatycka, japońska": the umbrella label adds nothing when a sub-type is known. */
+function cuisineLabel(match: CuisineId, served: CuisineId[]) {
+  const specific = served.filter((cuisine) => ASIAN_SUBTYPES.includes(cuisine));
+  const shown = specific.length ? served.filter((cuisine) => cuisine !== "asian") : served;
+  const lead = match === "asian" && specific.length ? specific[0] : match;
+  return [LABELS[lead], ...shown.filter((cuisine) => cuisine !== lead).map((cuisine) => LABELS[cuisine].toLowerCase())].join(", ");
+}
+
 function toRestaurant(
   id: string, tags: Record<string, string>, at: Point, origin: Point, radiusKm: number, wanted: CuisineId[], source: Restaurant["source"],
+  served: CuisineId[] = detectCuisines(tags),
 ): Restaurant | null {
   const name = tags.name ?? tags.brand ?? tags.operator;
   if (!name || isUnavailable(tags)) return null;
-  const served = detectCuisines(tags);
   const match = wanted.find((cuisine) => served.includes(cuisine));
   if (!match) return null;
   const distance = distanceKm(origin.lat, origin.lon, at.lat, at.lon);
   if (distance > radiusKm * 1.05) return null;
-  const others = served.filter((cuisine) => cuisine !== match).map((cuisine) => LABELS[cuisine].toLowerCase());
   const kind = AMENITY_LABELS[tags.amenity ?? ""];
   return {
     id,
     name,
     cuisine: match,
-    cuisineLabel: [LABELS[match], ...others].join(", ") + (kind ? ` · ${kind}` : ""),
+    cuisineLabel: cuisineLabel(match, served) + (kind ? ` · ${kind}` : ""),
     distanceKm: Number(distance.toFixed(2)),
     address: addressFrom(tags),
     score: completeness(tags),
@@ -95,25 +110,45 @@ function toRestaurant(
   };
 }
 
-async function searchOsm(point: Point, radiusKm: number, cuisines: CuisineId[]) {
+function cuisinesFromCodes(codes: string) {
+  return CUISINES.filter((cuisine) => codes.includes(OVERTURE_CODES[cuisine]));
+}
+
+/**
+ * OSM places, classified by their own tags. About 40% of places in OSM have no cuisine
+ * at all; for those the same place in Overture (similar name within 150 m) supplies it.
+ */
+async function searchOsm(point: Point, radiusKm: number, cuisines: CuisineId[], overture: OverturePlace[]) {
   const { rows, source, cacheHit } = await osmCandidates("food", point, radiusKm);
+  const findInOverture = createMatcher(overture);
+  let classifiedByOverture = 0;
   const places = rows.flatMap(([id, lat, lon, tags]) => {
-    const place = toRestaurant(`osm-${id}`, tags, { lat, lon }, point, radiusKm, cuisines, "OpenStreetMap");
+    let served = detectCuisines(tags);
+    if (!served.length) {
+      const twin = findInOverture(lat, lon, tags.name ?? tags.brand ?? "");
+      if (twin) {
+        served = cuisinesFromCodes(twin.codes);
+        if (served.length) classifiedByOverture++;
+      }
+    }
+    const place = toRestaurant(`osm-${id}`, tags, { lat, lon }, point, radiusKm, cuisines, "OpenStreetMap", served);
     return place ? [{ ...place, features: placeFeatures(tags) }] : [];
   });
-  return { places, source, cacheHit };
+  // OSM is curated: an Overture place that is the same as any OSM place (even one of
+  // another cuisine) is never added as a separate result.
+  const findInOsm = createMatcher(rows.map(([, lat, lon, tags]) => ({ lat, lon, name: tags.name ?? tags.brand ?? "" })));
+  return { places, source, cacheHit, classifiedByOverture, findInOsm };
 }
 
 function fromOverture(place: OverturePlace, wanted: CuisineId[]): Restaurant | null {
-  const served = CUISINES.filter((cuisine) => place.codes.includes(OVERTURE_CODES[cuisine]));
+  const served = cuisinesFromCodes(place.codes);
   const match = wanted.find((cuisine) => served.includes(cuisine));
   if (!match) return null;
-  const others = served.filter((cuisine) => cuisine !== match).map((cuisine) => LABELS[cuisine].toLowerCase());
   return {
     id: `ovt-${place.id}`,
     name: place.name,
     cuisine: match,
-    cuisineLabel: [LABELS[match], ...others].join(", "),
+    cuisineLabel: cuisineLabel(match, served),
     distanceKm: Number(place.distanceKm.toFixed(2)),
     address: place.address ?? "",
     score: 54 + (place.website ? 8 : 0) + (place.phone ? 6 : 0) + (place.address ? 6 : 0),
@@ -128,6 +163,10 @@ function fromOverture(place: OverturePlace, wanted: CuisineId[]): Restaurant | n
 
 function overtureFor(point: Point, radiusKm: number, cuisines: CuisineId[]) {
   return overturePlaces(point, radiusKm, cuisines.map((cuisine) => OVERTURE_CODES[cuisine])).catch(() => [] as OverturePlace[]);
+}
+
+function wantedBy(cuisines: CuisineId[]) {
+  return (place: OverturePlace) => cuisines.some((cuisine) => place.codes.includes(OVERTURE_CODES[cuisine]));
 }
 
 async function searchNominatim(point: Point, radiusKm: number, cuisines: CuisineId[]) {
@@ -207,10 +246,12 @@ export async function POST(request: Request) {
   }
 
   try {
-    const [osm, extra] = await Promise.all([searchOsm(point, radiusKm, cuisines), overtureFor(point, radiusKm, cuisines)]);
-    const results = deduplicate(mergeOverture(osm.places, extra, (place) => fromOverture(place, cuisines)));
+    // Every food category: needed to classify OSM places that have no cuisine tag.
+    const overtureAll = await overtureFor(point, radiusKm, CUISINES);
+    const osm = await searchOsm(point, radiusKm, cuisines, overtureAll);
+    const results = deduplicate(mergeOverture(osm.places, overtureAll.filter(wantedBy(cuisines)), (place) => (osm.findInOsm(place.lat, place.lon, place.name) ? null : fromOverture(place, cuisines))));
     const overtureCount = results.filter((place) => place.source === "Overture").length;
-    console.info(JSON.stringify({ event: "restaurant-search", cuisines, radiusKm, source: osm.source, cacheHit: osm.cacheHit, overtureCount, resultCount: results.length, ms: Date.now() - started }));
+    console.info(JSON.stringify({ event: "restaurant-search", cuisines, radiusKm, source: osm.source, cacheHit: osm.cacheHit, overtureCount, classifiedByOverture: osm.classifiedByOverture, resultCount: results.length, ms: Date.now() - started }));
     return NextResponse.json({ results, demoMode: false, sources: overtureCount ? ["OpenStreetMap", "Overture"] : ["OpenStreetMap"] });
   } catch (error) {
     // No local OSM copy and Overpass is down: fall back to slower, less complete sources.

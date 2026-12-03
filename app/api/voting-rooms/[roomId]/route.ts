@@ -1,6 +1,6 @@
 import { cleanupExpiredVotingRooms, getD1 } from "../../../../db";
 
-const CUISINES = ["pizza", "american", "italian", "kebab", "asian", "indian", "georgian", "polish", "vege"] as const;
+const CUISINES = ["pizza", "american", "italian", "mexican", "kebab", "asian", "japanese", "vietnamese", "indian", "georgian", "polish", "vege"] as const;
 type CuisineId = typeof CUISINES[number];
 type RoomRow = { id: string; location: string; latitude: number | null; longitude: number | null; radius_km: number; created_at: number; expires_at: number };
 type VoteRow = { participant_id: string; participant_name: string; first_choice: CuisineId; second_choice: CuisineId | null; updated_at: number };
