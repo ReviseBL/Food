@@ -6,7 +6,7 @@ Output: public/overture/v1/t/<lat10>_<lon10>.json (0.1° cells) + meta.json + LI
 Each tile is a JSON array of rows:
   [id, name, lat, lon, codes, website, phone, address, confidence]
 codes: one letter per category — P pizza, A american, I italian, K kebab, S asian,
-N indian, G georgian, L polish, V vege, B pubs, C bars/cocktails, W wine, X alcohol shops.
+N indian, G georgian, L polish, V vege, B pubs, C bars/cocktails, D clubs, W wine, X alcohol shops.
 
 Run monthly by .github/workflows/overture.yml. Needs only `pip install duckdb`.
 """
@@ -46,7 +46,9 @@ DRINK_KEYWORDS = {
 }
 # Exact taxonomy values that make a place a "bar" (generic `bar` is also an ancestor of wine/beer bars,
 # so only the place's own primary/alternate values count here).
-BAR_VALUES = {"bar", "cocktail_bar", "lounge", "speakeasy", "night_club", "nightclub", "sports_bar", "dive_bar", "hotel_bar", "karaoke_bar", "piano_bar", "whiskey_bar", "tiki_bar", "rooftop_bar"}
+BAR_VALUES = {"bar", "cocktail_bar", "lounge", "speakeasy", "sports_bar", "dive_bar", "hotel_bar", "karaoke_bar", "piano_bar", "whiskey_bar", "tiki_bar", "rooftop_bar"}
+
+CLUB_VALUES = {"night_club", "nightclub", "dance_club", "disco", "dance_hall"}
 
 NAME_RULES = [
     ("P", r"pizz"),
@@ -114,11 +116,13 @@ def codes_for(name, primary, alternates, hierarchy):
             codes.append(code)
     if any(value.lower() in BAR_VALUES for value in own):
         codes.append("C")
+    if any(value.lower() in CLUB_VALUES for value in own):
+        codes.append("D")
     is_food_place = "restaurant" in joined or "eatery" in joined or "food" in joined
     if is_food_place and not any(code in FOOD_KEYWORDS for code in codes):
         lowered = (name or "").lower()
         codes.extend(code for code, pattern in NAME_RULES if re.search(pattern, lowered))
-    order = "PAIKSNGLVBCWX"
+    order = "PAIKSNGLVBCDWX"
     return "".join(sorted(set(codes), key=order.index))
 
 

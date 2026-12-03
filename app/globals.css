@@ -221,7 +221,7 @@ kbd { font-family: var(--font-mono); font-size: 0.78em; padding: 1px 5px; border
 /* ── Explorer: list + map ────────────────── */
 
 .explorer { margin-top: clamp(32px, 5vw, 56px); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr); gap: 24px; align-items: start; }
-.explorer-head { display: flex; align-items: end; justify-content: space-between; gap: 12px; padding-bottom: 14px; }
+.explorer-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 12px; padding-bottom: 14px; }
 .explorer-head h2 { margin-top: 2px; font-family: var(--font-body); font-weight: 700; font-size: clamp(30px, 3.2vw, 44px); line-height: 1; letter-spacing: -0.025em; }
 
 .place-list { display: grid; gap: 8px; }

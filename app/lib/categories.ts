@@ -21,7 +21,8 @@ export const CUISINES: Array<Category<CuisineId>> = [
 
 export const DRINK_CATEGORIES: Array<Category<DrinkCategoryId>> = [
   { id: "pubs", label: "Puby", description: "Piwiarnie, browary, multitapy" },
-  { id: "cocktails", label: "Koktajle", description: "Cocktail bary na wieczór" },
+  { id: "cocktails", label: "Bary", description: "Bary i koktajle" },
+  { id: "clubs", label: "Kluby", description: "Kluby nocne i taneczne" },
   { id: "wine", label: "Wino", description: "Winiarnie i wine bary" },
   { id: "alcohol-shops", label: "Sklepy", description: "Monopolowe i Żabki" },
 ];
@@ -41,6 +42,7 @@ export const FOOD_LOADING_COPY: Record<CuisineId, string[]> = {
 export const DRINK_LOADING_COPY: Record<DrinkCategoryId, string[]> = {
   pubs: ["Nalewamy piwo…", "Czekamy, aż opadnie piana…", "Sprawdzamy krany z kraftem…", "Szukamy kufla większego niż poniedziałek…", "Pytamy barmana, co dziś najlepiej leją…", "Liczymy chmiele, zanim się pomylimy…"],
   cocktails: ["Wstrząsamy shakerem…", "Chłodzimy kieliszek…", "Dekorujemy koktajl…", "Szukamy oliwki do martini…", "Ustalamy, czy mieszane, czy wstrząśnięte…", "Sprawdzamy, czy parasolka pasuje do drinka…"],
+  clubs: ["Rozgrzewamy parkiet…", "Kręcimy kulą disco…", "Sprawdzamy, kto gra dziś za konsoletą…", "Negocjujemy z bramkarzem…", "Szukamy basu, który czuć w klatce…", "Liczymy, ile zostało do zamknięcia…"],
   wine: ["Otwieramy butelkę wina…", "Dajemy winu odetchnąć…", "Dobieramy odpowiedni kieliszek…", "Wąchamy korek z bardzo poważną miną…", "Szukamy nut porzeczki i dobrych decyzji…", "Sprawdzamy, gdzie sommelier nie ocenia…"],
   "alcohol-shops": ["Przeglądamy półki z trunkami…", "Szukamy sklepów specjalistycznych…", "Sprawdzamy także pobliskie Żabki…", "Porównujemy etykiety jak zawodowi degustatorzy…", "Szukamy półki z czymś ciekawszym niż zwykle…", "Sprawdzamy, gdzie wybór nie kończy się na dwóch butelkach…"],
 };

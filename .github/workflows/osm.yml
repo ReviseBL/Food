@@ -1,0 +1,57 @@
+name: Import OSM places
+
+# Weekly copy of OpenStreetMap food & drink places in Poland, so searches do not depend
+# on public Overpass servers being available. Run by hand: Actions → "Import OSM places".
+on:
+  schedule:
+    - cron: "41 3 * * 1" # Mondays
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-import
+  cancel-in-progress: false
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Install osmium
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool
+
+      - name: Download Poland extract (Geofabrik)
+        run: curl -fsSL --retry 3 -o poland.osm.pbf https://download.geofabrik.de/europe/poland-latest.osm.pbf
+
+      - name: Filter and export
+        run: |
+          osmium tags-filter poland.osm.pbf \
+            nwr/amenity=restaurant,fast_food,cafe,food_court,pub,bar,biergarten,nightclub \
+            nwr/shop=alcohol,beverages,wine,convenience,deli,supermarket \
+            nwr/craft=brewery,winery \
+            -o food.osm.pbf --overwrite
+          osmium export food.osm.pbf --geometry-types=point,linestring,polygon --add-unique-id=type_id \
+            -f geojsonseq --format-option=print_record_separator=false -o food.geojsonseq --overwrite
+          rm poland.osm.pbf
+
+      - name: Build tiles
+        run: python3 scripts/osm/build_tiles.py food.geojsonseq --out public/osm/v1 --source-date "$(date -u +%F)"
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/osm
+          if git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          git commit -m "OSM: dane miejsc z $(date -u +%F)"
+          git pull --rebase origin main
+          git push origin HEAD:main

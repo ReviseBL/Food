@@ -7,7 +7,7 @@ import PlaceCard from "./PlaceCard";
 import Icon from "./Icon";
 import { formatKm, pluralPlaces } from "../lib/categories";
 import { openState, type OpenState } from "../lib/openingHours";
-import type { Place } from "../lib/types";
+import type { Place, PlaceFeature } from "../lib/types";
 
 type Props = {
   results: Place[];
@@ -23,6 +23,13 @@ type Props = {
   emptyText: string;
 };
 
+type FilterId = "open" | PlaceFeature;
+const FEATURE_FILTERS: Array<{ id: PlaceFeature; label: string; title: string }> = [
+  { id: "outdoor", label: "Ogródek", title: "Miejsca ze stolikami na zewnątrz" },
+  { id: "craft", label: "Kraft", title: "Piwo kraftowe, multitapy i browary" },
+  { id: "sports", label: "Mecze", title: "Transmisje sportowe" },
+];
+
 function directionsUrl(place: Place) {
   return `https://www.google.com/maps/search/?api=1&query=${place.latitude},${place.longitude}`;
 }
@@ -32,7 +39,7 @@ export default function PlaceExplorer({ results, status, heading, radius, loadin
   const [tick, setTick] = useState(0);
   const listRef = useRef<HTMLOListElement | null>(null);
   const sectionRef = useRef<HTMLElement | null>(null);
-  const [onlyOpen, setOnlyOpen] = useState(false);
+  const [filters, setFilters] = useState<FilterId[]>([]);
   const [now, setNow] = useState<Date | null>(null);
   const loading = status === "loading";
 
@@ -45,7 +52,10 @@ export default function PlaceExplorer({ results, status, heading, radius, loadin
   const states = new Map<string, OpenState>(now ? results.map((place) => [place.id, openState(place.openingHours, now)]) : []);
   const knownCount = [...states.values()].filter(Boolean).length;
   const openCount = [...states.values()].filter((state) => state?.open).length;
-  const visible = loading ? [] : onlyOpen ? results.filter((place) => states.get(place.id)?.open) : results;
+  const featureCounts = Object.fromEntries(FEATURE_FILTERS.map(({ id }) => [id, results.filter((place) => place.features?.includes(id)).length])) as Record<PlaceFeature, number>;
+  const passes = (place: Place) => filters.every((filter) => (filter === "open" ? states.get(place.id)?.open : place.features?.includes(filter)));
+  const visible = loading ? [] : filters.length ? results.filter(passes) : results;
+  const toggle = (id: FilterId) => setFilters((current) => (current.includes(id) ? current.filter((value) => value !== id) : [...current, id]));
   const focused = visible.find((item) => item.id === focusedId) ?? visible[0];
 
   useEffect(() => {
@@ -87,11 +97,16 @@ export default function PlaceExplorer({ results, status, heading, radius, loadin
             <h2 aria-live="polite">{countLabel}</h2>
           </div>
           <div className="explorer-tools">
-            {status === "done" && knownCount > 0 && (
-              <button type="button" className={`filter-chip${onlyOpen ? " is-active" : ""}`} aria-pressed={onlyOpen} onClick={() => setOnlyOpen((value) => !value)} title={`Godziny otwarcia znamy dla ${knownCount} z ${results.length} miejsc`}>
+            {status === "done" && (knownCount > 0 || filters.includes("open")) && (
+              <button type="button" className={`filter-chip${filters.includes("open") ? " is-active" : ""}`} aria-pressed={filters.includes("open")} onClick={() => toggle("open")} title={`Godziny otwarcia znamy dla ${knownCount} z ${results.length} miejsc`}>
                 <span className="open-dot" aria-hidden="true" /> Otwarte teraz <span className="filter-count">{openCount}</span>
               </button>
             )}
+            {status === "done" && FEATURE_FILTERS.filter(({ id }) => featureCounts[id] > 0 || filters.includes(id)).map(({ id, label, title }) => (
+              <button key={id} type="button" className={`filter-chip${filters.includes(id) ? " is-active" : ""}`} aria-pressed={filters.includes(id)} onClick={() => toggle(id)} title={title}>
+                {label} <span className="filter-count">{featureCounts[id]}</span>
+              </button>
+            ))}
             <span className="pill-muted">do {radius} km</span>
           </div>
         </div>
@@ -121,8 +136,8 @@ export default function PlaceExplorer({ results, status, heading, radius, loadin
         {status === "done" && results.length > 0 && visible.length === 0 && (
           <div className="empty">
             <span className="empty-arrow" aria-hidden="true">☾</span>
-            <h3>Teraz nic nie jest otwarte</h3>
-            <p>Wyłącz filtr „Otwarte teraz”, żeby zobaczyć wszystkie miejsca.</p>
+            <h3>Nic nie pasuje do filtrów</h3>
+            <p>Wyłącz któryś z filtrów, żeby zobaczyć więcej miejsc.</p>
           </div>
         )}
         {status === "done" && results.length === 0 && (

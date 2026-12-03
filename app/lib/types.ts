@@ -1,5 +1,6 @@
 export type CuisineId = "pizza" | "american" | "italian" | "kebab" | "asian" | "indian" | "georgian" | "polish" | "vege";
-export type DrinkCategoryId = "pubs" | "cocktails" | "wine" | "alcohol-shops";
+export type DrinkCategoryId = "pubs" | "cocktails" | "clubs" | "wine" | "alcohol-shops";
+export type PlaceFeature = "outdoor" | "craft" | "sports";
 
 export type Coordinates = { lat: number; lon: number };
 
@@ -23,6 +24,7 @@ export type Place<Id extends string = string> = {
   priceTier: "$" | "$$" | "$$$";
   priceSource: "osm" | "estimate";
   source: "OpenStreetMap" | "Wikidata" | "Nominatim" | "Overture";
+  features?: PlaceFeature[];
 };
 
 export type Restaurant = Place<CuisineId>;

@@ -16,12 +16,14 @@ export type OverpassElement = {
 
 export const USER_AGENT = "co-dzis-jemy/4.0 (+https://cojemy.reviselab.pl)";
 
+// Some mirrors answer 200 with an HTML error page; those count as failures (JSON parse fails).
 const OVERPASS_MIRRORS = [
   "https://lz4.overpass-api.de/api/interpreter",
+  "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
   "https://z.overpass-api.de/api/interpreter",
   "https://overpass.private.coffee/api/interpreter",
-  "https://overpass.openstreetmap.fr/api/interpreter",
   "https://overpass.kumi.systems/api/interpreter",
+  "https://overpass.openstreetmap.fr/api/interpreter",
 ];
 /** Next mirror starts after this long without an answer, or right away when one fails. */
 const MIRROR_STAGGER_MS = 2500;

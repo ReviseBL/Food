@@ -12,6 +12,7 @@ const CATEGORY_ICON_PATHS: Record<string, string> = {
   vege: "/category-icons/vege.png",
   pubs: "/category-icons/beer.png",
   cocktails: "/category-icons/cocktail.png",
+  clubs: "/category-icons/club.svg",
   wine: "/category-icons/wine.png",
   "alcohol-shops": "/category-icons/alcohol-shop.png",
 };

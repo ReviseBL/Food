@@ -34,9 +34,10 @@ export function usePlaceSearch<P extends Place>(endpoint: string) {
         signal: controller.signal,
       });
       if (!response.ok) throw new Error("search_failed");
-      const payload = (await response.json()) as { results: P[]; demoMode?: boolean };
+      const payload = (await response.json()) as { results: P[]; demoMode?: boolean; partial?: boolean };
       setResults(payload.results ?? []);
       if (payload.demoMode) setError("Serwer map chwilowo nie odpowiada. Spróbuj ponownie za moment.");
+      else if (payload.partial) setError("Serwer map jest teraz przeciążony, więc lista może być niepełna. Spróbuj ponownie za chwilę.");
     } catch {
       if (controller.signal.aborted) return;
       setResults([]);
