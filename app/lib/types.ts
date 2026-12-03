@@ -22,7 +22,7 @@ export type Place<Id extends string = string> = {
   website?: string;
   priceTier: "$" | "$$" | "$$$";
   priceSource: "osm" | "estimate";
-  source: "OpenStreetMap" | "Wikidata" | "Nominatim";
+  source: "OpenStreetMap" | "Wikidata" | "Nominatim" | "Overture";
 };
 
 export type Restaurant = Place<CuisineId>;

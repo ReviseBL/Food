@@ -3,7 +3,10 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import InteractiveMap from "./InteractiveMap";
 import CategoryIcon from "./CategoryIcon";
+import PlaceCard from "./PlaceCard";
+import Icon from "./Icon";
 import { formatKm, pluralPlaces } from "../lib/categories";
+import { openState, type OpenState } from "../lib/openingHours";
 import type { Place } from "../lib/types";
 
 type Props = {
@@ -18,20 +21,31 @@ type Props = {
   idleTitle: string;
   idleText: string;
   emptyText: string;
-  mapVariant?: "light" | "dark";
 };
 
 function directionsUrl(place: Place) {
   return `https://www.google.com/maps/search/?api=1&query=${place.latitude},${place.longitude}`;
 }
 
-export default function PlaceExplorer({ results, status, heading, radius, loadingIcon, loadingCopy, loadingDetail, onCancel, idleTitle, idleText, emptyText, mapVariant = "light" }: Props) {
+export default function PlaceExplorer({ results, status, heading, radius, loadingIcon, loadingCopy, loadingDetail, onCancel, idleTitle, idleText, emptyText }: Props) {
   const [focusedId, setFocusedId] = useState<string | null>(null);
   const [tick, setTick] = useState(0);
   const listRef = useRef<HTMLOListElement | null>(null);
   const sectionRef = useRef<HTMLElement | null>(null);
+  const [onlyOpen, setOnlyOpen] = useState(false);
+  const [now, setNow] = useState<Date | null>(null);
   const loading = status === "loading";
-  const visible = loading ? [] : results;
+
+  useEffect(() => {
+    const first = window.setTimeout(() => setNow(new Date()), 0);
+    const timer = window.setInterval(() => setNow(new Date()), 60_000);
+    return () => { window.clearTimeout(first); window.clearInterval(timer); };
+  }, []);
+
+  const states = new Map<string, OpenState>(now ? results.map((place) => [place.id, openState(place.openingHours, now)]) : []);
+  const knownCount = [...states.values()].filter(Boolean).length;
+  const openCount = [...states.values()].filter((state) => state?.open).length;
+  const visible = loading ? [] : onlyOpen ? results.filter((place) => states.get(place.id)?.open) : results;
   const focused = visible.find((item) => item.id === focusedId) ?? visible[0];
 
   useEffect(() => {
@@ -62,7 +76,7 @@ export default function PlaceExplorer({ results, status, heading, radius, loadin
     card?.scrollIntoView({ block: "nearest", behavior: "smooth" });
   }, []);
 
-  const countLabel = status === "done" ? pluralPlaces(results.length) : status === "loading" ? "Szukamy…" : idleTitle;
+  const countLabel = status === "done" ? pluralPlaces(visible.length) : status === "loading" ? "Szukamy…" : idleTitle;
 
   return (
     <section className="explorer" aria-label="Wyniki wyszukiwania" ref={sectionRef}>
@@ -72,7 +86,14 @@ export default function PlaceExplorer({ results, status, heading, radius, loadin
             <p className="eyebrow">{heading}</p>
             <h2 aria-live="polite">{countLabel}</h2>
           </div>
-          <span className="pill-muted">do {radius} km</span>
+          <div className="explorer-tools">
+            {status === "done" && knownCount > 0 && (
+              <button type="button" className={`filter-chip${onlyOpen ? " is-active" : ""}`} aria-pressed={onlyOpen} onClick={() => setOnlyOpen((value) => !value)} title={`Godziny otwarcia znamy dla ${knownCount} z ${results.length} miejsc`}>
+                <span className="open-dot" aria-hidden="true" /> Otwarte teraz <span className="filter-count">{openCount}</span>
+              </button>
+            )}
+            <span className="pill-muted">do {radius} km</span>
+          </div>
         </div>
 
         {loading && (
@@ -97,6 +118,13 @@ export default function PlaceExplorer({ results, status, heading, radius, loadin
             <p>{idleText}</p>
           </div>
         )}
+        {status === "done" && results.length > 0 && visible.length === 0 && (
+          <div className="empty">
+            <span className="empty-arrow" aria-hidden="true">☾</span>
+            <h3>Teraz nic nie jest otwarte</h3>
+            <p>Wyłącz filtr „Otwarte teraz”, żeby zobaczyć wszystkie miejsca.</p>
+          </div>
+        )}
         {status === "done" && results.length === 0 && (
           <div className="empty">
             <span className="empty-arrow" aria-hidden="true">∅</span>
@@ -112,8 +140,15 @@ export default function PlaceExplorer({ results, status, heading, radius, loadin
                 <button type="button" className="place-main" onClick={() => setFocusedId(place.id)} aria-label={`Pokaż ${place.name} na mapie`}>
                   <span className="place-num">{index + 1}</span>
                   <span className="place-text">
-                    <strong>{place.name}</strong>
-                    <small>{place.cuisineLabel}{place.address ? ` · ${place.address}` : ""}</small>
+                    <strong>
+                      <span className="place-name">{place.name}</span>
+                      {place.website && <Icon name="globe" size={14} className="place-has" />}
+                      {place.phone && <Icon name="phone" size={14} className="place-has" />}
+                    </strong>
+                    <small>
+                      {states.get(place.id) && <span className={`open-state${states.get(place.id)?.open ? " is-open" : ""}`}>{states.get(place.id)?.label} · </span>}
+                      {place.cuisineLabel}{place.address ? ` · ${place.address}` : ""}
+                    </small>
                   </span>
                 </button>
                 <div className="place-meta">
@@ -131,26 +166,10 @@ export default function PlaceExplorer({ results, status, heading, radius, loadin
 
       <aside className="explorer-map" aria-label="Mapa lokali">
         <div className="map-frame">
-          <InteractiveMap results={visible} focusedId={focused?.id ?? null} onSelect={selectFromMap} variant={mapVariant} />
+          <InteractiveMap results={visible} focusedId={focused?.id ?? null} onSelect={selectFromMap} />
           {!visible.length && <div className="map-hint" aria-hidden="true">{loading ? "Szukamy punktów…" : "Punkty pojawią się po wyborze kategorii"}</div>}
-          {focused && (
-            <div className="map-card">
-              <CategoryIcon name={focused.cuisine} className="map-card-icon" />
-              <div className="map-card-body">
-                <small>{focused.cuisineLabel} · {formatKm(focused.distanceKm)}</small>
-                {focused.website
-                  ? <a className="map-card-name" href={focused.website} target="_blank" rel="noreferrer">{focused.name} ↗</a>
-                  : <strong className="map-card-name">{focused.name}</strong>}
-                {focused.address && <span className="map-card-address">{focused.address}</span>}
-                <div className="map-card-chips">
-                  {focused.openingHours && <span title="Godziny otwarcia">{focused.openingHours}</span>}
-                  {focused.phone && <a href={`tel:${focused.phone.replace(/[^\d+]/g, "")}`}>{focused.phone}</a>}
-                  <a href={directionsUrl(focused)} target="_blank" rel="noreferrer">Prowadź ↗</a>
-                </div>
-              </div>
-            </div>
-          )}
         </div>
+        {focused && <PlaceCard key={focused.id} place={focused} state={states.get(focused.id) ?? null} now={now} directionsUrl={directionsUrl(focused)} />}
       </aside>
     </section>
   );
