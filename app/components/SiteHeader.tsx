@@ -1,9 +1,10 @@
 import Link from "next/link";
 
-type Section = "food" | "vote" | "drinks";
+type Section = "food" | "near" | "vote" | "drinks";
 
 const LINKS: Array<{ id: Section; href: string; label: string; short: string }> = [
   { id: "food", href: "/", label: "Lokale w okolicy", short: "Lokale" },
+  { id: "near", href: "/blisko", label: "Blisko mnie", short: "Blisko" },
   { id: "vote", href: "/glosowanie", label: "Głosowanie grupowe", short: "Głosowanie" },
   { id: "drinks", href: "/drinki", label: "na drinka? - nayebka", short: "Na drinka" },
 ];

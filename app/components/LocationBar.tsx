@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useId, useRef, useState, type KeyboardEvent } from "react";
-import { RADIUS_OPTIONS } from "../lib/categories";
+import { RADIUS_OPTIONS, formatRadius } from "../lib/categories";
 import type { Coordinates, LocationSuggestion } from "../lib/types";
 
 type Props = {
@@ -15,11 +15,12 @@ type Props = {
   busy?: boolean;
   allowGeolocation?: boolean;
   onError?: (message: string) => void;
+  radiusOptions?: readonly number[];
 };
 
 const BUSINESS_KIND = /(restaurant|cafe|fast_food|shop|office|company|bar|pub)/i;
 
-export default function LocationBar({ label, coordinates, onChange, radius, onRadiusChange, onSubmit, submitLabel = "Szukaj", busy, allowGeolocation = true, onError }: Props) {
+export default function LocationBar({ label, coordinates, onChange, radius, onRadiusChange, onSubmit, submitLabel = "Szukaj", busy, allowGeolocation = true, onError, radiusOptions = RADIUS_OPTIONS }: Props) {
   const listId = useId();
   const [suggestions, setSuggestions] = useState<LocationSuggestion[]>([]);
   const [open, setOpen] = useState(false);
@@ -155,11 +156,14 @@ export default function LocationBar({ label, coordinates, onChange, radius, onRa
       </div>
 
       <div className="radius-group" role="radiogroup" aria-label="Promień wyszukiwania">
-        {RADIUS_OPTIONS.map((value) => (
-          <button key={value} type="button" role="radio" aria-checked={radius === value} className={radius === value ? "is-active" : undefined} onClick={() => onRadiusChange(value)}>
-            {value}<span> km</span>
-          </button>
-        ))}
+        {radiusOptions.map((value) => {
+          const [amount, unit] = formatRadius(value).split(" ");
+          return (
+            <button key={value} type="button" role="radio" aria-checked={radius === value} className={radius === value ? "is-active" : undefined} onClick={() => onRadiusChange(value)}>
+              {amount}<span> {unit}</span>
+            </button>
+          );
+        })}
       </div>
 
       {onSubmit && (
