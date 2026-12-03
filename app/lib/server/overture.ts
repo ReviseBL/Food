@@ -3,7 +3,8 @@
  * and served from the Worker's static assets. Used to fill gaps in OpenStreetMap.
  */
 import type { CuisineId, DrinkCategoryId, Place } from "../types";
-import { bboxAround, distanceKm, type Point } from "./osm";
+import { distanceKm, type Point } from "./osm";
+import { loadTiles } from "./tiles";
 
 type Row = [id: string, name: string, lat: number, lon: number, codes: string, website: string | null, phone: string | null, address: string | null, confidence: number];
 
@@ -22,47 +23,14 @@ export type OverturePlace = {
 
 export const OVERTURE_CODES: Record<CuisineId | DrinkCategoryId, string> = {
   pizza: "P", american: "A", italian: "I", kebab: "K", asian: "S", indian: "N", georgian: "G", polish: "L", vege: "V",
-  pubs: "B", cocktails: "C", wine: "W", "alcohol-shops": "X",
+  pubs: "B", cocktails: "C", clubs: "D", wine: "W", "alcohol-shops": "X",
 };
-
-const TILE_PATH = "/overture/v1/t";
-const tileMemo = new Map<string, Promise<Row[]>>();
-
-type AssetsBinding = { fetch(request: Request): Promise<Response> };
-
-async function assets(): Promise<AssetsBinding | null> {
-  try {
-    const { env } = (await import("cloudflare:workers")) as unknown as { env: { ASSETS?: AssetsBinding } };
-    return env.ASSETS ?? null;
-  } catch {
-    return null;
-  }
-}
-
-async function loadTile(binding: AssetsBinding, key: string): Promise<Row[]> {
-  let pending = tileMemo.get(key);
-  if (!pending) {
-    pending = binding.fetch(new Request(`https://assets.local${TILE_PATH}/${key}.json`))
-      .then((response) => (response.ok ? (response.json() as Promise<Row[]>) : []))
-      .catch(() => []);
-    tileMemo.set(key, pending);
-    if (tileMemo.size > 400) tileMemo.delete(tileMemo.keys().next().value as string);
-  }
-  return pending;
-}
 
 /** Overture places within the radius that belong to any of the requested categories. */
 export async function overturePlaces(point: Point, radiusKm: number, codes: string[], minConfidence = 0.6): Promise<OverturePlace[]> {
-  const binding = await assets();
-  if (!binding) return [];
-  const box = bboxAround(point, radiusKm);
-  const keys: string[] = [];
-  for (let lat10 = Math.floor(box.south * 10); lat10 <= Math.floor(box.north * 10); lat10++) {
-    for (let lon10 = Math.floor(box.west * 10); lon10 <= Math.floor(box.east * 10); lon10++) keys.push(`${lat10}_${lon10}`);
-  }
-  if (keys.length > 40) return [];
-  const tiles = await Promise.all(keys.map((key) => loadTile(binding, key)));
-  return tiles.flat().flatMap(([id, name, lat, lon, rowCodes, website, phone, address, confidence]) => {
+  const rows = await loadTiles<Row>("overture/v1", point, radiusKm, 10);
+  if (!rows) return [];
+  return rows.flatMap(([id, name, lat, lon, rowCodes, website, phone, address, confidence]) => {
     if (confidence < minConfidence || !codes.some((code) => rowCodes.includes(code))) return [];
     const distance = distanceKm(point.lat, point.lon, lat, lon);
     if (distance > radiusKm * 1.05) return [];

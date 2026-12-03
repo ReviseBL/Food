@@ -11,7 +11,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: overture-import
+  group: data-import
   cancel-in-progress: false
 
 jobs:
@@ -44,4 +44,5 @@ jobs:
           fi
           release=$(python -c "import json;print(json.load(open('public/overture/v1/meta.json'))['release'])")
           git commit -m "Overture: dane miejsc z wydania ${release}"
+          git pull --rebase origin main
           git push origin HEAD:main

@@ -1,10 +1,12 @@
 import { NextResponse } from "next/server";
 import type { CuisineId, Restaurant } from "../../lib/types";
-import { CUISINE_RULES, detectCuisines, overpassPatterns } from "../../lib/server/cuisines";
+import { CUISINE_RULES, detectCuisines } from "../../lib/server/cuisines";
 import {
-  USER_AGENT, addressFrom, bboxAround, cacheKeyPoint, cached, deduplicate, delay, distanceKm, elementPoint,
-  geocode, isUnavailable, overpass, phoneFrom, readPoint, websiteFrom, type Point,
+  USER_AGENT, addressFrom, bboxAround, deduplicate, delay, distanceKm,
+  geocode, isUnavailable, phoneFrom, readPoint, websiteFrom, type Point,
 } from "../../lib/server/osm";
+import { osmCandidates } from "../../lib/server/candidates";
+import { placeFeatures } from "../../lib/server/drinks";
 import { OVERTURE_CODES, mergeOverture, overturePlaces, type OverturePlace } from "../../lib/server/overture";
 
 type SearchRequest = {
@@ -38,7 +40,6 @@ const NOMINATIM_TERMS: Record<CuisineId, string[]> = {
   polish: ["restauracja polska", "bar mleczny"],
   vege: ["restauracja wegańska", "restauracja wegetariańska"],
 };
-const CACHE_TTL = 12 * 3600;
 
 function isCuisineId(value: unknown): value is CuisineId {
   return typeof value === "string" && CUISINES.includes(value as CuisineId);
@@ -94,26 +95,13 @@ function toRestaurant(
   };
 }
 
-async function searchOverpass(point: Point, radiusKm: number, cuisines: CuisineId[]) {
-  const box = bboxAround(point, radiusKm);
-  const { tags, names } = overpassPatterns(cuisines);
-  const amenity = `["amenity"~"^(restaurant|fast_food|cafe|food_court|pub|bar|biergarten)$"]`;
-  const clauses = [
-    `nwr${amenity}["cuisine"~"${tags}",i]`,
-    `nwr${amenity}["name"~"${names}",i]`,
-    `nwr${amenity}["brand"~"${names}",i]`,
-  ];
-  if (cuisines.includes("vege")) {
-    clauses.push(`nwr${amenity}["diet:vegan"="only"]`, `nwr${amenity}["diet:vegetarian"="only"]`);
-  }
-  const query = `[out:json][timeout:25][bbox:${box.south},${box.west},${box.north},${box.east}];(${clauses.map((clause) => `${clause};`).join("")});out center tags qt;`;
-  const elements = await overpass(query);
-  return elements.flatMap((element) => {
-    const at = elementPoint(element);
-    if (!at) return [];
-    const place = toRestaurant(`osm-${element.type ?? "n"}${element.id}`, element.tags ?? {}, at, point, radiusKm, cuisines, "OpenStreetMap");
-    return place ? [place] : [];
+async function searchOsm(point: Point, radiusKm: number, cuisines: CuisineId[]) {
+  const { rows, source, cacheHit } = await osmCandidates("food", point, radiusKm);
+  const places = rows.flatMap(([id, lat, lon, tags]) => {
+    const place = toRestaurant(`osm-${id}`, tags, { lat, lon }, point, radiusKm, cuisines, "OpenStreetMap");
+    return place ? [{ ...place, features: placeFeatures(tags) }] : [];
   });
+  return { places, source, cacheHit };
 }
 
 function fromOverture(place: OverturePlace, wanted: CuisineId[]): Restaurant | null {
@@ -218,18 +206,14 @@ export async function POST(request: Request) {
     return NextResponse.json({ results: [], demoMode: true, sources: [] });
   }
 
-  const key = `restaurants/v5/${[...cuisines].sort().join("+")}/${cacheKeyPoint(point)}/${radiusKm}`;
   try {
-    const { value, hit } = await cached(key, CACHE_TTL, async () => {
-      const [osm, extra] = await Promise.all([searchOverpass(point, radiusKm, cuisines), overtureFor(point, radiusKm, cuisines)]);
-      return mergeOverture(osm, extra, (place) => fromOverture(place, cuisines));
-    });
-    const results = deduplicate(value);
+    const [osm, extra] = await Promise.all([searchOsm(point, radiusKm, cuisines), overtureFor(point, radiusKm, cuisines)]);
+    const results = deduplicate(mergeOverture(osm.places, extra, (place) => fromOverture(place, cuisines)));
     const overtureCount = results.filter((place) => place.source === "Overture").length;
-    console.info(JSON.stringify({ event: "restaurant-search", cuisines, radiusKm, source: "overpass", cacheHit: hit, overtureCount, resultCount: results.length, ms: Date.now() - started }));
+    console.info(JSON.stringify({ event: "restaurant-search", cuisines, radiusKm, source: osm.source, cacheHit: osm.cacheHit, overtureCount, resultCount: results.length, ms: Date.now() - started }));
     return NextResponse.json({ results, demoMode: false, sources: overtureCount ? ["OpenStreetMap", "Overture"] : ["OpenStreetMap"] });
   } catch (error) {
-    // Overpass is down: fall back to slower, less complete sources.
+    // No local OSM copy and Overpass is down: fall back to slower, less complete sources.
     const [extra, ...fallbacks] = await Promise.all([
       overtureFor(point, radiusKm, cuisines),
       ...[searchNominatim(point, radiusKm, cuisines), searchWikidata(point, radiusKm, cuisines)].map((search) => search.then(
@@ -241,6 +225,6 @@ export async function POST(request: Request) {
     const results = deduplicate(mergeOverture(base, extra, (place) => fromOverture(place, cuisines)));
     const sources = [...fallbacks.flatMap((result, index) => (result.status === "fulfilled" ? [["Nominatim", "Wikidata"][index]] : [])), ...(extra.length ? ["Overture"] : [])];
     console.info(JSON.stringify({ event: "restaurant-search", cuisines, radiusKm, source: "fallback", overpassError: error instanceof Error ? error.message : String(error), sources, resultCount: results.length, ms: Date.now() - started }));
-    return NextResponse.json({ results, demoMode: !results.length && fallbacks.every((result) => result.status === "rejected"), sources });
+    return NextResponse.json({ results, partial: true, demoMode: !results.length && fallbacks.every((result) => result.status === "rejected"), sources });
   }
 }
