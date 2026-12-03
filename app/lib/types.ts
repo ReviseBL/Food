@@ -1,4 +1,4 @@
-export type CuisineId = "pizza" | "american" | "italian" | "kebab" | "asian" | "indian" | "georgian" | "polish" | "vege";
+export type CuisineId = "pizza" | "american" | "italian" | "mexican" | "kebab" | "asian" | "japanese" | "vietnamese" | "indian" | "georgian" | "polish" | "vege";
 export type DrinkCategoryId = "pubs" | "cocktails" | "clubs" | "wine" | "alcohol-shops";
 export type PlaceFeature = "outdoor" | "craft" | "sports";
 

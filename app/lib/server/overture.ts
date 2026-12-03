@@ -22,7 +22,7 @@ export type OverturePlace = {
 };
 
 export const OVERTURE_CODES: Record<CuisineId | DrinkCategoryId, string> = {
-  pizza: "P", american: "A", italian: "I", kebab: "K", asian: "S", indian: "N", georgian: "G", polish: "L", vege: "V",
+  pizza: "P", american: "A", italian: "I", mexican: "M", kebab: "K", asian: "S", japanese: "J", vietnamese: "T", indian: "N", georgian: "G", polish: "L", vege: "V",
   pubs: "B", cocktails: "C", clubs: "D", wine: "W", "alcohol-shops": "X",
 };
 
@@ -83,4 +83,32 @@ export function mergeOverture<T extends Place>(osm: T[], extra: OverturePlace[],
     if (built) merged.push(built);
   }
   return merged;
+}
+
+/**
+ * Fast lookup of "the same place" among Overture places: similar name within 150 m.
+ * Uses a ~200 m grid so classifying thousands of OSM places stays cheap.
+ */
+export function createMatcher<T extends { lat: number; lon: number; name: string }>(places: T[]) {
+  const ROWS = 500; // cells per degree of latitude (~220 m)
+  const COLS = 300; // cells per degree of longitude (~200 m in Poland)
+  const grid = new Map<string, T[]>();
+  for (const place of places) {
+    const key = `${Math.floor(place.lat * ROWS)}_${Math.floor(place.lon * COLS)}`;
+    const bucket = grid.get(key);
+    if (bucket) bucket.push(place); else grid.set(key, [place]);
+  }
+  return (lat: number, lon: number, name: string): T | null => {
+    if (!name || !grid.size) return null;
+    const y = Math.floor(lat * ROWS);
+    const x = Math.floor(lon * COLS);
+    for (let dy = -1; dy <= 1; dy++) {
+      for (let dx = -1; dx <= 1; dx++) {
+        for (const place of grid.get(`${y + dy}_${x + dx}`) ?? []) {
+          if (distanceKm(lat, lon, place.lat, place.lon) <= 0.15 && sameName(name, place.name)) return place;
+        }
+      }
+    }
+    return null;
+  };
 }

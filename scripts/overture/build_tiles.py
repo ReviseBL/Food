@@ -6,7 +6,7 @@ Output: public/overture/v1/t/<lat10>_<lon10>.json (0.1° cells) + meta.json + LI
 Each tile is a JSON array of rows:
   [id, name, lat, lon, codes, website, phone, address, confidence]
 codes: one letter per category — P pizza, A american, I italian, K kebab, S asian,
-N indian, G georgian, L polish, V vege, B pubs, C bars/cocktails, D clubs, W wine, X alcohol shops.
+N indian, G georgian, L polish, V vege, M mexican, J japanese, T vietnamese/thai, B pubs, C bars/cocktails, D clubs, W wine, X alcohol shops.
 
 Run monthly by .github/workflows/overture.yml. Needs only `pip install duckdb`.
 """
@@ -36,8 +36,11 @@ FOOD_KEYWORDS = {
     "P": ["pizza"],
     "A": ["burger", "american", "steakhouse", "steak house", "steak", "barbecue", "bbq", "hot dog", "chicken wings", "fried chicken", "smokehouse"],
     "I": ["italian", "trattoria"],
+    "M": ["mexican", "tex mex", "latin american", "tacos", "taco", "burrito", "peruvian", "brazilian", "colombian", "venezuelan", "cuban", "argentinian"],
     "K": ["kebab", "doner", "turkish", "middle eastern", "lebanese", "falafel", "shawarma", "syrian", "persian", "arab", "levantine"],
     "S": ["asian", "chinese", "japanese", "sushi", "thai", "korean", "vietnamese", "ramen", "noodle", "noodles", "dim sum", "indonesian", "malaysian", "taiwanese", "poke", "cantonese", "szechuan", "pho", "filipino"],
+    "J": ["japanese", "sushi", "ramen", "izakaya", "udon", "yakitori"],
+    "T": ["vietnamese", "thai", "pho", "laotian", "cambodian"],
     "N": ["indian", "pakistani", "nepalese", "bangladeshi", "sri lankan", "curry", "himalayan"],
     "G": ["georgian"],
     "L": ["polish"],
@@ -61,6 +64,9 @@ NAME_RULES = [
     ("I", r"trattoria|osteria|ristorante|włosk"),
     ("K", r"kebab|kebap|döner|doner|gyros|falafel|szawarma|shawarma"),
     ("S", r"sushi|ramen|(^|\s)wok(\s|$)|thai|tajsk|azjat|chińsk|wietnam|japońsk|korea"),
+    ("J", r"sushi|ramen|izakaya|japońsk"),
+    ("T", r"(^|\s)pho(\s|$)|thai|tajsk|wietnam|vietnam"),
+    ("M", r"taco|taqueria|burrito|mexican|meksyk"),
     ("N", r"indyj|hindus|curry|tandoor|nepal|masala"),
     ("G", r"gruzi|chinkal|chaczapur|khinkal|khachapur"),
     ("L", r"pierog|bar mleczny|karczma|gospoda"),
@@ -141,7 +147,7 @@ def codes_for(name, primary, alternates, hierarchy):
     is_food_place = "restaurant" in joined or "eatery" in joined or "food" in joined
     if is_food_place and not any(code in FOOD_KEYWORDS for code in codes):
         codes.extend(code for code, pattern in NAME_RULES if re.search(pattern, lowered))
-    order = "PAIKSNGLVBCDWX"
+    order = "PAIMKSJTNGLVBCDWX"
     return "".join(sorted(set(codes), key=order.index))
 
 

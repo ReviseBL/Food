@@ -1,6 +1,6 @@
 import { cleanupExpiredVotingRooms, getD1 } from "../../../../../db";
 
-const CUISINES = new Set(["pizza", "american", "italian", "kebab", "asian", "indian", "georgian", "polish", "vege"]);
+const CUISINES = new Set(["pizza", "american", "italian", "mexican", "kebab", "asian", "japanese", "vietnamese", "indian", "georgian", "polish", "vege"]);
 type VotePayload = { participantId?: string; participantName?: string; firstChoice?: string; secondChoice?: string | null };
 
 export async function POST(request: Request, context: { params: Promise<{ roomId: string }> }) {

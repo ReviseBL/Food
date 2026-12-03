@@ -4,6 +4,9 @@ const CATEGORY_ICON_PATHS: Record<string, string> = {
   pizza: "/category-icons/pizza.png",
   american: "/category-icons/burger.png",
   italian: "/category-icons/pasta.png",
+  mexican: "/category-icons/mexican.png",
+  japanese: "/category-icons/japanese.png",
+  vietnamese: "/category-icons/vietnamese.png",
   kebab: "/category-icons/kebab.png",
   asian: "/category-icons/asian.png",
   indian: "/category-icons/indian.png",
@@ -12,7 +15,7 @@ const CATEGORY_ICON_PATHS: Record<string, string> = {
   vege: "/category-icons/vege.png",
   pubs: "/category-icons/beer.png",
   cocktails: "/category-icons/cocktail.png",
-  clubs: "/category-icons/club.svg",
+  clubs: "/category-icons/club.png",
   wine: "/category-icons/wine.png",
   "alcohol-shops": "/category-icons/alcohol-shop.png",
 };
