@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useId, useState, type KeyboardEvent } from "react";
+import { useEffect, useId, useRef, useState, type KeyboardEvent } from "react";
 import { RADIUS_OPTIONS } from "../lib/categories";
 import type { Coordinates, LocationSuggestion } from "../lib/types";
 
@@ -26,6 +26,11 @@ export default function LocationBar({ label, coordinates, onChange, radius, onRa
   const [active, setActive] = useState(-1);
   const [suggesting, setSuggesting] = useState(false);
   const [locating, setLocating] = useState(false);
+  const lastKnown = useRef<Coordinates | null>(coordinates);
+
+  useEffect(() => {
+    if (coordinates) lastKnown.current = coordinates;
+  }, [coordinates]);
 
   useEffect(() => {
     const query = label.trim();
@@ -34,7 +39,8 @@ export default function LocationBar({ label, coordinates, onChange, radius, onRa
     const timer = window.setTimeout(async () => {
       setSuggesting(true);
       try {
-        const response = await fetch(`/api/geocode?q=${encodeURIComponent(query)}`, { signal: controller.signal });
+        const near = lastKnown.current ? `&lat=${lastKnown.current.lat}&lon=${lastKnown.current.lon}` : "";
+        const response = await fetch(`/api/geocode?q=${encodeURIComponent(query)}${near}`, { signal: controller.signal });
         const payload = (await response.json()) as { suggestions?: LocationSuggestion[] };
         setSuggestions(payload.suggestions ?? []);
         setActive(-1);

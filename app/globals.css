@@ -242,6 +242,16 @@ kbd { font-family: var(--font-mono); font-size: 0.78em; padding: 1px 5px; border
 .explorer-head h2 { margin-top: 2px; font-family: var(--font-display); font-weight: 750; font-stretch: 85%; font-size: clamp(28px, 3vw, 40px); line-height: 1; letter-spacing: -0.025em; }
 
 .place-list { display: grid; gap: 8px; }
+.explorer-tools { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+.filter-chip { display: inline-flex; align-items: center; gap: 7px; height: 32px; padding: 0 12px; border-radius: 999px; border: 1px solid var(--line-strong); background: var(--surface); color: var(--ink-2); font-size: 13px; font-weight: 650; transition: background 0.15s, color 0.15s, border-color 0.15s; }
+.filter-chip:hover { color: var(--ink); }
+.filter-chip.is-active { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+.filter-count { font-family: var(--font-mono); font-size: 12px; opacity: 0.7; }
+.open-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--basil); }
+.open-state { color: var(--ink-3); font-weight: 600; }
+.open-state.is-open { color: var(--basil); }
+.map-card-chips > .open-state { color: var(--ink-3); }
+.map-card-chips > .open-state.is-open { color: var(--basil); }
 .place-card { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 12px; padding: 12px 14px 12px 12px; border-radius: 18px; background: var(--surface); border: 1px solid var(--line); box-shadow: var(--card-shadow); animation: rise 0.45s var(--ease-out) both; animation-delay: calc(var(--i, 0) * 30ms); transition: border-color 0.15s, transform 0.2s var(--ease-out), box-shadow 0.2s; scroll-margin: 90px; }
 .place-card:hover { border-color: var(--line-strong); transform: translateY(-1px); }
 .place-card.is-focused { border-color: var(--saffron); box-shadow: 0 0 0 1px var(--saffron), var(--card-shadow); }
