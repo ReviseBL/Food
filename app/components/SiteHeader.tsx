@@ -5,7 +5,7 @@ type Section = "food" | "near" | "vote" | "drinks";
 const LINKS: Array<{ id: Section; href: string; label: string; short: string; joke: string }> = [
   { id: "food", href: "/", label: "Lokale w okolicy", short: "Lokale", joke: "dla zdecydowanych" },
   { id: "near", href: "/blisko", label: "Blisko mnie", short: "Blisko", joke: "dla niezdecydowanych" },
-  { id: "vote", href: "/glosowanie", label: "Głosowanie grupowe", short: "Głosowanie", joke: "gdy nikt nie chce wybierać" },
+  { id: "vote", href: "/glosowanie", label: "Głosowanie grupowe", short: "Głosowanie", joke: "demokracja przy lunchu" },
   { id: "drinks", href: "/drinki", label: "na drinka? - nayebka", short: "Na drinka", joke: "tylko jeden, obiecuję" },
 ];
 
