@@ -38,3 +38,6 @@ next-env.d.ts
 /dist/
 /.vinext/
 /.wrangler/
+
+# python
+__pycache__/
