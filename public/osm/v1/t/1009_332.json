@@ -1,0 +1,9 @@
+[
+["a2132464510",50.454301,16.631641,{"name":"Minieuro Bar","amenity":"fast_food"}],
+["a630202476",50.450994,16.641919,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo,We,Tu,Th,Su 06:00-01:00; Fr,Sa 00:00-24:00","phone":"+48795131797","website":"https://mcdonalds.pl/restauracje/dolnoslaskie/klodzko/klodzko-ul-objazdowa-26/","addr:street":"Objazdowa","addr:housenumber":"26"}],
+["a773742748",50.450442,16.639753,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 08:00-00:00","phone":"+48 22 536 36 36","website":"https://kfc.pl/en/restaurants/kfc-klodzko-twierdza-933","addr:street":"Noworudzka","addr:housenumber":"2b"}],
+["n6023228778",50.468314,16.619973,{"name":"Karczma u Janusza","amenity":"fast_food"}],
+["w1066232255",50.454301,16.631641,{"name":"Minieuro Bar","amenity":"fast_food"}],
+["w315101238",50.450994,16.641919,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo,We,Tu,Th,Su 06:00-01:00; Fr,Sa 00:00-24:00","phone":"+48795131797","website":"https://mcdonalds.pl/restauracje/dolnoslaskie/klodzko/klodzko-ul-objazdowa-26/","addr:street":"Objazdowa","addr:housenumber":"26"}],
+["w386871374",50.450442,16.639753,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 08:00-00:00","phone":"+48 22 536 36 36","website":"https://kfc.pl/en/restaurants/kfc-klodzko-twierdza-933","addr:street":"Noworudzka","addr:housenumber":"2b"}]
+]

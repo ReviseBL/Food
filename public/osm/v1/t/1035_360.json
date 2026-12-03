@@ -1,0 +1,6 @@
+[
+["n1833352276",51.789554,18.003298,{"name":"Malibu","amenity":"restaurant","website":"http://www.hotelmalibu.kalisz.pl","addr:street":"Poznańska","addr:housenumber":"14a"}],
+["n3074100150",51.769585,18.042277,{"name":"Sezam","amenity":"restaurant","cuisine":"polish","addr:street":"Poznańska","addr:housenumber":"183-185"}],
+["n3265803676",51.752487,18.049921,{"name":"Bistro Obiady Domowe PASJA","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Fr 11:00-17:00; Sa 11:00-16:00; Su 11:00-15:00","addr:street":"Prymasa Stefana Wyszyńskiego","addr:housenumber":"42a","outdoor_seating":"no"}],
+["n4691872096",51.75239,18.049693,{"name":"Domino's","brand":"Domino's","amenity":"fast_food","cuisine":"pizza","opening_hours":"Mo-Th 11:00-23:00; Fr-Sa 11:00-24:00; Su 11:00-23:00","phone":"+48 62 5960501","website":"https://dominospizza.pl","addr:street":"Prymasa Stefana Wyszyńskiego","addr:housenumber":"42a"}]
+]

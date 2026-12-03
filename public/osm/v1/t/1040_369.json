@@ -1,0 +1,22 @@
+[
+["a1499734390",52.038728,18.481007,{"name":"PodLasem","amenity":"restaurant"}],
+["a1501464210",52.017424,18.452284,{"name":"Restauracja \"AS\"","amenity":"restaurant","addr:housenumber":"68c","addr:place":"Słodków-Kolonia"}],
+["a1836765538",52.012705,18.484971,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"06:00-24:00","website":"https://mcdonalds.pl/restauracje/wielkopolskie/turek/turek-kaliska-79","addr:street":"Kaliska","addr:housenumber":"79","outdoor_seating":"yes"}],
+["a2893980286",52.012217,18.486202,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","phone":"+48 225363636","website":"www.kfc.pl","addr:street":"Łąkowa"}],
+["a565055596",52.015399,18.498114,{"name":"Zahir Kebab","brand":"Zahir Kebab","amenity":"fast_food","cuisine":"kebab","addr:street":"Kaliska","addr:housenumber":"29a"}],
+["a668335900",52.007195,18.4787,{"name":"Eden Restauracja Hotel","amenity":"restaurant","addr:street":"Kaliska","addr:housenumber":"90"}],
+["a824775228",52.016157,18.496719,{"name":"Centralna","amenity":"restaurant","addr:street":"Adama Mickiewicza","addr:housenumber":"4"}],
+["n13944531905",52.012267,18.486183,{"name":"KFC Turek DT","brand":"KFC","amenity":"restaurant","cuisine":"chicken"}],
+["n2437685057",52.019698,18.488872,{"name":"Jem Sushi","amenity":"restaurant"}],
+["n2865404788",52.017361,18.454167,{"name":"Carmen","shop":"beverages","addr:housenumber":"56h","addr:place":"Słodków-Kolonia"}],
+["n3386591204",52.015581,18.498197,{"name":"Koloseum","amenity":"restaurant"}],
+["n4233976191",52.015536,18.497236,{"name":"Carmen","shop":"alcohol"}],
+["n9332957199",52.016638,18.468468,{"name":"Mefisto","amenity":"restaurant","cuisine":"pizza"}],
+["w1446990143",52.012217,18.486202,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","phone":"+48 225363636","website":"www.kfc.pl","addr:street":"Łąkowa"}],
+["w282527798",52.015399,18.498114,{"name":"Zahir Kebab","brand":"Zahir Kebab","amenity":"fast_food","cuisine":"kebab","addr:street":"Kaliska","addr:housenumber":"29a"}],
+["w334167950",52.007195,18.4787,{"name":"Eden Restauracja Hotel","amenity":"restaurant","addr:street":"Kaliska","addr:housenumber":"90"}],
+["w412387614",52.016157,18.496719,{"name":"Centralna","amenity":"restaurant","addr:street":"Adama Mickiewicza","addr:housenumber":"4"}],
+["w749867195",52.038728,18.481007,{"name":"PodLasem","amenity":"restaurant"}],
+["w750732105",52.017424,18.452284,{"name":"Restauracja \"AS\"","amenity":"restaurant","addr:housenumber":"68c","addr:place":"Słodków-Kolonia"}],
+["w918382769",52.012705,18.484971,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"06:00-24:00","website":"https://mcdonalds.pl/restauracje/wielkopolskie/turek/turek-kaliska-79","addr:street":"Kaliska","addr:housenumber":"79","outdoor_seating":"yes"}]
+]

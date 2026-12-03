@@ -1,0 +1,14 @@
+[
+["a711474540",50.151808,18.679222,{"name":"Pizzeria Capri","amenity":"restaurant","cuisine":"pizza","addr:street":"Plebiscytowa","addr:housenumber":"2A"}],
+["a711806712",50.152237,18.675097,{"name":"SZYNK eat & drink","amenity":"restaurant","opening_hours":"Mo-Th 15:00-21:00; Fr-Sa 15:00-23:00; Su 14:00-22:00","contact:phone":"+48 505 014 704","addr:street":"3 Maja","addr:housenumber":"16"}],
+["a711806716",50.152721,18.674491,{"name":"Duży Ben","brand":"Duży Ben","shop":"alcohol","addr:street":"3 Maja","addr:housenumber":"24A"}],
+["n13413153076",50.158314,18.662941,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n3612820593",50.152888,18.66898,{"name":"Kibic","amenity":"restaurant","cuisine":"regional","addr:street":"Wolności"}],
+["n3614413183",50.151416,18.680365,{"name":"Snack bar","amenity":"bar"}],
+["n3614778818",50.153203,18.673977,{"name":"Arkadia","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Fr 12:00-16:00","addr:street":"3 Maja","addr:housenumber":"28"}],
+["n3618889515",50.153486,18.673628,{"name":"Kebab","amenity":"restaurant","cuisine":"burger"}],
+["n4637124044",50.151965,18.675085,{"name":"Delikatesy","shop":"alcohol","opening_hours":"Mo-Th, Su 06:00-23:00; Fr, Sa 00:00-00:00"}],
+["w355737270",50.151808,18.679222,{"name":"Pizzeria Capri","amenity":"restaurant","cuisine":"pizza","addr:street":"Plebiscytowa","addr:housenumber":"2A"}],
+["w355903356",50.152237,18.675097,{"name":"SZYNK eat & drink","amenity":"restaurant","opening_hours":"Mo-Th 15:00-21:00; Fr-Sa 15:00-23:00; Su 14:00-22:00","contact:phone":"+48 505 014 704","addr:street":"3 Maja","addr:housenumber":"16"}],
+["w355903358",50.152721,18.674491,{"name":"Duży Ben","brand":"Duży Ben","shop":"alcohol","addr:street":"3 Maja","addr:housenumber":"24A"}]
+]

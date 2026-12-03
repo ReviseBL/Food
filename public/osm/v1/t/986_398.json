@@ -1,0 +1,18 @@
+[
+["a697458038",49.306569,19.932399,{"name":"Widokówka","amenity":"restaurant","opening_hours":"Mo-Su 10:00-18:30","addr:street":"Droga Stanisława Zubka","addr:housenumber":"10A"}],
+["n10140027590",49.304447,19.922586,{"name":"Adventure Bar","amenity":"bar"}],
+["n12160307875",49.306251,19.929013,{"name":"Mała gastronomia YATA","amenity":"restaurant","addr:street":"Droga Stanisława Zubka","addr:housenumber":"15"}],
+["n12662834521",49.300987,19.948539,{"name":"F--king Good Restauracja Zakopane","amenity":"restaurant","cuisine":"pizza","opening_hours":"Su-Th 12:00-22:00; Fr-Sa 12:00-23:00","website":"https://pizzazakopane.pl/"}],
+["n2330671781",49.303774,19.920531,{"name":"Karczma Pająk","amenity":"restaurant","addr:street":"Droga Stanisława Zubka","addr:housenumber":"26"}],
+["n2612572003",49.307279,19.934269,{"name":"Gospoda Pod Niebem","amenity":"restaurant","addr:street":"Droga Stanisława Zubka","addr:housenumber":"5"}],
+["n2612572004",49.306085,19.93014,{"name":"Karczma Przy Kominku","amenity":"restaurant","addr:street":"Droga Stanisława Zubka","addr:housenumber":"13"}],
+["n2612572005",49.306864,19.932694,{"name":"Karczma u Klimka","amenity":"restaurant","addr:street":"Droga Stanisława Zubka","addr:housenumber":"15"}],
+["n366684437",49.307003,19.934249,{"name":"Bistro Stacja Smaku","amenity":"restaurant","cuisine":"pizza","website":"https://restauracjepkl.pl/zakopane/bistro-stacja-smaku","addr:street":"Droga Stanisława Zubka","addr:housenumber":"4"}],
+["n5075908000",49.338086,19.948504,{"name":"Karczma u Zapotocznego","amenity":"restaurant"}],
+["n5075908002",49.338962,19.949018,{"name":"Zajazd Śleboda","amenity":"restaurant"}],
+["n5320505265",49.335827,19.948918,{"name":"Mała Gastronomia JANUSZ","amenity":"fast_food","cuisine":"kebab;burger","opening_hours":"Mo-Fr 10:00-21:00; Sa-Su 10:00-22:00"}],
+["n6517015702",49.33631,19.948667,{"name":"Karczma Na Wiyrchu","amenity":"restaurant","cuisine":"regional","phone":"+48 780 049 600","website":"https://pl-pl.facebook.com/karczmanawiyrchuzab/"}],
+["n9705009917",49.307163,19.934764,{"name":"Po Widoki","amenity":"restaurant","opening_hours":"Mo-Su 10:00-17:00"}],
+["n9949831518",49.307243,19.934125,{"name":"u Sylwi","amenity":"bar","cuisine":"grill"}],
+["w348729019",49.306569,19.932399,{"name":"Widokówka","amenity":"restaurant","opening_hours":"Mo-Su 10:00-18:30","addr:street":"Droga Stanisława Zubka","addr:housenumber":"10A"}]
+]

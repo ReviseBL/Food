@@ -1,0 +1,14 @@
+[
+["a2243356476",50.678833,16.595471,{"name":"BeachBox","amenity":"bar","brewery":"yes"}],
+["a2246892622",50.68172,16.589894,{"name":"Cukrem i solą","amenity":"fast_food"}],
+["a396851040",50.677931,16.592292,{"name":"Kuk Bar","amenity":"fast_food"}],
+["a812257840",50.67685,16.58095,{"name":"Dulowa Chata","amenity":"restaurant","phone":"+48 798 878 096","website":"https://www.dulowachata.pl/","addr:street":"Janusza Korczaka","addr:housenumber":"14"}],
+["n7009165779",50.674741,16.587434,{"name":"Tkalnia","amenity":"restaurant","phone":"+48 74 833 10 31","website":"https://www.hoteldebowy.pl/kulinaria/restauracja-tkalnia","addr:street":"Janusza Korczaka","addr:housenumber":"1"}],
+["n7641995920",50.678219,16.591311,{"name":"Pizza Gargulec","amenity":"fast_food","cuisine":"pizza"}],
+["n7651466474",50.67947,16.589392,{"name":"Przystań. Tu","amenity":"restaurant","cuisine":"italian","phone":"+48 600 773 290","website":"https://www.facebook.com/Przysta%C5%84-Tu-Jezioro-Bielawskie-113314427513093"}],
+["n9223496552",50.655625,16.590643,{"name":"Pod Lasem","amenity":"restaurant","opening_hours":"Tu-Fr 15:00-22:00; Sa-Su 14:00-22:00; Mo off; Nov off","addr:street":"Nowobielawska","addr:housenumber":"84"}],
+["w1121678238",50.678833,16.595471,{"name":"BeachBox","amenity":"bar","brewery":"yes"}],
+["w1123446311",50.68172,16.589894,{"name":"Cukrem i solą","amenity":"fast_food"}],
+["w198425520",50.677931,16.592292,{"name":"Kuk Bar","amenity":"fast_food"}],
+["w406128920",50.67685,16.58095,{"name":"Dulowa Chata","amenity":"restaurant","phone":"+48 798 878 096","website":"https://www.dulowachata.pl/","addr:street":"Janusza Korczaka","addr:housenumber":"14"}]
+]

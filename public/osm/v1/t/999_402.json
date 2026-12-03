@@ -1,0 +1,14 @@
+[
+["a2755470408",49.968374,20.133785,{"name":"Burger Kebab","amenity":"fast_food","cuisine":"kebab;burger"}],
+["a539703182",49.983885,20.11239,{"name":"Słoneczko","amenity":"restaurant","cuisine":"regional"}],
+["a639138958",49.984952,20.107731,{"name":"Music Club Blue Star","amenity":"nightclub","addr:housenumber":"210","addr:place":"Sułków"}],
+["a790559198",49.983386,20.11777,{"name":"Koral","amenity":"restaurant","addr:housenumber":"432","addr:place":"Przebieczany"}],
+["n1707664228",49.96019,20.143701,{"name":"Ranczo Furia","amenity":"restaurant"}],
+["n8064897237",49.963689,20.141926,{"name":"Pizzeria & Lodziarnia N","amenity":"restaurant","cuisine":"burger;chicken;dumplings;fries;italian;pizza;pasta;salad;soup;polish","opening_hours":"Mo-Su 12:00-22:00","phone":"+48 12 333 77 03","website":"https://www.pizzeria-lodziarnia.pl/","diet:vegetarian":"no","outdoor_seating":"patio"}],
+["n9084185551",49.976241,20.100777,{"name":"Dworek Emilii","amenity":"restaurant","opening_hours":"Mo-Su 08:00-22:00","addr:housenumber":"440","addr:place":"Tomaszkowice"}],
+["n9084185552",49.972109,20.128085,{"name":"Żabka","shop":"convenience"}],
+["w1377735204",49.968374,20.133785,{"name":"Burger Kebab","amenity":"fast_food","cuisine":"kebab;burger"}],
+["w269851591",49.983885,20.11239,{"name":"Słoneczko","amenity":"restaurant","cuisine":"regional"}],
+["w319569479",49.984952,20.107731,{"name":"Music Club Blue Star","amenity":"nightclub","addr:housenumber":"210","addr:place":"Sułków"}],
+["w395279599",49.983386,20.11777,{"name":"Koral","amenity":"restaurant","addr:housenumber":"432","addr:place":"Przebieczany"}]
+]

@@ -1,0 +1,20 @@
+[
+["a652587690",54.216943,21.735969,{"name":"Garmażeria \"Pierożek\"","amenity":"restaurant","addr:street":"Armii Krajowej","addr:housenumber":"3B"}],
+["a652598924",54.209506,21.737213,{"name":"Tawerna Keja","amenity":"restaurant","addr:street":"Braci Ejsmontów","addr:housenumber":"2"}],
+["a652599208",54.211819,21.73566,{"name":"Gościniec u Kalicha","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Su 12:00-21:00","phone":"+48 513 348 200","addr:street":"Portowa","addr:housenumber":"4a"}],
+["a654175054",54.208144,21.745547,{"name":"Kebab Super King","amenity":"fast_food","opening_hours":"11:30-00:00","addr:street":"Generała Józefa Bema","addr:housenumber":"1"}],
+["a981962282",54.211779,21.740617,{"name":"Kurczak z rożna","amenity":"fast_food","cuisine":"chicken","mobile":"+48 500 131 329","addr:street":"Plac Wolności","addr:housenumber":"10"}],
+["n11302317570",54.211974,21.739964,{"name":"Tramp Bistro","amenity":"restaurant","opening_hours":"Mo-Su 11:00-18:00"}],
+["n11958897834",54.211897,21.742432,{"name":"Kapryśny Piec","amenity":"restaurant","cuisine":"pizza;italian;coffee_shop","addr:street":"Zamkowa","addr:housenumber":"12"}],
+["n3327148441",54.210469,21.743588,{"name":"Pizzeria Prima","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 11:00-21:00","addr:street":"Józefa Ignacego Kraszewskiego","addr:housenumber":"2c"}],
+["n4352693086",54.209343,21.737178,{"name":"portkeja.pl","amenity":"bar"}],
+["n4554663489",54.211222,21.742638,{"name":"KARCZMA","operator":"orange","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Su 10:00-22:00","phone":"+48 87 427 32 23","addr:street":"Zamkowa","addr:housenumber":"10"}],
+["n4996265816",54.211417,21.742544,{"name":"Pizza Peperoni","amenity":"restaurant"}],
+["n5580549567",54.211353,21.742534,{"name":"Bar Mazurski","amenity":"restaurant","cuisine":"fish;fish_and_chips","opening_hours":"Mo-Sa 09:00+; Su 10:00+","phone":"+48 87 427 06 19","website":"http://www.barmazurski.pl/","outdoor_seating":"yes"}],
+["n7743025200",54.211876,21.741599,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00"}],
+["w326293845",54.216943,21.735969,{"name":"Garmażeria \"Pierożek\"","amenity":"restaurant","addr:street":"Armii Krajowej","addr:housenumber":"3B"}],
+["w326299462",54.209506,21.737213,{"name":"Tawerna Keja","amenity":"restaurant","addr:street":"Braci Ejsmontów","addr:housenumber":"2"}],
+["w326299604",54.211819,21.73566,{"name":"Gościniec u Kalicha","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Su 12:00-21:00","phone":"+48 513 348 200","addr:street":"Portowa","addr:housenumber":"4a"}],
+["w327087527",54.208144,21.745547,{"name":"Kebab Super King","amenity":"fast_food","opening_hours":"11:30-00:00","addr:street":"Generała Józefa Bema","addr:housenumber":"1"}],
+["w490981141",54.211779,21.740617,{"name":"Kurczak z rożna","amenity":"fast_food","cuisine":"chicken","mobile":"+48 500 131 329","addr:street":"Plac Wolności","addr:housenumber":"10"}]
+]

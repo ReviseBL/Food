@@ -1,0 +1,8 @@
+[
+["a628371152",50.801852,21.423618,{"name":"Restauracja Żmigród","amenity":"restaurant","addr:street":"Plac Obrońców Pokoju","addr:housenumber":"25"}],
+["n12630754351",50.801344,21.42635,{"name":"Bar u Reni","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Fr 08:00-17:00; Sa 08:00-15:00; PH off","mobile":"+48 794 119 848; +48 697 093 939","website":"https://barureni.pl/","addr:street":"Lubelska","addr:housenumber":"5"}],
+["n2838440934",50.801108,21.423424,{"name":"Joker Club","amenity":"nightclub"}],
+["n6180688656",50.800348,21.430987,{"name":"Limonka","amenity":"fast_food","cuisine":"pizza","addr:street":"Henryka Sienkiewicza","addr:housenumber":"19"}],
+["n6425829455",50.808809,21.418554,{"name":"Restauracja Zamiejska","amenity":"restaurant"}],
+["w314185576",50.801852,21.423618,{"name":"Restauracja Żmigród","amenity":"restaurant","addr:street":"Plac Obrońców Pokoju","addr:housenumber":"25"}]
+]

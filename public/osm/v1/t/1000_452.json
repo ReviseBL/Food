@@ -1,0 +1,7 @@
+[
+["a1752703592",50.023728,22.640495,{"name":"stop. cafe","amenity":"cafe","addr:street":"Krakowska","addr:housenumber":"39B"}],
+["a2185928964",50.02501,22.638912,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","addr:street":"Krakowska","addr:housenumber":"64","outdoor_seating":"yes"}],
+["n10287433655",50.02921,22.614906,{"name":"Wild Bean Cafe","brand":"Wild Bean Cafe","amenity":"cafe","cuisine":"coffee_shop"}],
+["w1092964482",50.02501,22.638912,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","addr:street":"Krakowska","addr:housenumber":"64","outdoor_seating":"yes"}],
+["w876351796",50.023728,22.640495,{"name":"stop. cafe","amenity":"cafe","addr:street":"Krakowska","addr:housenumber":"39B"}]
+]

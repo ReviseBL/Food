@@ -1,0 +1,19 @@
+[
+["n12427360343",51.545034,23.551746,{"name":"Ciacho Z Pasją","amenity":"cafe","cuisine":"coffee_shop;cake","outdoor_seating":"no"}],
+["n2183518464",51.545691,23.554745,{"name":"Dostana Kebab","amenity":"fast_food","cuisine":"kebab;fries","phone":"+48 728378247","website":"https://www.dostanakebab.com/","addr:street":"Aleja Marszałka Józefa Piłsudskiego","addr:housenumber":"21"}],
+["n2183523356",51.544259,23.554714,{"name":"Kawiarnia Centrum - Cafe & Lunch","amenity":"cafe","cuisine":"regional;coffee_shop","phone":"+48 600 096 912","addr:street":"Czworobok","addr:housenumber":"41;42;43;44","outdoor_seating":"yes"}],
+["n2183526324",51.543912,23.555888,{"name":"My Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Th 10:00-22:00; Fr,Sa 10:00-23:00; Su 12:00-22:00","addr:street":"Rynek","addr:housenumber":"7"}],
+["n3826351325",51.547482,23.553304,{"name":"Bar Nadzieja","amenity":"fast_food","phone":"+48 518733722","addr:street":"Pocztowa","addr:housenumber":"12A"}],
+["n5039171831",51.54665,23.555773,{"name":"Venus","amenity":"restaurant"}],
+["n5039173135",51.546767,23.550103,{"name":"Kameleon","amenity":"restaurant","cuisine":"pizza"}],
+["n6336604046",51.545463,23.550656,{"name":"Atmosfera Caffe","amenity":"restaurant"}],
+["n7016936982",51.548181,23.552957,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID0E592-wlodawa-ul-reymonta-12/"}],
+["n7027222887",51.544751,23.554757,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID00163-wlodawa-ul-rynek-2-lok-4-5/"}],
+["n7076314991",51.543497,23.553928,{"name":"Bar 816","amenity":"bar","addr:street":"Rynek","addr:housenumber":"18"}],
+["n7193368702",51.545161,23.550833,{"name":"Picco Bello","amenity":"bar"}],
+["n8641353709",51.545142,23.553188,{"name":"Czary Mary","amenity":"cafe","cuisine":"coffee_shop;donut;pastry","outdoor_seating":"yes"}],
+["n8641390924",51.5463,23.5526,{"name":"Kebab Bazaar","amenity":"fast_food","cuisine":"kebab","phone":"+48 534 290 029"}],
+["n8648298552",51.546101,23.553263,{"name":"Pierogarnia","amenity":"restaurant","cuisine":"regional;polish"}],
+["n8704520303",51.544926,23.554133,{"name":"Bar Filip","amenity":"bar"}],
+["n9983022029",51.526382,23.564242,{"name":"Bar Generator","amenity":"bar"}]
+]

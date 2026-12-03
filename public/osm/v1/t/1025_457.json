@@ -1,0 +1,18 @@
+[
+["a2566583354",51.299492,22.893632,{"name":"McDonald's","brand":"McDonald's","operator":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/lubelskie/leczna/leczna-ul-chelmska-2","addr:street":"Chełmska","addr:housenumber":"2"}],
+["a385969514",51.294333,22.890111,{"name":"Żabka","shop":"convenience"}],
+["a544263094",51.29048,22.8911,{"name":"Emocja","amenity":"restaurant","cuisine":"regional","opening_hours":"12:00+","website":"https://www.restauracja-emocja.pl/","addr:street":"Akacjowa","addr:housenumber":"3"}],
+["a597374128",51.28897,22.882215,{"name":"Myśliwska","amenity":"restaurant","opening_hours":"Wyłącznie okolicznościowo","addr:street":"Leśna","addr:housenumber":"7"}],
+["a597578452",51.299868,22.886735,{"name":"No To Klops","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Fr 09:00-17:00; Sa 09:00-15:00","addr:street":"Aleja Jana Pawła II","addr:housenumber":"91","diet:vegan":"no","diet:vegetarian":"yes","outdoor_seating":"no"}],
+["n2770754175",51.294495,22.889292,{"name":"Lody","amenity":"cafe","cuisine":"ice_cream"}],
+["n3673827029",51.291268,22.887675,{"name":"Żabka","brand":"Lewiatan","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00","phone":"+48 61 856 37 00","website":"http://zabka.pl","addr:housenumber":"9A i 9B"}],
+["n3673969925",51.299926,22.892087,{"name":"Secession","amenity":"restaurant"}],
+["n3673972330",51.299907,22.89112,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00"}],
+["n5337452498",51.299733,22.888303,{"name":"Stop Cafe","amenity":"cafe"}],
+["n8499972537",51.297639,22.89515,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["w1283291677",51.299492,22.893632,{"name":"McDonald's","brand":"McDonald's","operator":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/lubelskie/leczna/leczna-ul-chelmska-2","addr:street":"Chełmska","addr:housenumber":"2"}],
+["w192984757",51.294333,22.890111,{"name":"Żabka","shop":"convenience"}],
+["w272131547",51.29048,22.8911,{"name":"Emocja","amenity":"restaurant","cuisine":"regional","opening_hours":"12:00+","website":"https://www.restauracja-emocja.pl/","addr:street":"Akacjowa","addr:housenumber":"3"}],
+["w298687064",51.28897,22.882215,{"name":"Myśliwska","amenity":"restaurant","opening_hours":"Wyłącznie okolicznościowo","addr:street":"Leśna","addr:housenumber":"7"}],
+["w298789226",51.299868,22.886735,{"name":"No To Klops","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Fr 09:00-17:00; Sa 09:00-15:00","addr:street":"Aleja Jana Pawła II","addr:housenumber":"91","diet:vegan":"no","diet:vegetarian":"yes","outdoor_seating":"no"}]
+]

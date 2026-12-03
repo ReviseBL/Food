@@ -1,0 +1,10 @@
+[
+["n12068877753",50.298218,19.38939,{"name":"Austeria","amenity":"restaurant","website":"https://austeriarestauracja.pl/"}],
+["n13606379394",50.293326,19.366989,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Owocowa","addr:housenumber":"71"}],
+["n3708405278",50.298433,19.389406,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/"}],
+["n4328343842",50.295231,19.377714,{"name":"Bar pod gruszą","amenity":"pub"}],
+["n5566212630",50.298595,19.387103,{"name":"Pizzeria Diablo","amenity":"fast_food","cuisine":"italian","opening_hours":"Mo-Su 11:00-22:00"}],
+["n5566212631",50.298151,19.387501,{"name":"Bar Real","amenity":"fast_food","cuisine":"regional","opening_hours":"Mo-Su 11:00-21:30; Fr,Sa 11:00-22:30"}],
+["n5566212632",50.297855,19.387994,{"name":"Cafe Bistro Jedenaście","amenity":"fast_food","opening_hours":"Tu-Fr 11:00-18:00; Sa 10:00-18:00; Su 12:30-18:00"}],
+["n9961995799",50.295219,19.384505,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Polskiego Czerwonego Krzyża"}]
+]

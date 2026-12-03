@@ -1,0 +1,23 @@
+[
+["a2106581186",52.185816,18.231294,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Sa 09:00-21:00; Su 10:00-20:00","website":"https://kfc.pl/"}],
+["a2746218380",52.183506,18.231546,{"name":"Arianos Doner Kebab","amenity":"fast_food"}],
+["a2746218382",52.18344,18.231455,{"name":"Olimp","amenity":"fast_food"}],
+["a2746218396",52.183594,18.231393,{"name":"Pizza Hut","brand":"Pizza Hut","amenity":"restaurant","cuisine":"pizza"}],
+["a2746218422",52.183692,18.230782,{"name":"Świat Pierogów","amenity":"fast_food"}],
+["a384895708",52.185218,18.23265,{"name":"McDonald's","brand":"McDonald's","operator":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 08:00-23:00","phone":"+48664148703","website":"https://mcdonalds.pl/restauracje/wielkopolskie/stare-miasto/stare-miasto-ul-ogrodowa-31e","addr:street":"Ogrodowa","addr:housenumber":"31E","outdoor_seating":"yes"}],
+["a980921828",52.168019,18.214079,{"name":"Konex","amenity":"fast_food"}],
+["n13069639418",52.198679,18.234068,{"name":"NaTalerzu","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Fr 11:30-17:00","phone":"+48 881 501 302","addr:street":"Józefa Piłsudskiego","addr:housenumber":"16A"}],
+["n13069639419",52.192893,18.234606,{"name":"Gastro Pełna Micha","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Fr 11:00-16:00; Sa 11:00-15:00","phone":"+48 570 705 819","addr:street":"Granatowa","addr:housenumber":"8"}],
+["n13293489559",52.197211,18.24143,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Sa 10:00-21:00","website":"https://www.zabka.pl/znajdz-sklep/ID06700-konin-ul-kwiatkowskiego-3-lok-26/"}],
+["n13293489561",52.197378,18.240842,{"name":"Sushi Konin Pozamiatane","amenity":"restaurant","cuisine":"sushi","phone":"+48 503 655 494","addr:street":"Eugeniusza Kwiatkowskiego","addr:housenumber":"1"}],
+["n13607998818",52.194093,18.236048,{"name":"Telepizzeria K-2","amenity":"fast_food","cuisine":"pizza","phone":"+48 63 24 00 100","mobile":"+48 506 146 746"}],
+["n13926126469",52.185689,18.227515,{"name":"Staromiejska Hotel & Restauracja","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Su 09:00-20:00","phone":"+48 63 246 70 14","addr:street":"Ogrodowa","addr:housenumber":"48"}],
+["n3403733758",52.171167,18.216971,{"name":"Pensjonat Nad Zalewem","amenity":"restaurant","phone":"+48663998789","website":"http://www.pensjonatnadzalewem.pl/","addr:street":"Ogrodowa","addr:housenumber":"65A"}],
+["w1053290593",52.185816,18.231294,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Sa 09:00-21:00; Su 10:00-20:00","website":"https://kfc.pl/"}],
+["w1373109190",52.183506,18.231546,{"name":"Arianos Doner Kebab","amenity":"fast_food"}],
+["w1373109191",52.18344,18.231455,{"name":"Olimp","amenity":"fast_food"}],
+["w1373109198",52.183594,18.231393,{"name":"Pizza Hut","brand":"Pizza Hut","amenity":"restaurant","cuisine":"pizza"}],
+["w1373109211",52.183692,18.230782,{"name":"Świat Pierogów","amenity":"fast_food"}],
+["w192447854",52.185218,18.23265,{"name":"McDonald's","brand":"McDonald's","operator":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 08:00-23:00","phone":"+48664148703","website":"https://mcdonalds.pl/restauracje/wielkopolskie/stare-miasto/stare-miasto-ul-ogrodowa-31e","addr:street":"Ogrodowa","addr:housenumber":"31E","outdoor_seating":"yes"}],
+["w490460914",52.168019,18.214079,{"name":"Konex","amenity":"fast_food"}]
+]

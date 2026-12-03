@@ -1,0 +1,13 @@
+[
+["a1772600176",54.788069,17.851416,{"name":"Błażejówka","operator":"Janina Lejda","amenity":"restaurant","phone":"+48 603 818 531","mobile":"+48 690 005 439","website":"http://blazejowka.com.pl","addr:street":"Kwiatowa","addr:housenumber":"6"}],
+["a2116196738",54.78859,17.851016,{"name":"Razem Lepiej","amenity":"restaurant","cuisine":"fish;fish_and_chips;pizza;polish","opening_hours":"Mo-Su 12:00-20:00","website":"https://www.facebook.com/@Razem-Lepiej-100063567129509","addr:street":"Bursztynowa","addr:housenumber":"39","outdoor_seating":"yes"}],
+["n11255007428",54.797064,17.863135,{"name":"Nad brzegiem","amenity":"restaurant"}],
+["n13013072967",54.799293,17.868513,{"name":"Pizzeria Ricardo","amenity":"restaurant","cuisine":"pizza","opening_hours":"12:00-20:00"}],
+["n13013083061",54.796267,17.864019,{"name":"Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n469985110",54.795998,17.864582,{"name":"Złota Rybka","amenity":"fast_food","contact:phone":"+48 509 485 188"}],
+["n6562963612",54.796191,17.864858,{"name":"Kawiarnia Bałtycka","amenity":"cafe"}],
+["n6562963613",54.79616,17.864869,{"name":"Smażalnia Bałtycka","amenity":"fast_food","cuisine":"fish"}],
+["n9008486663",54.790434,17.855635,{"name":"Mirabelka","amenity":"restaurant","phone":"+48 503 302 800","mobile":"+48 504 482 800","website":"http://mirabelka.info/","addr:street":"Dzierzby","addr:housenumber":"2"}],
+["w1058098369",54.78859,17.851016,{"name":"Razem Lepiej","amenity":"restaurant","cuisine":"fish;fish_and_chips;pizza;polish","opening_hours":"Mo-Su 12:00-20:00","website":"https://www.facebook.com/@Razem-Lepiej-100063567129509","addr:street":"Bursztynowa","addr:housenumber":"39","outdoor_seating":"yes"}],
+["w886300088",54.788069,17.851416,{"name":"Błażejówka","operator":"Janina Lejda","amenity":"restaurant","phone":"+48 603 818 531","mobile":"+48 690 005 439","website":"http://blazejowka.com.pl","addr:street":"Kwiatowa","addr:housenumber":"6"}]
+]

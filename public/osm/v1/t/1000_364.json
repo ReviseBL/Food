@@ -1,0 +1,8 @@
+[
+["a745609182",50.007138,18.227627,{"name":"Dom Weselny - Bravo","amenity":"restaurant","cuisine":"regional","phone":"+48 602 744 173","website":"https://restauracjabravo.com.pl/","addr:street":"Długa","addr:housenumber":"16b"}],
+["a745609184",50.006552,18.227697,{"name":"Restauracja Bravo","amenity":"restaurant","phone":"+48 602 138 526","website":"https://restauracjabravo.com.pl/","addr:street":"Długa","addr:housenumber":"20A"}],
+["a747009988",50.005099,18.200206,{"name":"Bar Słoneczny","amenity":"pub","addr:street":"Środkowa","addr:housenumber":"31","outdoor_seating":"yes"}],
+["w372804591",50.007138,18.227627,{"name":"Dom Weselny - Bravo","amenity":"restaurant","cuisine":"regional","phone":"+48 602 744 173","website":"https://restauracjabravo.com.pl/","addr:street":"Długa","addr:housenumber":"16b"}],
+["w372804592",50.006552,18.227697,{"name":"Restauracja Bravo","amenity":"restaurant","phone":"+48 602 138 526","website":"https://restauracjabravo.com.pl/","addr:street":"Długa","addr:housenumber":"20A"}],
+["w373504994",50.005099,18.200206,{"name":"Bar Słoneczny","amenity":"pub","addr:street":"Środkowa","addr:housenumber":"31","outdoor_seating":"yes"}]
+]

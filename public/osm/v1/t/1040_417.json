@@ -1,0 +1,11 @@
+[
+["a1343179984",52.046746,20.863781,{"name":"Grill Bar","amenity":"restaurant","addr:street":"Legionów","addr:housenumber":"1"}],
+["a2152308624",52.043048,20.864239,{"name":"Bar Grochówka","amenity":"fast_food","phone":"+48 504 812 817","addr:street":"Aleja Krakowska","addr:housenumber":"46"}],
+["n10858117037",52.025992,20.875328,{"name":"Caffe Drzewko & Pizza","amenity":"restaurant"}],
+["n10939793957",52.029835,20.855076,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID09880-wola-mrokowska-ul-zachodnia-1-1a-1b-lok-1/"}],
+["n11178818438",52.038681,20.860111,{"name":"Mir Kebab Grill","amenity":"restaurant","cuisine":"turkish"}],
+["n2157038632",52.043251,20.86236,{"name":"mozart","amenity":"restaurant","cuisine":"regional","addr:street":"Aleja Krakowska","addr:housenumber":"45"}],
+["n3871353698",52.038465,20.861963,{"name":"Telepizza","brand":"Telepizza","amenity":"fast_food","cuisine":"pizza","addr:street":"Rejonowa","addr:housenumber":"44A"}],
+["w1076154312",52.043048,20.864239,{"name":"Bar Grochówka","amenity":"fast_food","phone":"+48 504 812 817","addr:street":"Aleja Krakowska","addr:housenumber":"46"}],
+["w671589992",52.046746,20.863781,{"name":"Grill Bar","amenity":"restaurant","addr:street":"Legionów","addr:housenumber":"1"}]
+]

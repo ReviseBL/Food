@@ -1,0 +1,16 @@
+[
+["a1885776194",52.765753,23.186654,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger"}],
+["a603554768",52.762369,23.190977,{"name":"Smaki z Pieca","amenity":"restaurant","addr:street":"Zamkowa"}],
+["a606904812",52.759717,23.175024,{"name":"Iwonka. Dom Weselny","amenity":"restaurant","phone":"+48 512 276 271","addr:street":"Jana Pawła II","addr:housenumber":"24A"}],
+["n10271476036",52.769101,23.193597,{"name":"Pierogarnia Basieńka","amenity":"restaurant","cuisine":"regional","website":"kontakt@pierogarniabasienka.pl","addr:street":"Adama Mickiewicza","addr:housenumber":"50B"}],
+["n11178545313",52.76726,23.190403,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n11869320621",52.76964,23.191783,{"name":"Restauracja Podlasianka","amenity":"restaurant","cuisine":"polish"}],
+["n11869320628",52.769805,23.192532,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n12250478167",52.77258,23.192051,{"name":"Turkan Doner KebaP","amenity":"fast_food","opening_hours":"Mo-Th 10:00-22:00; Fr 10:00-23:00; Sa 10:00-24:00; Su 12:00-22:00","phone":"+48 502 760 410","website":"https://www.turkandonerkebap.pl/","addr:street":"Kryniczna","addr:housenumber":"12C"}],
+["n14159876884",52.767684,23.184399,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/"}],
+["n3057404601",52.767816,23.190434,{"name":"Pepperoni Pizza","amenity":"fast_food","cuisine":"pizza","opening_hours":"Mo-Sa 11:00-22:00; Su 12:00-22:00","phone":"+48 730 006 006","website":"https://peperoni-pizza.pl/"}],
+["n9893343818",52.770406,23.192952,{"name":"Fast Masala Kebab","amenity":"fast_food","cuisine":"turkish","opening_hours":"Mo-Su 09:00-01:00","addr:housenumber":"58B"}],
+["w301777384",52.762369,23.190977,{"name":"Smaki z Pieca","amenity":"restaurant","addr:street":"Zamkowa"}],
+["w303452406",52.759717,23.175024,{"name":"Iwonka. Dom Weselny","amenity":"restaurant","phone":"+48 512 276 271","addr:street":"Jana Pawła II","addr:housenumber":"24A"}],
+["w942888097",52.765753,23.186654,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger"}]
+]

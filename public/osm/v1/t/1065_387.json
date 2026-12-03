@@ -1,0 +1,14 @@
+[
+["a596937060",53.260359,19.396087,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/kujawsko-pomorskie/brodnica/brodnica-ul-sadowa-6a","addr:street":"Sądowa","addr:housenumber":"6A"}],
+["a877932050",53.269191,19.389664,{"name":"Omega","amenity":"restaurant","cuisine":"regional","addr:street":"Wczasowa","addr:housenumber":"1A"}],
+["n10221981597",53.257583,19.384053,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID04783-brodnica-sudecka-1/"}],
+["n2279538417",53.259108,19.350321,{"name":"Tiroli","amenity":"restaurant","opening_hours":"08:00-22:00"}],
+["n476214880",53.26003,19.38656,{"name":"U Bosmana","amenity":"pub","phone":"+48600975798","addr:street":"Sądowa","addr:housenumber":"7"}],
+["n476214890",53.259785,19.358695,{"name":"Magnat","amenity":"pub","phone":"+48564982666","addr:street":"Sądowa","addr:housenumber":"40"}],
+["n8228220498",53.260192,19.399827,{"name":"Jedyny taki kebab w mieście","amenity":"fast_food","cuisine":"kebab","phone":"+48 56 477 07 77","website":"https://www.facebook.com/Jedyny-Taki-Kebab-w-Mie%C5%9Bcie-1405964349698573/","addr:street":"Kamionka","addr:housenumber":"28"}],
+["n8229157638",53.259663,19.396522,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID05353-brodnica-sadowa-1/"}],
+["n8229157691",53.252628,19.399351,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"3 Maja","addr:housenumber":"5"}],
+["n9386864050",53.259839,19.397951,{"name":"Restauracja na Zamkowej","amenity":"restaurant","phone":"+48 574 657 777","website":"https://www.restauracjanazamkowej.com.pl/","addr:street":"Zamkowa","addr:housenumber":"19","outdoor_seating":"no"}],
+["w298468530",53.260359,19.396087,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/kujawsko-pomorskie/brodnica/brodnica-ul-sadowa-6a","addr:street":"Sądowa","addr:housenumber":"6A"}],
+["w438966025",53.269191,19.389664,{"name":"Omega","amenity":"restaurant","cuisine":"regional","addr:street":"Wczasowa","addr:housenumber":"1A"}]
+]

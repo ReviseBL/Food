@@ -1,0 +1,15 @@
+[
+["n10128376783",50.957863,21.368566,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; PH off","website":"https://www.zabka.pl/","addr:street":"Grabowiecka","addr:housenumber":"44A"}],
+["n10128376803",50.95634,21.356902,{"name":"Kolonia smaków - Pizze Świata","amenity":"restaurant","cuisine":"pizza","opening_hours":"We-Th 16:00-21:00; Fr-Sa 16:00-23:00; Su 16:00-22:00; PH off","mobile":"+48 782 312 022","website":"https://kolonia-smakow-pizze-swiata.business.site/","addr:street":"Kolonia Robotnicza","addr:housenumber":"51","outdoor_seating":"yes","microbrewery":"yes"}],
+["n10128376805",50.960945,21.3571,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; PH off","phone":"+48 618563700","website":"https://www.zabka.pl/","addr:street":"Graniczna","addr:housenumber":"38"}],
+["n10128376823",50.953796,21.367748,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; PH off","phone":"+48 618563700","website":"https://www.zabka.pl/","addr:street":"Grabowiecka","addr:housenumber":"3c"}],
+["n11019881448",50.958748,21.368661,{"name":"Słodka Dziurka","amenity":"restaurant","cuisine":"cake;ice_cream","opening_hours":"Tu-Th 12:00-21:00; Fr-Su 12:00-22:00","addr:street":"Grabowiecka","addr:housenumber":"44","outdoor_seating":"yes"}],
+["n11039603544",50.952284,21.395154,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; PH off","website":"https://www.zabka.pl/","addr:street":"Siennieńska","addr:housenumber":"99A"}],
+["n1352537976",50.953342,21.380763,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; PH off","mobile":"+48 604638136","addr:street":"Iłżecka","addr:housenumber":"103"}],
+["n3009379674",50.951374,21.371939,{"name":"Na końcu świata","amenity":"pub","addr:street":"Tadeusza Boya-Żeleńskiego","addr:housenumber":"1c"}],
+["n3650315865",50.950233,21.383305,{"name":"Pizze Świata","amenity":"restaurant","cuisine":"pizza","mobile":"+48 787 214 444","addr:street":"Iłżecka","addr:housenumber":"12A","outdoor_seating":"yes"}],
+["n3843180914",50.95174,21.371654,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-20:00; PH off","phone":"+48 618563700","website":"https://www.zabka.pl/","addr:street":"Marii Konopnickiej","addr:housenumber":"16"}],
+["n5602071136",50.959657,21.396782,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; PH off","phone":"+48 618563700","website":"https://www.zabka.pl/","addr:street":"Siennieńska","addr:housenumber":"139"}],
+["n6779172081",50.950522,21.383123,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; PH off","addr:housenumber":"12B","addr:place":"Osiedle Pułanki"}],
+["n974901279",50.950642,21.390125,{"name":"Jakubek","amenity":"bar"}]
+]

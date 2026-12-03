@@ -1,0 +1,19 @@
+[
+["a1266071818",50.627071,19.360712,{"name":"Pizzeria DelCorso","amenity":"restaurant","phone":"+48 343148800","website":"http://pizzeriadelcorso.pl/","addr:street":"Częstochowska","addr:housenumber":"24"}],
+["a1407909512",50.62958,19.36917,{"name":"Pracownia Kulinarna Basenowa","amenity":"restaurant","phone":"+48731400375","addr:street":"Wierzbowa","addr:housenumber":"21"}],
+["n10836398528",50.624813,19.362984,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00","website":"https://www.zabka.pl/znajdz-sklep/ID0B279-zarki-ul-myszkowska-32b/"}],
+["n11037045958",50.624188,19.364285,{"name":"Afterek","operator":"Dawid Haber","shop":"alcohol","phone":"+48 576 609 893","addr:street":"Tadeusza Kościuszki","addr:housenumber":"2"}],
+["n11037045959",50.62404,19.364208,{"name":"GOL KEBAB","amenity":"fast_food","cuisine":"kebab"}],
+["n11215310011",50.625441,19.361987,{"name":"Gościniec","amenity":"restaurant"}],
+["n12346109254",50.626069,19.368732,{"name":"Karczma Szary Wilk","amenity":"restaurant","addr:street":"Piaski"}],
+["n2362753232",50.631998,19.377203,{"name":"Kawiarnia i księgarnia","amenity":"cafe","shop":"books"}],
+["n3937000836",50.629585,19.351545,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-20:00","website":"https://www.zabka.pl/znajdz-sklep/ID0B703-zarki-ul-czestochowska-71/"}],
+["n8798333569",50.625771,19.363592,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n8798333588",50.626777,19.363945,{"name":"Restobar","amenity":"restaurant"}],
+["n8798333589",50.626666,19.363807,{"name":"Pizza Fantazja","amenity":"restaurant","cuisine":"pizza"}],
+["n8798333595",50.625671,19.363285,{"name":"Monopolowo Spożywczy","shop":"alcohol"}],
+["n8798333598",50.624576,19.363414,{"name":"Ice Love & Caffee","amenity":"restaurant"}],
+["n8892173779",50.632099,19.377966,{"name":"Przystań Leśniów","amenity":"restaurant","opening_hours":"Mo-Su 09:00-21:00","addr:street":"Źródlana","addr:housenumber":"5"}],
+["w633035909",50.627071,19.360712,{"name":"Pizzeria DelCorso","amenity":"restaurant","phone":"+48 343148800","website":"http://pizzeriadelcorso.pl/","addr:street":"Częstochowska","addr:housenumber":"24"}],
+["w703954756",50.62958,19.36917,{"name":"Pracownia Kulinarna Basenowa","amenity":"restaurant","phone":"+48731400375","addr:street":"Wierzbowa","addr:housenumber":"21"}]
+]

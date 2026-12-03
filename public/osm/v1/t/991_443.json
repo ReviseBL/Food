@@ -1,0 +1,16 @@
+[
+["a479139268",49.564827,22.182175,{"name":"Pizzeria Vincenzo","amenity":"fast_food","cuisine":"pizza","addr:street":"Jarosława Iwaszkiewicza","addr:housenumber":"4"}],
+["a561463942",49.569175,22.197416,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Mariana Langiewicza","addr:housenumber":"10"}],
+["n1022545158",49.564847,22.180759,{"name":"Grill","amenity":"fast_food","cuisine":"turkish","addr:street":"Krakowska","addr:housenumber":"2"}],
+["n12422615241",49.56466,22.18036,{"name":"Bafra Kebab","brand":"Bafra Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n12580175123",49.560386,22.199419,{"name":"Pierożarnia Sanocka","amenity":"restaurant"}],
+["n12580175131",49.561433,22.197582,{"name":"Red Pizza","amenity":"restaurant","cuisine":"pizza"}],
+["n13061998432",49.563796,22.183615,{"name":"Fresh Doner Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n1345931963",49.561737,22.192451,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/podkarpackie/sanok/sanok-ul-slowackiego-115"}],
+["n2405943929",49.558539,22.198426,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 11:00-20:00","addr:street":"Juliusza Słowackiego","addr:housenumber":"41"}],
+["n2480119559",49.560586,22.199721,{"name":"Central Park","amenity":"restaurant","opening_hours":"Mo 12:00-22:00; Tu-Th 11:00-23:00; Fr 11:00-24:00; Sa 12:00-24:00","addr:street":"Tadeusza Kościuszki","addr:housenumber":"58"}],
+["n2480119565",49.558475,22.19844,{"name":"Xavito","amenity":"restaurant","opening_hours":"Mo-Fr 11:00-23:00; Sa,Su 12:00-23:00","addr:street":"Juliusza Słowackiego","addr:housenumber":"41"}],
+["n4046042902",49.560559,22.198947,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 11:00-20:00","addr:street":"Tadeusza Kościuszki","addr:housenumber":"37"}],
+["w239569634",49.564827,22.182175,{"name":"Pizzeria Vincenzo","amenity":"fast_food","cuisine":"pizza","addr:street":"Jarosława Iwaszkiewicza","addr:housenumber":"4"}],
+["w280731971",49.569175,22.197416,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Mariana Langiewicza","addr:housenumber":"10"}]
+]

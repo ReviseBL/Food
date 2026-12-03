@@ -1,0 +1,19 @@
+[
+["a1916061226",52.348559,15.084501,{"name":"World Aircraft Snack","amenity":"fast_food","cuisine":"burger;american"}],
+["a1916061238",52.348642,15.08334,{"name":"Wilkołak","amenity":"restaurant"}],
+["a1916061240",52.349431,15.082697,{"name":"Pod Kamieniem","amenity":"restaurant"}],
+["a2913689072",52.327668,15.089919,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger"}],
+["n10284391397",52.314096,15.083362,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0B855-torzym-ul-warszawska-6/"}],
+["n3024860382",52.3139,15.054678,{"name":"Złota Grota","amenity":"restaurant"}],
+["n3241834852",52.31325,15.09411,{"name":"Paradise","amenity":"restaurant","cuisine":"international","opening_hours":"Mo-Su 06:00-24:00","addr:street":"Świebodzińska","addr:housenumber":"21"}],
+["n4165181885",52.313814,15.07326,{"name":"DÖNER KEBAB Torzym","amenity":"fast_food","cuisine":"kebab,frytki,hamburger...","opening_hours":"Mo-Fr 11:00-20:00; Sa 12:00-20:00","phone":"+48 667 704 082","website":"https://www.facebook.com/Doner-Kebab-Torzym-263769891012981/?ref=py_c","addr:street":"Podgórna","addr:housenumber":"1A","outdoor_seating":"yes"}],
+["n4971000821",52.319866,15.087872,{"name":"PORT 2000 Torzym","amenity":"restaurant","opening_hours":"24/7"}],
+["n5872324505",52.319199,15.085522,{"name":"STOP Cafe Bistro","operator":"PKN Orlen","amenity":"fast_food","cuisine":"hot_dog;panini;coffee_shop;sandwich;international","opening_hours":"24/7","outdoor_seating":"yes"}],
+["n8864409069",52.349583,15.084698,{"name":"Wiking Grill","amenity":"restaurant"}],
+["n8864409153",52.34966,15.083068,{"name":"Słodka Heidi","amenity":"restaurant"}],
+["n8864409154",52.349927,15.082498,{"name":"Restauracja Mai","amenity":"fast_food"}],
+["w1456844536",52.327668,15.089919,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger"}],
+["w958030613",52.348559,15.084501,{"name":"World Aircraft Snack","amenity":"fast_food","cuisine":"burger;american"}],
+["w958030619",52.348642,15.08334,{"name":"Wilkołak","amenity":"restaurant"}],
+["w958030620",52.349431,15.082697,{"name":"Pod Kamieniem","amenity":"restaurant"}]
+]

@@ -1,0 +1,22 @@
+[
+["a510715426",54.308542,22.305952,{"name":"Alkohole Świata","shop":"alcohol","addr:street":"Ignacego Paderewskiego","addr:housenumber":"7A"}],
+["a510715452",54.306943,22.304844,{"name":"Kama Alkohole","shop":"alcohol","addr:street":"Armii Krajowej","addr:housenumber":"3"}],
+["a510715530",54.307293,22.301942,{"name":"Cukiernia \"Biała\"","amenity":"restaurant","craft":"confectionery","phone":"+48 666 666198","website":"https://parkova.pl/","addr:street":"Plac Zwycięstwa","addr:housenumber":"22"}],
+["a910544234",54.305902,22.303088,{"name":"Restauracja Turystyczna","amenity":"restaurant","opening_hours":"Mo-Th 11:30-23:00; Fr,Sa 11:30-24:00; Su 11:30-23:00","addr:street":"Królewiecka","addr:housenumber":"6"}],
+["n11132557918",54.308416,22.307027,{"name":"Lubię to! Bistro","amenity":"restaurant","opening_hours":"Mo-Fr 11:00-17:00","phone":"+48 570 821 500","addr:street":"Ignacego Paderewskiego","addr:housenumber":"11"}],
+["n13013775568",54.305773,22.303824,{"name":"Kebab Super King","amenity":"fast_food","cuisine":"kebab","opening_hours":"24/7"}],
+["n1854366644",54.30852,22.307746,{"name":"Bar Jędruś Na Skarpie","amenity":"restaurant","cuisine":"dumplings","opening_hours":"Mo-Su 08:00-20:00","phone":"+48 87 615 39 30","addr:street":"Ignacego Paderewskiego","addr:housenumber":"13","outdoor_seating":"yes"}],
+["n1854366646",54.308314,22.303633,{"name":"Corner Cofe","amenity":"cafe","addr:street":"Plac Zwycięstwa","addr:housenumber":"18"}],
+["n1854366647",54.306966,22.302602,{"name":"Dona","amenity":"bar","addr:street":"Plac Zwycięstwa","addr:housenumber":"4"}],
+["n1854366648",54.307184,22.30377,{"name":"Inspiration","amenity":"restaurant","addr:street":"Plac Zwycięstwa","addr:housenumber":"27"}],
+["n2784567011",54.320362,22.335087,{"name":"Endorfina","amenity":"restaurant"}],
+["n2784567012",54.313802,22.330681,{"name":"Jurand","amenity":"restaurant"}],
+["n4690192409",54.306472,22.305971,{"name":"Pasjonata","amenity":"restaurant","phone":"+48 508 192 907","website":"http://www.pasjonata-goldap.pl/","addr:street":"Warsztatowa","addr:housenumber":"1"}],
+["n5446049277",54.306751,22.305169,{"name":"Kafeterium","amenity":"cafe","opening_hours":"Mo-Su 11:00-18:00","phone":"+48884380893","website":"http://www.facebook.com/kafeterium"}],
+["n6145379333",54.306795,22.309067,{"name":"Alkohole Świata","shop":"alcohol"}],
+["n7612068360",54.307299,22.303752,{"name":"Nóż Widelec","amenity":"restaurant","cuisine":"regional"}],
+["w255357713",54.308542,22.305952,{"name":"Alkohole Świata","shop":"alcohol","addr:street":"Ignacego Paderewskiego","addr:housenumber":"7A"}],
+["w255357726",54.306943,22.304844,{"name":"Kama Alkohole","shop":"alcohol","addr:street":"Armii Krajowej","addr:housenumber":"3"}],
+["w255357765",54.307293,22.301942,{"name":"Cukiernia \"Biała\"","amenity":"restaurant","craft":"confectionery","phone":"+48 666 666198","website":"https://parkova.pl/","addr:street":"Plac Zwycięstwa","addr:housenumber":"22"}],
+["w455272117",54.305902,22.303088,{"name":"Restauracja Turystyczna","amenity":"restaurant","opening_hours":"Mo-Th 11:30-23:00; Fr,Sa 11:30-24:00; Su 11:30-23:00","addr:street":"Królewiecka","addr:housenumber":"6"}]
+]

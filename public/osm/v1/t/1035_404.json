@@ -1,0 +1,20 @@
+[
+["a1494453794",51.750231,20.245004,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Sa 06:00-01:00, Su 06:00-24:00","website":"https://mcdonalds.pl/restauracje/mazowieckie/rawa-mazowiecka/rawa-mazowiecka-ul-katowicka-2b"}],
+["a2432738332",51.754661,20.237244,{"name":"Bar Centrala","amenity":"fast_food"}],
+["a896727574",51.755178,20.242661,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"Tomaszowska","addr:housenumber":"24A"}],
+["a897749132",51.753885,20.235629,{"name":"Anka","amenity":"fast_food"}],
+["n11030128928",51.764223,20.241286,{"name":"Pizzeria 105","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th 12:00-22:00; Fr-Sa 12:00-23:00; Su 12:00-22:00","phone":"+48 512 500 105","website":"https://105.pl/rawa-mazowiecka/","addr:street":"1 Maja","addr:housenumber":"14"}],
+["n11270697987",51.753219,20.235054,{"name":"Kraft Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n11282292626",51.76101,20.246288,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n11282292627",51.760697,20.246043,{"name":"Royal Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n11282292728",51.760366,20.243966,{"name":"Na każdy dzień","amenity":"restaurant"}],
+["n716312443",51.754016,20.235956,{"name":"Klimaty","amenity":"restaurant","cuisine":"chinese","website":"https://www.facebook.com/klimatyrawa","addr:street":"Katowicka","addr:housenumber":"16"}],
+["n716312755",51.75061,20.24418,{"name":"Bar","amenity":"fast_food","cuisine":"burger","addr:street":"Katowicka"}],
+["n717187247",51.76849,20.248644,{"name":"Ali-Baba Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n9044727196",51.772381,20.211369,{"name":"Zajazd pod Żurawiem","amenity":"restaurant","addr:housenumber":"25","addr:place":"Ścieki"}],
+["n9072218954",51.754982,20.235027,{"name":"Taras Robinson","amenity":"pub","website":"https://www.facebook.com/Taras-Robinson-411712232213624/"}],
+["w1216369166",51.754661,20.237244,{"name":"Bar Centrala","amenity":"fast_food"}],
+["w448363787",51.755178,20.242661,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"Tomaszowska","addr:housenumber":"24A"}],
+["w448874566",51.753885,20.235629,{"name":"Anka","amenity":"fast_food"}],
+["w747226897",51.750231,20.245004,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Sa 06:00-01:00, Su 06:00-24:00","website":"https://mcdonalds.pl/restauracje/mazowieckie/rawa-mazowiecka/rawa-mazowiecka-ul-katowicka-2b"}]
+]

@@ -1,0 +1,13 @@
+[
+["a1798264262",51.109152,23.443936,{"name":"Pstrągowo","amenity":"restaurant"}],
+["a397492968",51.143066,23.426213,{"name":"Ustroń","amenity":"restaurant","addr:street":"Podleśna","addr:housenumber":"5"}],
+["a609007760",51.146042,23.438343,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-01:00","website":"https://mcdonalds.pl/restauracje/lubelskie/chelm/chelm-lubelska-216","addr:street":"Lubelska","addr:housenumber":"216","diet:vegan":"yes","diet:vegetarian":"yes","outdoor_seating":"yes"}],
+["n11851252384",51.144123,23.445385,{"name":"Crazy Bubble","amenity":"cafe","cuisine":"bubble_tea"}],
+["n7522831914",51.144549,23.444613,{"name":"Turkish Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 09:00-21:00; Su off","diet:vegetarian":"no"}],
+["n7522831915",51.144642,23.444674,{"name":"Olimp","amenity":"restaurant","opening_hours":"Mo-Sa 09:00-21:00; Su off","diet:vegan":"yes","diet:vegetarian":"yes"}],
+["n8421715508",51.145483,23.438489,{"name":"Kebab Zminsem","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Th 11:00-20:00; Fr 11:00-21:00; Sa 12:00-21:00","phone":"+48662609066","website":"https://www.facebook.com/61576776869677","addr:street":"Lubelska","addr:housenumber":"189C"}],
+["n8642963524",51.145407,23.438006,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00"}],
+["w198746484",51.143066,23.426213,{"name":"Ustroń","amenity":"restaurant","addr:street":"Podleśna","addr:housenumber":"5"}],
+["w304503880",51.146042,23.438343,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-01:00","website":"https://mcdonalds.pl/restauracje/lubelskie/chelm/chelm-lubelska-216","addr:street":"Lubelska","addr:housenumber":"216","diet:vegan":"yes","diet:vegetarian":"yes","outdoor_seating":"yes"}],
+["w899132131",51.109152,23.443936,{"name":"Pstrągowo","amenity":"restaurant"}]
+]

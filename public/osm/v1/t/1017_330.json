@@ -1,0 +1,9 @@
+[
+["a454551814",50.854719,16.522063,{"name":"Stołówka ZEM","amenity":"restaurant"}],
+["a515151798",50.851295,16.500478,{"name":"Restauracja Stary Młyn","amenity":"restaurant","opening_hours":"12:00-22:00","phone":"+48 74 857 88 99","website":"https://starymlynswidnica.pl/restauracja/","addr:street":"Łączna","addr:housenumber":"4"}],
+["a519041416",50.855703,16.505668,{"name":"Pod wierzbą","amenity":"restaurant","website":"http://www.hotelpodwierzba.pl/","addr:street":"Częstochowska","addr:housenumber":"1"}],
+["n11101338642",50.856626,16.509376,{"name":"Tre Monti","amenity":"restaurant","cuisine":"italian;pizza"}],
+["w227275907",50.854719,16.522063,{"name":"Stołówka ZEM","amenity":"restaurant"}],
+["w257575899",50.851295,16.500478,{"name":"Restauracja Stary Młyn","amenity":"restaurant","opening_hours":"12:00-22:00","phone":"+48 74 857 88 99","website":"https://starymlynswidnica.pl/restauracja/","addr:street":"Łączna","addr:housenumber":"4"}],
+["w259520708",50.855703,16.505668,{"name":"Pod wierzbą","amenity":"restaurant","website":"http://www.hotelpodwierzba.pl/","addr:street":"Częstochowska","addr:housenumber":"1"}]
+]

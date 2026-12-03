@@ -1,0 +1,8 @@
+[
+["n12749943245",52.599514,15.501981,{"name":"Smart King","amenity":"fast_food","cuisine":"kebab"}],
+["n4754619228",52.590668,15.509261,{"name":"Knajpka Sorba","amenity":"restaurant"}],
+["n5653533313",52.597544,15.503343,{"name":"Pizzeria Mafia","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 10:00-22:00","phone":"+48 501 501 537","website":"https://www.mafiaskwierzyna.pl","url":"https://youtu.be/VFSS8mjpAEg?t=98","addr:street":"Stefana Batorego","addr:housenumber":"18"}],
+["n9423700242",52.598287,15.500567,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0A073-skwierzyna-ul-pilsudskiego-9-lok-8-9b/"}],
+["n9423700267",52.599546,15.502014,{"name":"Cortez","shop":"alcohol"}],
+["n9423700269",52.599782,15.502254,{"name":"Bistro na Rynku","amenity":"fast_food"}]
+]

@@ -1,0 +1,8 @@
+[
+["n11081151605",54.243268,15.896139,{"name":"Bar TINA","amenity":"fast_food","access":"customers","outdoor_seating":"yes"}],
+["n11081364005",54.242575,15.886228,{"name":"Kości i Ości","name:en":"Restaurant \"bones and bones\"","amenity":"restaurant","cuisine":"american;barbecue;breakfast;diner;international;mediterranean;polish","opening_hours":"Mo-Su 11:00-20:00","website":"https://smazalnia-kosci-i-osci.business.site/","addr:street":"Marynarzy","addr:housenumber":"2","outdoor_seating":"yes"}],
+["n11185351167",54.241795,15.874016,{"name":"Chata Latarnika","amenity":"restaurant","opening_hours":"Mo-Su 11:00-21:00","outdoor_seating":"yes","microbrewery":"yes"}],
+["n13064901917",54.242206,15.879836,{"name":"Pierogarnia Primavera","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 12:00-20:00","phone":"+48 608 200 516","website":"https://www.primavera-gaski.pl/pl","outdoor_seating":"yes"}],
+["n13064901922",54.241975,15.879288,{"name":"Cafe Bistro & Pokoje \"BAJKA\"","amenity":"restaurant","phone":"+48 509 316 278","website":"https://bajka-gaski.pl/","outdoor_seating":"yes"}],
+["n1797087639",54.240833,15.871484,{"name":"Restauracja Włóczęga","amenity":"restaurant","opening_hours":"Mo-Su 09:00-20:00","website":"https://wloczega.eu/restauracja/","access":"customers"}]
+]

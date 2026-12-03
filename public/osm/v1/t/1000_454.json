@@ -1,0 +1,9 @@
+[
+["a625028396",50.032158,22.731131,{"name":"U Rafała","amenity":"restaurant"}],
+["a631430718",50.023969,22.713238,{"name":"Zajazd nad Sanem","amenity":"restaurant","addr:street":"Sanowa","addr:housenumber":"15"}],
+["a661943582",50.035427,22.740802,{"name":"Zajazd Dukat","amenity":"restaurant","addr:housenumber":"4","addr:place":"Koniaczów"}],
+["n10575185395",50.027208,22.717268,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["w312514198",50.032158,22.731131,{"name":"U Rafała","amenity":"restaurant"}],
+["w315715359",50.023969,22.713238,{"name":"Zajazd nad Sanem","amenity":"restaurant","addr:street":"Sanowa","addr:housenumber":"15"}],
+["w330971791",50.035427,22.740802,{"name":"Zajazd Dukat","amenity":"restaurant","addr:housenumber":"4","addr:place":"Koniaczów"}]
+]

@@ -1,0 +1,6 @@
+[
+["a462415506",50.449397,18.989565,{"name":"Piekarnia Piwa","craft":"brewery","phone":"+48 601 452 444","website":"https://piekarniapiwa.pl/","addr:street":"Dolna","addr:housenumber":"35"}],
+["n2511230653",50.431257,18.952874,{"name":"Pałac Kawalera","amenity":"restaurant","cuisine":"regional"}],
+["n2511230658",50.431387,18.952897,{"name":"Pizzeria Pałac Kawalera","amenity":"fast_food","cuisine":"pizza"}],
+["w231207753",50.449397,18.989565,{"name":"Piekarnia Piwa","craft":"brewery","phone":"+48 601 452 444","website":"https://piekarniapiwa.pl/","addr:street":"Dolna","addr:housenumber":"35"}]
+]

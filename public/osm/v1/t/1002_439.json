@@ -1,0 +1,16 @@
+[
+["a2869145590",50.144621,21.972392,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-22:00","website":"https://www.zabka.pl/znajdz-sklep/ID0E822-glogow-malopolski-ul-pilsudskiego-32/","addr:street":"Józefa Piłsudskiego","addr:housenumber":"32"}],
+["a468784100",50.114928,21.979465,{"name":"Żywiec Trade Sp. z o.o.","shop":"beverages"}],
+["a555574944",50.142518,21.967015,{"name":"Pizzeria \"Gusto\"","amenity":"restaurant","cuisine":"pizza","phone":"+48 17 859 16 00","website":"https://pizzeriagusto.pl/","addr:street":"Józefa Piłsudskiego","addr:housenumber":"8","microbrewery":"no"}],
+["a725444304",50.102773,21.977753,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:housenumber":"78B","addr:place":"Rudna Mała"}],
+["n10621404502",50.136851,21.966031,{"name":"Locanta","amenity":"fast_food","cuisine":"kebab"}],
+["n10621404503",50.14611,21.975738,{"name":"Bistro Domowe Obiady - Manufaktura Smaku","amenity":"restaurant","cuisine":"polish"}],
+["n14029278497",50.137828,21.967077,{"name":"Bar Onyx","amenity":"restaurant"}],
+["n3571878196",50.119031,21.970329,{"name":"Cztery Pory Roku","amenity":"restaurant","cuisine":"regional"}],
+["n3571878197",50.121054,21.969787,{"name":"HOME Bistro","amenity":"restaurant","cuisine":"regional"}],
+["n5204550798",50.116415,21.973089,{"name":"Piast","operator":"Chmaj Wiesława","amenity":"restaurant","phone":"+48178516168"}],
+["w1434572795",50.144621,21.972392,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-22:00","website":"https://www.zabka.pl/znajdz-sklep/ID0E822-glogow-malopolski-ul-pilsudskiego-32/","addr:street":"Józefa Piłsudskiego","addr:housenumber":"32"}],
+["w234392050",50.114928,21.979465,{"name":"Żywiec Trade Sp. z o.o.","shop":"beverages"}],
+["w277787472",50.142518,21.967015,{"name":"Pizzeria \"Gusto\"","amenity":"restaurant","cuisine":"pizza","phone":"+48 17 859 16 00","website":"https://pizzeriagusto.pl/","addr:street":"Józefa Piłsudskiego","addr:housenumber":"8","microbrewery":"no"}],
+["w362722152",50.102773,21.977753,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:housenumber":"78B","addr:place":"Rudna Mała"}]
+]

@@ -1,0 +1,10 @@
+[
+["a1016797506",52.486567,19.018776,{"name":"Pizzeria Centrum Pub","amenity":"pub","opening_hours":"Mo-Th 14:00-22:00, Fr 14:00-23:00, Sa 13:00-23:00, Su 13:00-22:00","contact:phone":"+48 609 687 667","addr:street":"3 Maja","addr:housenumber":"27a"}],
+["a2754908244",52.488696,19.015167,{"name":"U Teściów","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Th 14:00-20:00; Fr-Su 13:00-20:30","phone":"+48 667 849 733","addr:street":"Świerkowa","addr:housenumber":"14"}],
+["n11641335593",52.487327,19.019306,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","phone":"+48 61 856 37 00","website":"https://www.zabka.pl/znajdz-sklep/ID0B464-chocen-ul-sikorskiego-10a/"}],
+["n1388656416",52.484202,19.016411,{"name":"Stary Młyn","amenity":"restaurant","cuisine":"regional","website":"http://www.sm.potarganachalupa.pl/","addr:street":"Jarzębinowa","addr:housenumber":"7"}],
+["n2350616623",52.484285,19.017215,{"name":"Laboratorium Smaków","amenity":"restaurant","opening_hours":"Tu-Th 13:00-17:00; Sa-Su 12:00-20:00","phone":"+48 661 802 210","website":"https://www.laboratoriumsmakow.pl/","addr:street":"Jarzębinowa","addr:housenumber":"11"}],
+["n2350918093",52.486749,19.020168,{"name":"Karczma","amenity":"pub"}],
+["w1377454122",52.488696,19.015167,{"name":"U Teściów","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Th 14:00-20:00; Fr-Su 13:00-20:30","phone":"+48 667 849 733","addr:street":"Świerkowa","addr:housenumber":"14"}],
+["w508398753",52.486567,19.018776,{"name":"Pizzeria Centrum Pub","amenity":"pub","opening_hours":"Mo-Th 14:00-22:00, Fr 14:00-23:00, Sa 13:00-23:00, Su 13:00-22:00","contact:phone":"+48 609 687 667","addr:street":"3 Maja","addr:housenumber":"27a"}]
+]

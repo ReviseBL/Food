@@ -1,0 +1,7 @@
+[
+["a657994010",49.966444,19.632513,{"name":"Zachęta","amenity":"restaurant","opening_hours":"Mo-Su 08:30-20:00","website":"http://www.restauracjazacheta.pl/","addr:street":"Krakowska","addr:housenumber":"136"}],
+["n11881190897",49.996788,19.634821,{"name":"Food Truck Park","amenity":"food_court","addr:street":"Zakątek","addr:housenumber":"1","outdoor_seating":"yes"}],
+["n13727186763",49.967108,19.628884,{"name":"Stacja Smaków","amenity":"restaurant","opening_hours":"Mo-Fr 06:00-18:00","diet:vegetarian":"yes"}],
+["n13827902566",49.997098,19.63478,{"name":"SunnySide Cafe","amenity":"cafe"}],
+["w328997005",49.966444,19.632513,{"name":"Zachęta","amenity":"restaurant","opening_hours":"Mo-Su 08:30-20:00","website":"http://www.restauracjazacheta.pl/","addr:street":"Krakowska","addr:housenumber":"136"}]
+]

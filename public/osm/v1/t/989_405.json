@@ -1,0 +1,11 @@
+[
+["a1964560610",49.457389,20.291191,{"name":"Markowa Zagroda","amenity":"restaurant","cuisine":"fish","outdoor_seating":"yes"}],
+["a2475059816",49.452469,20.261428,{"name":"Riders Maniowy","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Th 10:00 - 19:00; Fr-Su 10:00-20:00","phone":"+48 888 502 776"}],
+["n14038896470",49.457145,20.263518,{"name":"Zajazd Sinmar","amenity":"restaurant","opening_hours":"Mo-Su 07:00-22:00"}],
+["n1809764630",49.461451,20.266106,{"name":"Pizzeria 'Ferajna'","amenity":"restaurant"}],
+["n1809764637",49.456704,20.265261,{"name":"Zajazd Czorsztyński","amenity":"restaurant","phone":"+48 693 952 322","website":"http://www.czorsztynski.pl/restauracja.html","addr:street":"Księdza Antoniego Siudy","addr:housenumber":"4"}],
+["n3336998181",49.45164,20.296671,{"name":"Restauracja-Karczma \"Korpałówka\"","amenity":"restaurant"}],
+["n9077638748",49.461531,20.274448,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 08:00-21:00","website":"https://www.zabka.pl/znajdz-sklep/ID09917-maniowy-ul-reymonta-dz-5297-1/"}],
+["w1237529908",49.452469,20.261428,{"name":"Riders Maniowy","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Th 10:00 - 19:00; Fr-Su 10:00-20:00","phone":"+48 888 502 776"}],
+["w982280305",49.457389,20.291191,{"name":"Markowa Zagroda","amenity":"restaurant","cuisine":"fish","outdoor_seating":"yes"}]
+]

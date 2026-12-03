@@ -1,0 +1,17 @@
+[
+["n10909581283",54.159342,15.414234,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 11:00-20:00","website":"https://www.zabka.pl/znajdz-sklep/ID07589-dzwirzyno-ul-wyzwolenia-40c/","addr:street":"Wyzwolenia","addr:housenumber":"40c","access":"customers"}],
+["n10994163858",54.15935,15.414126,{"name":"Kapitańskie Jadło","amenity":"restaurant","opening_hours":"Mo-Su 12:00-21:00","phone":"+48 517 270 312","addr:street":"Wyzwolenia","addr:housenumber":"40b","outdoor_seating":"yes","microbrewery":"yes"}],
+["n12078429904",54.159344,15.412953,{"name":"Cafe Americano","amenity":"cafe","outdoor_seating":"yes"}],
+["n12632827458",54.16049,15.414686,{"name":"Bar Leśny","amenity":"bar"}],
+["n13026514482",54.159484,15.403569,{"name":"Fiszka smażalnia szprotek","amenity":"fast_food","opening_hours":"10:00-21:00","phone":"+48 665 160 338"}],
+["n13984101827",54.159436,15.409691,{"name":"Piggy Grill","amenity":"restaurant","cuisine":"balkan;kebab;barbecue;gyros","opening_hours":"Mo-Su 12:45- 21:00","phone":"+48 536754740","website":"https://www.piggygrill.pl","addr:street":"Wyzwolenia","addr:housenumber":"26","diet:vegetarian":"yes"}],
+["n1791901243",54.15937,15.412755,{"name":"Pizza Calabria","amenity":"restaurant","cuisine":"pizza","outdoor_seating":"yes"}],
+["n3512341157",54.160522,15.404487,{"name":"Biesiada u Jedrzeja","amenity":"restaurant"}],
+["n3518878589",54.159411,15.401066,{"name":"Porto Cafe","amenity":"cafe"}],
+["n6549460372",54.159367,15.413888,{"name":"Stacja Bałtyk","amenity":"restaurant","opening_hours":"11:00-21:00","phone":"+48 500 236 340","addr:street":"Wyzwolenia","outdoor_seating":"yes"}],
+["n7196784813",54.161944,15.422658,{"name":"Magia Lubczyku","operator":"Grand Baltic sp. z o.o.","amenity":"restaurant","opening_hours":"Mo-Su 13:00-23:00","phone":"+48 94 711 36 82","website":"https://www.havethotel.pl/magialubczyku","addr:street":"Wyzwolenia","addr:housenumber":"29","outdoor_seating":"yes"}],
+["n7667264085",54.158848,15.414366,{"name":"Bar Bosman","amenity":"restaurant","cuisine":"fish;fish_and_chips;friture;pancake;polish;savory_pancakes","opening_hours":"Mo-Su 12:00-21:00","phone":"+48 502 156 421"}],
+["n8778275428",54.159375,15.409504,{"name":"U Pirata","amenity":"restaurant","cuisine":"fish","opening_hours":"Mo-Su 11:00-22:00","mobile":"+48 512 209 911","addr:street":"Wyzwolenia","addr:housenumber":"24b","outdoor_seating":"yes","microbrewery":"yes"}],
+["n8778447184",54.159412,15.409276,{"name":"Marcello","amenity":"restaurant","addr:street":"Wyzwolenia","addr:housenumber":"24","outdoor_seating":"yes","microbrewery":"yes"}],
+["n8929081141",54.15982,15.404539,{"name":"Turecki Kebab","amenity":"restaurant","cuisine":"turkish"}]
+]

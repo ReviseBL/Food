@@ -1,0 +1,20 @@
+[
+["a1216843936",52.467061,16.980673,{"name":"Domino Pizza","amenity":"fast_food","cuisine":"pizza","phone":"+48 61 812 72 84","website":"https://www.dominopizza.com.pl/","addr:street":"Gdyńska","addr:housenumber":"34"}],
+["a631369740",52.463483,16.982508,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID08279-czerwonak-gdynska-26/","addr:street":"Gdyńska","addr:housenumber":"26"}],
+["a665759648",52.469766,16.985717,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID03165-czerwonak-letnia-2/","addr:street":"Letnia","addr:housenumber":"2"}],
+["a732064072",52.468141,16.980962,{"name":"Bergamotka","amenity":"restaurant","phone":"+48 812 05 58; +48 531 646 791; +48 505 743 548; +48 518 587 656","website":"http://www.bergamotka.com.pl/","addr:street":"Gdyńska","addr:housenumber":"42"}],
+["n10188351930",52.451213,16.994049,{"name":"Sklep wielobranżowy \"Dziewiątka\"","shop":"alcohol","opening_hours":"Mo-Fr 06:00-22:00; Sa 07:00-22:00; Su 10:00-20:00"}],
+["n12517034062",52.473511,16.979824,{"name":"Bar Orientalny","amenity":"fast_food","cuisine":"asian","opening_hours":"Mo-Sa 10:00-21:00; Su 11:00-20:00","phone":"+48 888 567 678"}],
+["n13059839943",52.460092,16.983439,{"name":"Szama na patyku","amenity":"fast_food"}],
+["n13505317053",52.462999,16.982172,{"name":"Fast Kebab","amenity":"fast_food","cuisine":"kebab","addr:street":"Gdyńska","addr:housenumber":"31A"}],
+["n4239889906",52.465353,16.981413,{"name":"Duży Ben","shop":"alcohol","opening_hours":"Mo-Th 10:00-23:00; Fr-Sa 10:00-23:30; Su off","mobile":"+48 571 404 963","website":"https://duzyben.pl/sklepy"}],
+["n4448128146",52.477076,16.979472,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID03569-czerwonak-krotka-1/"}],
+["n8152309474",52.467356,16.985495,{"name":"Dobrze i do syta","amenity":"fast_food","phone":"+48 694 067 760"}],
+["n8195092875",52.466678,16.980725,{"name":"Żabka","shop":"convenience","opening_hours":"06:00-23:00"}],
+["n8912929496",52.45675,16.951298,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n9681154854",52.450674,16.992737,{"name":"Alkoteka","shop":"alcohol","opening_hours":"Mo-Su 09:00-22:00","phone":"+48 535 036 344"}],
+["w315684870",52.463483,16.982508,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID08279-czerwonak-gdynska-26/","addr:street":"Gdyńska","addr:housenumber":"26"}],
+["w332879824",52.469766,16.985717,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID03165-czerwonak-letnia-2/","addr:street":"Letnia","addr:housenumber":"2"}],
+["w366032036",52.468141,16.980962,{"name":"Bergamotka","amenity":"restaurant","phone":"+48 812 05 58; +48 531 646 791; +48 505 743 548; +48 518 587 656","website":"http://www.bergamotka.com.pl/","addr:street":"Gdyńska","addr:housenumber":"42"}],
+["w608421968",52.467061,16.980673,{"name":"Domino Pizza","amenity":"fast_food","cuisine":"pizza","phone":"+48 61 812 72 84","website":"https://www.dominopizza.com.pl/","addr:street":"Gdyńska","addr:housenumber":"34"}]
+]

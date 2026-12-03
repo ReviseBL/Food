@@ -1,0 +1,22 @@
+[
+["a296518046",53.153714,16.7165,{"name":"Bistro Klinika u Królika","amenity":"fast_food"}],
+["n10964256157",53.150044,16.736117,{"name":"Multus","shop":"alcohol"}],
+["n10964256176",53.153065,16.743151,{"name":"Pomarańczowy Fortepian","amenity":"restaurant","opening_hours":"Mo off; Tu-Th 17:00-22:00; Fr off; Sa 13:00-22:00; Su 13:00-20:00","phone":"+48 884 000 768;+48 67 353 30 58","website":"http://pomaranczowyfortepian.pl/"}],
+["n10964256220",53.152439,16.745405,{"name":"BigBen","amenity":"pub"}],
+["n10964256316",53.154097,16.746439,{"name":"Efes Kebab Express","amenity":"fast_food","cuisine":"kebab"}],
+["n12606760325",53.152943,16.710138,{"name":"Bafra","amenity":"fast_food","cuisine":"kebab"}],
+["n12606760352",53.154626,16.716114,{"name":"Klinika u Królika - kantyna","amenity":"restaurant","opening_hours":"Mo-Fr 08:00-16:00; Sa 08:00-13:00"}],
+["n12606760365",53.156279,16.717743,{"name":"Kawa z Kłaczkiem - kocia kawiarnia","amenity":"cafe","opening_hours":"Tu-Su 15:00-20:00; Mo off"}],
+["n1744110918",53.153301,16.747839,{"name":"Zakamarek","amenity":"pub"}],
+["n2088165872",53.152337,16.739514,{"name":"Wyspiarz","amenity":"pub"}],
+["n2880570200",53.188114,16.74387,{"name":"Bar nad Zalewem","amenity":"restaurant"}],
+["n4015273921",53.156138,16.717187,{"name":"Amor","amenity":"restaurant","opening_hours":"Mo-Fr 10:00-21:00","phone":"+48 667183283","website":"http://www.amorpila.pl/","addr:street":"Lotnicza","addr:housenumber":"10"}],
+["n4338039206",53.150891,16.731728,{"name":"SMAK BAR","amenity":"restaurant","website":"http://smakbar.i-pila.pl/","addr:street":"Spacerowa","addr:housenumber":"21"}],
+["n4479339789",53.150169,16.733703,{"name":"Kuchnia Turecka","amenity":"restaurant","cuisine":"turkish","addr:street":"Jana Kilińskiego","addr:housenumber":"2A"}],
+["n4903714156",53.153127,16.733864,{"name":"Da Grasso","amenity":"restaurant","cuisine":"pizza","addr:street":"Michała Ogińskiego","addr:housenumber":"5","outdoor_seating":"yes"}],
+["n6552225914",53.153289,16.743288,{"name":"Molino","amenity":"restaurant","phone":"+48 67 353 30 58","website":"https://restauracja.molino.pila.pl/","addr:street":"Henryka Dąbrowskiego","addr:housenumber":"4"}],
+["n771707305",53.152241,16.738932,{"name":"Pub Barka","amenity":"pub","phone":"+48609634877"}],
+["n771715707",53.152325,16.744878,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"24/7","website":"https://mcdonalds.pl/restauracje/wielkopolskie/pila/pila-pl-powstancow-warszawy-5","addr:street":"Plac Powstańców Warszawy","addr:housenumber":"5","outdoor_seating":"yes"}],
+["n7969242385",53.162964,16.737273,{"name":"Grapilek","operator":"Grapil","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Fr 07:00-17:00","addr:street":"Aleja Niepodległości","addr:housenumber":"80","outdoor_seating":"yes"}],
+["w148259023",53.153714,16.7165,{"name":"Bistro Klinika u Królika","amenity":"fast_food"}]
+]

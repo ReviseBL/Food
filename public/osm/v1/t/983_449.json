@@ -1,0 +1,18 @@
+[
+["a2381673564",49.158362,22.464622,{"name":"GrillCook","amenity":"fast_food"}],
+["a2381673566",49.15831,22.464647,{"name":"Bieszczadzki Paśnik","amenity":"fast_food"}],
+["a588712146",49.160305,22.462637,{"name":"Schronisko aniołów","amenity":"restaurant","addr:housenumber":"60","addr:place":"Wetlina"}],
+["a588712152",49.160415,22.462339,{"name":"Gościniec w Starym Siole","amenity":"restaurant","website":"https://www.staresiolo.com/"}],
+["a588712208",49.155149,22.468066,{"name":"Baza Ludzi z Mgły","amenity":"bar","website":"https://www.facebook.com/groups/349240083645/","addr:housenumber":"82","addr:place":"Wetlina"}],
+["a588712214",49.150073,22.474198,{"name":"Zajazd pod połoniną","amenity":"restaurant","cuisine":"regional","addr:housenumber":"69","addr:place":"Wetlina"}],
+["a588712238",49.150532,22.473331,{"name":"Ranczo","amenity":"bar","addr:housenumber":"153","addr:place":"Wetlina"}],
+["n13834693909",49.16034,22.465503,{"name":"Chata wędrowca no. 13","amenity":"cafe"}],
+["n3572652696",49.160853,22.460022,{"name":"Pod Dachem","amenity":"fast_food","cuisine":"pizza","opening_hours":"\"nieczynne zimą\""}],
+["w1190836782",49.158362,22.464622,{"name":"GrillCook","amenity":"fast_food"}],
+["w1190836783",49.15831,22.464647,{"name":"Bieszczadzki Paśnik","amenity":"fast_food"}],
+["w294356073",49.160305,22.462637,{"name":"Schronisko aniołów","amenity":"restaurant","addr:housenumber":"60","addr:place":"Wetlina"}],
+["w294356076",49.160415,22.462339,{"name":"Gościniec w Starym Siole","amenity":"restaurant","website":"https://www.staresiolo.com/"}],
+["w294356104",49.155149,22.468066,{"name":"Baza Ludzi z Mgły","amenity":"bar","website":"https://www.facebook.com/groups/349240083645/","addr:housenumber":"82","addr:place":"Wetlina"}],
+["w294356107",49.150073,22.474198,{"name":"Zajazd pod połoniną","amenity":"restaurant","cuisine":"regional","addr:housenumber":"69","addr:place":"Wetlina"}],
+["w294356119",49.150532,22.473331,{"name":"Ranczo","amenity":"bar","addr:housenumber":"153","addr:place":"Wetlina"}]
+]

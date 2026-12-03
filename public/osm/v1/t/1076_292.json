@@ -1,0 +1,11 @@
+[
+["n1886458542",53.842481,14.616431,{"name":"Bar Albatros","amenity":"pub","opening_hours":"closed"}],
+["n5150222953",53.844135,14.611357,{"name":"Stolowka","amenity":"restaurant","cuisine":"regional","outdoor_seating":"no"}],
+["n5150234797",53.84403,14.615283,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n5151521937",53.84601,14.612225,{"name":"Kebab Baykus","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 10:00-21:00; Su 11:00-21:00","phone":"+48790379534","website":"https://baykuskebab.pl/","addr:street":"Gryfitów","addr:housenumber":"2D"}],
+["n5169576844",53.845517,14.612068,{"name":"tanie faje","shop":"alcohol"}],
+["n5310614041",53.844305,14.612394,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0E927-wolin-ul-slowianska-5a-d/"}],
+["n5652004128",53.84347,14.616457,{"name":"Pizza House","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th 12:00-22:00; Fr-Sa 12:00-23:00; Su 12:00-21:00","phone":"+48 695 441 495"}],
+["n5789785190",53.846058,14.611634,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID07606-wolin-ul-mickiewicza-1a/"}],
+["n7699995928",53.846145,14.611683,{"name":"EVIA CAFE","amenity":"cafe"}]
+]

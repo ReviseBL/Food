@@ -1,0 +1,17 @@
+[
+["n10093378361",52.239219,16.849716,{"name":"Pizza Palace","amenity":"fast_food","phone":"+48613077337"}],
+["n10093378384",52.23966,16.848867,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n10093378399",52.2476,16.849911,{"name":"Koneser","shop":"alcohol"}],
+["n10093378402",52.246749,16.849847,{"name":"Enjoy","amenity":"fast_food","cuisine":"kebab"}],
+["n10093378420",52.24549,16.84881,{"name":"Fast Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n10093378421",52.245539,16.848798,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID07312-mosina-pl-20-pazdziernika-9/"}],
+["n10093378432",52.245029,16.849358,{"name":"AlkoShop","shop":"alcohol"}],
+["n13328716501",52.245718,16.848334,{"name":"Sedno","amenity":"restaurant","cuisine":"italian;italian_pizza","opening_hours":"Tu-Th 13:00-21:00; Fr-Sa 13:00-22:00; Su 13:00-20:00","addr:street":"Plac 20 Października","addr:housenumber":"7"}],
+["n1793117715",52.235107,16.842227,{"name":"Pizzeria Capone","amenity":"restaurant"}],
+["n4359188959",52.245379,16.843728,{"name":"Karo","amenity":"fast_food"}],
+["n6290177391",52.22708,16.835457,{"name":"Żabka","shop":"convenience","opening_hours":"06:00-23:00"}],
+["n6290177435",52.234475,16.841967,{"name":"Obiady domowe","amenity":"restaurant"}],
+["n6302401699",52.245819,16.842162,{"name":"Morena","amenity":"restaurant","cuisine":"regional;international","website":"http://hotelmorena.pl/","addr:street":"Marii Konopnickiej","addr:housenumber":"1A"}],
+["n6302401714",52.244565,16.840678,{"name":"Adamo","amenity":"restaurant","cuisine":"regional;italian;international","opening_hours":"Mo-Th 12:00-20:00; Fr-Sa 12:00-21:00; Su 12:00-18:00","phone":"+48 61 819 17 66;+48 519 727 933","website":"https://www.restauracja-adamo.pl/","addr:street":"Marii Konopnickiej","addr:housenumber":"30"}],
+["n8807858291",52.24029,16.849067,{"name":"Bistro u Braci","amenity":"restaurant","website":"https://www.facebook.com/uBraciMosina/","addr:street":"Śremska","addr:housenumber":"86/2"}]
+]

@@ -1,0 +1,18 @@
+[
+["a1603027336",49.759016,18.803546,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/slaskie/ustron/ustron-ul-wiejska-1","addr:street":"Wiejska","addr:housenumber":"1","outdoor_seating":"yes"}],
+["a479813300",49.78265,18.824105,{"name":"Pękata Chata","amenity":"restaurant","opening_hours":"Tu-Su 12:00-18:30","website":"http://www.karczmagorkiwielkie.pl/"}],
+["a573105090",49.753026,18.805025,{"name":"Żabka","shop":"convenience","addr:street":"Skoczowska","addr:housenumber":"111"}],
+["a573110950",49.752838,18.805639,{"name":"Gazdówka","amenity":"restaurant","cuisine":"regional;polska","addr:street":"Skoczowska","addr:housenumber":"110"}],
+["a600846198",49.751263,18.811936,{"name":"Pod Beczką","amenity":"pub","opening_hours":"12:00-21:00","phone":"+48 500361173","website":"https://www.facebook.com/Beczka1","addr:street":"Lipowska","addr:housenumber":"28"}],
+["n12512606403",49.773487,18.84495,{"name":"Bistro Akademia Smaku","amenity":"restaurant","opening_hours":"Mo-Th 13:00-21:00; Fr, Sa 12:00-22:00; Su 12:00-21:00","website":"https://www.facebook.com/BistroAkademiaSmaku","addr:street":"Zofii Kossak","addr:housenumber":"43"}],
+["n1439322152",49.779594,18.808799,{"name":"Baldi","amenity":"restaurant"}],
+["n1768796292",49.766688,18.809889,{"name":"Karczma Swojskie Jadło","amenity":"restaurant","opening_hours":"11:00-20:00","phone":"+48 451 000 943","website":"https://www.facebook.com/KarczmaSwojskieJadloUstron","addr:street":"Katowicka","addr:housenumber":"252"}],
+["n2495909511",49.776665,18.828765,{"name":"Kaśka","amenity":"restaurant","outdoor_seating":"yes"}],
+["n3972512754",49.760716,18.806623,{"name":"Żabka","shop":"convenience"}],
+["n5835222214",49.760757,18.806764,{"name":"Pizzeria","amenity":"fast_food","cuisine":"pizza"}],
+["w239906650",49.78265,18.824105,{"name":"Pękata Chata","amenity":"restaurant","opening_hours":"Tu-Su 12:00-18:30","website":"http://www.karczmagorkiwielkie.pl/"}],
+["w286552545",49.753026,18.805025,{"name":"Żabka","shop":"convenience","addr:street":"Skoczowska","addr:housenumber":"111"}],
+["w286555475",49.752838,18.805639,{"name":"Gazdówka","amenity":"restaurant","cuisine":"regional;polska","addr:street":"Skoczowska","addr:housenumber":"110"}],
+["w300423099",49.751263,18.811936,{"name":"Pod Beczką","amenity":"pub","opening_hours":"12:00-21:00","phone":"+48 500361173","website":"https://www.facebook.com/Beczka1","addr:street":"Lipowska","addr:housenumber":"28"}],
+["w801513668",49.759016,18.803546,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/slaskie/ustron/ustron-ul-wiejska-1","addr:street":"Wiejska","addr:housenumber":"1","outdoor_seating":"yes"}]
+]

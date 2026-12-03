@@ -1,0 +1,9 @@
+[
+["a1928836978",52.50731,17.472841,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken"}],
+["a1928837014",52.508481,17.470471,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","diet:vegan":"yes","diet:vegetarian":"yes"}],
+["a485853348",52.511401,17.453496,{"name":"Oberża","amenity":"restaurant","addr:housenumber":"49","addr:place":"Łubowo"}],
+["n2678765832",52.513024,17.458309,{"name":"DomOdKuchni.pl","amenity":"restaurant","phone":"+48 604 930 075","website":"http://domodkuchni.pl/","addr:street":"Łubowo 2/1"}],
+["w242926674",52.511401,17.453496,{"name":"Oberża","amenity":"restaurant","addr:housenumber":"49","addr:place":"Łubowo"}],
+["w964418489",52.50731,17.472841,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken"}],
+["w964418507",52.508481,17.470471,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","diet:vegan":"yes","diet:vegetarian":"yes"}]
+]

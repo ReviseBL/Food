@@ -1,0 +1,12 @@
+[
+["a814454498",53.062765,18.214098,{"name":"Leśna","amenity":"restaurant","website":"http://hotellesna.com/","addr:street":"Leśna","addr:housenumber":"64"}],
+["a856876258",53.077566,18.230636,{"name":"Wagon Smaków","amenity":"restaurant","website":"https://wagon-smakow.pl/","addr:street":"Dworcowa","addr:housenumber":"14"}],
+["a856897252",53.079375,18.233835,{"name":"Jaskiniowa","amenity":"restaurant","cuisine":"regional"}],
+["n12572270288",53.084043,18.226127,{"name":"Cortez","brand":"Cortez","shop":"alcohol"}],
+["n12579257867",53.08003,18.233474,{"name":"JuraBurger","amenity":"fast_food","cuisine":"burger"}],
+["n12592554038",53.087142,18.219615,{"name":"S.P.O.K.O","amenity":"fast_food"}],
+["n8922974717",53.078634,18.231347,{"name":"U Pasibrzuszek","amenity":"bar"}],
+["w407227249",53.062765,18.214098,{"name":"Leśna","amenity":"restaurant","website":"http://hotellesna.com/","addr:street":"Leśna","addr:housenumber":"64"}],
+["w428438129",53.077566,18.230636,{"name":"Wagon Smaków","amenity":"restaurant","website":"https://wagon-smakow.pl/","addr:street":"Dworcowa","addr:housenumber":"14"}],
+["w428448626",53.079375,18.233835,{"name":"Jaskiniowa","amenity":"restaurant","cuisine":"regional"}]
+]

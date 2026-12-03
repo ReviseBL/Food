@@ -1,0 +1,9 @@
+[
+["a754783608",49.898178,19.067267,{"name":"Ryszkówka","amenity":"restaurant","cuisine":"pizza;italian;regional","phone":"+48 794 950 550","website":"https://www.ryszkowka.pl/","addr:street":"Krakowska","addr:housenumber":"116"}],
+["n12154723397",49.850354,19.092943,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su off","website":"https://www.zabka.pl/znajdz-sklep/ID07921-bielsko-biala-ul-wyzwolenia-341/"}],
+["n13105705583",49.850562,19.051029,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00","addr:street":"Ignacego Daszyńskiego","addr:housenumber":"56"}],
+["n3987918194",49.885757,19.094424,{"name":"Restauracja i Dom Weselny JANÓWKA","amenity":"restaurant","addr:street":"Janowicka","addr:housenumber":"137A"}],
+["n4797311972",49.850957,19.06694,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","phone":"+48618563700","website":"https://www.zabka.pl/","addr:street":"Hałcnowska","addr:housenumber":"116"}],
+["n6708750678",49.856807,19.052411,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 11:00-21:00","addr:street":"Kaletnicza","addr:housenumber":"35"}],
+["w377391804",49.898178,19.067267,{"name":"Ryszkówka","amenity":"restaurant","cuisine":"pizza;italian;regional","phone":"+48 794 950 550","website":"https://www.ryszkowka.pl/","addr:street":"Krakowska","addr:housenumber":"116"}]
+]

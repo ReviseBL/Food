@@ -1,0 +1,17 @@
+[
+["a2336983646",50.068686,21.678707,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","addr:street":"Wesoła","addr:housenumber":"12B"}],
+["a2527336130",50.069518,21.677596,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-00:00","phone":"+48 880 683 304","website":"https://mcdonalds.pl/restauracje/podkarpackie/sedziszow-malopolski/sedziszow-malopolski-wesola","addr:street":"Wesoła","addr:housenumber":"13"}],
+["a767337276",50.065516,21.65384,{"name":"Hot Grill 94","amenity":"restaurant","addr:street":"Rzeszowska","addr:housenumber":"46"}],
+["n10572701790",50.0703,21.698385,{"name":"AYYOM","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 10:00-22:00, Su 13:00-22:00","phone":"+48 535 037 175"}],
+["n10696949745",50.069088,21.691492,{"name":"Żabka","shop":"convenience"}],
+["n11819461298",50.067134,21.682793,{"name":"Rodzinka","amenity":"restaurant","opening_hours":"We-Fr 12:30-20:00; Sa-Su 12:00-20:00","website":"https://www.rodzinka.com.pl/","addr:street":"Tarnowskich","addr:housenumber":"13"}],
+["n1719581066",50.070202,21.688727,{"name":"Sklep Monopolowy","shop":"alcohol"}],
+["n2719091350",50.069876,21.689633,{"name":"Pizzeria BINGO","amenity":"fast_food"}],
+["n2721572376",50.06907,21.691141,{"name":"FANTAZJA","amenity":"pub"}],
+["n571569549",50.06862,21.679653,{"name":"Bar Taurus","amenity":"fast_food"}],
+["n7073917241",50.070225,21.699406,{"name":"Mevlana","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 10:00-22:00; Su 12:00-22:00","phone":"+48 725 703 423","website":"https://mevlana.pl/"}],
+["n7256733983",50.069313,21.690467,{"name":"Mustafa Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-We 10:00-22:00; Th-Fr 10:00-23:00; Sa 10:00-24:00; Su 15:00-22:00","phone":"+48 500 341 991"}],
+["w1168491823",50.068686,21.678707,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","addr:street":"Wesoła","addr:housenumber":"12B"}],
+["w1263668065",50.069518,21.677596,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-00:00","phone":"+48 880 683 304","website":"https://mcdonalds.pl/restauracje/podkarpackie/sedziszow-malopolski/sedziszow-malopolski-wesola","addr:street":"Wesoła","addr:housenumber":"13"}],
+["w383668638",50.065516,21.65384,{"name":"Hot Grill 94","amenity":"restaurant","addr:street":"Rzeszowska","addr:housenumber":"46"}]
+]

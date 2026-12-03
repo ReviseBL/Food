@@ -1,0 +1,9 @@
+[
+["a273735390",50.403128,22.340757,{"name":"Daha Kebab","amenity":"fast_food","cuisine":"kebab","phone":"+48 730 009 987"}],
+["n12400797667",50.40611,22.304967,{"name":"Pizzeria Sowa","amenity":"restaurant","cuisine":"pizza","opening_hours":"Tu-Fr 16:00-22:00; Sa 14:00-22:00; Su 14:00-21:00","phone":"+48 661 195 180"}],
+["n476875932",50.403123,22.339175,{"name":"Siódemka","amenity":"restaurant","cuisine":"pizza;noodle;fast_food","opening_hours":"Mo-Fr 12:00-24:00; Sa-Su 13:00-24:00","phone":"+48 15 879 88 07","addr:street":"Rynek","addr:housenumber":"20"}],
+["n476875939",50.40292,22.339652,{"name":"Śliwka i Pokrywka","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Th 10:00-18:00; Fr 10:00-21:00; Sa 12:00-21:00; Su 12:00-20:00","addr:street":"Rynek"}],
+["n651304655",50.401513,22.345785,{"name":"Babilon","amenity":"restaurant","cuisine":"pizza","phone":"+48 15 879 88 07","addr:street":"Polna","addr:housenumber":"9"}],
+["n6660727585",50.403713,22.340883,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["w136867695",50.403128,22.340757,{"name":"Daha Kebab","amenity":"fast_food","cuisine":"kebab","phone":"+48 730 009 987"}]
+]

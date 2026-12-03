@@ -1,0 +1,14 @@
+[
+["a135697062",53.700315,17.563013,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0E199-chojnice-ul-wysoka-61/","addr:street":"Wysoka","addr:housenumber":"61"}],
+["a308475296",53.711493,17.582115,{"name":"Gościniec","amenity":"restaurant","cuisine":"polska;kaszubska","opening_hours":"Mo-Sa 12:00-21:00; Su 12:00-20:00","phone":"+48 730 277 300","website":"http://www.gosciniecchojnice.pl/","addr:street":"Droga do Igieł","addr:housenumber":"1"}],
+["n10702750447",53.700205,17.571699,{"name":"Jazzik","amenity":"bar","addr:street":"Młodzieżowa","addr:housenumber":"35"}],
+["n11945844972",53.723228,17.551349,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0C256-chojniczki-ul-chojnicka-32/","addr:street":"Chojnicka","addr:housenumber":"32"}],
+["n11945844973",53.708482,17.572308,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0B506-chojnice-ul-jantarowa-4-lok-43/","addr:street":"Jantarowa","addr:housenumber":"4"}],
+["n1432540456",53.701068,17.574203,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID00202-chojnice-koscierska-12a/"}],
+["n205056826",53.710812,17.582292,{"name":"Mistral","amenity":"restaurant"}],
+["n6312664901",53.703955,17.57009,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID06407-chojnice-ul-mlodziezowa-2a/","addr:street":"Młodzieżowa","addr:housenumber":"2A"}],
+["n6373908314",53.70818,17.578982,{"name":"Sala bankietowa Stacja","amenity":"restaurant","outdoor_seating":"no"}],
+["n7327635018",53.708377,17.572335,{"name":"Joshi Sushi","amenity":"restaurant","cuisine":"sushi","addr:street":"Jantarowa","addr:housenumber":"4"}],
+["w154237648",53.711493,17.582115,{"name":"Gościniec","amenity":"restaurant","cuisine":"polska;kaszubska","opening_hours":"Mo-Sa 12:00-21:00; Su 12:00-20:00","phone":"+48 730 277 300","website":"http://www.gosciniecchojnice.pl/","addr:street":"Droga do Igieł","addr:housenumber":"1"}],
+["w67848531",53.700315,17.563013,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0E199-chojnice-ul-wysoka-61/","addr:street":"Wysoka","addr:housenumber":"61"}]
+]

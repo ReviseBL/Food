@@ -1,0 +1,18 @@
+[
+["a460072268",52.58075,14.640395,{"name":"McDonald's","brand":"McDonald's","operator":"McDonald's Polska","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 08:00-00:00","website":"https://mcdonalds.pl/restauracje/lubuskie/kostrzyn-n-odra/kostrzyn-n-odra-ul-gorzynska-2","addr:street":"Gorzyńska","addr:housenumber":"2"}],
+["n12441556962",52.589517,14.645686,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0D331-kostrzyn-nad-odra-ul-niepodleglosci-2/"}],
+["n1248520806",52.59065,14.606088,{"name":"Gasthof Wagenrad","amenity":"restaurant","cuisine":"german","phone":"+49 33479 53790","website":"http://www.gasthof-wagenrad.de","addr:street":"Dorfstraße","addr:housenumber":"31"}],
+["n1271218187",52.590591,14.647845,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID02997-kostrzyn-nad-odra-ul-piastowska-7/","addr:street":"Piastowska","addr:housenumber":"7"}],
+["n1384825267",52.583684,14.612734,{"name":"Fischereihof Schneider","amenity":"restaurant","cuisine":"seafood","website":"https://fischereihof-kuestrin.de/","outdoor_seating":"yes"}],
+["n1391565690",52.589756,14.649822,{"name":"Magic","amenity":"restaurant","cuisine":"pizza"}],
+["n1394797952",52.579703,14.638747,{"name":"Restauracja Bastion","amenity":"restaurant"}],
+["n3683649963",52.587873,14.648419,{"name":"Oczko","amenity":"fast_food","cuisine":"kebab"}],
+["n3683649975",52.587905,14.648209,{"name":"Klaudia","amenity":"cafe","cuisine":"ice_cream"}],
+["n3841378156",52.590525,14.638887,{"name":"Kręgielnia","amenity":"restaurant","website":"http://kregielnia.net.pl","addr:street":"Fabryczna","addr:housenumber":"1"}],
+["n4010042667",52.590536,14.648067,{"name":"Pizzeria Hej","amenity":"restaurant"}],
+["n4010043611",52.586045,14.645746,{"name":"Pizzeria Solo Gusto","amenity":"restaurant","cuisine":"pizza"}],
+["n4010043670",52.592412,14.64562,{"name":"Royal Joker Billard","amenity":"pub"}],
+["n4934404425",52.597973,14.638041,{"name":"Ha-Noi - kuchnia orientalna","amenity":"food_court","cuisine":"kebab","phone":"+48782857586"}],
+["n8840337201",52.587694,14.647245,{"name":"Bar-Restauracja „Lawi” Monika Juszkiewicz","amenity":"restaurant","addr:street":"Niepodległości","addr:housenumber":"7C-7D"}],
+["w230036134",52.58075,14.640395,{"name":"McDonald's","brand":"McDonald's","operator":"McDonald's Polska","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 08:00-00:00","website":"https://mcdonalds.pl/restauracje/lubuskie/kostrzyn-n-odra/kostrzyn-n-odra-ul-gorzynska-2","addr:street":"Gorzyńska","addr:housenumber":"2"}]
+]

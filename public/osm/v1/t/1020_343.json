@@ -1,0 +1,13 @@
+[
+["a192896662",51.026178,17.153925,{"name":"Patio","amenity":"restaurant"}],
+["a192896728",51.025349,17.155118,{"name":"Dwa Kominy","amenity":"restaurant","opening_hours":"Mo off; Tu-Th 12:00-19:00; Fr-Sa 12:00-21:00; Su 12:00-19:00","phone":"+48713015959","website":"https://dwakominy.pl/","addr:street":"Ciepłownicza","addr:housenumber":"17","outdoor_seating":"yes"}],
+["n11739328001",51.031982,17.150591,{"name":"Pizza & Wino","operator":"Noto","amenity":"fast_food","cuisine":"pizza","opening_hours":"Mo-Th 13:00-21:00; Fr,Sa 13:00-22:00; Su 13:00-21:00","website":"https://notopizza.pl"}],
+["n11739328002",51.03203,17.150368,{"name":"Domowe Smaki","amenity":"restaurant","opening_hours":"Mo-Fr 11:30-18:00; Sa 12:00-18:00","website":"https://domowesmaki-siechnice.pl"}],
+["n12523354004",51.014857,17.169888,{"name":"Sushi Family Groblice","amenity":"restaurant","cuisine":"sushi","opening_hours":"Tu-Sa 12:00-21:00; Su 13:00-20:00","phone":"+48 71 301 53 63","website":"https://www.sushifamily.pl/"}],
+["n12523522601",51.030093,17.152349,{"name":"OREGANO Pizza&Panuozzo","amenity":"restaurant","cuisine":"italian;italian_pizza","opening_hours":"Su-Th 13:00-21:00; Fr-Sa 13:00-21:30","phone":"+48 735 129 474","website":"https://www.oreganosiechnice.pl/"}],
+["n14208506754",51.031998,17.158202,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 08:00-22:00","addr:street":"Mikołaja Reja","addr:housenumber":"1"}],
+["n5426102626",51.016296,17.166171,{"name":"Bar Leśny","amenity":"fast_food","phone":"+48 728 567 265","website":"bar94.pl","addr:street":"Opolska","addr:housenumber":"50"}],
+["n7638545265",51.026526,17.156984,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-22:00","addr:street":"Stanisława Staszica","addr:housenumber":"1G"}],
+["w96448331",51.026178,17.153925,{"name":"Patio","amenity":"restaurant"}],
+["w96448364",51.025349,17.155118,{"name":"Dwa Kominy","amenity":"restaurant","opening_hours":"Mo off; Tu-Th 12:00-19:00; Fr-Sa 12:00-21:00; Su 12:00-19:00","phone":"+48713015959","website":"https://dwakominy.pl/","addr:street":"Ciepłownicza","addr:housenumber":"17","outdoor_seating":"yes"}]
+]

@@ -1,0 +1,20 @@
+[
+["a1755140272",51.959755,19.289616,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0C712-ozorkow-ul-starzynskiego-22b/","addr:street":"Ignacego Starzyńskiego","addr:housenumber":"22B"}],
+["a1755366076",51.955991,19.286651,{"name":"Manha","amenity":"restaurant","cuisine":"indian"}],
+["a1755367206",51.956785,19.281541,{"name":"Da Grasso","brand":"Da Grasso","amenity":"restaurant","cuisine":"pizza","diet:vegetarian":"yes"}],
+["a2567218882",51.956751,19.282382,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n13661105495",51.956404,19.28133,{"name":"DaGrasso","amenity":"restaurant","cuisine":"pizza"}],
+["n1754807086",51.957155,19.287564,{"name":"Słoneczne Alkohole","shop":"alcohol"}],
+["n2281378147",51.963627,19.290626,{"name":"Karafka","shop":"alcohol"}],
+["n730750118",51.957662,19.278908,{"name":"Pizzeria-Pub \"Źródełko\"","amenity":"pub"}],
+["n730750166",51.955584,19.282031,{"name":"Karafka","shop":"alcohol"}],
+["n766772847",51.957461,19.281741,{"name":"Pizzeria \"K2\"","amenity":"fast_food"}],
+["n767540681",51.954655,19.286798,{"name":"Rodzinka","shop":"alcohol"}],
+["n767540722",51.97801,19.275079,{"name":"Zajazd \"Iwon\"","amenity":"restaurant","website":"http://firma.pkt.pl/~iwon/reklama.htm"}],
+["n767553071",51.962545,19.293232,{"name":"Restauracja \"Stylowa\"","amenity":"restaurant"}],
+["n767581474",51.950651,19.273775,{"name":"Tamada","amenity":"restaurant"}],
+["w1283609441",51.956751,19.282382,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["w877570136",51.959755,19.289616,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0C712-ozorkow-ul-starzynskiego-22b/","addr:street":"Ignacego Starzyńskiego","addr:housenumber":"22B"}],
+["w877683038",51.955991,19.286651,{"name":"Manha","amenity":"restaurant","cuisine":"indian"}],
+["w877683603",51.956785,19.281541,{"name":"Da Grasso","brand":"Da Grasso","amenity":"restaurant","cuisine":"pizza","diet:vegetarian":"yes"}]
+]

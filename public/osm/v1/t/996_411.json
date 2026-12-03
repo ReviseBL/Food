@@ -1,0 +1,9 @@
+[
+["a1421081508",49.814758,20.593798,{"name":"Cafe Bar u Reni","amenity":"cafe","cuisine":"juice;cake;fish_and_chips;ice_cream;dessert;tea;burger;polish","opening_hours":"Mo-Su 10:00-21:00","addr:housenumber":"27","addr:place":"Iwkowa","outdoor_seating":"yes"}],
+["a1421375966",49.832052,20.592842,{"name":"Zyga","amenity":"restaurant","cuisine":"regional","addr:housenumber":"575","addr:place":"Iwkowa"}],
+["a2964281252",49.813804,20.594261,{"name":"Ogródki Gastronomiczne","amenity":"fast_food","cuisine":"burger;pizza;fries;kebab","addr:housenumber":"2699","addr:place":"Iwkowa"}],
+["n13525121302",49.814149,20.595044,{"name":"Oranżadziarnia, Bar i Restauracja","amenity":"restaurant","opening_hours":"Mo-Su 10:00-18:00"}],
+["w1482140626",49.813804,20.594261,{"name":"Ogródki Gastronomiczne","amenity":"fast_food","cuisine":"burger;pizza;fries;kebab","addr:housenumber":"2699","addr:place":"Iwkowa"}],
+["w710540754",49.814758,20.593798,{"name":"Cafe Bar u Reni","amenity":"cafe","cuisine":"juice;cake;fish_and_chips;ice_cream;dessert;tea;burger;polish","opening_hours":"Mo-Su 10:00-21:00","addr:housenumber":"27","addr:place":"Iwkowa","outdoor_seating":"yes"}],
+["w710687983",49.832052,20.592842,{"name":"Zyga","amenity":"restaurant","cuisine":"regional","addr:housenumber":"575","addr:place":"Iwkowa"}]
+]

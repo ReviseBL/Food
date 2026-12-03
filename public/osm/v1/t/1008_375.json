@@ -1,0 +1,14 @@
+[
+["a2034393800",50.427992,18.766942,{"name":"Za Bunkrem","amenity":"restaurant","opening_hours":"Tu-Th 15:00-20:00; Fr 15:00-22:00; Sa 12:00-22:00; Su 12:00-20:00","phone":"+48 504 64 64 60","website":"https://www.zabunkrem.pl/","addr:street":"Wolności","addr:housenumber":"123B"}],
+["a215637782",50.416115,18.75427,{"name":"Kebab & More","amenity":"fast_food","addr:street":"Wolności","addr:housenumber":"107"}],
+["a2402159176",50.433335,18.757356,{"name":"Grillbar","amenity":"restaurant"}],
+["a244751390",50.434448,18.757988,{"name":"Restauracja Pod Platanami","amenity":"restaurant","opening_hours":"Mo-Fr 13:00-21:00; Sa-Su 12:00-21:30","phone":"+48 32 750 44 44","website":"http://www.podplatanami.eu/"}],
+["a257361196",50.416002,18.752374,{"name":"Kucharz Gastronom","amenity":"restaurant","phone":"+48 32 790 79 72","addr:street":"Wolności","addr:housenumber":"97"}],
+["a390052514",50.415354,18.75199,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-22:00; Su 08:00-22:00","addr:street":"Adama Mickiewicza","addr:housenumber":"2a"}],
+["w1017196900",50.427992,18.766942,{"name":"Za Bunkrem","amenity":"restaurant","opening_hours":"Tu-Th 15:00-20:00; Fr 15:00-22:00; Sa 12:00-22:00; Su 12:00-20:00","phone":"+48 504 64 64 60","website":"https://www.zabunkrem.pl/","addr:street":"Wolności","addr:housenumber":"123B"}],
+["w107818891",50.416115,18.75427,{"name":"Kebab & More","amenity":"fast_food","addr:street":"Wolności","addr:housenumber":"107"}],
+["w1201079588",50.433335,18.757356,{"name":"Grillbar","amenity":"restaurant"}],
+["w122375695",50.434448,18.757988,{"name":"Restauracja Pod Platanami","amenity":"restaurant","opening_hours":"Mo-Fr 13:00-21:00; Sa-Su 12:00-21:30","phone":"+48 32 750 44 44","website":"http://www.podplatanami.eu/"}],
+["w128680598",50.416002,18.752374,{"name":"Kucharz Gastronom","amenity":"restaurant","phone":"+48 32 790 79 72","addr:street":"Wolności","addr:housenumber":"97"}],
+["w195026257",50.415354,18.75199,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-22:00; Su 08:00-22:00","addr:street":"Adama Mickiewicza","addr:housenumber":"2a"}]
+]

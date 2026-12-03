@@ -1,0 +1,20 @@
+[
+["a184970922",49.923019,18.477607,{"name":"Pizzeria del Capitano","amenity":"restaurant","cuisine":"pizza","phone":"+48 739 971 571","website":"https://www.facebook.com/p/Pizzeria-del-Capitano-100054190481808/","addr:street":"1 Maja","addr:housenumber":"131a"}],
+["a184970936",49.922807,18.478124,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID02360-godow-ul-1-go-maja-131/","addr:street":"1 Maja","addr:housenumber":"131"}],
+["a186518508",49.912202,18.498593,{"name":"Koło Anki","operator":"Eliza Gajdosz","shop":"alcohol","opening_hours":"Mo-Fr 06:00-18:00; Sa 06:00-14:00; Su 09:00-14:00","phone":"+48324727393","addr:street":"1 Maja","addr:housenumber":"29"}],
+["a2854676920",49.925466,18.479121,{"name":"Alkohole Źródełko","shop":"alcohol","addr:street":"1 Maja","addr:housenumber":"143"}],
+["a336967952",49.927471,18.4723,{"name":"Dom Weselny Megalit","amenity":"restaurant","cuisine":"regional","addr:street":"Powstańców Śląskich","addr:housenumber":"31"}],
+["a545342854",49.934993,18.450311,{"name":"Złota Gąska","amenity":"restaurant","cuisine":"pizza","addr:street":"Powstańców Śląskich","addr:housenumber":"97"}],
+["a548334176",49.934587,18.459741,{"name":"Piri Piri","amenity":"restaurant","cuisine":"pizza","phone":"+48698060506","addr:street":"Powstańców Śląskich","addr:housenumber":"62"}],
+["n13955905612",49.917779,18.482996,{"name":"Ale wypas","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Th 14:00-20:00; Fr-Sa 14:00-21:00","addr:street":"1 Maja","outdoor_seating":"yes"}],
+["n14092227439",49.948697,18.489795,{"name":"Monster Garage Food Truck","amenity":"fast_food","opening_hours":"Su-Th 13:00-20:30; Fr-Sa 16:00-22:30","phone":"+48 32 722 88 99"}],
+["n14092227446",49.948745,18.489932,{"name":"Monster Garage pub","amenity":"pub","opening_hours":"Su-Th 13:00-22:00; Fr-Sa 13:00-00:00","phone":"+48 32 722 88 99"}],
+["n8990284544",49.928182,18.484584,{"name":"Przystanek pod lipą","amenity":"fast_food","cuisine":"burger;american","opening_hours":"Mo-Fr 15:00-22:00, Sa-Su 14:00-22:00","addr:street":"1 Maja","addr:housenumber":"208","outdoor_seating":"yes"}],
+["w1427338460",49.925466,18.479121,{"name":"Alkohole Źródełko","shop":"alcohol","addr:street":"1 Maja","addr:housenumber":"143"}],
+["w168483976",49.927471,18.4723,{"name":"Dom Weselny Megalit","amenity":"restaurant","cuisine":"regional","addr:street":"Powstańców Śląskich","addr:housenumber":"31"}],
+["w272671427",49.934993,18.450311,{"name":"Złota Gąska","amenity":"restaurant","cuisine":"pizza","addr:street":"Powstańców Śląskich","addr:housenumber":"97"}],
+["w274167088",49.934587,18.459741,{"name":"Piri Piri","amenity":"restaurant","cuisine":"pizza","phone":"+48698060506","addr:street":"Powstańców Śląskich","addr:housenumber":"62"}],
+["w92485461",49.923019,18.477607,{"name":"Pizzeria del Capitano","amenity":"restaurant","cuisine":"pizza","phone":"+48 739 971 571","website":"https://www.facebook.com/p/Pizzeria-del-Capitano-100054190481808/","addr:street":"1 Maja","addr:housenumber":"131a"}],
+["w92485468",49.922807,18.478124,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID02360-godow-ul-1-go-maja-131/","addr:street":"1 Maja","addr:housenumber":"131"}],
+["w93259254",49.912202,18.498593,{"name":"Koło Anki","operator":"Eliza Gajdosz","shop":"alcohol","opening_hours":"Mo-Fr 06:00-18:00; Sa 06:00-14:00; Su 09:00-14:00","phone":"+48324727393","addr:street":"1 Maja","addr:housenumber":"29"}]
+]

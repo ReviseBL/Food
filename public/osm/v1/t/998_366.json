@@ -1,0 +1,20 @@
+[
+["a1005640894",49.948482,18.326975,{"name":"Zajazd przy Kominku","amenity":"fast_food","opening_hours":"Mo-Th 08:30-21:00; Fr-Sa 08:30-22:00; Su 09:00-21:00"}],
+["a283844984",49.920809,18.323716,{"name":"Pałac Rotszyldów - Hotel i Restauracja","amenity":"restaurant","opening_hours":"PH,Mo-Su 11:30-21:30","phone":"+4832 419 69 44","website":"https://www.hotel-zamek.pl/","addr:street":"Bogumińska","addr:housenumber":"30"}],
+["a462734940",49.939628,18.318368,{"name":"Gościniec nad strumykiem","amenity":"restaurant","cuisine":"regional","phone":"+48601063529","website":"https://www.gosciniecnadstrumykiem.pl/","addr:street":"Józefa Rymera","addr:housenumber":"13"}],
+["a484497738",49.94144,18.313991,{"name":"Dom Gościnny Arnold","amenity":"restaurant","phone":"+48501470918","website":"http://www.domgoscinnyarnold.pl/","addr:street":"Zabełkowska","addr:housenumber":"1"}],
+["a685967358",49.938774,18.328628,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Młyńska","addr:housenumber":"16"}],
+["a746383846",49.926003,18.316887,{"name":"Pizzeria Annaberg","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 10:00-22:00","phone":"+48 32 419 31 16","website":"http://pizzeria-annaberg.com.pl/","addr:street":"Długa","addr:housenumber":"2","outdoor_seating":"yes"}],
+["n10009592763",49.922531,18.320325,{"name":"Kebab","amenity":"fast_food","cuisine":"burger"}],
+["n13410198259",49.924657,18.318409,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n1744706926",49.919285,18.329276,{"name":"Annabel Lee Cafee","amenity":"cafe","opening_hours":"11:00-22:00","phone":"+420 596 096 111","addr:street":"Slezská","addr:housenumber":"11","addr:place":"Starý Bohumín"}],
+["n1744706950",49.917274,18.334782,{"name":"Tělovýchovná jednota Viktorie (Sokolovna)","amenity":"pub","opening_hours":"Mo-Fr 12:00-22:00; Sa-Su 10:00-22:00","phone":"+420 776 093 416","addr:street":"Slezská","addr:housenumber":"116","addr:place":"Starý Bohumín"}],
+["n3950636933",49.919547,18.328521,{"name":"Pod Zeleným dubem","amenity":"restaurant","opening_hours":"Mo-Su 11:00-22:00","phone":"+420555506606","website":"https://www.podzelenym.cz/","outdoor_seating":"yes"}],
+["n5006913309",49.927697,18.311232,{"name":"Minibar","amenity":"pub"}],
+["w141922492",49.920809,18.323716,{"name":"Pałac Rotszyldów - Hotel i Restauracja","amenity":"restaurant","opening_hours":"PH,Mo-Su 11:30-21:30","phone":"+4832 419 69 44","website":"https://www.hotel-zamek.pl/","addr:street":"Bogumińska","addr:housenumber":"30"}],
+["w231367470",49.939628,18.318368,{"name":"Gościniec nad strumykiem","amenity":"restaurant","cuisine":"regional","phone":"+48601063529","website":"https://www.gosciniecnadstrumykiem.pl/","addr:street":"Józefa Rymera","addr:housenumber":"13"}],
+["w242248869",49.94144,18.313991,{"name":"Dom Gościnny Arnold","amenity":"restaurant","phone":"+48501470918","website":"http://www.domgoscinnyarnold.pl/","addr:street":"Zabełkowska","addr:housenumber":"1"}],
+["w342983679",49.938774,18.328628,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Młyńska","addr:housenumber":"16"}],
+["w373191923",49.926003,18.316887,{"name":"Pizzeria Annaberg","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 10:00-22:00","phone":"+48 32 419 31 16","website":"http://pizzeria-annaberg.com.pl/","addr:street":"Długa","addr:housenumber":"2","outdoor_seating":"yes"}],
+["w502820447",49.948482,18.326975,{"name":"Zajazd przy Kominku","amenity":"fast_food","opening_hours":"Mo-Th 08:30-21:00; Fr-Sa 08:30-22:00; Su 09:00-21:00"}]
+]

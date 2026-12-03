@@ -1,0 +1,9 @@
+[
+["a1631280106",50.078852,19.375467,{"name":"Forest Grill","amenity":"fast_food"}],
+["a916712240",50.08233,19.352319,{"name":"Orbit Kebab","operator":"Orbit","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Su 11:00-22:00","phone":"+48 662 679 666","addr:street":"Oleńki","addr:housenumber":"6/3"}],
+["n14264506976",50.082134,19.352736,{"name":"Żabka","brand":"Żabka","operator":"żabka","shop":"convenience"}],
+["n14290982871",50.082335,19.35232,{"name":"Orbit kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n3351518033",50.093983,19.398312,{"name":"Warsztat Pizzy","operator":"Ewa Gryszkiewicz","amenity":"restaurant","cuisine":"pizza","phone":"+48 570 130 075","addr:street":"Marszałka Józefa Piłsudskiego","addr:housenumber":"182"}],
+["w458356120",50.08233,19.352319,{"name":"Orbit Kebab","operator":"Orbit","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Su 11:00-22:00","phone":"+48 662 679 666","addr:street":"Oleńki","addr:housenumber":"6/3"}],
+["w815640053",50.078852,19.375467,{"name":"Forest Grill","amenity":"fast_food"}]
+]

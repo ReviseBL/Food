@@ -1,0 +1,14 @@
+[
+["a507825402",52.056194,15.095224,{"name":"U Ciecha","amenity":"pub"}],
+["a516260592",52.076758,15.050026,{"name":"Żabka","brand":"Żabka","operator":"Gminna Spółdzielnia „Samopomoc Chłopska” w Krośnie Odrzańskim","shop":"convenience","phone":"+48 68 383 54 78","website":"http://www.facebook.com/GS-SCH-Krosno-Odrz-213698625934529/","addr:street":"Krośnieńska","addr:housenumber":"7"}],
+["a551209778",52.054418,15.095324,{"name":"Bar Mleczny","amenity":"restaurant","cuisine":"regional","addr:street":"Podgórna","addr:housenumber":"29A"}],
+["a899097352",52.055129,15.099844,{"name":"Okey","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Th 11:00-21:00; Fr,Sa 11:00-22:30; Su 12:00-21:00"}],
+["n10089980573",52.055361,15.097737,{"name":"Calabria","amenity":"restaurant","cuisine":"pizza","addr:street":"Poznańska","addr:housenumber":"9"}],
+["n4471634211",52.062374,15.093004,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID0A779-krosno-odrzanskie-ul-metalowcow-4/"}],
+["n4484033572",52.055548,15.096216,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","addr:street":"Tadeusza Kościuszki","addr:housenumber":"4"}],
+["n996442813",52.061891,15.077001,{"name":"Bajka","amenity":"restaurant"}],
+["w253912701",52.056194,15.095224,{"name":"U Ciecha","amenity":"pub"}],
+["w258130296",52.076758,15.050026,{"name":"Żabka","brand":"Żabka","operator":"Gminna Spółdzielnia „Samopomoc Chłopska” w Krośnie Odrzańskim","shop":"convenience","phone":"+48 68 383 54 78","website":"http://www.facebook.com/GS-SCH-Krosno-Odrz-213698625934529/","addr:street":"Krośnieńska","addr:housenumber":"7"}],
+["w275604889",52.054418,15.095324,{"name":"Bar Mleczny","amenity":"restaurant","cuisine":"regional","addr:street":"Podgórna","addr:housenumber":"29A"}],
+["w449548676",52.055129,15.099844,{"name":"Okey","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Th 11:00-21:00; Fr,Sa 11:00-22:30; Su 12:00-21:00"}]
+]

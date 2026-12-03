@@ -1,0 +1,10 @@
+[
+["a1139489038",51.697569,20.928911,{"name":"Grzybowa Chata","name:en":"Mushroom Cottage","amenity":"restaurant","addr:housenumber":"107","addr:place":"Promna-Kolonia"}],
+["a1400590778",51.698949,20.929187,{"name":"KFC","brand":"KFC","operator":"KFC","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 06:00-01:00","phone":"+48 801 464 646","outdoor_seating":"yes"}],
+["a297000332",51.674184,20.943271,{"name":"Zajazd Zielony Dwór","amenity":"restaurant","cuisine":"regional","phone":"+48 602 323 059","website":"https://www.zielonydwor.co/","addr:housenumber":"3","addr:place":"Falęcice"}],
+["n10648041879",51.698193,20.929119,{"name":"Szarlotka","amenity":"restaurant","opening_hours":"Mo-Su 11:00-22:00","phone":"+48 577 533 435"}],
+["n8291779717",51.693663,20.933102,{"name":"Wielka Micha","amenity":"restaurant","opening_hours":"Mo-Su 10:00-19:00","phone":"+48 576 579 157","website":"https://wielka-micha.business.site/","addr:housenumber":"58","addr:place":"Promna Kolonia"}],
+["w148500166",51.674184,20.943271,{"name":"Zajazd Zielony Dwór","amenity":"restaurant","cuisine":"regional","phone":"+48 602 323 059","website":"https://www.zielonydwor.co/","addr:housenumber":"3","addr:place":"Falęcice"}],
+["w569744519",51.697569,20.928911,{"name":"Grzybowa Chata","name:en":"Mushroom Cottage","amenity":"restaurant","addr:housenumber":"107","addr:place":"Promna-Kolonia"}],
+["w700295389",51.698949,20.929187,{"name":"KFC","brand":"KFC","operator":"KFC","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 06:00-01:00","phone":"+48 801 464 646","outdoor_seating":"yes"}]
+]

@@ -1,0 +1,20 @@
+[
+["a1859255846",50.367106,18.848844,{"name":"Bistro Kreejzole","amenity":"fast_food"}],
+["a237445778",50.399621,18.805585,{"name":"Restauracja Pod Orzechem","amenity":"restaurant","addr:street":"Żołnierska","addr:housenumber":"99"}],
+["a246610316",50.395917,18.81171,{"name":"U Mnicha","amenity":"restaurant","phone":"+48 32 286 79 55","website":"http://www.umnicha.pl/","addr:street":"Bronisława Czecha","addr:housenumber":"33"}],
+["a506382702",50.353124,18.842343,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"Racjonalizatorów","addr:housenumber":"43b"}],
+["n13516240733",50.35087,18.801358,{"name":"Strefa smaków","amenity":"restaurant","addr:street":"Karola Goduli","addr:housenumber":"10"}],
+["n3024501989",50.379252,18.809359,{"name":"Pizza Cafe Afera","amenity":"restaurant"}],
+["n3665592601",50.365426,18.845393,{"name":"Żabka","shop":"convenience"}],
+["n3665608778",50.365102,18.844931,{"name":"Crazy Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Th 12:00-23:00; Fr 12:00-24:00; Sa 00:00-02:00,12:00-24:00; Su 00:00-02:00,14:00-23:00","contact:phone":"+48 504 516 913","website":"https://crazykebab.pl/"}],
+["n4723912787",50.365252,18.84431,{"name":"Credens","amenity":"fast_food","cuisine":"Obiady_domowe","opening_hours":"Mo-Fr 12:00-17:00; Sa 12:00-16:00","addr:street":"Daleka","addr:housenumber":"32a"}],
+["n9442102313",50.378272,18.808126,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n9442102314",50.37822,18.808052,{"name":"Maxi Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n9442194529",50.376307,18.808575,{"name":"Sklep Maja","shop":"alcohol"}],
+["n9442194532",50.376051,18.806417,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n9593978001",50.395973,18.801867,{"name":"Żabka","shop":"convenience"}],
+["w118722889",50.399621,18.805585,{"name":"Restauracja Pod Orzechem","amenity":"restaurant","addr:street":"Żołnierska","addr:housenumber":"99"}],
+["w123305158",50.395917,18.81171,{"name":"U Mnicha","amenity":"restaurant","phone":"+48 32 286 79 55","website":"http://www.umnicha.pl/","addr:street":"Bronisława Czecha","addr:housenumber":"33"}],
+["w253191351",50.353124,18.842343,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"Racjonalizatorów","addr:housenumber":"43b"}],
+["w929627923",50.367106,18.848844,{"name":"Bistro Kreejzole","amenity":"fast_food"}]
+]

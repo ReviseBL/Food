@@ -1,0 +1,19 @@
+[
+["a476758094",49.429392,22.587308,{"name":"Kawiarnia Orlik","amenity":"cafe","cuisine":"cake;ice_cream;coffee_shop","opening_hours":"Mo-Su 10:00-22:00","phone":"+48 13 4711900;+48 13 4611671","website":"http://www.pizzeria-orlik.pl","addr:street":"Rynek","addr:housenumber":"4A","outdoor_seating":"yes"}],
+["n11830402282",49.431638,22.595384,{"name":"Chill Zone","amenity":"restaurant","cuisine":"pizza;coffee_shop;burger","opening_hours":"Fr-Su 12:00-21:00","phone":"+48 725 405 183","addr:street":"29 Listopada"}],
+["n13082005936",49.429824,22.586789,{"name":"Smykałka","amenity":"bar"}],
+["n13681780784",49.429592,22.588158,{"name":"Restauracja \"BILANÓWKA\"","amenity":"restaurant","opening_hours":"Mo-Su 11:00-22:00","addr:street":"Rynek 24"}],
+["n1729454627",49.430376,22.586792,{"name":"Piwniczka","amenity":"restaurant","cuisine":"regional","addr:street":"Rynek","addr:housenumber":"17"}],
+["n1729454666",49.430149,22.586653,{"name":"Bieszczadzka","amenity":"restaurant","cuisine":"regional","website":"https://www.bieszczadzka-ustrzyki.pl/","addr:street":"Rynek","addr:housenumber":"19"}],
+["n1729468018",49.429375,22.595767,{"name":"Atol","amenity":"pub"}],
+["n1729474833",49.433921,22.575124,{"name":"Orlik","amenity":"restaurant","cuisine":"pizza"}],
+["n2901558443",49.430854,22.587391,{"name":"Dzień Dobry","amenity":"restaurant","cuisine":"polish;regional","opening_hours":"Mo-Sa 07:30-16:30; Su 08:00-12:00","phone":"+48 728 896 420","addr:street":"Bełska"}],
+["n3605601739",49.429485,22.589274,{"name":"Oberża Pod Strzechą","amenity":"restaurant","cuisine":"regional","phone":"+48 13 492 7732","website":"https://www.oberzaustrzyki.pl/index.php"}],
+["n3605601740",49.429248,22.587369,{"name":"Pizzeria Orlik","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 11:00-22:00","phone":"+48 13 4711900;+48 13 4611671","website":"http://www.pizzeria-orlik.pl/","addr:street":"Rynek","addr:housenumber":"4A","outdoor_seating":"yes"}],
+["n3605601742",49.429779,22.596419,{"name":"Restauracja Niedźwiadek","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 11:00-23:00","phone":"+48 13 461 14 61","website":"https://facebook.com/RestauracjaNiedzwiadek/?locale2=pl_PL","outdoor_seating":"yes"}],
+["n4464651900",49.429666,22.588249,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00"}],
+["n5807660895",49.430418,22.588602,{"name":"Bar Piekiełko","amenity":"restaurant","phone":"+48 797 455 393","website":"https://www.facebook.com/pg/piekielko.ud/","addr:street":"Rynek","addr:housenumber":"9","outdoor_seating":"yes"}],
+["n8772374751",49.431055,22.588425,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n8772374752",49.430825,22.586187,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["w238379047",49.429392,22.587308,{"name":"Kawiarnia Orlik","amenity":"cafe","cuisine":"cake;ice_cream;coffee_shop","opening_hours":"Mo-Su 10:00-22:00","phone":"+48 13 4711900;+48 13 4611671","website":"http://www.pizzeria-orlik.pl","addr:street":"Rynek","addr:housenumber":"4A","outdoor_seating":"yes"}]
+]

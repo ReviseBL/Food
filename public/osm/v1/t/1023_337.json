@@ -1,0 +1,23 @@
+[
+["a579155334",51.183646,16.870634,{"name":"Kredens","amenity":"cafe"}],
+["n10245594175",51.153694,16.894484,{"name":"Funky Chicken","amenity":"fast_food","cuisine":"chicken"}],
+["n10984906053",51.157915,16.892378,{"name":"Cafe Parkowa","amenity":"cafe"}],
+["n11372136412",51.150437,16.858445,{"name":"Bollywood Twist","amenity":"fast_food","cuisine":"indian","website":"https://www.bollywoodtwist.pl","addr:street":"Junacka","addr:housenumber":"7a"}],
+["n13427591517",51.150447,16.858525,{"name":"Smashy My","amenity":"fast_food","cuisine":"burger","website":"https://www.smashymy.pl","addr:street":"Junacka","addr:housenumber":"7a"}],
+["n13580692719",51.167125,16.89877,{"name":"Pizza Drive","amenity":"fast_food","cuisine":"pizza","opening_hours":"Mo-Su 12:00-21:00","phone":"+48 504 177 522","addr:street":"Stabłowicka","addr:housenumber":"118","diet:vegetarian":"yes","outdoor_seating":"yes"}],
+["n14358505187",51.183666,16.870661,{"name":"Kredens","amenity":"restaurant"}],
+["n4849582091",51.155101,16.898875,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 11:00-20:00","addr:street":"Arbuzowa"}],
+["n5498796541",51.150905,16.865235,{"name":"ToMa","shop":"alcohol","addr:street":"Dolnobrzeska","addr:housenumber":"36a/1"}],
+["n5552634889",51.163156,16.895412,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/"}],
+["n5585928621",51.158555,16.897543,{"name":"Fabryka","amenity":"restaurant","cuisine":"international","opening_hours":"Mo-Sa 12:00-22:00; Su 12:00-21:00","website":"https://www.restauracja-fabryka.pl/","addr:street":"Wełniana","addr:housenumber":"31"}],
+["n6003276476",51.161015,16.874203,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00"}],
+["n6374888591",51.163511,16.897357,{"name":"Bar Domowy","amenity":"fast_food","cuisine":"polish","website":"https://bardomowy.com/","addr:street":"Edmunda Osmańczyka","addr:housenumber":"2"}],
+["n6603642509",51.150064,16.862083,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n6603642510",51.153197,16.862435,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; PH,Su 09:00-21:00"}],
+["n6603642516",51.151547,16.864485,{"name":"Bistro 42","amenity":"fast_food","cuisine":"polish;international","addr:street":"Dolnobrzeska","addr:housenumber":"42"}],
+["n6603642517",51.153388,16.862165,{"name":"Ti Amo!","amenity":"restaurant","cuisine":"pizza;pasta","opening_hours":"Su,Tu-Th 12:00-21:30, Fr-Sa 12:00-22:00","phone":"+48 883 240 939","website":"https://pizza-tiamo.pl","addr:street":"Dolnobrzeska","addr:housenumber":"46h"}],
+["n7258967969",51.156382,16.89579,{"name":"Odżywiasta Cafe","amenity":"cafe"}],
+["n8335836865",51.154136,16.898858,{"name":"From the Block","amenity":"fast_food","cuisine":"pizza;sandwich","website":"https://www.italianofromtheblock.pl"}],
+["n9556111280",51.154566,16.899041,{"name":"Duży Ben","shop":"alcohol","opening_hours":"Mo-Th 10:00-23:00, Fr 10:00-01:00, Sa 10:00-23:30","addr:street":"Wojanowska","addr:housenumber":"5"}],
+["w289577667",51.183646,16.870634,{"name":"Kredens","amenity":"cafe"}]
+]

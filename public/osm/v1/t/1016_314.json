@@ -1,0 +1,11 @@
+[
+["a438837334",50.844245,15.741606,{"name":"Pałac Staniszów","amenity":"restaurant","website":"https://www.palacstaniszow.pl/pl","addr:housenumber":"100","addr:place":"Staniszów"}],
+["n10917704645",50.831544,15.721385,{"name":"On the Hill ​​​​​​​Pasta Pizza Bar","amenity":"restaurant"}],
+["n12949430867",50.818322,15.74173,{"name":"Spoon's American BBQ","amenity":"fast_food"}],
+["n2977985288",50.816807,15.743748,{"name":"Karczma Polska","amenity":"restaurant","opening_hours":"We-Mo 12:00-19:00","phone":"+48 512 997 441","website":"https://karczma-polska-sosnowka.localo.site/","addr:street":"Tyrolska","addr:housenumber":"14"}],
+["n420160114",50.818163,15.742867,{"name":"Smażalnia ryb \"U Rybaka\"","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Tu 12:00-18:00, Th-Su 12:00-18:00","phone":"+48 757610557","addr:street":"Tyrolska","addr:housenumber":"11"}],
+["n4435163693",50.818993,15.721307,{"name":"Dwór Korona Karkonoszy","amenity":"restaurant"}],
+["n8032114885",50.801091,15.729925,{"name":"Przy Dobrym Źródle","amenity":"restaurant","cuisine":"local","opening_hours":"PH,Mo-Su 10:00-17:00","phone":"+48 663 528 616","outdoor_seating":"yes"}],
+["n9399597317",50.828573,15.722869,{"name":"Złoty Widok","amenity":"bar","cuisine":"fish_and_chips;polish"}],
+["w219418667",50.844245,15.741606,{"name":"Pałac Staniszów","amenity":"restaurant","website":"https://www.palacstaniszow.pl/pl","addr:housenumber":"100","addr:place":"Staniszów"}]
+]

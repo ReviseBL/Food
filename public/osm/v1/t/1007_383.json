@@ -1,0 +1,11 @@
+[
+["a400346506",50.366781,19.191095,{"name":"Zapiekanki Pod Dębami","amenity":"fast_food","phone":"+48 509 329 710","addr:street":"Marianki","addr:housenumber":"35","outdoor_seating":"yes"}],
+["a401654146",50.398493,19.191468,{"name":"Finezja","amenity":"restaurant","phone":"+48 601 426 047","website":"https://www.podkolem-finezja.pl/","addr:housenumber":"19","addr:place":"Kuźnica Podleśna"}],
+["a443633614",50.395999,19.186697,{"name":"Restauracja Staropolska - Piotr Popczyk","amenity":"restaurant","opening_hours":"Mo-Su 08:00-22:00","phone":"+48 32 674 37 25","website":"http://www.staropolska.com.pl/","addr:housenumber":"71","addr:place":"Kuźnica Piaskowa","outdoor_seating":"yes"}],
+["n1320859787",50.368641,19.1803,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n2107859273",50.379609,19.193226,{"name":"Chata u Jana","amenity":"bar","opening_hours":"Mo-Th 10:00-20:00; Fr,Sa 10:00-21:00; Su 10:00-20:00","phone":"+48 502 465 030","website":"https://www.facebook.com/chataujana/","outdoor_seating":"yes"}],
+["n5923914931",50.38335,19.173918,{"name":"Zielony Gościniec","amenity":"restaurant","phone":"+48 32 363 35 41; +48 510 497 218","website":"http://zielonygosciniec.pl"}],
+["w200173253",50.366781,19.191095,{"name":"Zapiekanki Pod Dębami","amenity":"fast_food","phone":"+48 509 329 710","addr:street":"Marianki","addr:housenumber":"35","outdoor_seating":"yes"}],
+["w200827073",50.398493,19.191468,{"name":"Finezja","amenity":"restaurant","phone":"+48 601 426 047","website":"https://www.podkolem-finezja.pl/","addr:housenumber":"19","addr:place":"Kuźnica Podleśna"}],
+["w221816807",50.395999,19.186697,{"name":"Restauracja Staropolska - Piotr Popczyk","amenity":"restaurant","opening_hours":"Mo-Su 08:00-22:00","phone":"+48 32 674 37 25","website":"http://www.staropolska.com.pl/","addr:housenumber":"71","addr:place":"Kuźnica Piaskowa","outdoor_seating":"yes"}]
+]

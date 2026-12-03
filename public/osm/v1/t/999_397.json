@@ -1,0 +1,13 @@
+[
+["a675251554",49.992458,19.850215,{"name":"Dom Weselny \"U Niedźwiedzia\"","amenity":"restaurant","phone":"+48 12 276 50 31","website":"https://www.uniedzwiedzia.pl/","addr:street":"Skotnicka","addr:housenumber":"249"}],
+["n10055854131",49.999009,19.895788,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n11183109240",49.997537,19.89841,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n11317208173",49.99764,19.892283,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 11:00-21:00"}],
+["n12558649753",49.984115,19.892332,{"name":"Krakowska Spiżarnia","amenity":"restaurant","cuisine":"pizza;polish"}],
+["n12558972922",49.974878,19.857823,{"name":"Piekarnia Pizzy Skawina","amenity":"fast_food","opening_hours":"Mo-Th 12:00-22:00; Fr-Sa 12:00-23:00; Su 12:00-22:00","phone":"+48534985775","website":"https://www.piekarniapizzy.pl/"}],
+["n12594066602",49.959775,19.888512,{"name":"Tomas Food","amenity":"fast_food","cuisine":"kebab;burger;sandwich;chicken;fish_and_chips;barbecue;fish;hot_dog;sausage;fries","phone":"+48 790 681 250","addr:street":"Myślenicka","addr:housenumber":"60"}],
+["n3345773129",49.999014,19.896081,{"name":"The Pizza","amenity":"restaurant","cuisine":"pizza","opening_hours":"10:00-22:00"}],
+["n4035446206",49.983152,19.885146,{"name":"Żabka","brand":"Żabka","operator":"Żabka Polska SA","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://zabka.pl/","addr:street":"Leona Petrażyckiego","addr:housenumber":"64c"}],
+["n4043748391",49.994783,19.851073,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Skotnicka","addr:housenumber":"254"}],
+["w337625777",49.992458,19.850215,{"name":"Dom Weselny \"U Niedźwiedzia\"","amenity":"restaurant","phone":"+48 12 276 50 31","website":"https://www.uniedzwiedzia.pl/","addr:street":"Skotnicka","addr:housenumber":"249"}]
+]

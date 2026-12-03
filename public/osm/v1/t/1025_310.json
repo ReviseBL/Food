@@ -1,0 +1,13 @@
+[
+["a408648780",51.263809,15.548469,{"name":"Piramida","amenity":"restaurant","contact:website":"www.centrumpiramida.pl","addr:street":"Masarska","addr:housenumber":"15"}],
+["a508073618",51.263858,15.538857,{"name":"Elite","amenity":"restaurant","addr:street":"Generała Augusta Emila Fieldorfa \"Nila\"","addr:housenumber":"26"}],
+["a516134624",51.262274,15.539175,{"name":"Bar Piwny \"Za Bobrem\"","amenity":"restaurant","cuisine":"regional","addr:street":"Zabobrze","addr:housenumber":"20a"}],
+["a578170716",51.25895,15.526272,{"name":"Ha Noi","amenity":"restaurant","cuisine":"chinese","addr:street":"Generała Augusta Emila Fieldorfa \"Nila\"","addr:housenumber":"23"}],
+["a640175034",51.259995,15.534412,{"name":"Eden. PHU. Karaś H.","amenity":"nightclub","addr:street":"Żwirowa","addr:housenumber":"13"}],
+["n12811421511",51.264651,15.534622,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00"}],
+["w204324390",51.263809,15.548469,{"name":"Piramida","amenity":"restaurant","contact:website":"www.centrumpiramida.pl","addr:street":"Masarska","addr:housenumber":"15"}],
+["w254036809",51.263858,15.538857,{"name":"Elite","amenity":"restaurant","addr:street":"Generała Augusta Emila Fieldorfa \"Nila\"","addr:housenumber":"26"}],
+["w258067312",51.262274,15.539175,{"name":"Bar Piwny \"Za Bobrem\"","amenity":"restaurant","cuisine":"regional","addr:street":"Zabobrze","addr:housenumber":"20a"}],
+["w289085358",51.25895,15.526272,{"name":"Ha Noi","amenity":"restaurant","cuisine":"chinese","addr:street":"Generała Augusta Emila Fieldorfa \"Nila\"","addr:housenumber":"23"}],
+["w320087517",51.259995,15.534412,{"name":"Eden. PHU. Karaś H.","amenity":"nightclub","addr:street":"Żwirowa","addr:housenumber":"13"}]
+]

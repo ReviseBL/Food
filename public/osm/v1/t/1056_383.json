@@ -1,0 +1,12 @@
+[
+["a1184971200",52.837535,19.166177,{"name":"Eden","amenity":"fast_food","cuisine":"burger;pizza","addr:street":"Narcyzowa","addr:housenumber":"22","outdoor_seating":"yes"}],
+["a544517590",52.839263,19.162422,{"name":"Marco Polo Alkohole Świata","shop":"alcohol","website":"https://www.facebook.com/Marco-Polo-Alkohole-%C5%9Awiata-967175896642542/","addr:street":"Jana Sierakowskiego","addr:housenumber":"67"}],
+["n10221981599",52.849328,19.175848,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID06408-lipno-ul-3-maja-15/"}],
+["n10221981600",52.845662,19.179042,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID09367-lipno-ul-mickiewicza-10-lok-6/"}],
+["n12478415626",52.848872,19.177385,{"name":"Avangarda","amenity":"restaurant"}],
+["n2232078046",52.8476,19.17292,{"name":"Leo Caffe Kawiarnia na Górce","amenity":"cafe","addr:street":"Kardynała Stefana Wyszyńskiego","addr:housenumber":"24"}],
+["n7921506317",52.843218,19.180718,{"name":"Czary Mary","amenity":"restaurant","opening_hours":"Mo-Th 10:00-21:00; Fr-Sa 10:00-23:00; Su 10:00-21:00","website":"http://czary-mary.com/"}],
+["n9282333254",52.847225,19.178689,{"name":"Chill kebab & grill","amenity":"fast_food","cuisine":"barbecue;kebab"}],
+["w272258795",52.839263,19.162422,{"name":"Marco Polo Alkohole Świata","shop":"alcohol","website":"https://www.facebook.com/Marco-Polo-Alkohole-%C5%9Awiata-967175896642542/","addr:street":"Jana Sierakowskiego","addr:housenumber":"67"}],
+["w592485600",52.837535,19.166177,{"name":"Eden","amenity":"fast_food","cuisine":"burger;pizza","addr:street":"Narcyzowa","addr:housenumber":"22","outdoor_seating":"yes"}]
+]

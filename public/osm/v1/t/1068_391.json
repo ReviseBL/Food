@@ -1,0 +1,13 @@
+[
+["a1691629562",53.420988,19.58781,{"name":"Browar Nowomiejski","amenity":"restaurant","website":"https://www.facebook.com/browarnowomiejski/"}],
+["a725774260",53.425568,19.589402,{"name":"Tiffany","amenity":"pub","phone":"+48564742181","addr:street":"3 Maja","addr:housenumber":"18"}],
+["n10158849194",53.432642,19.593492,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 11:00-20:00","website":"https://www.zabka.pl/znajdz-sklep/ID0A041-nowe-miasto-lubawskie-ul-tysiaclecia-30/"}],
+["n10221981595",53.428393,19.588391,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID01944-nowe-miasto-lubawskie-grunwaldzka-5/"}],
+["n12290624668",53.415548,19.593535,{"name":"Shaik kebab 24H","amenity":"fast_food","cuisine":"kebab","opening_hours":"24/7","phone":"+48 513 736 722","website":"http://shaikkebab24h.pl/","addr:street":"Jagiellońska","addr:housenumber":"38"}],
+["n2562728109",53.422196,19.591085,{"name":"Zajazd Nad Drwęcą","amenity":"restaurant","opening_hours":"Mo-Th,Su 11:00-21:00; Sa 11:00-23:00","phone":"+48537200650","website":"https://facebook.com/pages/category/Party-Entertainment-Service/Zajazd-nad-Drw%C4%99c%C4%85-372006623185085/?locale2=pl_PL"}],
+["n4126885278",53.421002,19.587611,{"name":"Piwoteka","craft":"brewery","opening_hours":"Mo-Fr 08:00-16:00","phone":"+48 533 391 515","website":"https://sklep.piwoteka.pl/","addr:street":"Mikołaja Kopernika","addr:housenumber":"9C"}],
+["n476214855",53.42876,19.58854,{"name":"Cechowa","amenity":"pub","phone":"+48564744565","addr:street":"Grunwaldzka","addr:housenumber":"7"}],
+["n6344789710",53.423789,19.594261,{"name":"Wielki Kebab 24H","amenity":"fast_food","cuisine":"kebab","addr:street":"Wodna","addr:housenumber":"3A"}],
+["w362887130",53.425568,19.589402,{"name":"Tiffany","amenity":"pub","phone":"+48564742181","addr:street":"3 Maja","addr:housenumber":"18"}],
+["w845814781",53.420988,19.58781,{"name":"Browar Nowomiejski","amenity":"restaurant","website":"https://www.facebook.com/browarnowomiejski/"}]
+]

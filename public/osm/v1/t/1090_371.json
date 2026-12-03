@@ -1,0 +1,18 @@
+[
+["a805708452",54.513865,18.550096,{"name":"Browar Port Gdynia","amenity":"restaurant","craft":"brewery","opening_hours":"Mo-Th 15:00-23:00, Fr 13:00-01:00, Sa 11:00-01:00, Su 11:00-23:00","phone":"+48 733 000 355","website":"https://www.browarportgdynia.com/","addr:street":"Bulwar Nadmorski Feliksa Nowowiejskiego","addr:housenumber":"2","diet:vegan":"yes","diet:vegetarian":"yes","outdoor_seating":"yes","microbrewery":"yes"}],
+["n10833776932",54.522096,18.550563,{"name":"Sushi Siedem & Thai Food","amenity":"restaurant","cuisine":"sushi;thai","opening_hours":"Su-Th 12:00-22:00; Fr,Sa 12:00-23:00","outdoor_seating":"yes"}],
+["n10994682497",54.548115,18.551111,{"name":"Pomidor Pizza","amenity":"fast_food","cuisine":"pizza","opening_hours":"Tu-Su 12:00-22:00; Fr,Sa 12:00-23:00","phone":"+48 58 627 00 00","website":"https://www.pomidorpizza.pl/"}],
+["n11057043230",54.522178,18.552272,{"name":"Super Yachts Club","amenity":"bar"}],
+["n13063254823",54.51916,18.553137,{"name":"Smażalnia ryb IKA","amenity":"restaurant","cuisine":"regional;fish"}],
+["n1346228890",54.505664,18.555837,{"name":"Viceversa","amenity":"restaurant","cuisine":"italian_pizza","opening_hours":"Su-Th 10:00-23:00; Fr-Sa 10:00-00:00","phone":"+48 696 766 065","addr:street":"Bulwar Nadmorski Feliksa Nowowiejskiego","addr:housenumber":"10"}],
+["n1774946580",54.505173,18.554071,{"name":"Strefa Nadmorska","operator":"Hotel Nadmorski","amenity":"restaurant","cuisine":"regional","addr:street":"Juliana Ejsmonda","addr:housenumber":"2"}],
+["n1922342657",54.508578,18.552052,{"name":"Hotel Różany Gaj","operator":"Dobry Hotel","amenity":"restaurant","cuisine":"french","contact:phone":"+48 58 778 93 60","website":"https://www.rozanygaj.pl/","addr:street":"Józefa Korzeniowskiego","addr:housenumber":"19D"}],
+["n2347227991",54.519163,18.552389,{"name":"Skwerek Cafe","amenity":"cafe","addr:street":"Aleja Jana Pawła II","outdoor_seating":"yes"}],
+["n2347228370",54.519157,18.552475,{"name":"Rybka i Frytka","amenity":"fast_food"}],
+["n2359206356",54.506202,18.55083,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID02191-gdynia-ul-wincentego-pola-15/"}],
+["n2380821483",54.519094,18.554518,{"name":"Kapitan Cook","amenity":"restaurant","cuisine":"seafood;fish;polish","opening_hours":"Mo-Th 12:00-21:00; Fr-Sa 12:00-23:00; Su 12:00-21:00","contact:phone":"+48 586677000","website":"https://www.kapitancook.pl/","addr:street":"Aleja Jana Pawła II"}],
+["n2387249140",54.507862,18.551188,{"name":"El Greco","amenity":"restaurant","cuisine":"greek","opening_hours":"Tu-Sa 13:00-21:00; Mo 15:00-20:00; Su 12:00-20:00","website":"http://www.el-greco.com.pl"}],
+["n2496433945",54.519073,18.555278,{"name":"Róża Wiatrów","amenity":"restaurant","opening_hours":"Su-Th 13:00-20:00; Fr 13:00-22:00; Sa 13:00-01:00","contact:phone":"+48 58 6200648","website":"https://www.rozawiatrow.com.pl/","addr:street":"Aleja Jana Pawła II","addr:housenumber":"2"}],
+["n8568011117",54.522278,18.550007,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-19:00"}],
+["w402854226",54.513865,18.550096,{"name":"Browar Port Gdynia","amenity":"restaurant","craft":"brewery","opening_hours":"Mo-Th 15:00-23:00, Fr 13:00-01:00, Sa 11:00-01:00, Su 11:00-23:00","phone":"+48 733 000 355","website":"https://www.browarportgdynia.com/","addr:street":"Bulwar Nadmorski Feliksa Nowowiejskiego","addr:housenumber":"2","diet:vegan":"yes","diet:vegetarian":"yes","outdoor_seating":"yes","microbrewery":"yes"}]
+]

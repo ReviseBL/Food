@@ -1,0 +1,11 @@
+[
+["a706943158",50.860011,21.077574,{"name":"Karczma Mnicha","amenity":"restaurant","opening_hours":"Mo-Fr 11:00-18:00; Sa-Su 11:00-19:00","addr:street":"Świętokrzyska","addr:housenumber":"63a"}],
+["a706947264",50.864247,21.08958,{"name":"Enamul Kebab","amenity":"fast_food","cuisine":"kebab","addr:street":"Bodzentyńska","addr:housenumber":"1"}],
+["n12316512716",50.864305,21.090459,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n12547796880",50.85948,21.052875,{"name":"Jadłodajnia \"Piwnica pod Aniołami\"","amenity":"restaurant","phone":"+48 41 317 70 21"}],
+["n3466627329",50.86532,21.09174,{"name":"Pizza Fantazja","amenity":"restaurant","cuisine":"italian","mobile":"+48 666 383 363","addr:street":"Stanisława Staszica","addr:housenumber":"14"}],
+["n8943814568",50.859456,21.053158,{"name":"Stara Apteka","amenity":"cafe"}],
+["n9711118688",50.852972,21.0864,{"name":"Świętokrzyski Dwór","amenity":"restaurant","phone":"+48 41 31 77 664","website":"http://swietokrzyskidwor.pl/"}],
+["w353471579",50.860011,21.077574,{"name":"Karczma Mnicha","amenity":"restaurant","opening_hours":"Mo-Fr 11:00-18:00; Sa-Su 11:00-19:00","addr:street":"Świętokrzyska","addr:housenumber":"63a"}],
+["w353473632",50.864247,21.08958,{"name":"Enamul Kebab","amenity":"fast_food","cuisine":"kebab","addr:street":"Bodzentyńska","addr:housenumber":"1"}]
+]

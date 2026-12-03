@@ -1,0 +1,13 @@
+[
+["a1375632272",51.058232,14.96815,{"name":"Hotel \"Magnolia\"","amenity":"restaurant","website":"https://magnolia-radomierzyce.eu/"}],
+["a272080058",51.057545,14.968276,{"name":"Stifts-Mühle Joachimstein","amenity":"cafe"}],
+["n10537557453",51.061776,14.972182,{"name":"Winiarnia Hana","amenity":"restaurant","opening_hours":"Mo-Sa 12:00-21:00","phone":"+48 533 887224","website":"https://www.winiarniahanna.pl"}],
+["n12738565894",51.097282,14.9769,{"name":"Little Paradise","amenity":"restaurant","cuisine":"pizza;burger;sausage;salad;pancake;coffee;beer","contact:mobile":"+49 1522 2326245","website":"https://littleparadise-goerlitz.de","addr:street":"Strandpromenade","addr:housenumber":"72"}],
+["n379735291",51.098469,14.976463,{"name":"CARARI","amenity":"biergarten","website":"https://www.carari.de"}],
+["n4178763962",51.098727,14.976353,{"name":"Deutsch-Ossig Carari","amenity":"fast_food"}],
+["n4608508480",51.069556,14.962841,{"name":"Derwisch","operator":"Rahim Latif Ali","amenity":"fast_food","cuisine":"pizza;kebab","addr:street":"Karl-Marx-Straße","addr:housenumber":"1"}],
+["n8020898918",51.071873,14.955682,{"name":"Hafencafé","amenity":"cafe","opening_hours":"Apr-Oct: Mo-Su 11:00-18:00; Nov-Mar: Sa-Su 11:00-18:00","contact:phone":"+49 35822 3774920","website":"https://hafen-goerlitz.eu/cafe","outdoor_seating":"yes"}],
+["n9251055681",51.07468,14.958545,{"name":"See-Lounge-Restaurant","amenity":"restaurant","phone":"+49 35822 554051","website":"https://www.inseldersinne.de/Restaurant.html"}],
+["w136040029",51.057545,14.968276,{"name":"Stifts-Mühle Joachimstein","amenity":"cafe"}],
+["w687816136",51.058232,14.96815,{"name":"Hotel \"Magnolia\"","amenity":"restaurant","website":"https://magnolia-radomierzyce.eu/"}]
+]

@@ -1,0 +1,12 @@
+[
+["a1097694704",49.503664,18.975781,{"name":"Gościniec „Halka”","amenity":"restaurant","opening_hours":"Mo-Su 11:00-19:00","outdoor_seating":"yes"}],
+["a289143074",49.548287,18.972888,{"name":"Koronka","amenity":"pub","outdoor_seating":"yes"}],
+["a473674328",49.547173,18.961474,{"name":"Karczma Ochodzita","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Fr 09:00-22:00; Sa, Su 08:00-22:00","addr:housenumber":"969","addr:place":"Koniaków"}],
+["n12846470960",49.510443,18.976283,{"name":"Lunch Bar","amenity":"restaurant","cuisine":"polish","phone":"+48695627900"}],
+["n1775758763",49.50817,18.994497,{"name":"Karczma Swojskie Klimaty","operator":"Monika Szczotka","amenity":"restaurant","cuisine":"burger;regional;sandwich;ice_cream","opening_hours":"Mo-Th, Su 10:00-20:00; Fr, Sa 10:00-22:00","phone":"+48338626130","website":"http://www.swojskie-klimaty.com/","outdoor_seating":"yes"}],
+["n6498555155",49.501781,18.950807,{"name":"Cechospol","amenity":"restaurant","cuisine":"regional"}],
+["n6579743004",49.503658,18.974823,{"name":"Kawiarnia Bajka","amenity":"cafe","addr:housenumber":"25A","addr:place":"Zwardoń 25A"}],
+["w144571537",49.548287,18.972888,{"name":"Koronka","amenity":"pub","outdoor_seating":"yes"}],
+["w236837164",49.547173,18.961474,{"name":"Karczma Ochodzita","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Fr 09:00-22:00; Sa, Su 08:00-22:00","addr:housenumber":"969","addr:place":"Koniaków"}],
+["w548847352",49.503664,18.975781,{"name":"Gościniec „Halka”","amenity":"restaurant","opening_hours":"Mo-Su 11:00-19:00","outdoor_seating":"yes"}]
+]

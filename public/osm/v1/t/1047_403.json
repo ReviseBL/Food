@@ -1,0 +1,9 @@
+[
+["a1499870680",52.391243,20.186947,{"name":"King Star","amenity":"fast_food","cuisine":"kebab"}],
+["a753005678",52.385814,20.195058,{"name":"Przystań Wisła","amenity":"restaurant","opening_hours":"Th 12:00-19:00; Fr-Sa 12:00-21:00; Su 12:00-19:00","phone":"+48 797 375 767","addr:street":"Wiślana","addr:housenumber":"30"}],
+["n12314164710",52.389221,20.191069,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0D859-wyszogrod-ul-rebowska-50-52-lok-1/"}],
+["n14041531897",52.386894,20.191339,{"name":"Pizzeria Centrum","amenity":"bar","opening_hours":"Mo-Th 14:00-21:00; Fr-Su 12:00-22:00","addr:street":"Rębowska","addr:housenumber":"23"}],
+["n3048779067",52.389931,20.190328,{"name":"Monopolowy","shop":"alcohol"}],
+["w376502839",52.385814,20.195058,{"name":"Przystań Wisła","amenity":"restaurant","opening_hours":"Th 12:00-19:00; Fr-Sa 12:00-21:00; Su 12:00-19:00","phone":"+48 797 375 767","addr:street":"Wiślana","addr:housenumber":"30"}],
+["w749935340",52.391243,20.186947,{"name":"King Star","amenity":"fast_food","cuisine":"kebab"}]
+]

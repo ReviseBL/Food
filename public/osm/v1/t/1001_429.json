@@ -1,0 +1,14 @@
+[
+["a1628036466",50.060015,21.48142,{"name":"Karczma Zawada","amenity":"restaurant","addr:housenumber":"90A","addr:place":"Zawada"}],
+["a526273452",50.055839,21.453539,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/podkarpackie/debica/debica-debica-nagawczyna-245-c"}],
+["a554521680",50.094939,21.464312,{"name":"Malibu Bar","amenity":"fast_food","addr:street":"Dębicka","addr:housenumber":"48"}],
+["a554521694",50.094031,21.463459,{"name":"Coloseum","amenity":"restaurant","addr:housenumber":"97g","addr:place":"Kozłów"}],
+["a600120082",50.072051,21.450307,{"name":"Swojskie Smaki","amenity":"restaurant","addr:housenumber":"33B","addr:place":"Pustynia"}],
+["n13850954068",50.059087,21.468063,{"name":"Lorento","amenity":"restaurant","cuisine":"italian","opening_hours":"Mo-Su 12:00-22:00","website":"https://lorento.com.pl/"}],
+["n9182462357",50.056837,21.456425,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","addr:housenumber":"245G","addr:place":"Nagawczyna"}],
+["w263136726",50.055839,21.453539,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/podkarpackie/debica/debica-debica-nagawczyna-245-c"}],
+["w277260840",50.094939,21.464312,{"name":"Malibu Bar","amenity":"fast_food","addr:street":"Dębicka","addr:housenumber":"48"}],
+["w277260847",50.094031,21.463459,{"name":"Coloseum","amenity":"restaurant","addr:housenumber":"97g","addr:place":"Kozłów"}],
+["w300060041",50.072051,21.450307,{"name":"Swojskie Smaki","amenity":"restaurant","addr:housenumber":"33B","addr:place":"Pustynia"}],
+["w814018233",50.060015,21.48142,{"name":"Karczma Zawada","amenity":"restaurant","addr:housenumber":"90A","addr:place":"Zawada"}]
+]

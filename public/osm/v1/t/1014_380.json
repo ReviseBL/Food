@@ -1,0 +1,11 @@
+[
+["a2246278336",50.746858,19.046814,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-00:00","phone":"+48 787 500 726","website":"https://mcdonalds.pl/restauracje/slaskie/czestochowa/czestochowa-ul-goscinna-81a","addr:street":"Gościnna","addr:housenumber":"81A","outdoor_seating":"yes"}],
+["n12093491261",50.733438,19.020804,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n12094263830",50.727084,19.00779,{"name":"Shot","shop":"alcohol"}],
+["n12094263834",50.727502,19.007955,{"name":"Toscania","amenity":"restaurant","cuisine":"pizza"}],
+["n12094263955",50.726295,19.0082,{"name":"Bollywood","amenity":"fast_food","cuisine":"kebab"}],
+["n12113438153",50.726752,19.008738,{"name":"Bilal kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n1226841859",50.714201,19.018276,{"name":"Smażalnia ryb","amenity":"restaurant"}],
+["n3362506226",50.725993,19.008356,{"name":"Restauracja Lipowa Aleja","amenity":"restaurant"}],
+["w1123139168",50.746858,19.046814,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-00:00","phone":"+48 787 500 726","website":"https://mcdonalds.pl/restauracje/slaskie/czestochowa/czestochowa-ul-goscinna-81a","addr:street":"Gościnna","addr:housenumber":"81A","outdoor_seating":"yes"}]
+]

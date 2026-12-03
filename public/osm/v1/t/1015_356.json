@@ -1,0 +1,11 @@
+[
+["a2654241228",50.763905,17.84592,{"name":"Stołówka","amenity":"restaurant","opening_hours":"Mo 11:00-16:30, Tu-Fr 06:30-18:00, Su 10:00-16:00","phone":"+48 72 700 5095","website":"https://www.stolowka-dobrzen.pl/","addr:street":"Wspólna","addr:housenumber":"4"}],
+["n10111772230",50.761571,17.815502,{"name":"Łowisko Specjalne I Smażalnia Ryb \"Ostrówek\" Chróścice","amenity":"restaurant","cuisine":"fish;dessert","opening_hours":"Mo off; Tu-Fr 13:00-21:00; Sa-Su 09:00-21:00"}],
+["n11795801865",50.762625,17.844301,{"name":"Kultura","amenity":"cafe","outdoor_seating":"yes"}],
+["n13410330497",50.764881,17.845925,{"name":"Kebab Nook","brand":"Kebab Nook","amenity":"fast_food","cuisine":"kebab","phone":"+48 518 195 957","website":"https://kebabnook.pl/"}],
+["n13413475035",50.7671,17.846496,{"name":"Bafra Kebab","brand":"Bafra Kebab","amenity":"fast_food","cuisine":"kebab","phone":"+48 575 109 245","website":"https://bafrakebab.pl/","addr:street":"Namysłowska","addr:housenumber":"46d"}],
+["n13413539033",50.760949,17.843741,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Namysłowska","addr:housenumber":"6"}],
+["n8904534892",50.78072,17.810113,{"name":"Tadej","shop":"alcohol"}],
+["n8904552973",50.783738,17.80387,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["w1327120614",50.763905,17.84592,{"name":"Stołówka","amenity":"restaurant","opening_hours":"Mo 11:00-16:30, Tu-Fr 06:30-18:00, Su 10:00-16:00","phone":"+48 72 700 5095","website":"https://www.stolowka-dobrzen.pl/","addr:street":"Wspólna","addr:housenumber":"4"}]
+]

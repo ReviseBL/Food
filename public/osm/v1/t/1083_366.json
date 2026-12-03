@@ -1,0 +1,10 @@
+[
+["a1741869280",54.198364,18.330956,{"name":"U Krasnoluda","amenity":"fast_food","cuisine":"burger;chicken","opening_hours":"Mo-Su 13:00-18:00","mobile":"+48 888 888 117","addr:street":"Spacerowa","addr:housenumber":"3"}],
+["a338178846",54.196188,18.322129,{"name":"Pierogarnia","amenity":"restaurant","cuisine":"pierogi"}],
+["n12055134420",54.19751,18.329911,{"name":"Easy Food Kebab Przywidz","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Su 11:00-20:00","phone":"+48 606 131 555"}],
+["n6630898034",54.194503,18.324009,{"name":"WidOOk Restauracja","amenity":"restaurant","cuisine":"pizza;polish","website":"https://widook.pl/"}],
+["n7502973115",54.198229,18.327995,{"name":"Escala","amenity":"restaurant","cuisine":"pizza"}],
+["n7528790885",54.197687,18.327026,{"name":"Karczma Przywidzka","name:en":"Tavern Przywidzka","amenity":"restaurant","cuisine":"breakfast;chicken;coffee_shop;fish_and_chips;polish","opening_hours":"Mo-Su 10:00-21:00","phone":"+48 501 042 424","diet:vegetarian":"yes"}],
+["w169089423",54.196188,18.322129,{"name":"Pierogarnia","amenity":"restaurant","cuisine":"pierogi"}],
+["w870934640",54.198364,18.330956,{"name":"U Krasnoluda","amenity":"fast_food","cuisine":"burger;chicken","opening_hours":"Mo-Su 13:00-18:00","mobile":"+48 888 888 117","addr:street":"Spacerowa","addr:housenumber":"3"}]
+]

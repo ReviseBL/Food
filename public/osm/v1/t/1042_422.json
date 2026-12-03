@@ -1,0 +1,8 @@
+[
+["a1907640590",52.133003,21.130046,{"name":"Lody Całkiem Niezłe","amenity":"cafe","cuisine":"ice_cream","phone":"+48 609419289","addr:street":"Ruczaj","addr:housenumber":"4","outdoor_seating":"yes"}],
+["a625983948",52.110499,21.113449,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"06:00-02:00","website":"https://mcdonalds.pl/restauracje/mazowieckie/konstancin-jeziorna-bielawa/konstancin-jeziorna-bielawa-ul-warszawska-106","addr:street":"Warszawska","addr:housenumber":"106","outdoor_seating":"yes"}],
+["n10964011833",52.148103,21.133795,{"name":"La Patata","brand":"La Patata","amenity":"restaurant","cuisine":"pizza","opening_hours":"Su,Tu-Th 12:30-21:00; Fr-Sa 12:30-22:00","website":"https://lapatata.pl"}],
+["n12865451563",52.117439,21.107126,{"name":"Quattro P","shop":"wine","phone":"+48787677586","website":"https://quattrop.pl","addr:street":"Waflowa","addr:housenumber":"11A"}],
+["w312991974",52.110499,21.113449,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"06:00-02:00","website":"https://mcdonalds.pl/restauracje/mazowieckie/konstancin-jeziorna-bielawa/konstancin-jeziorna-bielawa-ul-warszawska-106","addr:street":"Warszawska","addr:housenumber":"106","outdoor_seating":"yes"}],
+["w953820295",52.133003,21.130046,{"name":"Lody Całkiem Niezłe","amenity":"cafe","cuisine":"ice_cream","phone":"+48 609419289","addr:street":"Ruczaj","addr:housenumber":"4","outdoor_seating":"yes"}]
+]

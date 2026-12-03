@@ -1,0 +1,13 @@
+[
+["n10575020753",54.072688,18.448066,{"name":"Pub & Pizzeria Gusto","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo, Tu 13:00-22:00; We, Th 12:00-22:00; Fr, Sa 12:00-00:00; Su 11:00-22:00","phone":"+48 881 701 801","website":"https://www.restauracje-jedzenie-online.pl/gusto-pub-pizzeria","addr:street":"Księdza Piotra Ściegiennego","addr:housenumber":"1"}],
+["n10646984226",54.072716,18.44952,{"name":"Alko","shop":"alcohol","opening_hours":"Mo-Th 08:00-22:00; Fr-Sa 08:00-23:00","addr:street":"Rzeczna","addr:housenumber":"2A"}],
+["n10671304932",54.07146,18.446282,{"name":"Borys","shop":"alcohol","opening_hours":"Mo-Sa 08:00-23:00","addr:street":"Plac generała Józefa Hallera","addr:housenumber":"12"}],
+["n10678049253",54.068835,18.445673,{"name":"DONER KING KEBAB","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Th 11:00-21:00; Fr-Sa 11:00-21:00","phone":"+48882805355","website":"https://donerkingkebab.pl/index.php/skarszewy/","addr:street":"Kościerska","addr:housenumber":"13B"}],
+["n10709967325",54.072476,18.44958,{"name":"Alkochole Świata","shop":"alcohol","opening_hours":"Mo-Sa 10:00-20:00","addr:street":"Tadeusza Kościuszki","addr:housenumber":"23"}],
+["n10712661418",54.071801,18.446696,{"name":"Galeraia Alkoholi Daria","shop":"alcohol","opening_hours":"Mo-Th 13:00-23:00; Fr, Sa 12:00-01:00; Su 15:00-23:00","addr:street":"Plac generała Józefa Hallera","addr:housenumber":"7"}],
+["n12087484144",54.069331,18.444124,{"name":"Alko","shop":"alcohol","opening_hours":"Mo-Th 08:00-22:00; Fr, Sa 08:00-23:00","addr:street":"Józefa Wybickiego","addr:housenumber":"28"}],
+["n12979193490",54.071506,18.439691,{"name":"JADŁO STACJA u Anki","amenity":"fast_food","phone":"+48 514 249 197","website":"https://www.facebook.com/kupciuszek.37227","addr:street":"Dworcowa","addr:housenumber":"34"}],
+["n14265677020",54.070864,18.444626,{"name":"KEBAB U AMITA","amenity":"fast_food","cuisine":"kebab","phone":"+48 786 697 232","website":"https://www.facebook.com/people/KEBAB-U-AMITA/100082557761414/"}],
+["n4123168409",54.071869,18.444843,{"name":"Restauracja Zamkowa","amenity":"restaurant","cuisine":"regional","addr:street":"Zamkowa"}],
+["n8974489173",54.071441,18.445554,{"name":"Knajpa","amenity":"restaurant","opening_hours":"Mo-Th,Su 11:45-22:00; Fr-Sa 12:00-24:00","outdoor_seating":"yes"}]
+]

@@ -1,0 +1,19 @@
+[
+["a663652286",53.532058,16.014891,{"name":"Sabat","amenity":"restaurant","addr:street":"Adama Mickiewicza","addr:housenumber":"12a"}],
+["n12052624185",53.533749,16.020652,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00; PH 09:00-21:00"}],
+["n12053360293",53.532224,16.014973,{"name":"Nocny","shop":"alcohol"}],
+["n12053360294",53.531901,16.017988,{"name":"Berlin Döner Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n12089342455",53.534097,16.010704,{"name":"Holy Kebab & Grill","amenity":"fast_food","cuisine":"kebab","opening_hours":"24/7","phone":"+48 574 859 473","addr:street":"Generała Władysława Sikorskiego","addr:housenumber":"2","diet:vegan":"yes","diet:vegetarian":"yes"}],
+["n12089342456",53.534402,16.009691,{"name":"PIZZERIA KIJAFA","amenity":"restaurant","cuisine":"pizza","opening_hours":"Fr 15:00-22:00+; Sa 13:00-22:00+; Su 13:00-21:00+","phone":"+48 511 089 827","addr:street":"Stary Rynek","addr:housenumber":"7","diet:vegetarian":"yes"}],
+["n13204944916",53.533845,16.01592,{"name":"Nexus Kebab & Grill","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 10:00-24:00; Su 12:00-23:00","phone":"+48 579 399 517","addr:street":"Czaplinecka","addr:housenumber":"2"}],
+["n3282444818",53.529365,16.011351,{"name":"Wenecja","amenity":"restaurant"}],
+["n3719786825",53.53365,16.014398,{"name":"Mąki gram","amenity":"restaurant","cuisine":"pizza;salad;pasta;wina","opening_hours":"Mo-Th,Su 14:00-22:00; Fr-Sa 14:00-21:00","phone":"+48 784 380 316","addr:street":"Marszałka Józefa Piłsudskiego","addr:housenumber":"29","outdoor_seating":"yes","brewery":"yes"}],
+["n3719787225",53.533645,16.014557,{"name":"Kawiarnia Oliwka","amenity":"cafe","cuisine":"kebab"}],
+["n3719938125",53.533417,16.009999,{"name":"U Kota","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Sa 11:00-17:00"}],
+["n4788664266",53.546745,16.044159,{"name":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0C567-zlocieniec-ul-kosynierow-3-lok-u5-i-lok-u6/"}],
+["n7739953710",53.532552,16.023969,{"name":"Pokusa","amenity":"restaurant","opening_hours":"Mo-Th 12:00-22:00; Fr,Sa 12:00-23:00; Su 12:00-22:00; PH off","phone":"+48 517 866 910","website":"http://www.pokusazlocieniec.pl/"}],
+["n7740110355",53.527569,16.009248,{"name":"U Marty","amenity":"restaurant","opening_hours":"Mo 11:00-19:00; Tu-Su 13:00-22:00; Fr,Sa 13:00-24:00","phone":"+48 505134952"}],
+["n9854188227",53.532744,16.010073,{"name":"Habanero Grill","amenity":"restaurant","cuisine":"burger;kebab;chicken","opening_hours":"Tu-Th 13:00-21:00; Fr-Sa 13:00-22:00; Su 13:00-20:00; PH closed","addr:street":"5 Marca","addr:housenumber":"18b"}],
+["n9962519928",53.532876,16.010343,{"name":"Smile Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["w331826143",53.532058,16.014891,{"name":"Sabat","amenity":"restaurant","addr:street":"Adama Mickiewicza","addr:housenumber":"12a"}]
+]

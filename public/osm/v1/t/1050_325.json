@@ -1,0 +1,17 @@
+[
+["a638890350",52.500063,16.296943,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","addr:street":"Poznańska","addr:housenumber":"96"}],
+["a943785006",52.527019,16.271921,{"name":"Kurczak z rozna","amenity":"fast_food","cuisine":"chicken"}],
+["n10218289906",52.509,16.258554,{"name":"Fabryka Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n11151860324",52.508256,16.251592,{"name":"27 Ekspress Kebap oryginalny Turecki kebap","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 11:00-21:00; Su 12:00-22:00"}],
+["n11151860327",52.50802,16.252065,{"name":"Pniewska Weranda","amenity":"cafe","opening_hours":"Mo off; Tu-Th 10:00-19:00; Fr-Sa 10:00-20:00; Su 13:00-19:00"}],
+["n3134328675",52.521188,16.265361,{"name":"Gościniec Bracki","amenity":"restaurant","cuisine":"polish","phone":"+48 61 29 11 032","website":"www.gosciniecbracki.pl","addr:street":"Wroniecka","addr:housenumber":"14"}],
+["n3515170606",52.509579,16.256369,{"name":"Leonardo","amenity":"restaurant","cuisine":"mediterranean;Śródziemnomorska","opening_hours":"Mo-Fr 12:00-21:00; Sa,Su 12:00-23:00; 12:00-23:00","phone":"+48 61 291 10 32","website":"http://www.rleonardo.pl/","addr:street":"Poznańska","addr:housenumber":"1"}],
+["n4754676528",52.511716,16.255763,{"name":"Monopolowy","shop":"alcohol"}],
+["n5250652628",52.508334,16.255474,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID03009-pniewy-ul-wolnosci-29/"}],
+["n5250652722",52.5095,16.253303,{"name":"Monopolowy","shop":"wine","opening_hours":"Mo-Su 09:00-00:00"}],
+["n7753601298",52.509851,16.254157,{"name":"Zacisze","amenity":"restaurant","cuisine":"polish","phone":"+48612910547","website":"https://www.zaciszepniewy.pl/","addr:street":"Świętego Wawrzyńca","addr:housenumber":"18"}],
+["n7884844901",52.509214,16.257525,{"name":"Zahir Kebab","brand":"Zahir Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Th 11:00-23:00; Fr-Sa 11:00-24:00; Su 12:00-23:00","phone":"+48459566650","website":"http://zahirkebab.pl/","addr:street":"Pocztowa","addr:housenumber":"2f"}],
+["n8105517184",52.508851,16.252085,{"name":"Bar Saigon","amenity":"restaurant","cuisine":"vietnamese"}],
+["w319445175",52.500063,16.296943,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","addr:street":"Poznańska","addr:housenumber":"96"}],
+["w471892503",52.527019,16.271921,{"name":"Kurczak z rozna","amenity":"fast_food","cuisine":"chicken"}]
+]

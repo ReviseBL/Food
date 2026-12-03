@@ -1,0 +1,16 @@
+[
+["a2063300340",51.879473,16.055317,{"name":"Molo cafe","amenity":"cafe"}],
+["a2413890628",51.878698,16.070174,{"name":"Restauracja Sławianka","amenity":"restaurant","phone":"+48 697 997284","outdoor_seating":"no"}],
+["a827597220",51.881126,16.062971,{"name":"Smażalnia ryb","amenity":"restaurant","cuisine":"fish_and_chips","phone":"+48 881 211 136"}],
+["n3474688714",51.879593,16.067408,{"name":"Pizzeria Ale Jazz","amenity":"restaurant","cuisine":"pizza","opening_hours":"Tu-Su 13:00-21:00","addr:street":"Odrodzonego Wojska Polskiego","addr:housenumber":"7"}],
+["n3713659980",51.881208,16.061491,{"name":"Pizzeria Hot Pepper","amenity":"restaurant","cuisine":"pizza","phone":"+48 68 356 62 19","addr:street":"Odrodzonego Wojska Polskiego","addr:housenumber":"17"}],
+["n4208990728",51.878557,16.069622,{"name":"Bar","amenity":"restaurant","addr:street":"Nowy Rynek","addr:housenumber":"36"}],
+["n5964749444",51.87869,16.069097,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Nowy Rynek","addr:housenumber":"30"}],
+["n5999039858",51.88102,16.055596,{"name":"Aquarium Bar & Club","amenity":"bar","addr:street":"Odrodzonego Wojska Polskiego","addr:housenumber":"19"}],
+["n5999039869",51.880186,16.05709,{"name":"Koktajl Bar","amenity":"bar","addr:street":"Odrodzonego Wojska Polskiego","addr:housenumber":"19"}],
+["n5999039871",51.880143,16.057194,{"name":"Jesz Burger","amenity":"fast_food","cuisine":"burger","addr:street":"Odrodzonego Wojska Polskiego","addr:housenumber":"19"}],
+["n5999039872",51.880066,16.057374,{"name":"U Marcina","amenity":"bar","addr:street":"Odrodzonego Wojska Polskiego","addr:housenumber":"19"}],
+["w1031650170",51.879473,16.055317,{"name":"Molo cafe","amenity":"cafe"}],
+["w1206945314",51.878698,16.070174,{"name":"Restauracja Sławianka","amenity":"restaurant","phone":"+48 697 997284","outdoor_seating":"no"}],
+["w413798610",51.881126,16.062971,{"name":"Smażalnia ryb","amenity":"restaurant","cuisine":"fish_and_chips","phone":"+48 881 211 136"}]
+]

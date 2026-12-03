@@ -1,0 +1,15 @@
+[
+["a572876916",54.323663,18.184054,{"name":"Złota Jesień","amenity":"restaurant","cuisine":"regional","addr:street":"Polna","addr:housenumber":"17"}],
+["n10261841025",54.337389,18.198726,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00"}],
+["n11185451650",54.33007,18.183154,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID03518-kartuzy-bursztynowa-3/","addr:street":"Bursztynowa","addr:housenumber":"3"}],
+["n11697601265",54.324964,18.19166,{"name":"Fitny Kuch","amenity":"cafe","cuisine":"cake;coffee_shop;dessert","opening_hours":"Tu 11:00-16:00, We 11:00-19:00, Th 11:00-19:00,Fr 11:00-19:00, Sa 11:00-19:00, Su 11:00-19:00","phone":"+48 663 228 112","website":"https://fitnykuch.pl/","addr:street":"Zamkowa","addr:housenumber":"39A","diet:vegan":"yes","diet:vegetarian":"yes","outdoor_seating":"no"}],
+["n7148043997",54.322174,18.190775,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n7707273509",54.334436,18.196897,{"name":"Italiana","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 12:00-21:00","phone":"+48 58 694 60 49","website":"https://www.pizzeriaitaliana.pl/","addr:street":"Plac Świętego Brunona","addr:housenumber":"3"}],
+["n7864759373",54.32424,18.190744,{"name":"Pizzeria Leone","amenity":"restaurant","cuisine":"pizza","opening_hours":"12:00-21:00","phone":"+48 666 579 381","website":"https://leonekartuzy.pl/","addr:street":"Zamkowa","addr:housenumber":"45"}],
+["n8405331053",54.335937,18.191785,{"name":"Pod Refektarzem","amenity":"cafe"}],
+["n9035582936",54.332448,18.198289,{"name":"Drink","shop":"alcohol","opening_hours":"06:00-00:00"}],
+["n9049906177",54.33222,18.198375,{"name":"Pretekst","amenity":"pub","opening_hours":"Tu 18:00-24:00; We-Fr 00:00-02:00,18:00-24:00; Sa 00:00-04:00,18:00-24:00; Su 00:00-04:00","phone":"+48 660 076 312","website":"https://www.facebook.com/pretekst.kartuzy/","addr:street":"Jeziorna","addr:housenumber":"11D","outdoor_seating":"no"}],
+["n9061886332",54.33786,18.187237,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID04217-kartuzy-wzgorze-wolnosci-6/"}],
+["n9425033231",54.333235,18.199102,{"name":"Restauracja Kaszubska","amenity":"restaurant","cuisine":"regional;polish","opening_hours":"Mo-Sa 09:00-21:00; Su 11:00-20:00","phone":"+48 58 681 21 15","website":"https://goscinieckaszubski.pl/restauracja/","addr:street":"Parkowa","addr:housenumber":"4"}],
+["w286438458",54.323663,18.184054,{"name":"Złota Jesień","amenity":"restaurant","cuisine":"regional","addr:street":"Polna","addr:housenumber":"17"}]
+]

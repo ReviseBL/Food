@@ -1,0 +1,11 @@
+[
+["a2478939190",50.188741,20.298556,{"name":"Bistro Domowe Obiadki","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Fr 09:00-17:00","phone":"+48 782 019 789","addr:street":"Mikołaja Kopernika","addr:housenumber":"15A"}],
+["n2843110355",50.191072,20.295724,{"name":"Tadeusz Hotel Restauracja","amenity":"restaurant","opening_hours":"Mo-Th 11:00-19:00, Fr-Su 11:00-22:00","phone":"+48 12 386 00 66","addr:street":"3 Maja","addr:housenumber":"82A"}],
+["n2843110356",50.19108,20.295464,{"name":"Warsztat Smaków Restauracja& Koktail Bar","amenity":"restaurant","opening_hours":"Su-Th 12:00-22:00, Fr-Sa 12:00-00:00","phone":"+48 692 192 000","website":"https://www.instagram.com/warsztat_smakow/","addr:street":"3 Maja","addr:housenumber":"82B","diet:vegetarian":"yes"}],
+["n3356544936",50.191438,20.296087,{"name":"Hot Chicken Rarytas","amenity":"fast_food","cuisine":"burger","phone":"+48 731 468 468","addr:street":"3 Maja","addr:housenumber":"84"}],
+["n3362199544",50.193554,20.288636,{"name":"Muzealna","amenity":"cafe","cuisine":"regional;pizza","opening_hours":"Mo-Sa 11:00-22:00; Su 10:00-22:00","phone":"+48 12 386 1385","website":"http://muzealna.eu","addr:street":"Rynek","addr:housenumber":"18"}],
+["n3396856546",50.192002,20.292976,{"name":"Mini Bar Kakadu","amenity":"restaurant","phone":"+48 12 3861645","addr:street":"3 Maja","addr:housenumber":"50"}],
+["n7581499662",50.191015,20.299471,{"name":"Hozat Kebab","amenity":"fast_food","cuisine":"kebab","website":"https://www.hozatkebab.com/"}],
+["n8568147404",50.190976,20.297257,{"name":"Kebab Bar","amenity":"fast_food","cuisine":"kebab","addr:street":"3 Maja","addr:housenumber":"32"}],
+["w1239469595",50.188741,20.298556,{"name":"Bistro Domowe Obiadki","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Fr 09:00-17:00","phone":"+48 782 019 789","addr:street":"Mikołaja Kopernika","addr:housenumber":"15A"}]
+]

@@ -1,0 +1,9 @@
+[
+["a402164448",52.509453,16.755674,{"name":"Bistro Kurczak","amenity":"fast_food","cuisine":"chicken;diner;polish;grill","opening_hours":"Mo-Fr 11:00-18:00; Sa 10:00-15:00; Su off","phone":"+48731687097","addr:street":"Golęcińska","addr:housenumber":"2"}],
+["n10157443296",52.51259,16.751918,{"name":"Beef House","amenity":"restaurant"}],
+["n10157443297",52.51254,16.751664,{"name":"Lavoro Italiano","amenity":"restaurant","cuisine":"pizza"}],
+["n1889580578",52.511971,16.751665,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID05529-rokietnica-ul-pocztowa-2c/"}],
+["n1889580594",52.507136,16.755664,{"name":"Aroma","operator":"Patryk Dziamski","amenity":"restaurant","cuisine":"burger;steak_house","opening_hours":"Mo-Th 12:00-20:00; Fr,Sa 12:00-23:00; Su 12:00-19:00","phone":"+48 887 887 905","website":"http://restauracja-rokitnik.pl","addr:street":"Golęcińska","addr:housenumber":"16"}],
+["n2084990638",52.512032,16.751587,{"name":"Pod Gruszą","amenity":"restaurant"}],
+["w201082224",52.509453,16.755674,{"name":"Bistro Kurczak","amenity":"fast_food","cuisine":"chicken;diner;polish;grill","opening_hours":"Mo-Fr 11:00-18:00; Sa 10:00-15:00; Su off","phone":"+48731687097","addr:street":"Golęcińska","addr:housenumber":"2"}]
+]

@@ -1,0 +1,16 @@
+[
+["a364267044",52.332935,16.811519,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n10572430958",52.335862,16.807162,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n10572430976",52.338729,16.81508,{"name":"Bistro Karo","amenity":"fast_food","cuisine":"chicken"}],
+["n14135842425",52.33792,16.816469,{"name":"Żabka","shop":"convenience","opening_hours":"06:00-23:00"}],
+["n1919993542",52.334963,16.807195,{"name":"Armando","amenity":"restaurant","cuisine":"italian;pizza","website":"http://www.restauracja-aleksandra.pl","addr:street":"Poznańska","addr:housenumber":"1"}],
+["n3854147435",52.335811,16.806992,{"name":"Restauracja Aleksandra","amenity":"restaurant","cuisine":"regional","phone":"+48618107750","website":"http://www.restauracja-aleksandra.pl"}],
+["n5780371237",52.339202,16.800031,{"name":"Pracownia Pizzy","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th 11:00-22:00; Fr-Sa 11:00-23:00; Su 12:00-22:00","phone":"+48 500 777 946","website":"https://www.komorniki.pracowniapizzy.pl/"}],
+["n6525008257",52.338686,16.834327,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","addr:street":"Żabikowska","addr:housenumber":"38"}],
+["n6597653481",52.336388,16.824154,{"name":"SmaczneGO","amenity":"fast_food","cuisine":"chicken;burger;kebab;regional;international","opening_hours":"Mo-Sa 10:00-19:00; Su 12:00-18:00","phone":"+48570490333","website":"https://smacznego-komorniki.eatbu.com/?lang=pl","addr:street":"Komornicka","addr:housenumber":"75 b"}],
+["n6615098305",52.337677,16.813171,{"name":"The Dublin Inn","amenity":"pub","opening_hours":"We,Th 13:00-20:00; Fr,Sa 13:00-22:00; Su 13:00-18:00","phone":"+48601858242","addr:street":"Poznańska","addr:housenumber":"48","brewery":"yes;Guinness"}],
+["n6674166635",52.339843,16.800038,{"name":"Duży Ben","shop":"alcohol","opening_hours":"Mo-Sa 06:00-22:00"}],
+["n7258239480",52.346039,16.826908,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID07577-komorniki-ul-daimlera-gottlieba-3/","addr:street":"Gottlieba Daimlera","addr:housenumber":"3"}],
+["n9576059923",52.326061,16.845591,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID0A699-wiry-ul-komornicka-89/"}],
+["w182133522",52.332935,16.811519,{"name":"Żabka","brand":"Żabka","shop":"convenience"}]
+]

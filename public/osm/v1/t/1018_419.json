@@ -1,0 +1,10 @@
+[
+["n12338686263",50.941482,20.955346,{"name":"Pizza Fantazja","amenity":"restaurant","cuisine":"pizza"}],
+["n12338686264",50.941004,20.955077,{"name":"Döner Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n12338686271",50.941131,20.957538,{"name":"Smaki Regionu Świętokrzyskiego","amenity":"restaurant","phone":"+48 697 231 901","addr:street":"Plac Żwirki","addr:housenumber":"5"}],
+["n12338686278",50.940776,20.957276,{"name":"Kebab point","amenity":"fast_food","cuisine":"kebab"}],
+["n12338686279",50.94066,20.957654,{"name":"Bistro Ciepłe Smaki","amenity":"restaurant"}],
+["n2838360013",50.941369,20.95528,{"name":"Korfu","amenity":"bar"}],
+["n7041011585",50.94056,20.958741,{"name":"Sklep u Zbyszka","shop":"beverages","opening_hours":"Mo-Su 06:00-21:00"}],
+["n7943090985",50.94066,20.958434,{"name":"Żabka","brand":"Żabka","shop":"convenience"}]
+]

@@ -1,0 +1,9 @@
+[
+["a811213414",49.769181,21.4146,{"name":"Brooklyn","amenity":"restaurant"}],
+["a987088646",49.792885,21.414855,{"name":"Palma de Mirette","amenity":"nightclub","addr:housenumber":"37","addr:place":"Krajowice"}],
+["n634625522",49.781528,21.421948,{"name":"Zajazd Pod Goleszem","amenity":"pub","phone":"+48134457087","addr:street":"Krakowska","addr:housenumber":"112"}],
+["n634625560",49.784695,21.419881,{"name":"Zajazd Pod Skałą","amenity":"pub","phone":"+48662452770","addr:housenumber":"68","addr:place":"Krajowice"}],
+["n7046384511",49.781746,21.423961,{"name":"Winnica Golesz","craft":"winery","phone":"+48 503193392","website":"www.winnica.golesz.pl"}],
+["w405606707",49.769181,21.4146,{"name":"Brooklyn","amenity":"restaurant"}],
+["w493544323",49.792885,21.414855,{"name":"Palma de Mirette","amenity":"nightclub","addr:housenumber":"37","addr:place":"Krajowice"}]
+]

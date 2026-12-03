@@ -1,0 +1,7 @@
+[
+["a1700285690",53.069174,21.529832,{"name":"Pizzeria Santorini","amenity":"restaurant","opening_hours":"Mo-Th 11:00-22:00; Fr-Sa 11:00-24:00","phone":"+48533600663","addr:street":"Średnia","addr:housenumber":"5"}],
+["a272128008",53.05712,21.52848,{"name":"Zajazd Hubus","amenity":"restaurant","addr:street":"Warszawska","addr:housenumber":"48"}],
+["n12119751393",53.066936,21.53454,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0B666-olszewo-borki-ul-broniewskiego-2b/"}],
+["w136064004",53.05712,21.52848,{"name":"Zajazd Hubus","amenity":"restaurant","addr:street":"Warszawska","addr:housenumber":"48"}],
+["w850142845",53.069174,21.529832,{"name":"Pizzeria Santorini","amenity":"restaurant","opening_hours":"Mo-Th 11:00-22:00; Fr-Sa 11:00-24:00","phone":"+48533600663","addr:street":"Średnia","addr:housenumber":"5"}]
+]

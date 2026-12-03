@@ -1,0 +1,10 @@
+[
+["a2677848686",53.906298,15.201897,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-02:00","phone":"+48 532 440 456","website":"https://mcdonalds.pl/restauracje/zachodniopomorskie/gryfice/gryfice-ul-starogrodzka-23a","addr:street":"Starogrodzka","addr:housenumber":"23A","outdoor_seating":"yes"}],
+["n10221504465",53.914028,15.211673,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00"}],
+["n13119773240",53.915229,15.202303,{"name":"Pittsburg","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Sa 12:00-21:00; Su 14:00-21:00","phone":"+48 574 909 808","website":"https://pittsburg.pl/","addr:street":"Klasztorna","addr:housenumber":"13A"}],
+["n13609664632",53.914735,15.210529,{"name":"Gastrofaza","amenity":"fast_food","phone":"+48785281023"}],
+["n13691311417",53.915471,15.207286,{"name":"Bawialnia z kawiarnią Gryfice","amenity":"cafe","opening_hours":"Mo-Fr 11:00-18:00; Sa-Su 10:00-18:00","phone":"+48 515 513 266","addr:street":"Bankowa","addr:housenumber":"4"}],
+["n4466902794",53.915569,15.206864,{"name":"Lucyfer Pizza & Pasta","amenity":"restaurant","cuisine":"pasta;pizza;ice_cream","phone":"+48913845969","website":"https://www.pizzerialucyfer.pl/","addr:street":"Jana Dąbskiego"}],
+["n9141426243",53.91556,15.20751,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00","website":"https://www.zabka.pl/znajdz-sklep/ID0C993-gryfice-ul-jana-dabskiego-12/"}],
+["w1338924343",53.906298,15.201897,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-02:00","phone":"+48 532 440 456","website":"https://mcdonalds.pl/restauracje/zachodniopomorskie/gryfice/gryfice-ul-starogrodzka-23a","addr:street":"Starogrodzka","addr:housenumber":"23A","outdoor_seating":"yes"}]
+]

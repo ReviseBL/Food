@@ -1,0 +1,16 @@
+[
+["a192187168",50.731238,15.818953,{"name":"Moravanka","amenity":"restaurant","shop":"beverages"}],
+["n10557668900",50.747059,15.824486,{"name":"Bufet","amenity":"fast_food","cuisine":"polish","opening_hours":"Mo-Su 09:00-18:00","website":"https://schroniskookraj.pl/untitled5.html"}],
+["n13970694182",50.746613,15.820787,{"name":"SKiMU House","amenity":"restaurant","website":"https://www.skimu.cz/lyzarske-stredisko/sluzby/skimu-house","outdoor_seating":"yes"}],
+["n13970694498",50.747749,15.823333,{"name":"Amelkowa chata","amenity":"restaurant"}],
+["n292592404",50.746064,15.822105,{"name":"Pomezní bouda","amenity":"restaurant"}],
+["n4008111008",50.744626,15.820561,{"name":"Bouda Malá Úpa","amenity":"restaurant","website":"https://boudamalaupa.cz/","addr:housenumber":"136","addr:place":"Horní Malá Úpa"}],
+["n4008111010",50.745123,15.82131,{"name":"Hořec","amenity":"restaurant","addr:housenumber":"112","addr:place":"Horní Malá Úpa"}],
+["n4008111074",50.745529,15.821825,{"name":"Pivovar Trautenberk","amenity":"restaurant","craft":"brewery","opening_hours":"Mo-Th 10:00-22:00; Fr,Sa 10:00-23:00; Su 10:00-21:00","contact:phone":"+420733746444","website":"https://www.pivovartrautenberk.cz/","addr:housenumber":"87","addr:place":"Horní Malá Úpa","microbrewery":"yes"}],
+["n656463067",50.727857,15.817604,{"name":"U dědka a báby","amenity":"restaurant","addr:housenumber":"132","addr:place":"Dolní Malá Úpa"}],
+["n656463247",50.743926,15.818956,{"name":"Lesní zátiší","amenity":"restaurant","opening_hours":"Mo-Su 10:00-23:00","phone":"+420 737776339","website":"https://www.lesni-zatisi.eu/","addr:housenumber":"110","addr:place":"Horní Malá Úpa"}],
+["n656464518",50.712738,15.834395,{"name":"Lysečinská bouda","amenity":"restaurant","opening_hours":"Mo-Su 10:00-22:00","addr:housenumber":"51","addr:place":"Horní Lysečiny","microbrewery":"no"}],
+["n656467834",50.71385,15.834836,{"name":"Horská chata Poutník","amenity":"restaurant","addr:housenumber":"39","addr:place":"Horní Lysečiny","microbrewery":"no"}],
+["n7075711713",50.745573,15.821425,{"name":"Chata Hradečanka","amenity":"restaurant","cuisine":"italian;pizza;coffee;wine","opening_hours":"Mo-Su 11:00-22:00","phone":"+420 737 282 668","website":"https://www.hradecanka.cz/","addr:street":"Horní Malá Úpa","addr:housenumber":"41"}],
+["w96093584",50.731238,15.818953,{"name":"Moravanka","amenity":"restaurant","shop":"beverages"}]
+]

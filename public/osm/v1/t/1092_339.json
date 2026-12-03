@@ -1,0 +1,13 @@
+[
+["a586392898",54.622958,16.986784,{"name":"Karczma u Julki","amenity":"restaurant","cuisine":"fish_and_chips;regional","opening_hours":"Mo-Su 09:00+","phone":"+48 59 846 13 33","addr:street":"Promenada Słońca","addr:housenumber":"10"}],
+["a586392902",54.623136,16.987363,{"name":"Chyba Ryba","operator":"\"GASTRO-BUD\" Łukasz Tyszkiewicz","amenity":"restaurant","cuisine":"cake;coffee_shop;fish;fish_and_chips;pancake;pasta;pizza","opening_hours":"Mo-Su 12:00-21:00","addr:street":"Promenada Słońca","addr:housenumber":"6","outdoor_seating":"yes"}],
+["a744198256",54.62283,16.985951,{"name":"Klaja Cafee","amenity":"cafe","cuisine":"ice_cream","addr:street":"Spacerowa","addr:housenumber":"1","outdoor_seating":"yes"}],
+["a744198482",54.622928,16.986281,{"name":"Smażalnia ryb \"U Bolka\"","amenity":"fast_food","cuisine":"fish_and_chips","opening_hours":"Mo-Su 11:00-21:00","phone":"+48 604 230 282","outdoor_seating":"yes"}],
+["n1391560954",54.623259,16.985738,{"name":"Murena","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Sa 10:00-20:00"}],
+["n1391560979",54.623897,16.985401,{"name":"Pod Sosnami","amenity":"restaurant","cuisine":"pizza;regional","opening_hours":"Mo-Su 12:00-21:00"}],
+["n7704873691",54.623804,16.98545,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID06976-poddabie-ul-spacerowa-19/"}],
+["w293196449",54.622958,16.986784,{"name":"Karczma u Julki","amenity":"restaurant","cuisine":"fish_and_chips;regional","opening_hours":"Mo-Su 09:00+","phone":"+48 59 846 13 33","addr:street":"Promenada Słońca","addr:housenumber":"10"}],
+["w293196451",54.623136,16.987363,{"name":"Chyba Ryba","operator":"\"GASTRO-BUD\" Łukasz Tyszkiewicz","amenity":"restaurant","cuisine":"cake;coffee_shop;fish;fish_and_chips;pancake;pasta;pizza","opening_hours":"Mo-Su 12:00-21:00","addr:street":"Promenada Słońca","addr:housenumber":"6","outdoor_seating":"yes"}],
+["w372099128",54.62283,16.985951,{"name":"Klaja Cafee","amenity":"cafe","cuisine":"ice_cream","addr:street":"Spacerowa","addr:housenumber":"1","outdoor_seating":"yes"}],
+["w372099241",54.622928,16.986281,{"name":"Smażalnia ryb \"U Bolka\"","amenity":"fast_food","cuisine":"fish_and_chips","opening_hours":"Mo-Su 11:00-21:00","phone":"+48 604 230 282","outdoor_seating":"yes"}]
+]

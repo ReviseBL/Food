@@ -1,0 +1,13 @@
+[
+["a149726928",50.757061,15.635832,{"name":"Josefova bouda","amenity":"restaurant","phone":"+420 499 523329","website":"http://www.josefovabouda.cz/indexGE.html","addr:housenumber":"194","addr:place":"Špindlerův Mlýn"}],
+["a62252166",50.769231,15.60675,{"name":"Moravská bouda","amenity":"restaurant","cuisine":"regional","outdoor_seating":"yes"}],
+["a62252168",50.769705,15.605306,{"name":"Dvořákova bouda","amenity":"restaurant","cuisine":"regional","outdoor_seating":"yes"}],
+["a62256304",50.758892,15.633905,{"name":"Erlebachova bouda","amenity":"restaurant","phone":"+420 499 523329","website":"https://www.erlebachovabouda.cz/","addr:housenumber":"109","addr:place":"Špindlerův Mlýn"}],
+["n13970697333",50.75928,15.63181,{"name":"Vojenská ozdravovna Malý Šišák","amenity":"restaurant","website":"https://www.volareza.cz/vz-bedrichov-maly-sisak/","outdoor_seating":"yes"}],
+["n3620568252",50.762092,15.635303,{"name":"Špindlerova bouda","amenity":"restaurant","cuisine":"regional;pasta;czech","outdoor_seating":"yes"}],
+["n6262219420",50.76332,15.63951,{"name":"Górski Bufet","amenity":"restaurant","opening_hours":"08:00-20:00"}],
+["w31126083",50.769231,15.60675,{"name":"Moravská bouda","amenity":"restaurant","cuisine":"regional","outdoor_seating":"yes"}],
+["w31126084",50.769705,15.605306,{"name":"Dvořákova bouda","amenity":"restaurant","cuisine":"regional","outdoor_seating":"yes"}],
+["w31128152",50.758892,15.633905,{"name":"Erlebachova bouda","amenity":"restaurant","phone":"+420 499 523329","website":"https://www.erlebachovabouda.cz/","addr:housenumber":"109","addr:place":"Špindlerův Mlýn"}],
+["w74863464",50.757061,15.635832,{"name":"Josefova bouda","amenity":"restaurant","phone":"+420 499 523329","website":"http://www.josefovabouda.cz/indexGE.html","addr:housenumber":"194","addr:place":"Špindlerův Mlýn"}]
+]

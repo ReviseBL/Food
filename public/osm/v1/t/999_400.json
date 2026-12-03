@@ -1,0 +1,19 @@
+[
+["a2818527866",49.995027,20.034879,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","addr:street":"Krakowska","addr:housenumber":"14K"}],
+["a648044348",49.98922,20.047144,{"name":"Sharma Indian Restaurant","amenity":"restaurant","addr:street":"Edwarda Dembowskiego","addr:housenumber":"38"}],
+["n10592543611",49.97029,20.043037,{"name":"Nutetes Cafe & Pizza","amenity":"cafe","opening_hours":"Mo-Fr 09:00-19:00; Sa,Su 10:00-20:00"}],
+["n12923163565",49.991307,20.040609,{"name":"kebab 360","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 12:00-22:00; Su 11:00-21:50"}],
+["n13364109366",49.973492,20.040805,{"name":"W.PUNKT","amenity":"fast_food","cuisine":"kebab;burger","opening_hours":"Mo-Su 12:00-21:00","phone":"+48 536 723 793","addr:housenumber":"1","addr:place":"Siercza"}],
+["n13364194980",49.970096,20.036884,{"name":"Pizzeria Da Vinci","amenity":"fast_food","cuisine":"pizza","opening_hours":"Mo-Su 12:00-21:00","phone":"+48 796 595 525","website":"pizzeriadavinci-glk.pl","addr:housenumber":"429","addr:place":"Siercza"}],
+["n13747623127",49.998392,20.022591,{"name":"SushiKushi","amenity":"restaurant","cuisine":"sushi"}],
+["n1882983217",49.987971,20.041934,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 11:00-19:00","addr:housenumber":"3e","addr:place":"Osiedle Karola Szymanowskiego"}],
+["n1883009473",49.99228,20.044557,{"name":"PSS Społem","shop":"alcohol","opening_hours":"Mo-Fr 06:00-19:00; Sa 07:00-16:00"}],
+["n1883534961",49.989912,20.033122,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Fr 06:30-21:00; Sa 08:00-21:00; Su 12:00-16:00"}],
+["n8110987548",49.969244,20.011084,{"name":"Restauracja \"Dobczyckie Przysmaki\"","amenity":"restaurant"}],
+["n8110987550",49.969443,20.012135,{"name":"Restauracjal Vinnica","amenity":"restaurant","phone":"+48 885 588 655","website":"https://hotelvinnica.pl/","addr:housenumber":"1","addr:place":"Sygneczów"}],
+["n8444824389",49.990785,20.046896,{"name":"Thai Cooking","amenity":"restaurant","cuisine":"asian","opening_hours":"Mo,We,Th 11:00-21:00; Tu 11:00-20:00; Fr-Su 11:00-22:00","phone":"+48 881 714 319","addr:street":"Edwarda Dembowskiego","addr:housenumber":"60","diet:vegan":"yes","diet:vegetarian":"yes"}],
+["n8914324968",49.99103,20.046757,{"name":"Połamane Smaki","amenity":"restaurant"}],
+["n9402527684",49.971906,20.042534,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 10:00-22:00","addr:housenumber":"170","addr:place":"Siercza"}],
+["w1409263933",49.995027,20.034879,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","addr:street":"Krakowska","addr:housenumber":"14K"}],
+["w324022174",49.98922,20.047144,{"name":"Sharma Indian Restaurant","amenity":"restaurant","addr:street":"Edwarda Dembowskiego","addr:housenumber":"38"}]
+]

@@ -1,0 +1,16 @@
+[
+["a2405804616",51.403688,19.72355,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/lodzkie/piotrkow-trybunalski/piotrkow-trybunalski-ul-sulejowska-49","addr:street":"Sulejowska","addr:housenumber":"49"}],
+["a476604992",51.405484,19.739293,{"name":"Żabka","shop":"convenience","addr:street":"Wierzeje","addr:housenumber":"30"}],
+["a736331124",51.408467,19.706864,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Wyzwolenia","addr:housenumber":"28/30"}],
+["n10688923859",51.410038,19.707445,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Władysława Broniewskiego","addr:housenumber":"4"}],
+["n11297497383",51.41006,19.707689,{"name":"Pizzeria 105","brand":"Pizzeria 105","amenity":"restaurant","cuisine":"pizza","addr:street":"Władysława Broniewskiego","addr:housenumber":"4/4"}],
+["n14231058451",51.414213,19.710788,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n4876706124",51.448275,19.747583,{"name":"Restauracja \"Dworek Pod Dębami\"","amenity":"restaurant","opening_hours":"Mo-Sa 10:00-21:30; Su 10:00-19:00","phone":"+48 44 732 38 25","website":"http://www.dworek-pod-debami.pl"}],
+["n6638571263",51.40849,19.703251,{"name":"Fabryka","amenity":"cafe","opening_hours":"Mo-Sa 08:00-20:00"}],
+["n8677292382",51.410512,19.713196,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n8677292517",51.403978,19.713622,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n9711459912",51.40561,19.704795,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0A312-piotrkow-trybunalski-ul-sulejowska-5/","addr:street":"Sulejowska","addr:housenumber":"3"}],
+["w1202902308",51.403688,19.72355,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/lodzkie/piotrkow-trybunalski/piotrkow-trybunalski-ul-sulejowska-49","addr:street":"Sulejowska","addr:housenumber":"49"}],
+["w238302496",51.405484,19.739293,{"name":"Żabka","shop":"convenience","addr:street":"Wierzeje","addr:housenumber":"30"}],
+["w368165562",51.408467,19.706864,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Wyzwolenia","addr:housenumber":"28/30"}]
+]

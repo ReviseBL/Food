@@ -1,0 +1,19 @@
+[
+["a1309238746",50.176663,20.982368,{"name":"Żabka","shop":"convenience","addr:street":"Grunwaldzka","addr:housenumber":"18"}],
+["a1533723970",50.180262,20.97607,{"name":"Imbirowa","amenity":"restaurant"}],
+["a717550700",50.174046,20.986532,{"name":"Amir Kebab","amenity":"restaurant","opening_hours":"Mo-Sa 10:00-22:00","phone":"+48 696 327 998","website":"https://www.amir-kebab.pl/","addr:street":"Kościelna","addr:housenumber":"8"}],
+["a784095134",50.173288,20.982529,{"name":"Per Tutti","amenity":"restaurant","cuisine":"italian","phone":"+48 14 307 07 17","addr:street":"1 Maja","addr:housenumber":"4"}],
+["a917316188",50.176412,20.996383,{"name":"Kuchnia Chińska i Wietnamska","amenity":"restaurant","cuisine":"chinese","opening_hours":"Mo-Fr 09:30-20:00","addr:street":"Jagiellońska"}],
+["n11049210447",50.175193,20.989345,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n12336526442",50.174815,20.985059,{"name":"Al.Capone","shop":"alcohol"}],
+["n2732501720",50.170258,20.984815,{"name":"Powiśle","amenity":"restaurant","cuisine":"international","opening_hours":"07:00-22:00","phone":"+48146570100","website":"https://www.dabrowa.cristalpark.pl/restauracja/","addr:street":"Sportowa","addr:housenumber":"2a","outdoor_seating":"yes","brewery":"yes"}],
+["n3604852660",50.179464,20.987202,{"name":"Restauracja Gil","amenity":"restaurant","cuisine":"italian,pizza","opening_hours":"Mo-Su 10:00-22:00","phone":"+48 695 99 29 79","website":"http://restauracjagl.pl/index.html","addr:street":"Majora Henryka Sucharskiego","addr:housenumber":"9"}],
+["n3604933634",50.178023,20.983024,{"name":"Dragon","amenity":"restaurant","cuisine":"oriental","opening_hours":"Mo-Fr 10:00-22:00","phone":"+48 14 642 42 30","addr:street":"Majora Henryka Sucharskiego","addr:housenumber":"8"}],
+["n3937550497",50.177023,20.975582,{"name":"Tiramisiu","amenity":"cafe","opening_hours":"Mo-Fr  08:00-17:00,Sa 10:00-17:00,Su 10:00-15:00","addr:street":"Szpitalna","addr:housenumber":"1"}],
+["n577437259",50.175579,20.986853,{"name":"Ateńska","amenity":"restaurant","cuisine":"pizza","phone":"+48146425550","addr:street":"Berka Joselewicza","addr:housenumber":"4"}],
+["w358775350",50.174046,20.986532,{"name":"Amir Kebab","amenity":"restaurant","opening_hours":"Mo-Sa 10:00-22:00","phone":"+48 696 327 998","website":"https://www.amir-kebab.pl/","addr:street":"Kościelna","addr:housenumber":"8"}],
+["w392047567",50.173288,20.982529,{"name":"Per Tutti","amenity":"restaurant","cuisine":"italian","phone":"+48 14 307 07 17","addr:street":"1 Maja","addr:housenumber":"4"}],
+["w458658094",50.176412,20.996383,{"name":"Kuchnia Chińska i Wietnamska","amenity":"restaurant","cuisine":"chinese","opening_hours":"Mo-Fr 09:30-20:00","addr:street":"Jagiellońska"}],
+["w654619373",50.176663,20.982368,{"name":"Żabka","shop":"convenience","addr:street":"Grunwaldzka","addr:housenumber":"18"}],
+["w766861985",50.180262,20.97607,{"name":"Imbirowa","amenity":"restaurant"}]
+]

@@ -1,0 +1,14 @@
+[
+["a1544192686",54.013042,17.924539,{"name":"Weranda","amenity":"restaurant"}],
+["a456973240",54.011972,17.940491,{"name":"Zajazd u sołtysa","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo 10:00-17:00; Tu-Su 10:00-18:00","addr:street":"Mariana Mokwy","addr:housenumber":"2"}],
+["a725120098",54.017682,17.911245,{"name":"Stołówka","operator":"Gdańska Stocznia Remontowa im. Józefa Piłsudskiego","amenity":"restaurant","addr:housenumber":"10","addr:place":"Czarlina","outdoor_seating":"no"}],
+["a725120482",54.016698,17.924259,{"name":"Niedzwiadek","amenity":"restaurant"}],
+["n13057600142",54.012112,17.935547,{"name":"Przy Zatoczce","amenity":"restaurant","outdoor_seating":"yes"}],
+["n2459708673",54.01081,17.944015,{"name":"Karczma Zagość u Grażki","amenity":"restaurant","cuisine":"regional","addr:street":"Teodory i Izydora Gulgowskich","addr:housenumber":"68","outdoor_seating":"yes"}],
+["n4353778669",54.018679,17.902065,{"name":"U Jarosi","amenity":"fast_food","cuisine":"fish;ice_cream;regional","opening_hours":"Tu-Su 11:00-19:00","outdoor_seating":"yes"}],
+["n5833508380",54.017632,17.91131,{"name":"Tawerna","operator":"Gdańska Stocznia Remontowa im. Józefa Piłsudskiego","amenity":"pub","cuisine":"fast_food;ice_cream","outdoor_seating":"yes"}],
+["w228486620",54.011972,17.940491,{"name":"Zajazd u sołtysa","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo 10:00-17:00; Tu-Su 10:00-18:00","addr:street":"Mariana Mokwy","addr:housenumber":"2"}],
+["w362560049",54.017682,17.911245,{"name":"Stołówka","operator":"Gdańska Stocznia Remontowa im. Józefa Piłsudskiego","amenity":"restaurant","addr:housenumber":"10","addr:place":"Czarlina","outdoor_seating":"no"}],
+["w362560241",54.016698,17.924259,{"name":"Niedzwiadek","amenity":"restaurant"}],
+["w772096343",54.013042,17.924539,{"name":"Weranda","amenity":"restaurant"}]
+]

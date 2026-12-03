@@ -1,0 +1,11 @@
+[
+["a513667348",50.093219,19.299042,{"name":"Zajazd Na Rozdrożu","amenity":"restaurant","addr:street":"Krakowska","addr:housenumber":"86","outdoor_seating":"yes"}],
+["a671256626",50.072062,19.259643,{"name":"Zajazd Magda","amenity":"restaurant","opening_hours":"Mo-Su 08:00-22:00","phone":"+48 661 975 665","website":"https://www.zajazdmagda.pl/","addr:street":"Nowopole","addr:housenumber":"1"}],
+["a808558428",50.07699,19.289946,{"name":"Megalopark","amenity":"restaurant","addr:street":"Stawowa","addr:housenumber":"26"}],
+["n14381884468",50.07212,19.259418,{"name":"ogródek magda","amenity":"food_court"}],
+["n1618303637",50.05183,19.27232,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00","phone":"+48 536 218 763","website":"https://www.zabka.pl/","addr:street":"Nadwiślańska","addr:housenumber":"152"}],
+["n3675330525",50.093164,19.299047,{"name":"Restauracja \"Gościniec Na Rozdrożu\"","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo 10:00-22:00; Tu-Fr 07:00-22:00; Sa 09:00-22:00,Su 11:00-22:00","addr:street":"Krakowska","addr:housenumber":"86"}],
+["w256833674",50.093219,19.299042,{"name":"Zajazd Na Rozdrożu","amenity":"restaurant","addr:street":"Krakowska","addr:housenumber":"86","outdoor_seating":"yes"}],
+["w335628313",50.072062,19.259643,{"name":"Zajazd Magda","amenity":"restaurant","opening_hours":"Mo-Su 08:00-22:00","phone":"+48 661 975 665","website":"https://www.zajazdmagda.pl/","addr:street":"Nowopole","addr:housenumber":"1"}],
+["w404279214",50.07699,19.289946,{"name":"Megalopark","amenity":"restaurant","addr:street":"Stawowa","addr:housenumber":"26"}]
+]

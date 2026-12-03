@@ -1,0 +1,11 @@
+[
+["a628093824",51.087458,19.873834,{"name":"Restauracja Parkowa","amenity":"restaurant","addr:street":"Krakowska","addr:housenumber":"1"}],
+["n10901377169",51.089002,19.870497,{"name":"Sztos mięso","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Su 11:00-21:00","phone":"+48 518 325 346","website":"https://www.facebook.com/sztosmieso/","addr:street":"Trytwa","addr:housenumber":"5"}],
+["n10901402845",51.089045,19.871423,{"name":"Beny Burger","amenity":"fast_food","cuisine":"burger","opening_hours":"Tu-Su 12:00-21:00","phone":"+48 665 479 698","website":"https://m.facebook.com/people/Beny-Burger/100045091190265/","addr:street":"Trytwa","addr:housenumber":"4"}],
+["n12850307448",51.088228,19.8743,{"name":"Monsi Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Su 11:00-23:00","phone":"+48 730 663 777","website":"https://www.monsikebab.pl/"}],
+["n12850351621",51.086566,19.873511,{"name":"Ciao Bella Restaurant","amenity":"restaurant","cuisine":"italian;pizza","opening_hours":"Mo-Su 13:00-22:00","phone":"+48 887 666 997","website":"https://www.facebook.com/CiaoBellaPrzedborz"}],
+["n12850351622",51.086853,19.873676,{"name":"Rejon Smaku - Shoarma & Grill","amenity":"fast_food","opening_hours":"Mo-Su 11:00-21:00","phone":"+48 669 565 048","website":"https://www.facebook.com/people/Rejon-Smaku-Shoarma-Grill/100040630881124/#"}],
+["n12850351624",51.086843,19.874938,{"name":"Fantazja","amenity":"fast_food","cuisine":"pizza","opening_hours":"Mo-Su 14:00-23:00","phone":"+48 664 375 216","website":"https://pizzeriafantazja.pl/"}],
+["n14067554201",51.088822,19.887784,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Fr 06:00-23:00; Sa 06:00-23:00","addr:street":"Konecka","addr:housenumber":"52"}],
+["w314046912",51.087458,19.873834,{"name":"Restauracja Parkowa","amenity":"restaurant","addr:street":"Krakowska","addr:housenumber":"1"}]
+]

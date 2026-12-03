@@ -1,0 +1,7 @@
+[
+["a537744198",50.092378,18.765808,{"name":"Zajazd Kasztelański","amenity":"restaurant","addr:street":"Piastowska","addr:housenumber":"29"}],
+["a537746226",50.079831,18.788999,{"name":"Przystanek Królówka","amenity":"restaurant","cuisine":"pizza","opening_hours":"Tu-Fr 15:00-21:00; Sa 13:00-21:00; Su 13:00-21:00","addr:street":"Ludwika Pisarka","addr:housenumber":"66"}],
+["n918666116",50.092819,18.766292,{"name":"Big Burger","amenity":"fast_food"}],
+["w268872099",50.092378,18.765808,{"name":"Zajazd Kasztelański","amenity":"restaurant","addr:street":"Piastowska","addr:housenumber":"29"}],
+["w268873113",50.079831,18.788999,{"name":"Przystanek Królówka","amenity":"restaurant","cuisine":"pizza","opening_hours":"Tu-Fr 15:00-21:00; Sa 13:00-21:00; Su 13:00-21:00","addr:street":"Ludwika Pisarka","addr:housenumber":"66"}]
+]

@@ -1,0 +1,11 @@
+[
+["a2302449582",54.453903,18.330198,{"name":"Kaszubski Bar Mleczny Jula","amenity":"restaurant","addr:street":"Oliwska","addr:housenumber":"97"}],
+["a448442380",54.454561,18.329165,{"name":"Gosia","amenity":"restaurant","contact:phone":"+48586764540","addr:street":"Oliwska","addr:housenumber":"97"}],
+["a448442594",54.453562,18.340559,{"name":"Karczma","amenity":"restaurant","cuisine":"regional","addr:street":"Oliwska","addr:housenumber":"30"}],
+["n4364333088",54.486451,18.343134,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n8890765262",54.487641,18.342079,{"name":"Chińczyk","amenity":"restaurant","cuisine":"chinese"}],
+["n8890765265",54.453477,18.342787,{"name":"La Morena","amenity":"restaurant","cuisine":"pizza"}],
+["w1151224791",54.453903,18.330198,{"name":"Kaszubski Bar Mleczny Jula","amenity":"restaurant","addr:street":"Oliwska","addr:housenumber":"97"}],
+["w224221190",54.454561,18.329165,{"name":"Gosia","amenity":"restaurant","contact:phone":"+48586764540","addr:street":"Oliwska","addr:housenumber":"97"}],
+["w224221297",54.453562,18.340559,{"name":"Karczma","amenity":"restaurant","cuisine":"regional","addr:street":"Oliwska","addr:housenumber":"30"}]
+]

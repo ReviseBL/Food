@@ -1,0 +1,14 @@
+[
+["a242417824",52.566528,17.826283,{"name":"Pietrak","amenity":"restaurant","addr:street":"Foluska","addr:housenumber":"4"}],
+["a486807814",52.559695,17.81877,{"name":"Czeremcha","amenity":"restaurant","cuisine":"regional","phone":"+48614154386","website":"http://www.hotelczeremcha.pl/","addr:street":"Świętego Jana","addr:housenumber":"20"}],
+["a677967694",52.563632,17.813143,{"name":"Family Food","operator":"Pietrak","amenity":"restaurant","opening_hours":"Mo-Fr 08:00-18:00,Sa-Su 10:00-18:00","addr:street":"Gnieźnieńska","addr:housenumber":"4"}],
+["n2185503649",52.556617,17.818127,{"name":"Pizzeria Sorella","amenity":"fast_food","cuisine":"pizza","addr:street":"Adama Mickiewicza","addr:housenumber":"27"}],
+["n3553353311",52.56126,17.822751,{"name":"Amzis","amenity":"fast_food","cuisine":"pizza","phone":"+48 783 072 200","website":"https://www.facebook.com/pages/AMZIS-pizza-kebab-pod-lipami/"}],
+["n3579863193",52.560066,17.820139,{"name":"Momo Pasta i Pizza","amenity":"restaurant","cuisine":"pizza;pasta","phone":"+48 720 410 007","addr:street":"Świętego Jana","addr:housenumber":"8a"}],
+["n3950066799",52.567517,17.826946,{"name":"Ha - Noi","amenity":"fast_food","cuisine":"asian","opening_hours":"Mo-Su 10:00-22:00","phone":"+48 889 224 228","addr:street":"Foluska","addr:housenumber":"6"}],
+["n4515809044",52.567374,17.823995,{"name":"Qrnik","amenity":"restaurant"}],
+["n4560313815",52.560286,17.821229,{"name":"The King Kebab","amenity":"restaurant","cuisine":"kebab"}],
+["w121208912",52.566528,17.826283,{"name":"Pietrak","amenity":"restaurant","addr:street":"Foluska","addr:housenumber":"4"}],
+["w243403907",52.559695,17.81877,{"name":"Czeremcha","amenity":"restaurant","cuisine":"regional","phone":"+48614154386","website":"http://www.hotelczeremcha.pl/","addr:street":"Świętego Jana","addr:housenumber":"20"}],
+["w338983847",52.563632,17.813143,{"name":"Family Food","operator":"Pietrak","amenity":"restaurant","opening_hours":"Mo-Fr 08:00-18:00,Sa-Su 10:00-18:00","addr:street":"Gnieźnieńska","addr:housenumber":"4"}]
+]

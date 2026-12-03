@@ -1,0 +1,7 @@
+[
+["a851029470",50.59724,17.651056,{"name":"Golden Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Th 10:00-00:00; Fr-Sa 10:00-01:00; Su 11:00-00:00"}],
+["n12705310792",50.595865,17.6524,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00"}],
+["n12705310793",50.595803,17.652534,{"name":"Bistro Dzik i Karp","amenity":"restaurant","cuisine":"regional","opening_hours":"Tu-We 11:30-18:00; Th-Th 11:30-20:00; Fr-Sa 11:30-21:00; Su-Su 11:30-20:00","website":"https://finezja.biz/bistro-finezja","addr:street":"Porcelanowa","addr:housenumber":"12"}],
+["n12705310794",50.592345,17.654016,{"name":"Pizzeria Foreste","amenity":"fast_food","cuisine":"italian;pizza","opening_hours":"Tu-Th 13:00-21:00; Fr-Sa 13:00-22:00; Su-Su 13:00-21:00","phone":"+48 666 919 124","addr:street":"Pocztowa","addr:housenumber":"3/1"}],
+["w425514735",50.59724,17.651056,{"name":"Golden Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Th 10:00-00:00; Fr-Sa 10:00-01:00; Su 11:00-00:00"}]
+]

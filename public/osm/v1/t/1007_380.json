@@ -1,0 +1,12 @@
+[
+["a2925158804",50.365967,19.027827,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Th 07:00-23:00; Fr-Sa 07:00-00:00; Su 08:00-23:00","phone":"+48 537 437 599","addr:street":"Króla Jana III Sobieskiego","addr:housenumber":"271B","outdoor_seating":"yes"}],
+["a438430368",50.365187,19.035622,{"name":"Włoska Wioska","amenity":"restaurant","cuisine":"italian"}],
+["n11331414848",50.39457,19.004931,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n13065005105",50.366452,19.029951,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n13887688503",50.3646,19.036363,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n5896600396",50.362686,19.044211,{"name":"Smaki Miasta","amenity":"fast_food","opening_hours":"Mo-Th 14:00-20:00; Fr 14:00-22:00; Sa 15:00-22:00; Su 16:00-21:00","phone":"+48 737 132 642","website":"https://smakimiasta.com/"}],
+["n8110417319",50.390986,19.031558,{"name":"Szafir Cafe","amenity":"cafe","addr:street":"Generała Tadeusza Kościuszki","addr:housenumber":"218"}],
+["n9875344275",50.364617,19.001006,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["w1462579402",50.365967,19.027827,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Th 07:00-23:00; Fr-Sa 07:00-00:00; Su 08:00-23:00","phone":"+48 537 437 599","addr:street":"Króla Jana III Sobieskiego","addr:housenumber":"271B","outdoor_seating":"yes"}],
+["w219215184",50.365187,19.035622,{"name":"Włoska Wioska","amenity":"restaurant","cuisine":"italian"}]
+]

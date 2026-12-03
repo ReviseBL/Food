@@ -1,0 +1,17 @@
+[
+["a42304543",49.78854,18.7867,{"name":"Stołówka MAJA","amenity":"fast_food","cuisine":"polish"}],
+["a449481448",49.797815,18.786655,{"name":"Restauracja Nova","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 10:00-23:00","phone":"+48 33 8584023","website":"https://www.restauracja-nova.pl/1,strona-glowna.html","addr:street":"Adama Mickiewicza","addr:housenumber":"20"}],
+["a487811144",49.799316,18.789263,{"name":"Gościniec Karet","amenity":"restaurant","cuisine":"regional","phone":"+48 33 853 34 81; +48 33 853 36 81","website":"https://karet-skoczow.pogodzinach.net/","addr:street":"Ustrońska","addr:housenumber":"10"}],
+["a488296380",49.793962,18.789852,{"name":"Bawaria","amenity":"pub","outdoor_seating":"yes"}],
+["a732185002",49.779072,18.781213,{"name":"Bethlehem","amenity":"cafe","opening_hours":"Mo-Sa 07:00-18:00; Su 09:00-20:00","phone":"+48 33 479 38 26","addr:street":"Bładnicka","addr:housenumber":"9","outdoor_seating":"yes"}],
+["n11069371030",49.79836,18.786129,{"name":"Vege","amenity":"restaurant","diet:vegetarian":"only"}],
+["n12638061949",49.788029,18.782457,{"name":"Oliwa","amenity":"restaurant"}],
+["n1439322159",49.790041,18.76223,{"name":"Mini-Bar","amenity":"fast_food"}],
+["n1439322190",49.799352,18.789305,{"name":"Karet","amenity":"restaurant","cuisine":"regional","addr:street":"Ustrońska","addr:housenumber":"10"}],
+["n5835222210",49.753322,18.796817,{"name":"Skalny Młyn","amenity":"restaurant"}],
+["n8119605532",49.798559,18.781933,{"name":"VEGE kuchnia roślinna","amenity":"restaurant","opening_hours":"Mo-Fr 09:00-15:00","phone":"+48787680440","website":"https://vegetotu.pl","addr:street":"Cieszyńska","addr:housenumber":"25","diet:vegan":"yes","diet:vegetarian":"only","outdoor_seating":"yes"}],
+["w224740724",49.797815,18.786655,{"name":"Restauracja Nova","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 10:00-23:00","phone":"+48 33 8584023","website":"https://www.restauracja-nova.pl/1,strona-glowna.html","addr:street":"Adama Mickiewicza","addr:housenumber":"20"}],
+["w243905572",49.799316,18.789263,{"name":"Gościniec Karet","amenity":"restaurant","cuisine":"regional","phone":"+48 33 853 34 81; +48 33 853 36 81","website":"https://karet-skoczow.pogodzinach.net/","addr:street":"Ustrońska","addr:housenumber":"10"}],
+["w244148190",49.793962,18.789852,{"name":"Bawaria","amenity":"pub","outdoor_seating":"yes"}],
+["w366092501",49.779072,18.781213,{"name":"Bethlehem","amenity":"cafe","opening_hours":"Mo-Sa 07:00-18:00; Su 09:00-20:00","phone":"+48 33 479 38 26","addr:street":"Bładnicka","addr:housenumber":"9","outdoor_seating":"yes"}]
+]

@@ -1,0 +1,16 @@
+[
+["a1617340774",49.889899,18.603012,{"name":"Zajazd u Janki","amenity":"restaurant","addr:street":"Juliusza Słowackiego","addr:housenumber":"33i"}],
+["a260271658",49.877722,18.611535,{"name":"Pass Hotel","amenity":"restaurant","cuisine":"regional","opening_hours":"10:00-22:00","addr:street":"Jana Kochanowskiego","addr:housenumber":"39"}],
+["a2915367824",49.877447,18.605121,{"name":"Kebab Sisters","amenity":"fast_food","cuisine":"kebab","phone":"+48511043624"}],
+["a3046898036",49.878832,18.616671,{"name":"Wiadukt Cafe","amenity":"cafe"}],
+["a673402532",49.871221,18.624672,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 05:00-23:00; PH,Su 10:30-19:30","addr:street":"Jana Kochanowskiego","addr:housenumber":"56"}],
+["n10239646997",49.85045,18.633232,{"name":"Gościniec u Noszaka","amenity":"restaurant"}],
+["n11977702094",49.878332,18.602308,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","addr:street":"Juliusza Słowackiego","addr:housenumber":"2A"}],
+["n2331191157",49.881328,18.616237,{"name":"Restauracja Mateo","amenity":"restaurant","website":"https://restauracja-mateo.eatbu.com/?lang=pl","addr:street":"Księdza Antoniego Janusza","addr:housenumber":"21","outdoor_seating":"yes"}],
+["n3437646805",49.879811,18.613226,{"name":"Pizzeria Świstak","amenity":"restaurant","cuisine":"pizza","phone":"+48 32 469 20 04","website":"http://pizza.zebrzydowice.eu"}],
+["w130135829",49.877722,18.611535,{"name":"Pass Hotel","amenity":"restaurant","cuisine":"regional","opening_hours":"10:00-22:00","addr:street":"Jana Kochanowskiego","addr:housenumber":"39"}],
+["w1457683912",49.877447,18.605121,{"name":"Kebab Sisters","amenity":"fast_food","cuisine":"kebab","phone":"+48511043624"}],
+["w1523449018",49.878832,18.616671,{"name":"Wiadukt Cafe","amenity":"cafe"}],
+["w336701266",49.871221,18.624672,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 05:00-23:00; PH,Su 10:30-19:30","addr:street":"Jana Kochanowskiego","addr:housenumber":"56"}],
+["w808670387",49.889899,18.603012,{"name":"Zajazd u Janki","amenity":"restaurant","addr:street":"Juliusza Słowackiego","addr:housenumber":"33i"}]
+]

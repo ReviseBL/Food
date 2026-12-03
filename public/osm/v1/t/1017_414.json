@@ -1,0 +1,13 @@
+[
+["a2783809378",50.87678,20.738982,{"name":"Armageddon Kebab","amenity":"fast_food","cuisine":"kebab","outdoor_seating":"yes"}],
+["n11093855180",50.873471,20.736659,{"name":"Meduza Cedzyna","amenity":"fast_food"}],
+["n11186462330",50.869725,20.735432,{"name":"Hubertus","amenity":"restaurant","opening_hours":"Mo-Fr 14:00-20:00; Sa,Su 12:00-20:00"}],
+["n11805532356",50.86749,20.719867,{"name":"Pizza & Kebab na Kieleckiej","amenity":"fast_food","cuisine":"kebab;pizza","opening_hours":"Mo-Th 12:00-21:00; Fr-Sa 12:00-22:00; Su 13:00-22:00","mobile":"+48 733 244 117"}],
+["n12164214146",50.872474,20.724784,{"name":"Przystań Grill&Bar","amenity":"restaurant","cuisine":"barbecue","phone":"+48 503 161 799"}],
+["n7110472978",50.868651,20.728614,{"name":"Pizzeria Oliwa Cedzyna","amenity":"restaurant","cuisine":"pizza","opening_hours":"Tu-Fr 14:00-22:00; Sa 12:00-22:00; Su 12:00-21:00","addr:street":"Piaskowa","addr:housenumber":"10","outdoor_seating":"yes"}],
+["n9692795602",50.873414,20.736565,{"name":"Panuozzo","amenity":"fast_food","cuisine":"pizza"}],
+["n9692795603",50.873221,20.736361,{"name":"OkiNawa","amenity":"fast_food","opening_hours":"Mo-Sa 12:00-20:00; Su 11:00-20:00"}],
+["n9692795604",50.873108,20.736215,{"name":"kołacze węgierskie","amenity":"fast_food"}],
+["n9839324439",50.868343,20.720621,{"name":"Shot Alkohole","shop":"alcohol"}],
+["w1391904689",50.87678,20.738982,{"name":"Armageddon Kebab","amenity":"fast_food","cuisine":"kebab","outdoor_seating":"yes"}]
+]

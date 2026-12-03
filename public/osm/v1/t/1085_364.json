@@ -1,0 +1,9 @@
+[
+["n11671640938",54.289614,18.220334,{"name":"Bagietka","amenity":"cafe","shop":"bakery","cuisine":"ice_cream","opening_hours":"Mo-Fr 06:30-18:00; Sa 06:30-16:00; Su 10:00-16:00","website":"https://www.bagietka.pl/","addr:street":"Długa","addr:housenumber":"63B","outdoor_seating":"yes"}],
+["n11671640939",54.289634,18.220609,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Długa","addr:housenumber":"63B"}],
+["n13948128895",54.290142,18.226519,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n14293129556",54.289282,18.222026,{"name":"Papa ma papu","amenity":"restaurant","cuisine":"burger","opening_hours":"Tu-Su 12:00-20:00","phone":"+48 507 404 425"}],
+["n3640031034",54.290155,18.224234,{"name":"Dziki Zachód","amenity":"bar","website":"https://kregielniakielpino.pl/","addr:street":"Szkolna","addr:housenumber":"1"}],
+["n3640040777",54.291943,18.229939,{"name":"Pizzeria Monti","amenity":"restaurant","cuisine":"pizza","website":"http://www.pizzeria-monti.pl/","addr:street":"Długa","addr:housenumber":"85a"}],
+["n849460155",54.29198,18.225829,{"name":"Gospodarstwo agroturystyczne \"U Rychertów\"","amenity":"restaurant","phone":"+48 58 6942231","url":"http://www.rychert.gdan.pl/","addr:street":"Starowiejska","addr:housenumber":"14"}]
+]

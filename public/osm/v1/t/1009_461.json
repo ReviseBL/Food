@@ -1,0 +1,6 @@
+[
+["n11124789868",50.479995,23.053997,{"name":"Fresh Kebab 2","amenity":"fast_food","cuisine":"kebab"}],
+["n13897489501",50.479234,23.054212,{"name":"Alkoholove","shop":"alcohol","addr:street":"Górnicza","addr:housenumber":"24"}],
+["n2807718520",50.479761,23.055467,{"name":"Lody z tradycją","amenity":"cafe","cuisine":"regional","opening_hours":"Mo-Su 09:00-20:00","addr:street":"Czesława Mużacza „Selima”","addr:housenumber":"6"}],
+["n8479306505",50.480564,23.055529,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 08:00-22:00"}]
+]

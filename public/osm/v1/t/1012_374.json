@@ -1,0 +1,8 @@
+[
+["a2577832200",50.612271,18.700025,{"name":"Ogródek Letni","amenity":"biergarten","outdoor_seating":"yes","brewery":"yes;various"}],
+["a509023750",50.608249,18.706341,{"name":"Oblacka Przystań","amenity":"restaurant","opening_hours":"Mo-Th 12:00-16:00; Fr-Su 12:00-18:00","phone":"+48 696 060 357","website":"https://oblackaprzystan.pl/","addr:street":"Posmyk","addr:housenumber":"5","diet:vegetarian":"yes"}],
+["n3471191539",50.604028,18.716158,{"name":"Łowisko Leśnica","amenity":"restaurant","cuisine":"fish_and_chips;grill","opening_hours":"Mo-Fr 11:00-19:00; Sa-Su 10:00-19:00","addr:street":"Osiedle Leśnica"}],
+["n5567998163",50.60728,18.710031,{"name":"Mat","amenity":"pub","opening_hours":"Apr-Aug Mo-Th 08:00-20:00; Apr-Aug Fr-Sa 08:00-21:00; Apr-Aug Su 09:00-20:00","phone":"+48 602 190 878","website":"https://www.facebook.com/MAT-sklep-bar-504296263082232/","outdoor_seating":"yes","brewery":"yes"}],
+["w1288916100",50.612271,18.700025,{"name":"Ogródek Letni","amenity":"biergarten","outdoor_seating":"yes","brewery":"yes;various"}],
+["w254511875",50.608249,18.706341,{"name":"Oblacka Przystań","amenity":"restaurant","opening_hours":"Mo-Th 12:00-16:00; Fr-Su 12:00-18:00","phone":"+48 696 060 357","website":"https://oblackaprzystan.pl/","addr:street":"Posmyk","addr:housenumber":"5","diet:vegetarian":"yes"}]
+]

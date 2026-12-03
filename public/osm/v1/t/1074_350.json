@@ -1,0 +1,12 @@
+[
+["a1818354746",53.733132,17.50806,{"name":"Tasso","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Tu off; We-Th 13:00-21:00; Fr-Sa 13:00-22:00; Su 13:00-20:00","phone":"+48575787574","website":"https://tassopizza.pl/","addr:street":"Turystyczna","addr:housenumber":"23"}],
+["n12456839909",53.732624,17.504367,{"name":"Villa Otton","amenity":"restaurant"}],
+["n12887061268",53.703015,17.548609,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0E200-chojnice-ul-kopernika-4a/"}],
+["n2422268739",53.741018,17.511718,{"name":"Bar Rybny","amenity":"bar"}],
+["n2473609153",53.73335,17.510374,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID09536-charzykowy-ul-turystyczna-1-lok-1-i-2/","addr:street":"Turystyczna","addr:housenumber":"1"}],
+["n3160119127",53.712429,17.548283,{"name":"Bar Kawiarnia Fantazja","amenity":"cafe","addr:street":"Leśna","addr:housenumber":"10"}],
+["n4126340388",53.712081,17.544072,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID03558-chojnice-lesna-8a/","addr:street":"Leśna","addr:housenumber":"8"}],
+["n6807878881",53.741115,17.513098,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID06954-charzykowy-ul-krotka-1/"}],
+["n9031623536",53.729866,17.517833,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID09266-charzykowy-ul-skrajna-1/","addr:street":"Skrajna","addr:housenumber":"1"}],
+["w909177373",53.733132,17.50806,{"name":"Tasso","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Tu off; We-Th 13:00-21:00; Fr-Sa 13:00-22:00; Su 13:00-20:00","phone":"+48575787574","website":"https://tassopizza.pl/","addr:street":"Turystyczna","addr:housenumber":"23"}]
+]

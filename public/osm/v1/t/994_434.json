@@ -1,0 +1,16 @@
+[
+["a1045468336",49.718543,21.715093,{"name":"Sason Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n10312718466",49.703799,21.723754,{"name":"Na Polance","amenity":"cafe"}],
+["n10574691208",49.711873,21.729002,{"name":"Zdrowy Soczek","shop":"beverages"}],
+["n10931175970",49.717064,21.71584,{"name":"Chang","amenity":"restaurant","cuisine":"asian","outdoor_seating":"no"}],
+["n12124929433",49.703557,21.722666,{"name":"Bafra Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n13455795824",49.709782,21.728459,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n9399163793",49.718355,21.715817,{"name":"U Ciebie czy u mnie","amenity":"restaurant","addr:street":"Rzeszowska","addr:housenumber":"1"}],
+["n9399171219",49.701526,21.745263,{"name":"Pierożek","amenity":"restaurant","cuisine":"polish","addr:street":"Krakowska","addr:housenumber":"89"}],
+["n9401956601",49.721289,21.704077,{"name":"Karpackie Smaki","amenity":"restaurant","opening_hours":"Mo-Su 10:00-22:00","addr:street":"Józefa Bema","addr:housenumber":"51","outdoor_seating":"yes"}],
+["n9401956602",49.721296,21.704794,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"Józefa Bema","addr:housenumber":"49"}],
+["n9401977425",49.703978,21.723842,{"name":"Smakosz","amenity":"fast_food","cuisine":"polish","addr:street":"Jerzego Popiełuszki","addr:housenumber":"81"}],
+["n9401977427",49.703032,21.722957,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Jerzego Popiełuszki","addr:housenumber":"83a"}],
+["n9949390186",49.718985,21.715523,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["w522734168",49.718543,21.715093,{"name":"Sason Kebab","amenity":"fast_food","cuisine":"kebab"}]
+]

@@ -1,0 +1,13 @@
+[
+["a730927344",54.339623,19.229753,{"name":"Karczma Kormoran","amenity":"restaurant","cuisine":"fish;polish;pizza","opening_hours":"Mo-Su 12:00-20:00","addr:street":"Morska","addr:housenumber":"2"}],
+["a929017698",54.339086,19.229017,{"name":"Posejdon","amenity":"restaurant","cuisine":"polish"}],
+["n4296897793",54.341378,19.235802,{"name":"Bar Barkas","amenity":"fast_food","opening_hours":"Mo-Su,PH 12:00-20:00"}],
+["n4300785889",54.340457,19.232381,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID09753-katy-rybackie-ul-rybacka-71-lok-1/"}],
+["n4300786089",54.340326,19.232121,{"name":"Placuś","amenity":"restaurant","opening_hours":"Mo-Su 12:00-20:00","addr:street":"Rybacka","addr:housenumber":"69"}],
+["n5597194613",54.335312,19.219402,{"name":"Bar rybny u Basi","amenity":"restaurant","cuisine":"fish","outdoor_seating":"yes"}],
+["n7780753961",54.337581,19.224219,{"name":"Smażalnia Rybacka","amenity":"fast_food","cuisine":"fish;fish_and_chips;polish","outdoor_seating":"yes"}],
+["n7858261145",54.337386,19.222992,{"name":"Kobaltowa","amenity":"restaurant","cuisine":"international","outdoor_seating":"yes"}],
+["n8519312717",54.335707,19.213753,{"name":"Janosikówka","amenity":"restaurant","opening_hours":"Mo-Su 09:00-21:00","phone":"+48 55 247 87 75","website":"http://janosikowka.com.pl"}],
+["w365463672",54.339623,19.229753,{"name":"Karczma Kormoran","amenity":"restaurant","cuisine":"fish;polish;pizza","opening_hours":"Mo-Su 12:00-20:00","addr:street":"Morska","addr:housenumber":"2"}],
+["w464508849",54.339086,19.229017,{"name":"Posejdon","amenity":"restaurant","cuisine":"polish"}]
+]

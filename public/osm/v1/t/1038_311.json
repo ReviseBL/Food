@@ -1,0 +1,20 @@
+[
+["a2308411988",51.937748,15.562954,{"name":"Kurczak z rożna","amenity":"fast_food","cuisine":"chicken","phone":"+48 574 004 991"}],
+["a2816688312",51.904206,15.58579,{"name":"KFC","brand":"KFC","operator":"AmRest Sp. z o.o.","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 08:00-23:00","phone":"+48 509 727 836"}],
+["a2816688338",51.905915,15.590105,{"name":"KFC","brand":"KFC","operator":"AmRest Sp. z o.o.","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 08:00-23:00","phone":"+48 509 727 926"}],
+["a766151590",51.93342,15.5855,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["a766180908",51.910841,15.570408,{"name":"Fire & Ice Alkohole Świata","shop":"alcohol","phone":"+48 724 380 005","website":"https://www.fire-ice-alkoholeswiata.pl/","addr:street":"Racula-Głogowska","addr:housenumber":"85"}],
+["n12424975958",51.917631,15.563419,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n3797398161",51.937691,15.558818,{"name":"Drinks","shop":"alcohol","addr:street":"Osiedle Pomorskie","addr:housenumber":"7f"}],
+["n4548183771",51.938117,15.553517,{"name":"AS","shop":"alcohol","addr:street":"Osiedle Pomorskie","addr:housenumber":"3"}],
+["n4548200565",51.933585,15.552762,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/"}],
+["n4565935127",51.938099,15.553285,{"name":"Monopolowy","shop":"alcohol"}],
+["n6524293410",51.938276,15.553504,{"name":"Na Wypasie","amenity":"fast_food","addr:street":"Osiedle Pomorskie"}],
+["n9644000234",51.937212,15.559747,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n9696319078",51.937598,15.565831,{"name":"Żabka","brand":"Żabka","operator":"Zabka","shop":"convenience"}],
+["w1154205994",51.937748,15.562954,{"name":"Kurczak z rożna","amenity":"fast_food","cuisine":"chicken","phone":"+48 574 004 991"}],
+["w1408344156",51.904206,15.58579,{"name":"KFC","brand":"KFC","operator":"AmRest Sp. z o.o.","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 08:00-23:00","phone":"+48 509 727 836"}],
+["w1408344169",51.905915,15.590105,{"name":"KFC","brand":"KFC","operator":"AmRest Sp. z o.o.","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 08:00-23:00","phone":"+48 509 727 926"}],
+["w383075795",51.93342,15.5855,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["w383090454",51.910841,15.570408,{"name":"Fire & Ice Alkohole Świata","shop":"alcohol","phone":"+48 724 380 005","website":"https://www.fire-ice-alkoholeswiata.pl/","addr:street":"Racula-Głogowska","addr:housenumber":"85"}]
+]

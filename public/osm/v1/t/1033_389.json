@@ -1,0 +1,16 @@
+[
+["a1775112170",51.662378,19.492512,{"name":"Lunch Time","amenity":"restaurant"}],
+["a1828466476",51.661501,19.459489,{"name":"Bar Rarytas","amenity":"restaurant","cuisine":"polish"}],
+["a623838750",51.665134,19.476831,{"name":"McDonald's","brand":"McDonald's","operator":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/lodzkie/rzgow/rzgow-ul-cmentarna-41","addr:street":"Cmentarna","addr:housenumber":"41"}],
+["n11552071005",51.691091,19.476633,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n11552071007",51.690701,19.476486,{"name":"Bar Dominik","amenity":"restaurant"}],
+["n11586473320",51.662204,19.490128,{"name":"Świat Alkoholi","shop":"alcohol"}],
+["n11586473324",51.662691,19.489774,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0C272-rzgow-ul-pl-500-lecia-5/"}],
+["n11586473326",51.661644,19.490621,{"name":"Zibi","shop":"alcohol"}],
+["n11586473331",51.662571,19.492295,{"name":"Piazza500","amenity":"restaurant","cuisine":"pizza","opening_hours":"Tu-Th 12:00-20:30, Fr-Su 12:00-22:00, Su 12:00-20:30"}],
+["n12406988064",51.660647,19.491434,{"name":"Royal Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n6582229301",51.686692,19.479935,{"name":"Pigwa","amenity":"restaurant","cuisine":"regional"}],
+["w311919375",51.665134,19.476831,{"name":"McDonald's","brand":"McDonald's","operator":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/lodzkie/rzgow/rzgow-ul-cmentarna-41","addr:street":"Cmentarna","addr:housenumber":"41"}],
+["w887556085",51.662378,19.492512,{"name":"Lunch Time","amenity":"restaurant"}],
+["w914233238",51.661501,19.459489,{"name":"Bar Rarytas","amenity":"restaurant","cuisine":"polish"}]
+]

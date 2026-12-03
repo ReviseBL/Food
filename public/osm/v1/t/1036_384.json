@@ -1,0 +1,9 @@
+[
+["a218900088",51.833898,19.245327,{"name":"Czarny Staw","amenity":"restaurant","cuisine":"regional","phone":"+48513772504","website":"https://czarnystaw.pl/","addr:housenumber":"3","addr:place":"Nowy Adamów"}],
+["a895315634",51.846077,19.204468,{"name":"Bar Malwa","operator":"MARCIN JANIK","amenity":"restaurant","cuisine":"regional","phone":"+48509344987","website":"http://pokojemalwa.za.pl","addr:housenumber":"40","addr:place":"Stary Adamów"}],
+["a950174892",51.838913,19.226808,{"name":"Andziula","amenity":"fast_food","opening_hours":"09:00-22:00","phone":"+48509076649","addr:housenumber":"29","addr:place":"Stary Adamów"}],
+["n11013562101",51.806723,19.228741,{"name":"Zielony Zakątek","amenity":"cafe","contact:phone":"+48 507 101 609"}],
+["w109450044",51.833898,19.245327,{"name":"Czarny Staw","amenity":"restaurant","cuisine":"regional","phone":"+48513772504","website":"https://czarnystaw.pl/","addr:housenumber":"3","addr:place":"Nowy Adamów"}],
+["w447657817",51.846077,19.204468,{"name":"Bar Malwa","operator":"MARCIN JANIK","amenity":"restaurant","cuisine":"regional","phone":"+48509344987","website":"http://pokojemalwa.za.pl","addr:housenumber":"40","addr:place":"Stary Adamów"}],
+["w475087446",51.838913,19.226808,{"name":"Andziula","amenity":"fast_food","opening_hours":"09:00-22:00","phone":"+48509076649","addr:housenumber":"29","addr:place":"Stary Adamów"}]
+]

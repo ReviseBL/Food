@@ -1,0 +1,11 @@
+[
+["a1001350116",49.882653,18.58607,{"name":"Dzika Kępka","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Fr 11:00-21:00; Sa 10:00-24:00; Su 09:00-21:00","addr:street":"Adama Mickiewicza","addr:housenumber":"3","outdoor_seating":"yes"}],
+["a409953276",49.87981,18.593717,{"name":"La Mirage","amenity":"restaurant","addr:street":"Adama Asnyka","addr:housenumber":"28"}],
+["a767944094",49.877253,18.597228,{"name":"Biker's BISTRO & AREA","amenity":"fast_food","cuisine":"american;burger;hot_dog;sandwich;sausage","opening_hours":"We-Fr 13:00-19:00; Sa-Su 11:00-19:00; PH open","phone":"+48 537 484 179","addr:street":"Skotnicka","addr:housenumber":"3","outdoor_seating":"yes"}],
+["n11795909647",49.868111,18.569508,{"name":"Restaurace U Tesarčíka","amenity":"restaurant"}],
+["n13970694629",49.853301,18.579735,{"name":"Ščerba","amenity":"pub","brewery":"radegast"}],
+["n1889593560",49.867337,18.562439,{"name":"Kavárna Rosa","amenity":"cafe","cuisine":"coffee_shop;cake","website":"https://www.laznedarkov.cz/stravovani"}],
+["w204976638",49.87981,18.593717,{"name":"La Mirage","amenity":"restaurant","addr:street":"Adama Asnyka","addr:housenumber":"28"}],
+["w383972047",49.877253,18.597228,{"name":"Biker's BISTRO & AREA","amenity":"fast_food","cuisine":"american;burger;hot_dog;sandwich;sausage","opening_hours":"We-Fr 13:00-19:00; Sa-Su 11:00-19:00; PH open","phone":"+48 537 484 179","addr:street":"Skotnicka","addr:housenumber":"3","outdoor_seating":"yes"}],
+["w500675058",49.882653,18.58607,{"name":"Dzika Kępka","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Fr 11:00-21:00; Sa 10:00-24:00; Su 09:00-21:00","addr:street":"Adama Mickiewicza","addr:housenumber":"3","outdoor_seating":"yes"}]
+]

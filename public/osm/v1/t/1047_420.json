@@ -1,0 +1,16 @@
+[
+["a1879606140",52.355465,21.02872,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID06771-warszawa-ul-kobialka-2a/","addr:street":"Kobiałka","addr:housenumber":"2A"}],
+["a2845658924",52.36882,21.029142,{"name":"KFC","amenity":"fast_food"}],
+["n11035383262",52.354758,21.028905,{"name":"Kanpai","amenity":"restaurant","cuisine":"sushi"}],
+["n11035383269",52.360856,21.045741,{"name":"Szkutnia","amenity":"restaurant","cuisine":"pizza"}],
+["n11833123115",52.395308,21.034836,{"name":"Pierożkarnia Babci Niusi","amenity":"restaurant","cuisine":"polish","website":"https://www.facebook.com/Piero%C5%BCkarnia-Babci-Niusi-Stanis%C5%82aw%C3%B3w-Pierwszy-806197649748518"}],
+["n12543433403",52.353155,21.039012,{"name":"The Curry's","amenity":"restaurant","cuisine":"indian","opening_hours":"Mo-Su 11:00-22:00","phone":"+48600123110","website":"https://thecurrys.pl/"}],
+["n13618419760",52.350947,21.039433,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"06:00-23:00","addr:street":"Mochtyńska","addr:housenumber":"56"}],
+["n14144329501",52.364003,21.027401,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 08:00-22:00","addr:street":"Płochocińska","addr:housenumber":"199A"}],
+["n3193703172",52.365261,21.028637,{"name":"Złoty Dworek","amenity":"restaurant","cuisine":"regional","website":"https://zlotydworek.pl/"}],
+["n6988894853",52.361205,21.039354,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n8710861260",52.355476,21.037918,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Mochtyńska","addr:housenumber":"96"}],
+["n9443408575",52.360823,21.03963,{"name":"Zenko Sushi","amenity":"restaurant","cuisine":"sushi","opening_hours":"Mo-Su 11:00-22:00","contact:phone":"+48 538417850","contact:website":"https://www.zenkosushi.pl"}],
+["w1422829462",52.36882,21.029142,{"name":"KFC","amenity":"fast_food"}],
+["w939803070",52.355465,21.02872,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID06771-warszawa-ul-kobialka-2a/","addr:street":"Kobiałka","addr:housenumber":"2A"}]
+]

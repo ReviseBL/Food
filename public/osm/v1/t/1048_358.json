@@ -1,0 +1,12 @@
+[
+["n1300936738",52.40206,17.94803,{"name":"Stołówka ośrodka","amenity":"restaurant","cuisine":"regional"}],
+["n13017017406",52.430144,17.93471,{"name":"Jadło w Plenerze","amenity":"restaurant","cuisine":"barbecue;soup"}],
+["n13017017888",52.432212,17.937391,{"name":"Pizza Italiana","amenity":"restaurant","cuisine":"pizza","addr:street":"Powidz","addr:housenumber":"62/430"}],
+["n13017036991",52.432409,17.937896,{"name":"Smażalnia ryb","amenity":"restaurant","outdoor_seating":"yes"}],
+["n13017259292",52.431944,17.936661,{"name":"Fabryka Frytek","amenity":"fast_food"}],
+["n13018929202",52.431525,17.935976,{"name":"Bar Dziupla","amenity":"bar","outdoor_seating":"yes","microbrewery":"no","brewery":"Lech;Fortuna;Miłosław"}],
+["n13018929203",52.431433,17.935603,{"name":"Szama","amenity":"fast_food","cuisine":"kebab"}],
+["n3641069213",52.414889,17.921079,{"name":"Jabłonna","amenity":"restaurant","opening_hours":"Mo-Su 10:00-21:00","website":"http://jablona.pl/"}],
+["n3642495561",52.428869,17.931593,{"name":"Bogdanka","amenity":"restaurant","phone":"+48 63 276 09 20; +48 603 113 089; +48 661 121 507","website":"http://www.osrodek-bogdanka.pl"}],
+["n6799216884",52.410734,17.92272,{"name":"Rotunda","amenity":"restaurant","cuisine":"fish_and_chips"}]
+]

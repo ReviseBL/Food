@@ -1,0 +1,13 @@
+[
+["a511811230",52.22554,20.265958,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Fr 06:00-24:00; Fr,Sa 06:00-02:00; Su 06:00-24:00","phone":"+48 694 49 6008","website":"https://mcdonalds.pl/restauracje/mazowieckie/sochaczew/sochaczew-wojtowka-2c","addr:housenumber":"2C","addr:place":"Wójtówka"}],
+["n10537526427",52.225318,20.268095,{"name":"Pasha Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n11401565502",52.20389,20.257421,{"name":"Subway","brand":"Subway","amenity":"fast_food","cuisine":"sandwich"}],
+["n11628018217",52.22734,20.267545,{"name":"Fast Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n11978965389",52.239805,20.255063,{"name":"Biały","amenity":"bar"}],
+["n12450884502",52.208244,20.253288,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0B398-czerwonka-parcel-ul-czerwonka-parcel-62a/"}],
+["n5397852322",52.227558,20.267908,{"name":"Cukiernia Sowa","brand":"Cukiernia Sowa","amenity":"cafe","shop":"pastry","cuisine":"coffee_shop;cake;donut","opening_hours":"Mo-Sa 09:00-21:00; Su 10:00-20:00","phone":"+48730107100"}],
+["n5925847256",52.224307,20.29937,{"name":"Leśne Uroczysko","amenity":"restaurant","addr:housenumber":"57","addr:place":"Kożuszki-Parcel"}],
+["n9319423370",52.228887,20.256829,{"name":"Zakątek","amenity":"restaurant"}],
+["n9995516733",52.239247,20.253978,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID04902-sochaczew-targowa-10-c/"}],
+["w255905615",52.22554,20.265958,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Fr 06:00-24:00; Fr,Sa 06:00-02:00; Su 06:00-24:00","phone":"+48 694 49 6008","website":"https://mcdonalds.pl/restauracje/mazowieckie/sochaczew/sochaczew-wojtowka-2c","addr:housenumber":"2C","addr:place":"Wójtówka"}]
+]

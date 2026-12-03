@@ -1,0 +1,8 @@
+[
+["n1240924807",52.688114,15.068669,{"name":"Berliner","amenity":"fast_food","cuisine":"kebab"}],
+["n3207031691",52.688426,15.070396,{"name":"Zbyszko","amenity":"restaurant","cuisine":"regional"}],
+["n3208337045",52.688306,15.069631,{"name":"Zajazd pod klonem","amenity":"cafe","opening_hours":"Mo-Fr 09:00-20:00; Sa,Su 12:00-21:00"}],
+["n3211610861",52.689059,15.07065,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID0B579-bogdaniec-ul-mickiewicza-50/","addr:street":"Adama Mickiewicza","addr:housenumber":"50"}],
+["n9640328667",52.694067,15.089218,{"name":"Z drogi na pierogi","amenity":"restaurant"}],
+["n9658550317",52.696589,15.098819,{"name":"Żabka","brand":"Żabka","operator":"żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID09338-jenin-ul-gorzowska-102a/"}]
+]

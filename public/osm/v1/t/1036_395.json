@@ -1,0 +1,17 @@
+[
+["n13718813847",51.800666,19.75539,{"name":"Bar Viet-Thai","amenity":"fast_food","cuisine":"chinese","opening_hours":"Mo-Sa 10:00-21:00; Su 11:30-21:00"}],
+["n13718813848",51.800632,19.755395,{"name":"Mast Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n13718813849",51.800576,19.755385,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"06:00-23:00"}],
+["n13755324133",51.800104,19.750859,{"name":"Royal Kebab","brand":"Royal Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n1871751946",51.801432,19.758085,{"name":"\"Al Gusto\" pizzeria","amenity":"fast_food","cuisine":"pizza","addr:street":"Konstytucji 3 Maja","addr:housenumber":"4"}],
+["n1876089814",51.800111,19.750746,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"06:00-23:00","website":"https://www.zabka.pl/"}],
+["n1876326746",51.801341,19.758446,{"name":"KingSajz","amenity":"fast_food","addr:street":"Konstytucji 3 Maja","addr:housenumber":"4"}],
+["n1876326828",51.801426,19.757938,{"name":"BilardClub","amenity":"pub","addr:street":"Konstytucji 3 Maja","addr:housenumber":"4"}],
+["n3783671954",51.802485,19.755683,{"name":"Zagłoba","shop":"alcohol","addr:street":"Andrzeja Frycza-Modrzewskiego","addr:housenumber":"9"}],
+["n3783672314",51.803286,19.755401,{"name":"zapiekane","amenity":"restaurant","cuisine":"international","addr:street":"Bartosza Głowackiego","addr:housenumber":"5A"}],
+["n4506936488",51.800734,19.751199,{"name":"Szwalnia CAFE","amenity":"cafe","cuisine":"cake","phone":"+48690033543","website":"https://www.facebook.com/Szwalnia-CAFE-394371897384366/","addr:street":"Plac Jana Pawła II","addr:housenumber":"14"}],
+["n4774168834",51.800442,19.752972,{"name":"Chilli Kebab & Grill","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Su 10:00-23:59","phone":"+48572712123","website":"https://www.facebook.com/pages/Bismillah-Grill-Kebab-Restauracja/466904193469423","addr:street":"Stanisława Staszica","addr:housenumber":"5"}],
+["n4853440541",51.802556,19.755701,{"name":"Bistro Cztery Talerze","amenity":"restaurant","cuisine":"regional","addr:street":"Andrzeja Frycza-Modrzewskiego","addr:housenumber":"9"}],
+["n9686662933",51.800095,19.754263,{"name":"Coffe & TS","amenity":"cafe","cuisine":"coffee_shop","phone":"+48 888 962 599","addr:street":"Adama Mickiewicza","addr:housenumber":"11"}],
+["n9931253600",51.80262,19.763142,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Przedwiośnie"}]
+]

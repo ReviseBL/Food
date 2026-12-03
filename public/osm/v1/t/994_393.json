@@ -1,0 +1,9 @@
+[
+["a572935560",49.733475,19.658705,{"name":"ZIELONA PRZYSTAŃ","amenity":"restaurant","opening_hours":"Mo-Su 12:00-20:00","addr:street":"Wolności","addr:housenumber":"106"}],
+["n4728620165",49.730914,19.667635,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n4728620204",49.727481,19.683879,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n5382354723",49.728076,19.678777,{"name":"Palermo","amenity":"restaurant","cuisine":"pizza"}],
+["n6267524886",49.729827,19.67735,{"name":"Resto & bar Rynek 9","operator":"Pan Steskal","amenity":"restaurant","opening_hours":"Mo-Th 09:00-22:00; Fr-Sa 09:00-00:00; Su 10:30-22:00","phone":"+48 783 003 073","website":"https://www.steskalrynek9.pl","addr:street":"Rynek","addr:housenumber":"9","diet:vegan":"yes","diet:vegetarian":"yes"}],
+["n9083776929",49.730485,19.67771,{"name":"Restauracja Pizzeria","amenity":"restaurant","opening_hours":"Mo-Su 10:00-22:00","addr:street":"Kościelna","addr:housenumber":"2","outdoor_seating":"yes"}],
+["w286467780",49.733475,19.658705,{"name":"ZIELONA PRZYSTAŃ","amenity":"restaurant","opening_hours":"Mo-Su 12:00-20:00","addr:street":"Wolności","addr:housenumber":"106"}]
+]

@@ -1,0 +1,21 @@
+[
+["a2183684402",50.036028,18.70202,{"name":"Burger King","brand":"Burger King","amenity":"fast_food","cuisine":"burger","addr:street":"Tadeusza Kościuszki","addr:housenumber":"61"}],
+["a345587602",50.036345,18.701902,{"name":"McDonald's","brand":"McDonald's","operator":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"24/7","website":"https://mcdonalds.pl/restauracje/slaskie/zory/zory-ul-kosciuszki-59","addr:street":"Tadeusza Kościuszki","addr:housenumber":"59"}],
+["a430826460",50.042059,18.706628,{"name":"Kozackie Jadło","amenity":"restaurant","cuisine":"ukrainian","opening_hours":"Su-Fr 13:00-22:00; Sa 13:00-24:00","contact:phone":"+48 784 392 882","contact:website":"https://www.kozackiejadlo.com.pl/","addr:street":"Zostawa","addr:housenumber":"31"}],
+["a430833702",50.037751,18.70092,{"name":"KFC","brand":"KFC","operator":"AmRest","amenity":"fast_food","cuisine":"chicken","addr:street":"Tadeusza Kościuszki","addr:housenumber":"53"}],
+["a431119850",50.038928,18.741623,{"name":"NYCS Alkohole","shop":"alcohol","addr:street":"Pszczyńska","addr:housenumber":"139"}],
+["n10277897270",50.039061,18.733128,{"name":"Żabka","shop":"convenience"}],
+["n12621104266",50.023255,18.714185,{"name":"Restauracja Charlotta","amenity":"restaurant","opening_hours":"Mo-Th 12:00-21:00; Fr-Sa 12:00-22:00; Su 12:00-21:00","phone":"+48698607947","website":"https://www.restauracjacharlotta.pl/","addr:street":"Zamkowa","addr:housenumber":"97"}],
+["n8043321041",50.045879,18.702969,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n8043321042",50.045663,18.703579,{"name":"Pizza Hut","brand":"Pizza Hut","amenity":"restaurant","cuisine":"pizza"}],
+["n8043321043",50.045667,18.703511,{"name":"Zaparowany Bąbel","amenity":"restaurant"}],
+["n8043321044",50.045427,18.703549,{"name":"Makarun","amenity":"restaurant"}],
+["n8043321045",50.04543,18.703378,{"name":"Burger Route 66","amenity":"fast_food","cuisine":"burger"}],
+["n8043321054",50.044849,18.703518,{"name":"Lodomania","amenity":"cafe"}],
+["n8043321055",50.045448,18.703335,{"name":"Sopelek","amenity":"cafe"}],
+["w1091842201",50.036028,18.70202,{"name":"Burger King","brand":"Burger King","amenity":"fast_food","cuisine":"burger","addr:street":"Tadeusza Kościuszki","addr:housenumber":"61"}],
+["w172793801",50.036345,18.701902,{"name":"McDonald's","brand":"McDonald's","operator":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"24/7","website":"https://mcdonalds.pl/restauracje/slaskie/zory/zory-ul-kosciuszki-59","addr:street":"Tadeusza Kościuszki","addr:housenumber":"59"}],
+["w215413230",50.042059,18.706628,{"name":"Kozackie Jadło","amenity":"restaurant","cuisine":"ukrainian","opening_hours":"Su-Fr 13:00-22:00; Sa 13:00-24:00","contact:phone":"+48 784 392 882","contact:website":"https://www.kozackiejadlo.com.pl/","addr:street":"Zostawa","addr:housenumber":"31"}],
+["w215416851",50.037751,18.70092,{"name":"KFC","brand":"KFC","operator":"AmRest","amenity":"fast_food","cuisine":"chicken","addr:street":"Tadeusza Kościuszki","addr:housenumber":"53"}],
+["w215559925",50.038928,18.741623,{"name":"NYCS Alkohole","shop":"alcohol","addr:street":"Pszczyńska","addr:housenumber":"139"}]
+]

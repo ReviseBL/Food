@@ -1,0 +1,13 @@
+[
+["a734025462",50.803113,23.891658,{"name":"Albasha Falafel","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 10:00-21:00; Su 11:00-21:00","phone":"+48 798 441 341","website":"https://albasha-falafel.business.site/","addr:street":"Stanisława Staszica","addr:housenumber":"4"}],
+["a734025602",50.801483,23.896394,{"name":"Żabka","brand":"Żabka","operator":"Zabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","addr:street":"Adama Mickiewicza","addr:housenumber":"9"}],
+["n10852548320",50.801471,23.896313,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"Adama Mickiewicza","addr:housenumber":"9"}],
+["n10852578963",50.802645,23.89621,{"name":"Kebab Point","amenity":"fast_food","cuisine":"kebab"}],
+["n12437776466",50.814752,23.884795,{"name":"Browar Sulewski","amenity":"restaurant","phone":"+48 84 618 37 07"}],
+["n12914192166",50.805892,23.889409,{"name":"Lalka","amenity":"cafe"}],
+["n12915271802",50.805371,23.889609,{"name":"Shalom","amenity":"restaurant","cuisine":"jewish;polish"}],
+["n3722468713",50.803303,23.891498,{"name":"Kasieńka","amenity":"restaurant"}],
+["n9740994983",50.80331,23.890542,{"name":"Szamanko Hrubieszów","amenity":"restaurant","phone":"+48 795 39 40 40","website":"https://szamanko.papu.io/"}],
+["w367012731",50.803113,23.891658,{"name":"Albasha Falafel","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 10:00-21:00; Su 11:00-21:00","phone":"+48 798 441 341","website":"https://albasha-falafel.business.site/","addr:street":"Stanisława Staszica","addr:housenumber":"4"}],
+["w367012801",50.801483,23.896394,{"name":"Żabka","brand":"Żabka","operator":"Zabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","addr:street":"Adama Mickiewicza","addr:housenumber":"9"}]
+]

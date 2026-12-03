@@ -1,0 +1,10 @@
+[
+["a1406293212",49.727997,18.76604,{"name":"Żabka","shop":"convenience"}],
+["a2566393412",49.722077,18.795014,{"name":"KFC","amenity":"fast_food","opening_hours":"Mo-Su,PH 09:00-23:00","addr:street":"Cieszyńska","addr:housenumber":"37"}],
+["a885787654",49.714302,18.755572,{"name":"U Zająca","amenity":"restaurant"}],
+["n11786618991",49.742657,18.790685,{"name":"Bistro&Pizza Swojskie Jadło","amenity":"restaurant","opening_hours":"Mo-Fr 10:00-18:00; Sa-Su off","phone":"+48516330467","addr:street":"Katowicka","addr:housenumber":"150"}],
+["n2147445360",49.745367,18.789185,{"name":"Bar Pod Lasem","amenity":"food_court"}],
+["w1283196706",49.722077,18.795014,{"name":"KFC","amenity":"fast_food","opening_hours":"Mo-Su,PH 09:00-23:00","addr:street":"Cieszyńska","addr:housenumber":"37"}],
+["w442893827",49.714302,18.755572,{"name":"U Zająca","amenity":"restaurant"}],
+["w703146606",49.727997,18.76604,{"name":"Żabka","shop":"convenience"}]
+]

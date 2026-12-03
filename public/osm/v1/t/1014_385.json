@@ -1,0 +1,11 @@
+[
+["a1435540634",50.74277,19.266965,{"name":"Bar Leśny","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Fr 12:00-22:00; Sa 11:00-22:00; Su 10:00-21:00","phone":"+48 512 396 348","website":"https://www.facebook.com/Le%C5%9Bny-1824932944392905/?ref=page_internal","addr:street":"Kazimierza Kühna","addr:housenumber":"45","outdoor_seating":"yes"}],
+["a1609307438",50.745412,19.267747,{"name":"Imbirmalina cafe","amenity":"cafe","phone":"+48666662829","addr:street":"Napoleona","addr:housenumber":"10","outdoor_seating":"yes"}],
+["a2035134220",50.749694,19.268932,{"name":"Przystanek Olsztyn","amenity":"biergarten","cuisine":"burger;ice_cream;coffee_shop","addr:street":"Plac Marszałka Józefa Piłsudskiego","addr:housenumber":"1"}],
+["a2616019912",50.740398,19.266428,{"name":"Jura Food Park Olsztyn","amenity":"restaurant","opening_hours":"Fr 15:00-21:00; Su 12:00-22:00; Sa 12:00-21:00","website":"https://jurafoodpark.pl/"}],
+["n12400170318",50.745447,19.267748,{"name":"Przyjaciele Trattoria","amenity":"restaurant","opening_hours":"Mo-Th 12:00-21:00; Fr 12:00-22:00; Sa-Su 11:00-22:00","phone":"+48451580180","website":"https://restauracjaprzyjaciele.pl/","addr:street":"Kazimierza Kühna","addr:housenumber":"29"}],
+["w1017567110",50.749694,19.268932,{"name":"Przystanek Olsztyn","amenity":"biergarten","cuisine":"burger;ice_cream;coffee_shop","addr:street":"Plac Marszałka Józefa Piłsudskiego","addr:housenumber":"1"}],
+["w1308009956",50.740398,19.266428,{"name":"Jura Food Park Olsztyn","amenity":"restaurant","opening_hours":"Fr 15:00-21:00; Su 12:00-22:00; Sa 12:00-21:00","website":"https://jurafoodpark.pl/"}],
+["w717770317",50.74277,19.266965,{"name":"Bar Leśny","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Fr 12:00-22:00; Sa 11:00-22:00; Su 10:00-21:00","phone":"+48 512 396 348","website":"https://www.facebook.com/Le%C5%9Bny-1824932944392905/?ref=page_internal","addr:street":"Kazimierza Kühna","addr:housenumber":"45","outdoor_seating":"yes"}],
+["w804653719",50.745412,19.267747,{"name":"Imbirmalina cafe","amenity":"cafe","phone":"+48666662829","addr:street":"Napoleona","addr:housenumber":"10","outdoor_seating":"yes"}]
+]

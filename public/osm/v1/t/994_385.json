@@ -1,0 +1,9 @@
+[
+["a2576818978",49.746871,19.297925,{"name":"Kavka","amenity":"cafe","phone":"+48 515 849 900","addr:street":"Szczytowa","addr:housenumber":"18"}],
+["n12021316180",49.728691,19.262999,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n12021316181",49.709602,19.275947,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n12585487519",49.740052,19.256796,{"name":"Przystanek Kocierz","amenity":"restaurant"}],
+["n3225932197",49.72914,19.26382,{"name":"Alaska","amenity":"restaurant","cuisine":"regional;pizza","addr:street":"Żywiecka","addr:housenumber":"23","outdoor_seating":"yes"}],
+["n3225933170",49.732042,19.28867,{"name":"Zajazd Pod Jeleniem","amenity":"restaurant","addr:street":"Żywiecka","addr:housenumber":"8"}],
+["w1288409489",49.746871,19.297925,{"name":"Kavka","amenity":"cafe","phone":"+48 515 849 900","addr:street":"Szczytowa","addr:housenumber":"18"}]
+]

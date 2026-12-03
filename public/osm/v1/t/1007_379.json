@@ -1,0 +1,19 @@
+[
+["a359940618",50.363811,18.989831,{"name":"Imperium","amenity":"restaurant","addr:street":"Marii Skłodowskiej-Curie","addr:housenumber":"65a"}],
+["n12057332233",50.391366,18.961658,{"name":"Viet - Tien","amenity":"restaurant","opening_hours":"Mo-Sa 10:00-21:00; Su 11:00-20:00","addr:street":"Diamentowa","addr:housenumber":"4"}],
+["n12175557526",50.36721,18.98097,{"name":"Duży Ben","brand":"Duży Ben","shop":"alcohol","opening_hours":"Mo-Sa 10:00-22:00","website":"https://duzyben.pl/","addr:street":"Osiedle Andaluzja","addr:housenumber":"9/2"}],
+["n12336604293",50.373061,18.952076,{"name":"Piekarnik. Klub muzyczny","amenity":"fast_food","cuisine":"pizza;burger;bistro","website":"https://pizzeriaeldorado.com.pl/piekarnik-klub-muzyczny/","addr:street":"Prymasa Stefana Wyszyńskiego","addr:housenumber":"49","diet:vegetarian":"yes"}],
+["n13735721082",50.391509,18.961467,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Diamentowa","addr:housenumber":"1"}],
+["n13735721083",50.389,18.960276,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Śląska","addr:housenumber":"7"}],
+["n13735721084",50.392265,18.953811,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Leśna","addr:housenumber":"22"}],
+["n13877940905",50.364757,18.993456,{"name":"LAWAsz Kebab","amenity":"restaurant","cuisine":"kebab","addr:street":"Księdza Józefa Krupy","addr:housenumber":"11"}],
+["n1793655698",50.366986,18.980744,{"name":"Tasty king kebab","amenity":"restaurant","cuisine":"kebab","opening_hours":"Mo-Su 10:00-24:00","phone":"+48729554491","addr:street":"Oświęcimska","addr:housenumber":"88"}],
+["n1793655699",50.366408,18.989204,{"name":"Jankiel","shop":"alcohol"}],
+["n1793656311",50.367207,18.979739,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00"}],
+["n2153522231",50.386024,18.950338,{"name":"Monte Carlo","amenity":"pub","addr:street":"Piotra Skargi","addr:housenumber":"15"}],
+["n3048156681",50.386486,18.95044,{"name":"Viktoria","amenity":"restaurant"}],
+["n7279508529",50.390549,18.952034,{"name":"Pizzeria Brothers","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th 11:00-22:00; Fr-Sa 11:00-23:00; Su 12:00-22:00","phone":"+48 505 913 811","website":"https://www.pizzeriabrothers.pl/","addr:street":"Jana Pawła II","addr:housenumber":"49"}],
+["n7331818316",50.396504,18.953842,{"name":"Monte Carlo","amenity":"restaurant","phone":"+48 515 532 617","website":"https://piekary.pubmontecarlo.pl/","addr:street":"Generała Stanisława Maczka","addr:housenumber":"22"}],
+["n9163068307",50.398105,18.973768,{"name":"Dworek Donnersmarck","amenity":"restaurant","phone":"+48 32 381 53 10","website":"https://www.dworekdonnersmarck.pl/"}],
+["w179970309",50.363811,18.989831,{"name":"Imperium","amenity":"restaurant","addr:street":"Marii Skłodowskiej-Curie","addr:housenumber":"65a"}]
+]

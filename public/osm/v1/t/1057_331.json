@@ -1,0 +1,8 @@
+[
+["a1072855066",52.893217,16.552783,{"name":"Parkowa","amenity":"restaurant","opening_hours":"Tu-Th 13:00-21:00; Fr-Sa 13:00-24:00; Su 12:00-20:00","phone":"+48696509007","website":"http://restauracjaparkowa.pl","addr:street":"Wroniecka","addr:housenumber":"59"}],
+["a879762590",52.891911,16.553583,{"name":"China BAR","amenity":"fast_food","cuisine":"asian","opening_hours":"Mo-Sa 11:00-21:30; Su 12:00-20:00","phone":"+48533661533","website":"https://chinabarczarnkow.pl/","addr:street":"Wroniecka","addr:housenumber":"61"}],
+["n6634593399",52.895053,16.551966,{"name":"Cegielnia","amenity":"pub"}],
+["n7747655525",52.895131,16.550684,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["w439881295",52.891911,16.553583,{"name":"China BAR","amenity":"fast_food","cuisine":"asian","opening_hours":"Mo-Sa 11:00-21:30; Su 12:00-20:00","phone":"+48533661533","website":"https://chinabarczarnkow.pl/","addr:street":"Wroniecka","addr:housenumber":"61"}],
+["w536427533",52.893217,16.552783,{"name":"Parkowa","amenity":"restaurant","opening_hours":"Tu-Th 13:00-21:00; Fr-Sa 13:00-24:00; Su 12:00-20:00","phone":"+48696509007","website":"http://restauracjaparkowa.pl","addr:street":"Wroniecka","addr:housenumber":"59"}]
+]

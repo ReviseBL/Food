@@ -1,0 +1,12 @@
+[
+["n10797770170",50.822887,20.527712,{"name":"Bafra Kebab","brand":"Bafra Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n10797779741",50.824522,20.52757,{"name":"Pizza Napoli","amenity":"fast_food","cuisine":"pizza","opening_hours":"Mo-Fr 14:00-21:00; Sa 12:00-22:00; Su 14:00-21:00"}],
+["n10797801464",50.824934,20.526569,{"name":"Pizzeria Serabanda","amenity":"fast_food","mobile":"+48 730 836 838"}],
+["n10797816366",50.823398,20.529174,{"name":"Cafe Bar","amenity":"fast_food"}],
+["n10798038798",50.823582,20.528814,{"name":"Shopno Kebab","amenity":"fast_food","opening_hours":"Mo-Th 10:00-23:00; Fr-Sa 10:00-24:00; Su 10:00-23:00","mobile":"+48 511 379 261"}],
+["n13874276870",50.828562,20.532421,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00"}],
+["n2440858988",50.84383,20.547244,{"name":"Pizzaliana","amenity":"fast_food","cuisine":"pizza","opening_hours":"Mo 13:00-20:00; Tu-Th 12:00-21:00; Fr-Su 12:00-22:00","phone":"+48 785 844 766","website":"https://www.pizzaliana.pl","addr:street":"Aleja Górników Staszicowskich","addr:housenumber":"102"}],
+["n2600786049",50.8264,20.52436,{"name":"La Perla","amenity":"restaurant","cuisine":"pizza;italian;pasta","opening_hours":"Mo 13:30-21:00; Tu-Th 12:00-21:00; Fr-Sa 12:00-22:00; Su 14:00-21:00","website":"https://www.restauracjalaperla.pl/","addr:street":"Słoneczna","addr:housenumber":"3"}],
+["n2971270222",50.823618,20.528951,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-22:00; Su 08:00-22:00"}],
+["n417927870",50.822504,20.503405,{"name":"Pub Jaskinia Raj","amenity":"pub","phone":"+48413465127","addr:street":"Dobrzączka"}]
+]

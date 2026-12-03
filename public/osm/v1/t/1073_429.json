@@ -1,0 +1,10 @@
+[
+["a498171548",53.688338,21.46888,{"name":"Restauracja Potocki Gałkowo","amenity":"restaurant","opening_hours":"Mo-Su 09:00-21:00","addr:street":"Gałkowo","addr:housenumber":"46","outdoor_seating":"no"}],
+["n1844575147",53.667003,21.461611,{"name":"Bocianie Gniazdo - Rosocha","amenity":"fast_food","cuisine":"regional;burger;ice_cream","phone":"+48 660 234 320","addr:housenumber":"9","addr:place":"Rosocha"}],
+["n5832727236",53.688352,21.46884,{"name":"Potocki Gałkowo","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 08:00-21:00","phone":"+48 87 425 70 73","website":"https://www.galkowo.pl/"}],
+["n6738656472",53.69324,21.494328,{"name":"Skrzydła Żurawia","amenity":"restaurant","opening_hours":"May 01-Oct 30 08:00-20:00","phone":"+48 87 425 73 40","website":"https://skrzydlazurawia.pl/","addr:housenumber":"106","addr:place":"Ukta","outdoor_seating":"yes"}],
+["n7973683371",53.687617,21.499083,{"name":"Stara Piekarnia","amenity":"restaurant","cuisine":"polish;regional;pizza"}],
+["n9156312797",53.66485,21.477276,{"name":"Pierogi domowe","amenity":"fast_food","cuisine":"dumplings","opening_hours":"Mo-Fr 10:00-19:00; Sa-Su 11:00-19:00","phone":"+48 570 966 929","outdoor_seating":"yes"}],
+["n9812328817",53.688273,21.496081,{"name":"Słowiczówka","amenity":"restaurant"}],
+["w249085774",53.688338,21.46888,{"name":"Restauracja Potocki Gałkowo","amenity":"restaurant","opening_hours":"Mo-Su 09:00-21:00","addr:street":"Gałkowo","addr:housenumber":"46","outdoor_seating":"no"}]
+]

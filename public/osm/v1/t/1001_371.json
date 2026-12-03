@@ -1,0 +1,18 @@
+[
+["a1034514594",50.091268,18.576277,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-23:59","phone":"+48500856063","website":"https://mcdonalds.pl/","addr:street":"Prosta","addr:housenumber":"155","outdoor_seating":"yes"}],
+["a1667770434",50.052959,18.597732,{"name":"Pizzeria Miramona","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Fr 14:00-21:00; Sa-Su 14:00-22:00","phone":"+48 508 868 273","website":"https://www.pizzeriamiramona.pl/","addr:street":"Sztolniowa","addr:housenumber":"65","outdoor_seating":"yes"}],
+["a1667773480",50.098288,18.58294,{"name":"Silesija","amenity":"cafe","addr:street":"Za Torem","addr:housenumber":"5C"}],
+["a2790544370",50.05646,18.597569,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Sztolniowa","addr:housenumber":"31"}],
+["n11618538439",50.091904,18.581574,{"name":"Restauracja Kassandra","amenity":"restaurant","phone":"+48 324330104","website":"https://www.restauracjakassandra.pl/"}],
+["n12419996984",50.090547,18.583036,{"name":"Paprotna","amenity":"restaurant"}],
+["n12709937069",50.087007,18.550491,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n13100893907",50.0726,18.596283,{"name":"Pod Napięciem","amenity":"restaurant","phone":"+48 601 538 197","addr:street":"Boguszowicka","addr:housenumber":"143"}],
+["n13452647070",50.088202,18.587606,{"name":"Restauracja Bravita Cafe","amenity":"restaurant","cuisine":"coffee_shop;regional;ice_cream;noodle;fish_and_chips;diner;fries;polish","website":"https://www.bravita.pl/","addr:street":"Henryka Sienkiewicza","addr:housenumber":"40"}],
+["n4737907991",50.095972,18.585183,{"name":"Żabka","brand":"Żabka","operator":"Żabka Polska sp. z o.o.","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-22:00","website":"http://zabka.pl/","contact:website":"http://zabka.pl/","addr:street":"Wolna","addr:housenumber":"23"}],
+["n7570074915",50.06322,18.599585,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00"}],
+["n8770242639",50.087884,18.587025,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","addr:street":"Henryka Sienkiewicza","addr:housenumber":"42"}],
+["w1395272185",50.05646,18.597569,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Sztolniowa","addr:housenumber":"31"}],
+["w517257297",50.091268,18.576277,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-23:59","phone":"+48500856063","website":"https://mcdonalds.pl/","addr:street":"Prosta","addr:housenumber":"155","outdoor_seating":"yes"}],
+["w833885217",50.052959,18.597732,{"name":"Pizzeria Miramona","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Fr 14:00-21:00; Sa-Su 14:00-22:00","phone":"+48 508 868 273","website":"https://www.pizzeriamiramona.pl/","addr:street":"Sztolniowa","addr:housenumber":"65","outdoor_seating":"yes"}],
+["w833886740",50.098288,18.58294,{"name":"Silesija","amenity":"cafe","addr:street":"Za Torem","addr:housenumber":"5C"}]
+]

@@ -1,0 +1,16 @@
+[
+["a1818289898",54.329614,18.111378,{"name":"Stanica Wodna","amenity":"restaurant"}],
+["a356253774",54.327569,18.103516,{"name":"Fresh & Good","amenity":"restaurant","addr:street":"Świętopełka","addr:housenumber":"16"}],
+["a601429332",54.329699,18.100262,{"name":"Gościniec Skolimówka","amenity":"restaurant","cuisine":"domowa;polish","phone":"+48 57 57 57 160","website":"https://skolimowka.pl","addr:street":"Gryfa Pomorskiego","addr:housenumber":"63"}],
+["a702385820",54.323055,18.102509,{"name":"Buffalo Grill","brand":"Buffalo Grill","amenity":"restaurant","cuisine":"steak_house"}],
+["n1826669039",54.329015,18.101306,{"name":"Checz u Kaszebe","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Th 12:00-18:00; Fr-Su 12:00-19:30","website":"https://checzukaszebe.pl/"}],
+["n1880149757",54.32623,18.100642,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0E918-chmielno-ul-gryfa-pomorskiego-37/"}],
+["n2687953708",54.345361,18.105007,{"name":"Karczma \"Krzewi Róg\"","amenity":"restaurant","opening_hours":"Mo-Su 11:00-23:00","website":"https://www.krzewirog.pl/","addr:street":"Kartuska","addr:housenumber":"40"}],
+["n2919877471",54.346313,18.131115,{"name":"Żabka","shop":"convenience","addr:street":"Kartuska","addr:housenumber":"50"}],
+["n7715865282",54.304612,18.146895,{"name":"Kuchnjo","amenity":"restaurant","opening_hours":"Mo-Su 09:00-20:00","phone":"+48 58 680 03 82","website":"https://www.facebook.com/Kuchnjo-2050856011807851/","addr:street":"Kaszubska","addr:housenumber":"20","outdoor_seating":"yes"}],
+["n8869525517",54.33371,18.138661,{"name":"Willa mm","amenity":"cafe","website":"https://www.willamm.pl"}],
+["w178126887",54.327569,18.103516,{"name":"Fresh & Good","amenity":"restaurant","addr:street":"Świętopełka","addr:housenumber":"16"}],
+["w300714666",54.329699,18.100262,{"name":"Gościniec Skolimówka","amenity":"restaurant","cuisine":"domowa;polish","phone":"+48 57 57 57 160","website":"https://skolimowka.pl","addr:street":"Gryfa Pomorskiego","addr:housenumber":"63"}],
+["w351192910",54.323055,18.102509,{"name":"Buffalo Grill","brand":"Buffalo Grill","amenity":"restaurant","cuisine":"steak_house"}],
+["w909144949",54.329614,18.111378,{"name":"Stanica Wodna","amenity":"restaurant"}]
+]

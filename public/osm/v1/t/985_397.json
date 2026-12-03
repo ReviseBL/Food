@@ -1,0 +1,16 @@
+[
+["a601359390",49.275296,19.868309,{"name":"Gospoda \"Harnaś\"","amenity":"restaurant","addr:street":"Dolina Kościeliska","addr:housenumber":"1"}],
+["a651924672",49.29054,19.8895,{"name":"Samanta","amenity":"cafe","opening_hours":"07:00-18:00","phone":"+4818 207 91 49","addr:street":"Stanisława Nędzy-Kubińca","addr:housenumber":"181"}],
+["a696871026",49.276756,19.871885,{"name":"Gazdówka \"Pod Lasem\"","amenity":"restaurant"}],
+["n12862747677",49.276713,19.865868,{"name":"Restauracja SGGW Marynont","operator":"SGGW Marymont","amenity":"restaurant","cuisine":"polish;regional","opening_hours":"Mar 01-Jun 30,Oct 01-Dec 19 Mo-Su 12:00-19:00; Dec 20-Mar 01,Jul 01-Sep 30 Mo-Su 12:00-20:30"}],
+["n1857002979",49.279434,19.858757,{"name":"Zajazd Józef","amenity":"restaurant","cuisine":"regional","phone":"+48 18 2070238"}],
+["n2612541777",49.285153,19.88867,{"name":"Karczma Polany","amenity":"restaurant","cuisine":"regional;pizza","opening_hours":"13:00-21:30","phone":"+48 660 147 603","website":"https://www.polany.pl/","addr:housenumber":"453","addr:place":"Chotarz"}],
+["n2612556069",49.289112,19.851412,{"name":"Ziębówka","amenity":"restaurant"}],
+["n4700836962",49.290149,19.887556,{"name":"Żabka","brand":"Żabka","operator":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"Stanisława Nędzy-Kubińca","addr:housenumber":"156a"}],
+["n5269585391",49.290021,19.887273,{"name":"PROturystyka - usługi w turystyce","amenity":"fast_food","opening_hours":"Mo-Fr 09:00-17:00"}],
+["n6670479685",49.27571,19.868626,{"name":"Ku Dolinie","amenity":"restaurant"}],
+["n9992297287",49.292198,19.899943,{"name":"Gościniec Góralski Dwór","amenity":"restaurant","contact:phone":"+48 18 207 00 53","website":"https://goralski-dwor.pl/"}],
+["w300679695",49.275296,19.868309,{"name":"Gospoda \"Harnaś\"","amenity":"restaurant","addr:street":"Dolina Kościeliska","addr:housenumber":"1"}],
+["w325962336",49.29054,19.8895,{"name":"Samanta","amenity":"cafe","opening_hours":"07:00-18:00","phone":"+4818 207 91 49","addr:street":"Stanisława Nędzy-Kubińca","addr:housenumber":"181"}],
+["w348435513",49.276756,19.871885,{"name":"Gazdówka \"Pod Lasem\"","amenity":"restaurant"}]
+]

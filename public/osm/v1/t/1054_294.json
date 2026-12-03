@@ -1,0 +1,8 @@
+[
+["a920748230",52.738411,14.704015,{"name":"SP1 Stołówka","operator":"SP1","amenity":"fast_food","outdoor_seating":"no"}],
+["a929711146",52.740129,14.709245,{"name":"Restauracja Pod Lipą - Kuchnia Wietnamska","amenity":"restaurant","cuisine":"asian","opening_hours":"Mo-Sa 10:00 - 23:00 Su-Su 13:00 - 23:00","phone":"+48785348805","website":"https://bistro-pod-lipa.eatbu.com/?lang=pl#","addr:street":"Jana Baczewskiego","addr:housenumber":"1","diet:vegan":"yes","diet:vegetarian":"yes","outdoor_seating":"no"}],
+["n4085474399",52.740225,14.708343,{"name":"Karamba","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Sa 11:00-22:00","phone":"+48 798 513 877","website":"http://www.pizzeriakaramba.com","addr:street":"Adama Mickiewicza","addr:housenumber":"62","diet:vegan":"yes","diet:vegetarian":"yes","outdoor_seating":"no"}],
+["n4548452145",52.74008,14.704908,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["w460374115",52.738411,14.704015,{"name":"SP1 Stołówka","operator":"SP1","amenity":"fast_food","outdoor_seating":"no"}],
+["w464855573",52.740129,14.709245,{"name":"Restauracja Pod Lipą - Kuchnia Wietnamska","amenity":"restaurant","cuisine":"asian","opening_hours":"Mo-Sa 10:00 - 23:00 Su-Su 13:00 - 23:00","phone":"+48785348805","website":"https://bistro-pod-lipa.eatbu.com/?lang=pl#","addr:street":"Jana Baczewskiego","addr:housenumber":"1","diet:vegan":"yes","diet:vegetarian":"yes","outdoor_seating":"no"}]
+]

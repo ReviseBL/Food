@@ -1,0 +1,7 @@
+[
+["n10124952544",49.958763,20.817791,{"name":"Misterium","amenity":"restaurant"}],
+["n12613177911",49.954268,20.831078,{"name":"Essencja","amenity":"restaurant","outdoor_seating":"yes"}],
+["n14317079977",49.95904,20.838122,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/"}],
+["n3916129511",49.958531,20.838446,{"name":"Marmaris Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Fr 11:00-21:00; Sa 12:00-20:00","addr:street":"Rynek","addr:housenumber":"24"}],
+["n581911664",49.95861,20.84471,{"name":"Wojnicka","amenity":"pub","phone":"+48146790066","addr:street":"Tarnowska","addr:housenumber":"53"}]
+]

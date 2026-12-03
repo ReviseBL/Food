@@ -1,0 +1,9 @@
+[
+["a2439786688",51.763477,20.254638,{"name":"Sultan Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n11303535856",51.764601,20.250925,{"name":"Intro","amenity":"restaurant","cuisine":"pizza","opening_hours":"Tu-Th 12:00-21:30; Fr,Sa 12:00-23:00; Su 14:00-21:30","website":"https://www.facebook.com/pizzeriaIntro"}],
+["n12174482577",51.765943,20.254665,{"name":"Gorące Jadło","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Fr 11:00-17:00","mobile":"+48 660 116 954","addr:street":"Plac Józefa Piłsudskiego","addr:housenumber":"1A"}],
+["n12535732866",51.763942,20.250173,{"name":"Kawiarnia Niuans","amenity":"cafe","opening_hours":"Mo off; Tu-Fr 09:00-19:00; Sa-Su 10:00-19:00","addr:street":"Tadeusza Kościuszki","addr:housenumber":"4"}],
+["n7118050145",51.762847,20.251345,{"name":"Caffe Adriano","amenity":"cafe","opening_hours":"Mo-Th 09:00-21:00; Fr,Sa 09:00-22:00; Su 10:00-21:00","website":"https://www.facebook.com/Caffe-Adriano-154164354783418/","addr:street":"Aleja Konstytucji 3 Maja","addr:housenumber":"13"}],
+["n9592805271",51.767603,20.25973,{"name":"Bar Ha Long","amenity":"restaurant","cuisine":"chinese;asian","opening_hours":"Mo-Su 10:00-22:00","phone":"+48 731 012 206","website":"https://halongrawa.pl/","addr:street":"Jerozolimska","addr:housenumber":"3"}],
+["w1219893344",51.763477,20.254638,{"name":"Sultan Kebab","amenity":"fast_food","cuisine":"kebab"}]
+]

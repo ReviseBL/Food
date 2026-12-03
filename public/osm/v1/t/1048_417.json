@@ -1,0 +1,8 @@
+[
+["a2119176550",52.411767,20.885948,{"name":"Samba","amenity":"restaurant","phone":"+48 504 019 090; +48 22 772 61 67","website":"http://salasamba.pl","addr:street":"Partyzantów","addr:housenumber":"16"}],
+["a817884966",52.434387,20.871019,{"name":"La trattoria Marcello & Giulia","amenity":"fast_food","cuisine":"pizza","opening_hours":"12:00 - 22:00","addr:street":"Warszawska","addr:housenumber":"91"}],
+["n11595779656",52.406983,20.881784,{"name":"Żabka","shop":"supermarket"}],
+["n13471661260",52.421406,20.887818,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["w1059588275",52.411767,20.885948,{"name":"Samba","amenity":"restaurant","phone":"+48 504 019 090; +48 22 772 61 67","website":"http://salasamba.pl","addr:street":"Partyzantów","addr:housenumber":"16"}],
+["w408942483",52.434387,20.871019,{"name":"La trattoria Marcello & Giulia","amenity":"fast_food","cuisine":"pizza","opening_hours":"12:00 - 22:00","addr:street":"Warszawska","addr:housenumber":"91"}]
+]

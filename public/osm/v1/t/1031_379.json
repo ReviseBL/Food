@@ -1,0 +1,15 @@
+[
+["a1697664048",51.578029,18.999548,{"name":"Pub u Mai","amenity":"pub","addr:street":"Stanisława Staszica","addr:housenumber":"2"}],
+["a2669466110",51.589323,18.961027,{"name":"Luks Kebab","amenity":"restaurant","cuisine":"kebab","opening_hours":"Mo-Th 11:30-21:00, Fr-Sa 11:30-22:00, Su 13:30-21:00","phone":"+48 797 420 991","addr:street":"Jodłowa","addr:housenumber":"1a","outdoor_seating":"yes"}],
+["a565459062",51.593141,18.963465,{"name":"Stop Cafe","brand":"Stop Cafe","amenity":"cafe","cuisine":"coffee_shop"}],
+["a905027834",51.592782,18.960777,{"name":"Bar Akira","amenity":"restaurant","cuisine":"chinese","addr:street":"Łaska","addr:housenumber":"139a"}],
+["n11406004179",51.597487,18.952307,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n12348735894",51.57929,18.999968,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0B947-zdunska-wola-ul-spoldzielcza-24/","addr:street":"Spółdzielcza","addr:housenumber":"24"}],
+["n12599437539",51.599808,18.95359,{"name":"Sklep Monopolowy Pokusa","shop":"alcohol","addr:street":"Zielona","addr:housenumber":"56"}],
+["n12599437540",51.599926,18.953065,{"name":"Pierogarnia na Zielonej","amenity":"restaurant","cuisine":"polish;european;regional","addr:street":"Zielona","addr:housenumber":"52a"}],
+["n14166548835",51.593879,18.959204,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["w1334733055",51.589323,18.961027,{"name":"Luks Kebab","amenity":"restaurant","cuisine":"kebab","opening_hours":"Mo-Th 11:30-21:00, Fr-Sa 11:30-22:00, Su 13:30-21:00","phone":"+48 797 420 991","addr:street":"Jodłowa","addr:housenumber":"1a","outdoor_seating":"yes"}],
+["w282729531",51.593141,18.963465,{"name":"Stop Cafe","brand":"Stop Cafe","amenity":"cafe","cuisine":"coffee_shop"}],
+["w452513917",51.592782,18.960777,{"name":"Bar Akira","amenity":"restaurant","cuisine":"chinese","addr:street":"Łaska","addr:housenumber":"139a"}],
+["w848832024",51.578029,18.999548,{"name":"Pub u Mai","amenity":"pub","addr:street":"Stanisława Staszica","addr:housenumber":"2"}]
+]

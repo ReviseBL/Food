@@ -1,0 +1,8 @@
+[
+["a360798114",51.720737,14.664215,{"name":"La Cuev A","amenity":"restaurant","cuisine":"canarian","phone":"+49 3562 90015","website":"http://www.lacueva.de/","addr:street":"Ackerstraße","addr:housenumber":"2"}],
+["a593379324",51.740776,14.654609,{"name":"Restaurant Eliá","operator":"Dimitrios Stratis","amenity":"restaurant","cuisine":"greek","opening_hours":"Mo-Fr 17:00-23:00; Sa-Su 12:00-14:30,17:00-23:00; May-Aug 12:00-14:30,17:00-23:00; PH 12:00-14:30,17:00-23:00","phone":"+49 3562 8221","addr:street":"Max-Fritz-Hammer-Straße","addr:housenumber":"12","outdoor_seating":"yes"}],
+["n1287673542",51.728711,14.663859,{"name":"Rosenflair","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Sa 10:00-20:00; Su 10:00-18:00","phone":"+49 3562 697724","website":"https://www.rosenflair-forst.de/"}],
+["n4843181634",51.740837,14.654665,{"name":"Restaurant Elia","amenity":"biergarten"}],
+["w180399057",51.720737,14.664215,{"name":"La Cuev A","amenity":"restaurant","cuisine":"canarian","phone":"+49 3562 90015","website":"http://www.lacueva.de/","addr:street":"Ackerstraße","addr:housenumber":"2"}],
+["w296689662",51.740776,14.654609,{"name":"Restaurant Eliá","operator":"Dimitrios Stratis","amenity":"restaurant","cuisine":"greek","opening_hours":"Mo-Fr 17:00-23:00; Sa-Su 12:00-14:30,17:00-23:00; May-Aug 12:00-14:30,17:00-23:00; PH 12:00-14:30,17:00-23:00","phone":"+49 3562 8221","addr:street":"Max-Fritz-Hammer-Straße","addr:housenumber":"12","outdoor_seating":"yes"}]
+]

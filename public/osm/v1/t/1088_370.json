@@ -1,0 +1,11 @@
+[
+["n10012171365",54.416345,18.534851,{"name":"Cafe ZOO","amenity":"cafe"}],
+["n10948851004",54.414596,18.53358,{"name":"La Mariposa","amenity":"restaurant","outdoor_seating":"yes"}],
+["n10949037797",54.414253,18.53484,{"name":"Leśny Młyn","amenity":"restaurant"}],
+["n11017507337",54.410404,18.534531,{"name":"Safari Smaków","amenity":"fast_food","outdoor_seating":"yes"}],
+["n1851782648",54.41071,18.534605,{"name":"Cafe ZOO","amenity":"cafe","cuisine":"burger","outdoor_seating":"yes"}],
+["n6424400666",54.441296,18.544267,{"name":"Klakier","amenity":"restaurant","phone":"+48 502 102 164"}],
+["n6697468888",54.447964,18.544415,{"name":"Margarita","amenity":"restaurant","cuisine":"italian_pizza;german;chicken;hotdog;pancake;american;italian;coffee_shop;pizza;fish;buschenschank;kebab;polish"}],
+["n6697693688",54.44774,18.544144,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID08230-sopot-ul-23-marca-77c/"}],
+["n6928743127",54.410179,18.549665,{"name":"Fischgarten","amenity":"restaurant","addr:street":"Kościerska","addr:housenumber":"1A"}]
+]

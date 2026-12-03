@@ -1,0 +1,7 @@
+[
+["a3133720856",50.102676,18.90178,{"name":"Ogródek Letni Gostyń","amenity":"food_court"}],
+["n4200371591",50.124662,18.911102,{"name":"Pizzeria Pub Dworzec Wyry","amenity":"pub","cuisine":"pizza","phone":"+48 32 2197736","website":"https://dworzecwyry.pl/"}],
+["n4300941091",50.102602,18.901831,{"name":"Ogródek piwny Gostyń","amenity":"biergarten","opening_hours":"Mo-Fr 14:00-22:00; Sa 13:00-22:00; Su 11:00-21:30","addr:street":"Tyska","addr:housenumber":"55"}],
+["n5688830775",50.145547,18.948013,{"name":"Servicom Lounge","amenity":"restaurant","opening_hours":"Tu-Th 12:00-20:00; Fr 12:00-21:00; Sa 10:00-21:00; Su 10:00-20:00","website":"https://www.servicom.com.pl/lounge/"}],
+["w1566860428",50.102676,18.90178,{"name":"Ogródek Letni Gostyń","amenity":"food_court"}]
+]

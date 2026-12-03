@@ -1,0 +1,21 @@
+[
+["a1736096472",51.496452,23.545637,{"name":"Kebab’s House Okuninka 2","amenity":"fast_food","cuisine":"kebab"}],
+["a1736097082",51.494006,23.523872,{"name":"Grill Bar Świtezianka","amenity":"fast_food"}],
+["a2330721728",51.498992,23.527422,{"name":"White Restaurant and Drink Bar","amenity":"restaurant","addr:street":"Łęgowa","addr:housenumber":"9"}],
+["n10984907956",51.491963,23.537858,{"name":"Trattoria Don Leone","amenity":"restaurant","cuisine":"pizza"}],
+["n10984907957",51.492207,23.538356,{"name":"Bar Monaco","amenity":"fast_food"}],
+["n10984907961",51.499058,23.547366,{"name":"Smażalnia Ryb u Grety","amenity":"fast_food","cuisine":"fish_and_chips","addr:street":"Turystyczna","addr:housenumber":"201J"}],
+["n12089463421",51.497057,23.545866,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"24/7","addr:street":"Turystyczna","addr:housenumber":"192"}],
+["n13110150248",51.49355,23.522072,{"name":"Okuninka Stołówka","amenity":"restaurant"}],
+["n3826281378",51.499705,23.547224,{"name":"Smażalnia Ryb Cymes","amenity":"fast_food","cuisine":"fish_and_chips","addr:street":"Turystyczna","addr:housenumber":"201"}],
+["n3826282915",51.496318,23.518993,{"name":"Bar Przystań","amenity":"fast_food","cuisine":"fish_and_chips"}],
+["n7787934885",51.49913,23.547358,{"name":"Smażalnia Ryb u Kazika","amenity":"fast_food","cuisine":"fish_and_chips","addr:street":"Turystyczna","addr:housenumber":"201G"}],
+["n7787937785",51.49926,23.547348,{"name":"U Chinola","amenity":"restaurant","cuisine":"asian","phone":"+48 518188009","addr:street":"Turystyczna","addr:housenumber":"201E"}],
+["n8094307695",51.497601,23.519304,{"name":"Bar pod Samolotem","amenity":"fast_food","cuisine":"fish_and_chips"}],
+["n8261626693",51.498987,23.547396,{"name":"Letnisko","amenity":"fast_food","addr:street":"Turystyczna","addr:housenumber":"201K"}],
+["n8805492612",51.492026,23.538057,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Jun-Aug"}],
+["n8805492613",51.492122,23.538553,{"name":"Grill Bar Bocian","amenity":"fast_food"}],
+["w1165360864",51.498992,23.527422,{"name":"White Restaurant and Drink Bar","amenity":"restaurant","addr:street":"Łęgowa","addr:housenumber":"9"}],
+["w868048236",51.496452,23.545637,{"name":"Kebab’s House Okuninka 2","amenity":"fast_food","cuisine":"kebab"}],
+["w868048541",51.494006,23.523872,{"name":"Grill Bar Świtezianka","amenity":"fast_food"}]
+]

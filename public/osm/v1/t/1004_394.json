@@ -1,0 +1,8 @@
+[
+["n12705131701",50.212112,19.746415,{"name":"Kebab u Drwala","amenity":"fast_food","cuisine":"kebab","addr:street":"Centralna"}],
+["n2791472064",50.21243,19.747103,{"name":"Pizza Wook","amenity":"fast_food","cuisine":"pizza","phone":"+48 12 346 42 82","addr:place":"Jerzmanowice"}],
+["n2993763218",50.212444,19.747289,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Centralna","addr:housenumber":"100"}],
+["n3562125510",50.230128,19.723601,{"name":"Restauracja \"Ostra Góra\"","amenity":"restaurant"}],
+["n3562125512",50.233733,19.708821,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/"}],
+["n4012421174",50.212231,19.747611,{"name":"Restauracja Ara ","amenity":"restaurant"}]
+]

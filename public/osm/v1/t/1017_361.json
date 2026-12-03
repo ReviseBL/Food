@@ -1,0 +1,7 @@
+[
+["a588783748",50.855059,18.059013,{"name":"Limonka","amenity":"nightclub","website":"https://klubpomarancza.pl/starebudkowice","addr:street":"Opolska","addr:housenumber":"5"}],
+["n6444194209",50.864626,18.059802,{"name":"Karczma \"Na Górce\"","amenity":"restaurant","cuisine":"pizza;german;regional","phone":"+48 77 421 04 98","website":"http://www.karczmanagorce.com","addr:street":"Wołczyńska","outdoor_seating":"yes"}],
+["n6444194422",50.865151,18.06192,{"name":"Budkowiczanka","amenity":"restaurant","cuisine":"regional","addr:street":"Oleska"}],
+["n6444252913",50.864002,18.06043,{"name":"Olivka","amenity":"restaurant","cuisine":"pizza;italian;kebab;ice_cream","addr:street":"Ogrodowa","addr:housenumber":"2","outdoor_seating":"no"}],
+["w294391874",50.855059,18.059013,{"name":"Limonka","amenity":"nightclub","website":"https://klubpomarancza.pl/starebudkowice","addr:street":"Opolska","addr:housenumber":"5"}]
+]

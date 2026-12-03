@@ -1,0 +1,13 @@
+[
+["a275405194",51.192044,22.584299,{"name":"Zajazd Ułański","amenity":"restaurant","addr:street":"Abramowicka","addr:housenumber":"57"}],
+["a3090076508",51.198461,22.551802,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","opening_hours":"07:00-24:00","addr:street":"Księdza Wincentego Granata","addr:housenumber":"2"}],
+["a707052392",51.198743,22.585339,{"name":"Dom Królewski","amenity":"restaurant","addr:street":"Abramowicka","addr:housenumber":"37f"}],
+["n10259671261",51.197494,22.595248,{"name":"Ankara Kebab","amenity":"fast_food","cuisine":"kebab","website":"https://www.pyszne.pl/menu/ankara-kebab-gluska","addr:street":"Głuska","addr:housenumber":"86"}],
+["n11165113974",51.170589,22.597231,{"name":"Deliziosa pizza","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th 11:00-22:00; Fr,Sa 11:00-24:00; Su 11:00-23:00","website":"https://www.deliziosa-pizza.pl/"}],
+["n11725921222",51.173713,22.599567,{"name":"Wiadomo","amenity":"restaurant","cuisine":"pasta;pizza","opening_hours":"Tu-Su 12:00-22:00; Fr,Sa 12:00-23:00"}],
+["n12639747157",51.199114,22.551305,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0A707-lublin-ul-granata-9-lok-u4/"}],
+["n3747745830",51.191701,22.59661,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID07480-lublin-ul-gluska-179/"}],
+["w137702597",51.192044,22.584299,{"name":"Zajazd Ułański","amenity":"restaurant","addr:street":"Abramowicka","addr:housenumber":"57"}],
+["w1545038254",51.198461,22.551802,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","opening_hours":"07:00-24:00","addr:street":"Księdza Wincentego Granata","addr:housenumber":"2"}],
+["w353526196",51.198743,22.585339,{"name":"Dom Królewski","amenity":"restaurant","addr:street":"Abramowicka","addr:housenumber":"37f"}]
+]

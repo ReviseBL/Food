@@ -1,0 +1,10 @@
+[
+["n12277221355",53.349861,18.42521,{"name":"Fyrtel","amenity":"restaurant","opening_hours":"Mo-Th 12:00-20:00; Fr-Sa 12:00-22:00; Su 12:00-20:00","phone":"+48533733031","website":"https://restauracjafyrtel.pl/","addr:street":"Wodna","addr:housenumber":"26"}],
+["n12473855458",53.349317,18.424464,{"name":"PrAlinka","amenity":"cafe"}],
+["n12572270295",53.349731,18.426103,{"name":"Cortez","shop":"alcohol"}],
+["n2327978417",53.349347,18.421476,{"name":"Bistro NieNaŻarty","amenity":"restaurant","opening_hours":"Mo-Su 12:00-19:00"}],
+["n2327993937",53.349053,18.421176,{"name":"Spichlerz","amenity":"restaurant","contact:phone":"+4856 686 99 12","website":"https://restauracjaspichlerz.pl/"}],
+["n2328009146",53.34719,18.421204,{"name":"Karczma Chełmińska","amenity":"restaurant"}],
+["n2328036862",53.348796,18.423514,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su,PH 06:00-23:00"}],
+["n599464645",53.34907,18.43773,{"name":"Miko","amenity":"pub"}]
+]

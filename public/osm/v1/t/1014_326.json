@@ -1,0 +1,12 @@
+[
+["a568433942",50.740359,16.317328,{"name":"Gospoda PRL","amenity":"restaurant","cuisine":"polish","opening_hours":"Tu-Su 12:00-18:00","phone":"+48 691 074 024","website":"https://gospodaprl.pl/","addr:street":"Kłodzka","addr:housenumber":"81","outdoor_seating":"yes"}],
+["n11159059821",50.726884,16.343898,{"name":"Pensjonat Słowik","amenity":"restaurant","addr:street":"Akacjowa","addr:housenumber":"19"}],
+["n12642874542",50.721827,16.337955,{"name":"Restauracja 381","amenity":"restaurant","opening_hours":"Mo-Fr 14:00-20:00; Sa-Su 12:00-20:00","phone":"+48661381381","website":"https://www.restauracja381.pl/"}],
+["n3094326510",50.7259,16.34115,{"name":"Bar pod Bykiem i siedzącym Kotem","amenity":"restaurant"}],
+["n3838216020",50.703497,16.331188,{"name":"Gospoda Sudecka","amenity":"restaurant"}],
+["n3838216034",50.703691,16.330307,{"name":"Smażalnia ryb","amenity":"fast_food","cuisine":"fish_and_chips"}],
+["n3865993315",50.728885,16.344643,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00"}],
+["n3866131974",50.728945,16.344009,{"name":"Industrialna","amenity":"restaurant","cuisine":"greek;ukrainian","opening_hours":"Tu-Su 12:00-20:00","outdoor_seating":"yes"}],
+["n3866132020",50.725763,16.342126,{"name":"Słodkie Sny","amenity":"cafe","addr:street":"Poznańska","addr:housenumber":"34"}],
+["w284216971",50.740359,16.317328,{"name":"Gospoda PRL","amenity":"restaurant","cuisine":"polish","opening_hours":"Tu-Su 12:00-18:00","phone":"+48 691 074 024","website":"https://gospodaprl.pl/","addr:street":"Kłodzka","addr:housenumber":"81","outdoor_seating":"yes"}]
+]

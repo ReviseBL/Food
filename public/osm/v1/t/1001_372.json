@@ -1,0 +1,11 @@
+[
+["a1440951918",50.050719,18.604408,{"name":"Papryczka w Bogu","amenity":"restaurant","cuisine":"pizza","phone":"+48 517 577 606","website":"https://www.papryczkawbogu.pl/","addr:street":"Osiedle Południe","addr:housenumber":"48C"}],
+["a431051014",50.068875,18.646732,{"name":"Restauracja Wenecja","amenity":"restaurant","cuisine":"polish","outdoor_seating":"yes"}],
+["n10797438833",50.073006,18.629138,{"name":"Fruu Cafe i Bistro","amenity":"restaurant"}],
+["n12478572652",50.066147,18.600184,{"name":"Szamps Kebab Rybnik","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo off; Tu-Th 12:00-21:00; Fr-Sa 12:00-22:00; Su 14:00-20:00","addr:street":"Stanisława Małachowskiego","addr:housenumber":"8"}],
+["n12478660200",50.052662,18.629755,{"name":"GastroReni - przyjęcia okolicznościowe Kłokocin","amenity":"restaurant","phone":"+48509096120","addr:street":"Włościańska","addr:housenumber":"70"}],
+["n13839037413",50.068878,18.646727,{"name":"Restauracja Wenecja","operator":"sala","amenity":"restaurant","outdoor_seating":"yes"}],
+["n13839058682",50.068877,18.646729,{"name":"Restauracja Wenecja","amenity":"food_court"}],
+["w215525507",50.068875,18.646732,{"name":"Restauracja Wenecja","amenity":"restaurant","cuisine":"polish","outdoor_seating":"yes"}],
+["w720475959",50.050719,18.604408,{"name":"Papryczka w Bogu","amenity":"restaurant","cuisine":"pizza","phone":"+48 517 577 606","website":"https://www.papryczkawbogu.pl/","addr:street":"Osiedle Południe","addr:housenumber":"48C"}]
+]

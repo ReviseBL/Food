@@ -1,0 +1,11 @@
+[
+["a1184099370",50.070302,18.275723,{"name":"Granica Smaków","amenity":"restaurant","cuisine":"pizza;regional","addr:street":"Pogrzebieńska"}],
+["a419723762",50.073298,18.267676,{"name":"CAFE Finezja","amenity":"cafe","phone":"+48602 722 742","addr:street":"Pogrzebieńska","addr:housenumber":"38"}],
+["a870566090",50.066822,18.298269,{"name":"Na Winklu","amenity":"fast_food","cuisine":"kebab"}],
+["n14018538977",50.089885,18.259469,{"name":"Pizza Pezzo","amenity":"restaurant","cuisine":"pizza"}],
+["n1991244220",50.089906,18.259712,{"name":"Vibo","amenity":"fast_food","phone":"+48324170165"}],
+["n500140954",50.089641,18.259423,{"name":"Vintage Cafe","amenity":"cafe","phone":"+48721951744","website":"http://www.vintagecafe.pl/"}],
+["w209861881",50.073298,18.267676,{"name":"CAFE Finezja","amenity":"cafe","phone":"+48602 722 742","addr:street":"Pogrzebieńska","addr:housenumber":"38"}],
+["w435283045",50.066822,18.298269,{"name":"Na Winklu","amenity":"fast_food","cuisine":"kebab"}],
+["w592049685",50.070302,18.275723,{"name":"Granica Smaków","amenity":"restaurant","cuisine":"pizza;regional","addr:street":"Pogrzebieńska"}]
+]

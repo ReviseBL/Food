@@ -1,0 +1,19 @@
+[
+["a2697393430",54.081609,21.357937,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-00:00","phone":"+48 886 254 827","website":"https://mcdonalds.pl/restauracje/warminsko-mazurskie/ketrzyn/ketrzyn-nbsp","addr:street":"Gdańska","addr:housenumber":"2A"}],
+["n10137258281",54.076788,21.374752,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00"}],
+["n13969826515",54.076847,21.37475,{"name":"Piekarnia Kawy - Piekarnia Mistrza Jana","amenity":"cafe","cuisine":"dessert;coffee_shop","opening_hours":"Mo-Fr 06:00-18:00; Sa 07:00-18:00","addr:street":"Adama Mickiewicza","addr:housenumber":"2","outdoor_seating":"no"}],
+["n14021763341",54.074829,21.378498,{"name":"Pocztowa 5","amenity":"restaurant","outdoor_seating":"yes"}],
+["n1854022793",54.07849,21.374435,{"name":"Stara Kamienica","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 11:00-21:00","outdoor_seating":"yes"}],
+["n2197476546",54.0745,21.376529,{"name":"Zajazd Pod Zamkiem","amenity":"restaurant","cuisine":"regional","phone":"+48 89 7523117","addr:street":"Andrzeja Struga","outdoor_seating":"yes"}],
+["n3840484899",54.081635,21.354427,{"name":"Hotel Argos","amenity":"restaurant"}],
+["n5175090107",54.082627,21.371985,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 12:00-18:00","website":"https://www.zabka.pl/znajdz-sklep/ID04608-ketrzyn-wojska-polskiego-23/"}],
+["n5175093525",54.082105,21.371491,{"name":"Fresco","shop":"beverages","opening_hours":"Mo-Su 09:00-22:00"}],
+["n5175093526",54.082046,21.371434,{"name":"Pizzeria Cois","amenity":"restaurant","cuisine":"pizza","opening_hours":"Su-Fr 12:00-23:00; Sa 12:00-24:00","outdoor_seating":"yes"}],
+["n5175204908",54.083576,21.373284,{"name":"Kebab","amenity":"fast_food","outdoor_seating":"yes"}],
+["n6723189486",54.077959,21.372831,{"name":"Kardamon","amenity":"restaurant","opening_hours":"Mo-Th, Su 11:00-22:00; Fr, Sa 11:00-23:00","phone":"+48897511022","outdoor_seating":"yes"}],
+["n8998655752",54.077735,21.375737,{"name":"City Club","amenity":"restaurant","opening_hours":"Mo-Fr, Su 12:00-23:00; Sa 12:00-03:00","outdoor_seating":"yes"}],
+["n9916677820",54.076832,21.358682,{"name":"U Hani","shop":"alcohol","opening_hours":"Mo-Sa 07:00-21:00; Su 09:00-19:00","addr:street":"Poznańska","addr:housenumber":"19b"}],
+["n9945817917",54.078805,21.371147,{"name":"Pizzeria Pub Centro","amenity":"pub","opening_hours":"Mo-Th 11:00-23:00; Fr,Sa 11:00-24:00; Su 12:00-23:00","outdoor_seating":"yes"}],
+["n9946405317",54.078296,21.370214,{"name":"BD KEBAB kętrzyn","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Th 10:00-24:00, Fr,Sa 10:00-02:00, Su 10:00-24:00","outdoor_seating":"no"}],
+["w1348696715",54.081609,21.357937,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-00:00","phone":"+48 886 254 827","website":"https://mcdonalds.pl/restauracje/warminsko-mazurskie/ketrzyn/ketrzyn-nbsp","addr:street":"Gdańska","addr:housenumber":"2A"}]
+]

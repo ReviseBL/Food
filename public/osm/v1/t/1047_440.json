@@ -1,0 +1,7 @@
+[
+["a601841096",52.399501,22.016833,{"name":"Libero","amenity":"cafe","cuisine":"burger","opening_hours":"Mo-Th 11:00-23:00; Fr 11:00-00:00; Sa 11:00-01:00; Su 11:00-22:00","addr:street":"Rynek Mariacki","addr:housenumber":"2"}],
+["n10967684915",52.39914,22.015116,{"name":"Pizzeria Trzech Braci","amenity":"restaurant","cuisine":"pizza","website":"https://www.pizzeriatrzechbraci.pl/","outdoor_seating":"yes"}],
+["n11513631101",52.394629,22.019999,{"name":"Gastronomia \"Ania\"","amenity":"fast_food","addr:street":"Adama Mickiewicza","addr:housenumber":"17B"}],
+["n4121735570",52.395528,22.020986,{"name":"Farah","amenity":"fast_food","cuisine":"kebab","addr:street":"11 Listopada","addr:housenumber":"9"}],
+["w300920548",52.399501,22.016833,{"name":"Libero","amenity":"cafe","cuisine":"burger","opening_hours":"Mo-Th 11:00-23:00; Fr 11:00-00:00; Sa 11:00-01:00; Su 11:00-22:00","addr:street":"Rynek Mariacki","addr:housenumber":"2"}]
+]

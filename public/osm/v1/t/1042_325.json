@@ -1,0 +1,9 @@
+[
+["a795088130",52.139662,16.273465,{"name":"Pod Siódemką","amenity":"restaurant","cuisine":"traditional;pizza;burger","addr:street":"Plac Powstańców Wielkopolskich","addr:housenumber":"7","outdoor_seating":"yes"}],
+["a795105296",52.13507,16.271305,{"name":"Restauracja Caffita","amenity":"restaurant","cuisine":"pizza;home_style_cooking;coffee_shop","opening_hours":"Su-Th 11:00-22:00; Fr-Sa 11:00-23:00","phone":"+48 61 444 10 10","website":"https://pizzeriacaffita.pl/","addr:street":"Zamkowa","addr:housenumber":"6A","outdoor_seating":"yes"}],
+["n12806738661",52.133588,16.251253,{"name":"Zajazd u Bogdana","amenity":"restaurant"}],
+["n12824562565",52.13856,16.273305,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0D929-rakoniewice-pl-powstanow-wlkp-20-lok-1/"}],
+["n12824562589",52.143327,16.273663,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0E165-rakoniewice-ul-ksiedza-gregora-47/"}],
+["w397544065",52.139662,16.273465,{"name":"Pod Siódemką","amenity":"restaurant","cuisine":"traditional;pizza;burger","addr:street":"Plac Powstańców Wielkopolskich","addr:housenumber":"7","outdoor_seating":"yes"}],
+["w397552648",52.13507,16.271305,{"name":"Restauracja Caffita","amenity":"restaurant","cuisine":"pizza;home_style_cooking;coffee_shop","opening_hours":"Su-Th 11:00-22:00; Fr-Sa 11:00-23:00","phone":"+48 61 444 10 10","website":"https://pizzeriacaffita.pl/","addr:street":"Zamkowa","addr:housenumber":"6A","outdoor_seating":"yes"}]
+]

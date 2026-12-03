@@ -1,0 +1,12 @@
+[
+["a2240820144",49.489732,20.680355,{"name":"Zajazd PTTK pod Roztoką","operator":"pl:PTTK","amenity":"restaurant","phone":"+48 18 446 91 51","website":"https://rytro.com.pl/","addr:housenumber":"186","addr:place":"Rytro"}],
+["a578150022",49.485798,20.655002,{"name":"Karczma Nad Potokiem","amenity":"restaurant","cuisine":"regional"}],
+["a652320904",49.475795,20.65533,{"name":"Smażalnia Pstrągów","amenity":"restaurant","cuisine":"fish","addr:housenumber":"38","addr:place":"Młodów"}],
+["a653241482",49.490199,20.67689,{"name":"Lody Caffe","amenity":"restaurant","cuisine":"ice_cream;pizza","opening_hours":"Mo-Sa 10:00-19:00; Su 09:00-20:00","addr:housenumber":"561","addr:place":"Rytro","outdoor_seating":"yes"}],
+["n4309551919",49.489416,20.681922,{"name":"Żabka","shop":"convenience"}],
+["n8758835154",49.487624,20.681608,{"name":"Zajazd pod Zamkiem","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 10:00-21:00","phone":"+48185332121","website":"https://www.podzamkiem-rytro.pl/","outdoor_seating":"yes"}],
+["w1120410072",49.489732,20.680355,{"name":"Zajazd PTTK pod Roztoką","operator":"pl:PTTK","amenity":"restaurant","phone":"+48 18 446 91 51","website":"https://rytro.com.pl/","addr:housenumber":"186","addr:place":"Rytro"}],
+["w289075011",49.485798,20.655002,{"name":"Karczma Nad Potokiem","amenity":"restaurant","cuisine":"regional"}],
+["w326160452",49.475795,20.65533,{"name":"Smażalnia Pstrągów","amenity":"restaurant","cuisine":"fish","addr:housenumber":"38","addr:place":"Młodów"}],
+["w326620741",49.490199,20.67689,{"name":"Lody Caffe","amenity":"restaurant","cuisine":"ice_cream;pizza","opening_hours":"Mo-Sa 10:00-19:00; Su 09:00-20:00","addr:housenumber":"561","addr:place":"Rytro","outdoor_seating":"yes"}]
+]

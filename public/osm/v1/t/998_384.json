@@ -1,0 +1,9 @@
+[
+["a756325702",49.920647,19.244566,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Kazimierza Jędrzejowskiego","addr:housenumber":"1"}],
+["a756361996",49.907108,19.216193,{"name":"Sklep Bistro Piekarnia Piskorek","amenity":"restaurant","outdoor_seating":"yes"}],
+["n1974855403",49.909756,19.215542,{"name":"Malinowy Las","amenity":"restaurant"}],
+["n3657764578",49.934827,19.232125,{"name":"Karpiówka","amenity":"restaurant","website":"https://www.karpiowkaosiek.pl/","addr:street":"Włosieńska","addr:housenumber":"39"}],
+["n4126316294",49.938586,19.201151,{"name":"Okey","amenity":"bar"}],
+["w378162851",49.920647,19.244566,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Kazimierza Jędrzejowskiego","addr:housenumber":"1"}],
+["w378180998",49.907108,19.216193,{"name":"Sklep Bistro Piekarnia Piskorek","amenity":"restaurant","outdoor_seating":"yes"}]
+]

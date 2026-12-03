@@ -1,0 +1,8 @@
+[
+["a2013530956",51.826218,16.501782,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/wielkopolskie/lasocice/lasocice-szkolna-1b","addr:street":"Szkolna","addr:housenumber":"1B"}],
+["n10137552456",51.8263,16.502705,{"name":"Shell Café","operator":"Shell","amenity":"fast_food","opening_hours":"24/7"}],
+["n4601772475",51.846766,16.542042,{"name":"Pizzeria Zatorze","amenity":"restaurant","cuisine":"pizza"}],
+["n5017520602",51.848239,16.540121,{"name":"Pizzeria Ravioli","amenity":"restaurant","opening_hours":"Mo-Su 11:00-22:00","addr:street":"Święciechowska","addr:housenumber":"81","outdoor_seating":"yes"}],
+["n5155198120",51.832443,16.537463,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Szybowników","addr:housenumber":"22"}],
+["w1006765478",51.826218,16.501782,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/wielkopolskie/lasocice/lasocice-szkolna-1b","addr:street":"Szkolna","addr:housenumber":"1B"}]
+]

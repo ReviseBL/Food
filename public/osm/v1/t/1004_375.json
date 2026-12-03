@@ -1,0 +1,14 @@
+[
+["a249053328",50.224341,18.772145,{"name":"Dworek Przy Zamku","amenity":"restaurant","opening_hours":"Mo-Th 13:00-21:00; Fr 13:00-22:00; Sa 11:00-22:00; Su 11:00-21:00","website":"https://www.dworekprzyzamku.pl/oferta/restauracja-ala-carte","addr:street":"Podzamcze","addr:housenumber":"3","outdoor_seating":"no"}],
+["a518753378",50.218218,18.7942,{"name":"Restauracja Hotel Biały Dom","amenity":"restaurant","phone":"+48 32 323 85 52; +48 32 757 14 10","website":"https://www.hotel-bialydom.pl/paniowki","addr:street":"Karola Darwina","addr:housenumber":"50"}],
+["a518757962",50.230642,18.798525,{"name":"Karczma Rajcula","amenity":"restaurant","phone":"+48323375002","website":"https://rajcula.pl/","addr:street":"Gliwicka","addr:housenumber":"2D"}],
+["n12040299423",50.223999,18.772653,{"name":"Bar Przy Tekli","amenity":"fast_food","cuisine":"burger;sandwich","opening_hours":"Mo-Sa 16:00-22:00; Su 12:00-22:00","website":"https://restaurantguru.com/Bar-Przy-Tekli-Chudow","addr:street":"Podzamcze","addr:housenumber":"6"}],
+["n13917435286",50.223436,18.770873,{"name":"Restauracja Na Polanie","operator":"Dworek Przy Zamku","amenity":"restaurant","opening_hours":"Th,Fr 15:00-19:00; Sa,Su 11:00-20:00","website":"https://www.dworekprzyzamku.pl/oferta/restauracja-na-polanie","outdoor_seating":"yes"}],
+["n2879718325",50.208821,18.798788,{"name":"Rybołówka","amenity":"restaurant","shop":"seafood","cuisine":"seafood","contact:phone":"+48 882 57 57 57","contact:website":"http://www.rybolowka.pl","addr:street":"Kąty","addr:housenumber":"13"}],
+["n339768640",50.231069,18.779832,{"name":"Verona","amenity":"restaurant"}],
+["n3647139043",50.220575,18.788473,{"name":"GATNER - Cukiernia Piekarnia Kawiarnia","amenity":"cafe","cuisine":"coffee_shop;ice_cream;cake;donut;dessert","opening_hours":"Mo-Sa 06:00-19:00","phone":"+32 440 04 49","addr:street":"Karola Darwina","addr:housenumber":"6","outdoor_seating":"yes"}],
+["n8736484178",50.240417,18.768149,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["w124526664",50.224341,18.772145,{"name":"Dworek Przy Zamku","amenity":"restaurant","opening_hours":"Mo-Th 13:00-21:00; Fr 13:00-22:00; Sa 11:00-22:00; Su 11:00-21:00","website":"https://www.dworekprzyzamku.pl/oferta/restauracja-ala-carte","addr:street":"Podzamcze","addr:housenumber":"3","outdoor_seating":"no"}],
+["w259376689",50.218218,18.7942,{"name":"Restauracja Hotel Biały Dom","amenity":"restaurant","phone":"+48 32 323 85 52; +48 32 757 14 10","website":"https://www.hotel-bialydom.pl/paniowki","addr:street":"Karola Darwina","addr:housenumber":"50"}],
+["w259378981",50.230642,18.798525,{"name":"Karczma Rajcula","amenity":"restaurant","phone":"+48323375002","website":"https://rajcula.pl/","addr:street":"Gliwicka","addr:housenumber":"2D"}]
+]

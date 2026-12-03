@@ -1,0 +1,10 @@
+[
+["a88346906",49.848693,19.215906,{"name":"Gospoda Krakowska","amenity":"restaurant","opening_hours":"Mo-Th 12:00-20:00; Fr-Sa 12:00-21:00; Su 12:00-20:00","phone":"+48 33 816 52 15","website":"https://www.gospoda-krakowska.pl/","addr:street":"Bielska","addr:housenumber":"1"}],
+["n11971848189",49.818251,19.216767,{"name":"SOMA Food and Bar","amenity":"restaurant","cuisine":"pizza;coffee_shop;italian;dessert;pasta;ice_cream","opening_hours":"Su-Th 12:00-22:00; Fr-Sa 12:00-24:00","phone":"+48334322220","website":"https://somafood.pl/","addr:street":"Żywiecka","addr:housenumber":"2","diet:vegan":"yes","diet:vegetarian":"yes"}],
+["n12464941783",49.848778,19.218977,{"name":"Wino z beczki","shop":"wine","mobile":"+48 608 307 739","addr:street":"Krakowska","addr:housenumber":"20"}],
+["n13229913876",49.819461,19.217161,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00; Sa 10:00-21:00","addr:street":"Rynek","addr:housenumber":"19"}],
+["n2194705563",49.818986,19.216837,{"name":"SOMA Food and Bar","amenity":"cafe","cuisine":"italian","phone":"+48 33 432 22 20","website":"www.somafood.pl","addr:street":"Żywiecka","addr:housenumber":"2"}],
+["n4036882631",49.848918,19.229038,{"name":"Stodoła","amenity":"bar"}],
+["n4036926242",49.849222,19.217093,{"name":"Domowe Smaki","amenity":"restaurant","addr:street":"Krakowska","addr:housenumber":"24"}],
+["w44173453",49.848693,19.215906,{"name":"Gospoda Krakowska","amenity":"restaurant","opening_hours":"Mo-Th 12:00-20:00; Fr-Sa 12:00-21:00; Su 12:00-20:00","phone":"+48 33 816 52 15","website":"https://www.gospoda-krakowska.pl/","addr:street":"Bielska","addr:housenumber":"1"}]
+]

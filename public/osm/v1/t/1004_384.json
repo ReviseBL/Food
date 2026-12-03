@@ -1,0 +1,17 @@
+[
+["a416598416",50.227318,19.232878,{"name":"Bar \"Duet\"","amenity":"bar","addr:street":"Starowiejska","addr:housenumber":"13a","outdoor_seating":"yes"}],
+["a416608604",50.222773,19.224215,{"name":"Stop Cafe","brand":"Stop Cafe","amenity":"cafe","cuisine":"coffee_shop","addr:street":"Wojska Polskiego","addr:housenumber":"2i"}],
+["a416630516",50.225089,19.231029,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 07:00-23:00","website":"https://mcdonalds.pl/restauracje/slaskie/jaworzno/jaworzno-ul-wojska-polskiego-2d"}],
+["a416659070",50.231004,19.239318,{"name":"Spotykarnia","amenity":"restaurant","cuisine":"regional","phone":"+48 508 918 869","addr:street":"Partyzantów","addr:housenumber":"8","outdoor_seating":"yes"}],
+["n11527909934",50.225588,19.227287,{"name":"Subway","brand":"Subway","amenity":"fast_food","cuisine":"sandwich"}],
+["n12194109733",50.228963,19.233396,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su off","website":"https://www.zabka.pl/","addr:street":"Aleja Tysiąclecia","addr:housenumber":"3"}],
+["n12595955437",50.228042,19.210597,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 10:00-21:00","addr:street":"Katowicka","addr:housenumber":"31D"}],
+["n1700357283",50.225985,19.237463,{"name":"Biesiada smaku","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th 12:00-22:00; Fr,Sa 10:00-23:00; Su 10:00-22:00","phone":"+48 32 7525002","url":"http://www.mega-pizza.pl/"}],
+["n1700392827",50.223054,19.247977,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-22:00; Su 10:00-20:00","addr:street":"Szczakowska","addr:housenumber":"2D"}],
+["n1704574476",50.225356,19.235674,{"name":"Bratek","amenity":"restaurant"}],
+["n9590946421",50.20717,19.248644,{"name":"Wrzosowa Cafe","amenity":"restaurant"}],
+["w208299208",50.227318,19.232878,{"name":"Bar \"Duet\"","amenity":"bar","addr:street":"Starowiejska","addr:housenumber":"13a","outdoor_seating":"yes"}],
+["w208304302",50.222773,19.224215,{"name":"Stop Cafe","brand":"Stop Cafe","amenity":"cafe","cuisine":"coffee_shop","addr:street":"Wojska Polskiego","addr:housenumber":"2i"}],
+["w208315258",50.225089,19.231029,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 07:00-23:00","website":"https://mcdonalds.pl/restauracje/slaskie/jaworzno/jaworzno-ul-wojska-polskiego-2d"}],
+["w208329535",50.231004,19.239318,{"name":"Spotykarnia","amenity":"restaurant","cuisine":"regional","phone":"+48 508 918 869","addr:street":"Partyzantów","addr:housenumber":"8","outdoor_seating":"yes"}]
+]

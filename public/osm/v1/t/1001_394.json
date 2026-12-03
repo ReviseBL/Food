@@ -1,0 +1,8 @@
+[
+["a433793026",50.060798,19.741666,{"name":"Restauracja Romantica","amenity":"restaurant","cuisine":"polish","phone":"+48 12 452 00 27; +48 506 861 712","addr:street":"Witolda Pruszkowskiego","addr:housenumber":"14"}],
+["a839574326",50.095042,19.722954,{"name":"Żabka","brand":"Żabka","operator":"Polska Sieć Handlowa Lewiatan","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00","phone":"+48 618 563 700","website":"zabka.pl","addr:street":"Krakowska","addr:housenumber":"12"}],
+["n2408321894",50.059775,19.70319,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n2510419226",50.060076,19.730422,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-21:00","phone":"+48 523 241 510"}],
+["w216896513",50.060798,19.741666,{"name":"Restauracja Romantica","amenity":"restaurant","cuisine":"polish","phone":"+48 12 452 00 27; +48 506 861 712","addr:street":"Witolda Pruszkowskiego","addr:housenumber":"14"}],
+["w419787163",50.095042,19.722954,{"name":"Żabka","brand":"Żabka","operator":"Polska Sieć Handlowa Lewiatan","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00","phone":"+48 618 563 700","website":"zabka.pl","addr:street":"Krakowska","addr:housenumber":"12"}]
+]

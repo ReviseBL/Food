@@ -1,0 +1,12 @@
+[
+["a794285236",54.335538,19.028085,{"name":"Skat","amenity":"fast_food"}],
+["n11908166932",54.335813,19.032611,{"name":"Rejs Caffe","amenity":"cafe"}],
+["n11908169762",54.335563,19.032671,{"name":"Rejs","amenity":"restaurant"}],
+["n11940083140",54.336321,19.033474,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID06970-jantar-ul-morska-9/"}],
+["n12996110132",54.342537,19.035673,{"name":"Bursztynowe Love Kawiarnia Lodziarnia","amenity":"cafe","opening_hours":"Mo-Fr 09:00-21:00; Sa, Su 09:00-21:30"}],
+["n14083941701",54.335575,19.028802,{"name":"Two Sisters obiady domowe","amenity":"restaurant"}],
+["n14196289801",54.336921,19.032968,{"name":"Marea Bistro & Breakfast","amenity":"restaurant","phone":"+48 784 294 554","addr:street":"Morska","addr:housenumber":"5A"}],
+["n14196356201",54.335451,19.033444,{"name":"Grzybek","amenity":"restaurant","addr:street":"Morska","addr:housenumber":"8"}],
+["n14196402601",54.342903,19.03569,{"name":"Charlie Bakery","amenity":"restaurant","addr:street":"Morska","addr:housenumber":"11"}],
+["w397142618",54.335538,19.028085,{"name":"Skat","amenity":"fast_food"}]
+]

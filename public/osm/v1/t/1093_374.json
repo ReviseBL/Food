@@ -1,0 +1,17 @@
+[
+["a597363392",54.680991,18.716726,{"name":"Pracownia Café \"Kossakówka\"","amenity":"cafe","addr:street":"Świętopełka","addr:housenumber":"13"}],
+["n11611869507",54.680859,18.721982,{"name":"Bistro Burta","amenity":"restaurant","opening_hours":"Su-Th 12:00-21:00; Fr-Sa 12:00-22:00"}],
+["n14081079723",54.683123,18.715089,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n1468328635",54.684352,18.713351,{"name":"Marias","amenity":"restaurant","cuisine":"fish","website":"http://www.marias.pl","addr:street":"Aleja Wojska Polskiego","addr:housenumber":"25"}],
+["n1468328644",54.682703,18.715185,{"name":"The Italian","amenity":"restaurant","cuisine":"pizza","website":"https://juratahotel.pl/","addr:street":"Aleja Wojska Polskiego","addr:housenumber":"34"}],
+["n1468328650",54.683769,18.715132,{"name":"Barramundi","amenity":"restaurant","website":"http://barramundi.net.pl/barramundi/","addr:street":"Międzymorze","addr:housenumber":"10/51A"}],
+["n1468328659",54.683409,18.714939,{"name":"Bambola","amenity":"restaurant","addr:street":"Aleja Wojska Polskiego","addr:housenumber":"27"}],
+["n1468336206",54.683415,18.715274,{"name":"Smażalnia Ryb","amenity":"restaurant","cuisine":"fish","opening_hours":"Mo-Su 12:00-19:00","outdoor_seating":"yes"}],
+["n1468341831",54.68295,18.713368,{"name":"Kuter Bar","amenity":"restaurant","addr:street":"Międzymorze","addr:housenumber":"8"}],
+["n1468341833",54.683626,18.712708,{"name":"Malibu","amenity":"restaurant","addr:street":"Ratibora","addr:housenumber":"27"}],
+["n1468341835",54.684185,18.713646,{"name":"Cafe Mexicana","amenity":"cafe","cuisine":"coffee_shop","addr:street":"Aleja Wojska Polskiego","addr:housenumber":"28"}],
+["n1468349069",54.683478,18.714645,{"name":"Magellan","amenity":"restaurant","cuisine":"pizza;italian;polish","addr:street":"Aleja Wojska Polskiego","addr:housenumber":"10"}],
+["n1468515604",54.683099,18.715261,{"name":"Matsu Sushi & Thai","amenity":"restaurant","cuisine":"sushi","addr:street":"Aleja Wojska Polskiego","addr:housenumber":"49"}],
+["n1468515608",54.684346,18.713974,{"name":"Winiarnia","amenity":"restaurant","addr:street":"Aleja Wojska Polskiego","addr:housenumber":"31"}],
+["w298681696",54.680991,18.716726,{"name":"Pracownia Café \"Kossakówka\"","amenity":"cafe","addr:street":"Świętopełka","addr:housenumber":"13"}]
+]

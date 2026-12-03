@@ -1,0 +1,12 @@
+[
+["a1009904350",50.706084,19.430621,{"name":"Bar Rumcajs","amenity":"restaurant","cuisine":"regional;burger","addr:street":"Tadeusza Kościuszki","addr:housenumber":"61","outdoor_seating":"yes"}],
+["a1240129354",50.730805,19.405306,{"name":"Jurajski Gród","amenity":"restaurant","phone":"+48 722130101","addr:street":"Częstochowska","addr:housenumber":"14"}],
+["a1683525962",50.705436,19.430218,{"name":"Żabka","shop":"convenience","addr:street":"Tadeusza Kościuszki","addr:housenumber":"73"}],
+["a1683547348",50.720278,19.436392,{"name":"Pizzeria Palermo","amenity":"restaurant","cuisine":"pizza","addr:street":"Żarecka","addr:housenumber":"26"}],
+["n13004889840",50.721673,19.435797,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n5022338424",50.709017,19.433019,{"name":"Złota Perła","amenity":"restaurant","cuisine":"polish;regional","opening_hours":"Mo-Sa 10:00-18:00; Su 10:00-18:00","phone":"+48534398431","website":"https://www.zlotaperla.eu","addr:street":"Tadeusza Kościuszki","addr:housenumber":"21","outdoor_seating":"yes"}],
+["w504952175",50.706084,19.430621,{"name":"Bar Rumcajs","amenity":"restaurant","cuisine":"regional;burger","addr:street":"Tadeusza Kościuszki","addr:housenumber":"61","outdoor_seating":"yes"}],
+["w620064677",50.730805,19.405306,{"name":"Jurajski Gród","amenity":"restaurant","phone":"+48 722130101","addr:street":"Częstochowska","addr:housenumber":"14"}],
+["w841762981",50.705436,19.430218,{"name":"Żabka","shop":"convenience","addr:street":"Tadeusza Kościuszki","addr:housenumber":"73"}],
+["w841773674",50.720278,19.436392,{"name":"Pizzeria Palermo","amenity":"restaurant","cuisine":"pizza","addr:street":"Żarecka","addr:housenumber":"26"}]
+]

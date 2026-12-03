@@ -1,0 +1,10 @@
+[
+["a450970260",51.018723,21.547888,{"name":"Pizzeria","amenity":"restaurant","cuisine":"pizza","opening_hours":"11:00-20:00","addr:housenumber":"12","addr:place":"Bałtów"}],
+["n10197808405",51.01502,21.549935,{"name":"Browar Bałtów","amenity":"restaurant","opening_hours":"Th 13:00-21:00; Fr 13:00-23:00; Sa 13:00-00:00; Su 12:00-20:00; PH off","mobile":"+48 518 692 074","website":"https://restauracja.browarbaltow.pl/","addr:housenumber":"170A","addr:place":"Bałtów","microbrewery":"yes"}],
+["n10197815252",51.018667,21.547478,{"name":"Zajazd pod Czarcią Stopką","amenity":"restaurant","cuisine":"pizza;regional","opening_hours":"Mo,Tu,Th,Fr 12:00-18:00; Sa-Su 11:00-19:00; PH off","phone":"+48 41 2641027","mobile":"+48 508 288 110","website":"https://czarciastopka.pl/","addr:housenumber":"12","addr:place":"Bałtów"}],
+["n12731169121",51.018122,21.543967,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 11:00-20:00","website":"https://www.zabka.pl/znajdz-sklep/ID0A365-baltow-baltow-23/"}],
+["n13172327913",51.017145,21.547431,{"name":"Wioska Rybacka","amenity":"fast_food","cuisine":"fish_and_chips"}],
+["n3433449829",51.017346,21.548781,{"name":"Gastronomia","amenity":"restaurant"}],
+["n3715914969",51.018044,21.543361,{"name":"Pizza pod Jarem","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 12:00-22:00; PH off","phone":"+48 412641611","mobile":"+48 503020448","addr:housenumber":"27","addr:place":"Bałtów","outdoor_seating":"yes","microbrewery":"yes"}],
+["w225485130",51.018723,21.547888,{"name":"Pizzeria","amenity":"restaurant","cuisine":"pizza","opening_hours":"11:00-20:00","addr:housenumber":"12","addr:place":"Bałtów"}]
+]

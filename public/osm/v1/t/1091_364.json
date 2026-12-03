@@ -1,0 +1,10 @@
+[
+["a296158018",54.599662,18.227595,{"name":"W Starej Izbie by Złoty Widelec","amenity":"restaurant","website":"http://wstarejizbie.pl/","addr:street":"Hallera","addr:housenumber":"16"}],
+["a360623728",54.598637,18.236627,{"name":"Oranżeria La Belle","amenity":"cafe","contact:phone":"+48587362939","addr:street":"Parkowa"}],
+["n12232203846",54.582194,18.217227,{"name":"Sierra Steak House","amenity":"restaurant","cuisine":"steak_house"}],
+["n13440251334",54.598234,18.22757,{"name":"Wodne Ogrody","amenity":"restaurant","opening_hours":"Mo-Th 10:00-20:00; Fr-Sa 10:00-21:00; Su 10:00-20:00","phone":"+48 451 032 832","website":"https://www.restauracjawodneogrody.pl/","addr:street":"Kalwaryjska","addr:housenumber":"12"}],
+["n13691920593",54.573295,18.203613,{"name":"Kebab Gowino","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Su 12:00-21:00","phone":"+48 575 666 903","addr:street":"Jeziorna","addr:housenumber":"1"}],
+["n8913680428",54.599747,18.239321,{"name":"FamilijnaCafe","amenity":"cafe","opening_hours":"Mo-Su 11:00-19:00","phone":"+48 794 778 444","website":"https://familijnacafe.business.site/","addr:street":"Klasztorna","addr:housenumber":"30A"}],
+["w148079009",54.599662,18.227595,{"name":"W Starej Izbie by Złoty Widelec","amenity":"restaurant","website":"http://wstarejizbie.pl/","addr:street":"Hallera","addr:housenumber":"16"}],
+["w180311864",54.598637,18.236627,{"name":"Oranżeria La Belle","amenity":"cafe","contact:phone":"+48587362939","addr:street":"Parkowa"}]
+]

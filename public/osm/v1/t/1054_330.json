@@ -1,0 +1,10 @@
+[
+["a487273698",52.714465,16.521134,{"name":"EOL","amenity":"restaurant","opening_hours":"Tu-Su 12:00-20:00","addr:street":"Szkolna","addr:housenumber":"5"}],
+["a912536300",52.703551,16.525482,{"name":"Izabella","amenity":"restaurant"}],
+["n11735055597",52.704238,16.528134,{"name":"Enjoy 19 doner kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n13082274066",52.708425,16.526775,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0D446-obrzycko-ul-rynek-4a/"}],
+["n3708507059",52.708121,16.526112,{"name":"Port Obrzycko","amenity":"restaurant","cuisine":"regional","outdoor_seating":"yes"}],
+["n3708523515",52.708458,16.524029,{"name":"Bistro Kebab","amenity":"fast_food","cuisine":"sandwich;hot_dog;grill;coffee_shop;pizza;diner;kebab","opening_hours":"Mo-Sa 13:00-22:00; Su 15:00-22:00","phone":"+48889483438"}],
+["w243636849",52.714465,16.521134,{"name":"EOL","amenity":"restaurant","opening_hours":"Tu-Su 12:00-20:00","addr:street":"Szkolna","addr:housenumber":"5"}],
+["w456268150",52.703551,16.525482,{"name":"Izabella","amenity":"restaurant"}]
+]

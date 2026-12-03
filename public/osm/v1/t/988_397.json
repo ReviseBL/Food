@@ -1,0 +1,9 @@
+[
+["a693609330",49.441039,19.876572,{"name":"Dragon","amenity":"restaurant","cuisine":"pizza","addr:street":"Kolejowa","addr:housenumber":"31A"}],
+["n10016374310",49.441346,19.850982,{"name":"Na rogu","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Th 10:00-22:00; Fr,Sa 10:00-23:00; Su 11:00-22:00"}],
+["n10016374311",49.440943,19.853887,{"name":"RestoBar Rynek 15","amenity":"restaurant","outdoor_seating":"yes"}],
+["n14184877144",49.440343,19.874558,{"name":"Stacja Czarny Dunajec","amenity":"restaurant","cuisine":"pizza;burger;regional;sandwich;breakfast;cake;coffee_shop;salad;polish;dessert","opening_hours":"Su-Th 09:00-21:00; Fr-Sa 09:00-23:00","phone":"+48182657235","website":"https://www.facebook.com/people/Stacja-Czarny-Dunajec/61593782772596/","addr:street":"Kolejowa","addr:housenumber":"30","diet:vegan":"yes","diet:vegetarian":"yes","outdoor_seating":"yes"}],
+["n6263702286",49.441387,19.876226,{"name":"Dragon","name:en":"Club Dragon","amenity":"nightclub"}],
+["n6949434655",49.43953,19.853453,{"name":"Hossen Kebab&Curry","amenity":"restaurant","opening_hours":"Mo-Th 09:00-00:00; Su 10:00-00:00; Fr-Sa 09:00-15:00","phone":"+48 514 625 542","website":"https://hossen.pl/","addr:street":"Rynek","addr:housenumber":"35"}],
+["w346804665",49.441039,19.876572,{"name":"Dragon","amenity":"restaurant","cuisine":"pizza","addr:street":"Kolejowa","addr:housenumber":"31A"}]
+]

@@ -1,0 +1,17 @@
+[
+["a2079109496",50.147138,19.382091,{"name":"Krowa Mać","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Th 12:00-21:00; Fr-Su 12:00-22:00","phone":"+48 665 135 555","website":"https://chrzanow.krowamac.pl/","addr:street":"Śląska","addr:housenumber":"64B"}],
+["a368295842",50.144046,19.396688,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"Śląska","addr:housenumber":"17d"}],
+["n10069091073",50.147866,19.380657,{"name":"Kafejka","amenity":"restaurant","opening_hours":"Mo-Su 09:00-20:00","phone":"+48 518 097 403;+48 32 623 23 82","website":"https://www.kafejka-chrzanow.pl/","addr:street":"Śląska","addr:housenumber":"66H"}],
+["n10707728319",50.137306,19.390504,{"name":"Focacceria","amenity":"restaurant","cuisine":"pizza;panini;focaccia","opening_hours":"Mo-Fr 12:00-17:00","phone":"+48 793 923 500","addr:street":"Oświęcimska","addr:housenumber":"90","diet:vegetarian":"yes","outdoor_seating":"no"}],
+["n11579551988",50.104658,19.378695,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00","mobile":"+48 882 663 160","website":"https://www.zabka.pl/znajdz-sklep/ID0C875-chrzanow-ul-borowcowa-184-184a/","addr:street":"Borowcowa","addr:housenumber":"184"}],
+["n11787354885",50.139166,19.394177,{"name":"Grill 58","amenity":"restaurant","cuisine":"barbecue","opening_hours":"Mo-Su 10:00-22:00","diet:vegetarian":"no","outdoor_seating":"yes"}],
+["n13411184293",50.141983,19.39289,{"name":"Żabka","brand":"Żabka","operator":"Żabka Polska sp. z o.o.","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","website":"https://www.zabka.pl/","addr:street":"Partyzantów","addr:housenumber":"11"}],
+["n2153111456",50.131644,19.378033,{"name":"MUNDO","amenity":"restaurant","addr:street":"Oświęcimska","addr:housenumber":"133"}],
+["n3285712208",50.134683,19.398193,{"name":"MisiekPUB","amenity":"pub","cuisine":"burger","opening_hours":"Mo-Sa 12:00-22:00; Su 10:00-22:00","mobile":"+48 601 427 489","diet:vegetarian":"no","outdoor_seating":"yes"}],
+["n3313082228",50.136912,19.399939,{"name":"Pizza Oregano","amenity":"restaurant","opening_hours":"Mo-Sa 10:00-22:00; Su 11:00-22:00","website":"http://www.pizza-chrzanow.pl/pl","addr:street":"Jana Kochanowskiego"}],
+["n4235345292",50.137327,19.390359,{"name":"Żabka","brand":"Żabka","operator":"Żabka Polska sp. z o.o.","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 11:00-21:00","addr:street":"Oświęcimska","addr:housenumber":"90"}],
+["n6321864599",50.139204,19.397666,{"name":"Lodomeria Cafe","amenity":"cafe","opening_hours":"Mo-Th 08:00-20:00; Fr 07:00-21:00; Sa-Su 11:00-21:00","phone":"+48 502 482 665","addr:street":"Tadeusza Kościuszki","addr:housenumber":"36"}],
+["n8765891417",50.142511,19.396602,{"name":"U Jędrusia","amenity":"bar","opening_hours":"Mo-Sa 10:00-22:00"}],
+["w1039554748",50.147138,19.382091,{"name":"Krowa Mać","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Th 12:00-21:00; Fr-Su 12:00-22:00","phone":"+48 665 135 555","website":"https://chrzanow.krowamac.pl/","addr:street":"Śląska","addr:housenumber":"64B"}],
+["w184147921",50.144046,19.396688,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"Śląska","addr:housenumber":"17d"}]
+]

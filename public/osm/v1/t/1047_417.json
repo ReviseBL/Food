@@ -1,0 +1,9 @@
+[
+["a815471210",52.356245,20.887789,{"name":"Klub Wiejski Wilczeniec Sp z o.o.","amenity":"restaurant","phone":"+48 510 153 718","website":"https://www.wilczeniec.pl/","addr:street":"Kościelna Droga","addr:housenumber":"10"}],
+["n11297720971",52.35531,20.867901,{"name":"Żabka","brand":"Żabka","operator":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00","phone":"+48 61 856 37 00","website":"https://www.zabka.pl/znajdz-sklep/sklep/ID03140,kielpin-ul-rolnicza-207","addr:street":"Rolnicza","addr:housenumber":"197"}],
+["n11297723769",52.354846,20.870836,{"name":"Żabka","name:en":"Żabka (Frog Shop)","operator":"Żabka","shop":"deli","opening_hours":"Mo-Sa 06:00-23:00; Su 10:00-21:00","website":"https://www.zabka.pl/znajdz-sklep/sklep/ID07665,kielpin-ul-rolnicza-192","addr:street":"Rolnicza","addr:housenumber":"192"}],
+["n12104554197",52.361959,20.853037,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 11:00-20:00","website":"https://www.zabka.pl/znajdz-sklep/ID09140-dziekanow-polski-ul-rolnicza-302/"}],
+["n12111437619",52.363261,20.853017,{"name":"Bar na Skarpie","amenity":"bar","opening_hours":"Apr-Oct: Mo-Fr 14:00-21:00; Apr-Oct: Sa,Su 11:00-21:00","outdoor_seating":"yes"}],
+["n12468091037",52.351394,20.88449,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["w407735605",52.356245,20.887789,{"name":"Klub Wiejski Wilczeniec Sp z o.o.","amenity":"restaurant","phone":"+48 510 153 718","website":"https://www.wilczeniec.pl/","addr:street":"Kościelna Droga","addr:housenumber":"10"}]
+]

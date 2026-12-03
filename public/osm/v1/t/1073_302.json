@@ -1,0 +1,19 @@
+[
+["a861999710",53.669871,15.123847,{"name":"American Pizza Slice","amenity":"restaurant","cuisine":"pizza","addr:street":"Rotmistrza Witolda Pileckiego","addr:housenumber":"1"}],
+["n11886747492",53.666005,15.119577,{"name":"Wiet Nam Real","amenity":"restaurant","cuisine":"asian","opening_hours":"Mo-Sa 11:00-21:00; Su 12:00-20:00"}],
+["n12496654952",53.66805,15.123904,{"name":"Kebab Center Nowogard","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Su 10:00-23:00","phone":"+48731434303","addr:street":"700 Lecia","addr:housenumber":"10"}],
+["n12680736284",53.666219,15.120862,{"name":"Kawka u zająca","amenity":"cafe","addr:street":"Dworcowa","addr:housenumber":"4"}],
+["n13432427211",53.66721,15.119115,{"name":"Nduja","amenity":"fast_food","cuisine":"pizza"}],
+["n13432474599",53.667913,15.124574,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID09003-nowogard-ul-700-lecia-15/"}],
+["n13432517061",53.673865,15.116935,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n14051998402",53.666173,15.119323,{"name":"Bily$ne","amenity":"restaurant","cuisine":"chinese;curry;japanese;thai;vietnamese","opening_hours":"Mo-Su 11:00-21:00","phone":"+48798788799","addr:street":"Stanisława Rzeszowskiego","addr:housenumber":"1a","diet:vegetarian":"yes"}],
+["n5586669732",53.671068,15.11982,{"name":"Z Innej Bajki","amenity":"restaurant","opening_hours":"Mo-Th 12:00-22:00; Fr-Sa 12:00-23:00; Su 12:00-22:00","phone":"+48 790 228 442","addr:street":"Plac Wolności","addr:housenumber":"1"}],
+["n7280351536",53.671194,15.113644,{"name":"Pizzeria Neptun","amenity":"fast_food","cuisine":"italian","opening_hours":"Mo 13:00-22:00; Tu-Su 11:30-22:00; Fr 11:30-23:00; Sa 11:30-00:00","phone":"+48 91 392 69 09","addr:street":"Plac Szarych Szeregów","addr:housenumber":"7","outdoor_seating":"yes"}],
+["n7280440267",53.673345,15.11273,{"name":"Tostini","amenity":"restaurant"}],
+["n7284337783",53.66667,15.118391,{"name":"Ewa","shop":"alcohol","opening_hours":"Mo-Sa 05:00-22:00","access":"yes"}],
+["n7284437076",53.667129,15.118932,{"name":"Kalimera","amenity":"restaurant","cuisine":"greek","opening_hours":"Tu-Sa 13:00-20:00; Su 12:00-18:00","addr:street":"3 Maja","addr:housenumber":"44f"}],
+["n7286560954",53.668768,15.120614,{"name":"Okrąglak pub & pizza","amenity":"fast_food","opening_hours":"12:00-22:00; Sa 12:00-00:00","phone":"+48 535 696 079","website":"https://www.pizzeriaokraglak.pl/","access":"yes","outdoor_seating":"yes"}],
+["n7287615436",53.667902,15.120328,{"name":"Kamena","amenity":"restaurant","phone":"+48 91 392 22 25","website":"https://www.restauracja-kamena.pl/","addr:street":"3 Maja","addr:housenumber":"51","access":"yes"}],
+["n7287615439",53.667802,15.119607,{"name":"Przystań","amenity":"restaurant","cuisine":"polish","addr:street":"Zielona","addr:housenumber":"1","access":"yes","outdoor_seating":"yes","microbrewery":"yes"}],
+["w430999855",53.669871,15.123847,{"name":"American Pizza Slice","amenity":"restaurant","cuisine":"pizza","addr:street":"Rotmistrza Witolda Pileckiego","addr:housenumber":"1"}]
+]

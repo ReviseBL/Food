@@ -1,0 +1,12 @@
+[
+["a742915298",50.065846,19.047577,{"name":"Żabka","shop":"convenience","addr:street":"Barwna","addr:housenumber":"58"}],
+["n13075885403",50.096207,19.010523,{"name":"Fine Wine","shop":"wine","opening_hours":"Mo-Sa 09:00-21:00, Su 09:00-20:00","website":"https://www.fine-wine.pl/"}],
+["n13180736898",50.098674,19.008519,{"name":"Kebab u Pajdy","amenity":"fast_food","cuisine":"kebab"}],
+["n3479739943",50.086577,19.007269,{"name":"Magiczna","amenity":"restaurant","addr:street":"Strzelecka","addr:housenumber":"85"}],
+["n3479739944",50.089375,19.008209,{"name":"Wiktoria","amenity":"restaurant"}],
+["n5843691610",50.096574,19.009992,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Sa 09:00-21:00; Su 09:00-20:00","website":"https://mcdonalds.pl/restauracje/slaskie/tychy/tychy-ul-towarowa-2c","diet:vegan":"no","diet:vegetarian":"yes"}],
+["n5843698147",50.096673,19.010022,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Sa 09:00-21:00; Su 09:00-20:00","addr:street":"Towarowa","addr:housenumber":"2C","diet:vegan":"no","diet:vegetarian":"yes"}],
+["n6155666728",50.096702,19.009724,{"name":"City Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 09:00-21:00; Su 09:00-20:00; PH off","phone":"+48 533224554"}],
+["n8685003664",50.095918,19.009132,{"name":"Mihiderka","amenity":"restaurant","opening_hours":"Mo-Fr 12:00-20:00; Sa 09:00-20:00","phone":"+48 32 213 86 32","website":"https://www.mihiderka.pl/","addr:street":"Towarowa","addr:housenumber":"2C","diet:vegan":"yes","diet:vegetarian":"yes"}],
+["w371457649",50.065846,19.047577,{"name":"Żabka","shop":"convenience","addr:street":"Barwna","addr:housenumber":"58"}]
+]

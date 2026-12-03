@@ -1,0 +1,17 @@
+[
+["a615285730",49.856717,19.361743,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://wandrychowie.pl/sklep-zabka-andrychow-ulica-krakowska/","addr:street":"Krakowska","addr:housenumber":"13a"}],
+["a649633898",49.858917,19.350347,{"name":"Arash Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Th 09:00-00:00; Fr-Sa 09:00-02:00; Su 10:00-02:00; PH off","phone":"+48 79 559 93 61","website":"https://www.arashkebab.pl/","addr:street":"Włókniarzy","addr:housenumber":"8A"}],
+["a705382278",49.85839,19.372572,{"name":"Zajazd Złota Rybka","amenity":"restaurant","addr:street":"Wadowicka","addr:housenumber":"5a"}],
+["n2592580185",49.86068,19.35089,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/pl","addr:street":"Włókniarzy","addr:housenumber":"18"}],
+["n3315494485",49.864264,19.353413,{"name":"Kufelek","amenity":"bar"}],
+["n3945009753",49.890962,19.357273,{"name":"Sala Weselna Czerwona Róża","amenity":"restaurant"}],
+["n3945009754",49.890849,19.357346,{"name":"Strefa","amenity":"restaurant"}],
+["n4341422786",49.897883,19.374543,{"name":"Dom Weselny Polonez","amenity":"restaurant","addr:street":"Kościelna","addr:housenumber":"122"}],
+["n4848211909",49.863554,19.355953,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/","addr:street":"Stanisława Lenartowicza","addr:housenumber":"42e"}],
+["n5514499646",49.860218,19.35069,{"name":"Malibu","shop":"alcohol","opening_hours":"Mo-Th 05:00-23:00; Fr-Sa 05:00-23:30; Su 07:00-22:00; PH off","addr:street":"Włókniarzy","addr:housenumber":"16"}],
+["n6455962918",49.863486,19.355976,{"name":"Malibu","shop":"alcohol","opening_hours":"Mo-Sa 07:00-23:00; Su 07:00-22:00","addr:street":"Stanisława Lenartowicza","addr:housenumber":"42d"}],
+["n6635825072",49.86202,19.351072,{"name":"Diamond Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Th 10:00-01:00; Fr-Sa 10:00-02:00; Su 11:00-00:00","phone":"+48 539 306 269","website":"https://wandrychowie.pl/diamond-kebab/","addr:street":"Włókniarzy","addr:housenumber":"31"}],
+["w307642865",49.856717,19.361743,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://wandrychowie.pl/sklep-zabka-andrychow-ulica-krakowska/","addr:street":"Krakowska","addr:housenumber":"13a"}],
+["w324816949",49.858917,19.350347,{"name":"Arash Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Th 09:00-00:00; Fr-Sa 09:00-02:00; Su 10:00-02:00; PH off","phone":"+48 79 559 93 61","website":"https://www.arashkebab.pl/","addr:street":"Włókniarzy","addr:housenumber":"8A"}],
+["w352691139",49.85839,19.372572,{"name":"Zajazd Złota Rybka","amenity":"restaurant","addr:street":"Wadowicka","addr:housenumber":"5a"}]
+]

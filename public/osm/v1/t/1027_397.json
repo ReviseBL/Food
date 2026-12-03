@@ -1,0 +1,22 @@
+[
+["a2152258128",51.377515,19.871713,{"name":"Bar Pod Lasem","amenity":"fast_food","opening_hours":"Fr 17:00-22:00; Sa 12:00-22:00; Su 12:00-20:00","addr:street":"Rycerska","addr:housenumber":"88","outdoor_seating":"yes"}],
+["a2380095082",51.366595,19.879388,{"name":"Biały Dom","amenity":"restaurant"}],
+["a612601738",51.392491,19.850901,{"name":"Róża Wiatrów","amenity":"restaurant","cuisine":"seafood","addr:street":"Widok","addr:housenumber":"142"}],
+["a666079062",51.357392,19.874043,{"name":"Pizzeria Fiore","amenity":"restaurant","cuisine":"pizza","addr:street":"Piotrkowska","addr:housenumber":"37A"}],
+["a772031426",51.362026,19.864966,{"name":"Stacja Polana","amenity":"restaurant","cuisine":"fish_and_chips","opening_hours":"Mo-Th 11:00-21:00; Fr 11:00-22:00; Sa 11:00-24:00; Su 11:00-21:00","phone":"+48506308559","addr:street":"Błonie","addr:housenumber":"26"}],
+["n10763997478",51.361479,19.864249,{"name":"Fox Burger","amenity":"fast_food","cuisine":"burger"}],
+["n11877199246",51.36549,19.880468,{"name":"Pizzeria pod Klasztorem","amenity":"restaurant","cuisine":"pizza","opening_hours":"Th-Sa 14:00-22:00; Su 14:00-20:00","phone":"+48 606 779 549","website":"https://pizzeriapodklasztorem.pl/","addr:street":"Władysława Jagiełły","addr:housenumber":"28"}],
+["n11878380149",51.353884,19.886498,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su,PH 10:00-20:00"}],
+["n11878520372",51.352638,19.88587,{"name":"Ale! Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n13074551613",51.353784,19.88642,{"name":"Saddam King Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Th 10:00-01:00; Fr-Sa 10:00-02:00; Su 11:00-01:00","outdoor_seating":"yes"}],
+["n13081963359",51.353743,19.885352,{"name":"KashKebab","amenity":"fast_food","cuisine":"kebab"}],
+["n13088848091",51.352327,19.891732,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0F007-sulejow-ul-konecka-41/"}],
+["n1872314785",51.365089,19.879392,{"name":"Miód i Wino","amenity":"restaurant","opening_hours":"Mo-Su 12:00-22:00","phone":"+48446102400","outdoor_seating":"yes"}],
+["n4834417329",51.354968,19.880505,{"name":"U Filipa","amenity":"restaurant","cuisine":"pizza"}],
+["n5114396525",51.365623,19.860131,{"name":"Bar","amenity":"restaurant","outdoor_seating":"yes"}],
+["w1076129064",51.377515,19.871713,{"name":"Bar Pod Lasem","amenity":"fast_food","opening_hours":"Fr 17:00-22:00; Sa 12:00-22:00; Su 12:00-20:00","addr:street":"Rycerska","addr:housenumber":"88","outdoor_seating":"yes"}],
+["w1190047541",51.366595,19.879388,{"name":"Biały Dom","amenity":"restaurant"}],
+["w306300869",51.392491,19.850901,{"name":"Róża Wiatrów","amenity":"restaurant","cuisine":"seafood","addr:street":"Widok","addr:housenumber":"142"}],
+["w333039531",51.357392,19.874043,{"name":"Pizzeria Fiore","amenity":"restaurant","cuisine":"pizza","addr:street":"Piotrkowska","addr:housenumber":"37A"}],
+["w386015713",51.362026,19.864966,{"name":"Stacja Polana","amenity":"restaurant","cuisine":"fish_and_chips","opening_hours":"Mo-Th 11:00-21:00; Fr 11:00-22:00; Sa 11:00-24:00; Su 11:00-21:00","phone":"+48506308559","addr:street":"Błonie","addr:housenumber":"26"}]
+]

@@ -1,0 +1,5 @@
+[
+["n10188930574",50.89167,21.376103,{"name":"Pizzeria Karczma Miłków","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th 12:00-21:00; Fr 12:00-22:00; Sa 13:00-22:00; Su 13:00-21:00; PH off","mobile":"+48 602 553 707","addr:street":"Ostrowiecka","addr:housenumber":"122","outdoor_seating":"yes","microbrewery":"yes"}],
+["n1894763453",50.861112,21.375385,{"name":"Bar Omega","amenity":"fast_food","cuisine":"polish;regional","phone":"+48 158692500","outdoor_seating":"yes"}],
+["n5001326830",50.861396,21.370339,{"name":"Zajazd Kameleon","amenity":"restaurant","cuisine":"polish;regional","phone":"+48 15 869 2521","mobile":"+48 501 325 504; +48 504 157 114","website":"https://zajazdkameleon.pl/","addr:housenumber":"171","addr:place":"Jacentów","outdoor_seating":"yes","microbrewery":"yes"}]
+]

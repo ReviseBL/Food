@@ -1,0 +1,11 @@
+[
+["a2611869282",50.366835,22.739178,{"name":"Smak z natury","amenity":"fast_food"}],
+["a743330650",50.361184,22.743783,{"name":"Nad Złotą Nitką","amenity":"restaurant","addr:street":"Rynek","addr:housenumber":"79"}],
+["a743332494",50.350006,22.735203,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"1 Maja","addr:housenumber":"135"}],
+["n12483911188",50.365227,22.741334,{"name":"Szamka","amenity":"fast_food","cuisine":"kebab","phone":"+48 606 996 071","website":"https://szamkakebab.pl"}],
+["n2500166859",50.361432,22.742526,{"name":"SK","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 10:00-00:00; Su 12:00-00:00","phone":"+48 579 382 602"}],
+["n8870414903",50.361569,22.739864,{"name":"Głodny Zając","amenity":"fast_food","cuisine":"kebab","phone":"+48 500 627 051","website":"https://www.facebook.com/GlodnyZajac/","addr:street":"Rynek","addr:housenumber":"39"}],
+["w1305934641",50.366835,22.739178,{"name":"Smak z natury","amenity":"fast_food"}],
+["w371665325",50.361184,22.743783,{"name":"Nad Złotą Nitką","amenity":"restaurant","addr:street":"Rynek","addr:housenumber":"79"}],
+["w371666247",50.350006,22.735203,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"1 Maja","addr:housenumber":"135"}]
+]

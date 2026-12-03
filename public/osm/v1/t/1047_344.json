@@ -1,0 +1,15 @@
+[
+["a1079716938",52.389408,17.230662,{"name":"Restauracja \"U Krzysztofa\"","amenity":"restaurant","cuisine":"regional;international","opening_hours":"Mo-Su 12:00-20:00","phone":"+48 61 817 83 36","website":"http://ukrzysztofa.pl","addr:street":"Kwiatowa","addr:housenumber":"25"}],
+["a1088574036",52.392625,17.230747,{"name":"Kurczak z rożna","amenity":"fast_food","cuisine":"barbecue;grill","addr:street":"Grunwaldzka"}],
+["a1848685056",52.36953,17.204015,{"name":"Burger King","brand":"Burger King","amenity":"fast_food","cuisine":"burger","opening_hours":"08:00-22:00","addr:housenumber":"73","addr:place":"Wróblewo"}],
+["a1848685058",52.365214,17.202797,{"name":"Burger King","brand":"Burger King","amenity":"fast_food","cuisine":"burger","opening_hours":"08:00-22:00","addr:housenumber":"2","addr:place":"Czerlejnko"}],
+["n13738414613",52.364207,17.202159,{"name":"Shell Cafe","amenity":"restaurant","cuisine":"polish","opening_hours":"24/7"}],
+["n13738414623",52.370435,17.20562,{"name":"Shell Cafe","operator":"Shell","amenity":"restaurant","cuisine":"polish","opening_hours":"24/7"}],
+["n14159878045",52.397881,17.226702,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/"}],
+["n14162402701",52.398075,17.22135,{"name":"Kebab Bazar","amenity":"fast_food","addr:street":"Poznańska","addr:housenumber":"29"}],
+["n5218026973",52.396339,17.226781,{"name":"Bistro Kamilek","amenity":"fast_food","cuisine":"international;regional","opening_hours":"Mo-Sa 09:00-18:00","addr:street":"Doktora Romana Szymańskiego","addr:housenumber":"3"}],
+["w539858469",52.389408,17.230662,{"name":"Restauracja \"U Krzysztofa\"","amenity":"restaurant","cuisine":"regional;international","opening_hours":"Mo-Su 12:00-20:00","phone":"+48 61 817 83 36","website":"http://ukrzysztofa.pl","addr:street":"Kwiatowa","addr:housenumber":"25"}],
+["w544287018",52.392625,17.230747,{"name":"Kurczak z rożna","amenity":"fast_food","cuisine":"barbecue;grill","addr:street":"Grunwaldzka"}],
+["w924342528",52.36953,17.204015,{"name":"Burger King","brand":"Burger King","amenity":"fast_food","cuisine":"burger","opening_hours":"08:00-22:00","addr:housenumber":"73","addr:place":"Wróblewo"}],
+["w924342529",52.365214,17.202797,{"name":"Burger King","brand":"Burger King","amenity":"fast_food","cuisine":"burger","opening_hours":"08:00-22:00","addr:housenumber":"2","addr:place":"Czerlejnko"}]
+]

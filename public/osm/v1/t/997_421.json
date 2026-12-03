@@ -1,0 +1,14 @@
+[
+["a1960092122",49.895031,21.053366,{"name":"Stacja Rynek","amenity":"biergarten","outdoor_seating":"yes"}],
+["n13649860530",49.881582,21.050719,{"name":"Lawendowe Tarasy","amenity":"restaurant"}],
+["n583047695",49.89432,21.05374,{"name":"Płowiecki","amenity":"pub","phone":"+48146524090","addr:street":"Adama Mickiewicza","addr:housenumber":"5"}],
+["n5961212862",49.894375,21.054279,{"name":"Pizzeria Tuchowska","amenity":"restaurant"}],
+["n5961212866",49.894104,21.053653,{"name":"Al Capone","shop":"alcohol"}],
+["n5961212867",49.893958,21.053547,{"name":"Oberża","amenity":"fast_food","opening_hours":"Mo-Su 09:00-22:00","phone":"+48126524090"}],
+["n5961212990",49.892951,21.054118,{"name":"Paleta Kebab","amenity":"fast_food"}],
+["n5961212992",49.892771,21.054968,{"name":"Żabka","shop":"convenience"}],
+["n5961213004",49.892582,21.058036,{"name":"Bistro Mniam-Mniam","amenity":"fast_food"}],
+["n5961213010",49.894211,21.052427,{"name":"Czardasz","amenity":"restaurant"}],
+["n6178209852",49.889521,21.053259,{"name":"Strych","amenity":"restaurant","opening_hours":"Mo-Fr 11:00-22:00, Sa-Su 12:00-23:00","addr:street":"Adama Mickiewicza","addr:housenumber":"48"}],
+["w980046061",49.895031,21.053366,{"name":"Stacja Rynek","amenity":"biergarten","outdoor_seating":"yes"}]
+]

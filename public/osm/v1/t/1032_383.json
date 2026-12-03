@@ -1,0 +1,8 @@
+[
+["a2419936560",51.605894,19.190168,{"name":"Wiejska Chata","amenity":"restaurant","cuisine":"regional","phone":"+48503502500","addr:street":"Leśników Polskich","addr:housenumber":"40"}],
+["a3119821260",51.603115,19.17989,{"name":"Rybna Przystań","amenity":"restaurant","addr:street":"Leśników Polskich","addr:housenumber":"69"}],
+["n12198472714",51.61351,19.197024,{"name":"Bistro Kolumna / Bistro Trattoria","amenity":"cafe","cuisine":"pizza;bistro","opening_hours":"Mo-Su 12:00-22:00","phone":"+48 721297488","website":"https://www.facebook.com/bistrokolumna","addr:street":"Piotrkowska","addr:housenumber":"21","outdoor_seating":"yes"}],
+["n2417116719",51.614118,19.196458,{"name":"Sklep Spożywczo-Monopolowy","shop":"alcohol","addr:street":"Piotrkowska","addr:housenumber":"27"}],
+["w1209968280",51.605894,19.190168,{"name":"Wiejska Chata","amenity":"restaurant","cuisine":"regional","phone":"+48503502500","addr:street":"Leśników Polskich","addr:housenumber":"40"}],
+["w1559910630",51.603115,19.17989,{"name":"Rybna Przystań","amenity":"restaurant","addr:street":"Leśników Polskich","addr:housenumber":"69"}]
+]

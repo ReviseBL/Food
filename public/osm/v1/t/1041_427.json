@@ -1,0 +1,9 @@
+[
+["a1132685950",52.060437,21.37554,{"name":"Pizzeria Sekret","amenity":"restaurant","cuisine":"pizza","addr:street":"Otwocka","addr:housenumber":"11"}],
+["a1250733002",52.059909,21.391899,{"name":"Pizzeria \"Nigro\"","amenity":"restaurant","addr:street":"Obrońców Pokoju","addr:housenumber":"16","outdoor_seating":"yes"}],
+["n2144734819",52.05787,21.3916,{"name":"Alkohole \"Fudi\"","operator":"GS","shop":"alcohol","addr:street":"Świętego Kazimierza","addr:housenumber":"11"}],
+["n3179427970",52.058175,21.390484,{"name":"Delikatesy Bzyk","shop":"alcohol"}],
+["n5600768193",52.057781,21.393119,{"name":"Bar Sajgon","amenity":"restaurant"}],
+["w566342975",52.060437,21.37554,{"name":"Pizzeria Sekret","amenity":"restaurant","cuisine":"pizza","addr:street":"Otwocka","addr:housenumber":"11"}],
+["w625366501",52.059909,21.391899,{"name":"Pizzeria \"Nigro\"","amenity":"restaurant","addr:street":"Obrońców Pokoju","addr:housenumber":"16","outdoor_seating":"yes"}]
+]

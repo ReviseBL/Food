@@ -1,0 +1,11 @@
+[
+["a482461660",53.96017,17.922886,{"name":"Leśna Przystań u Joli","amenity":"restaurant","outdoor_seating":"yes"}],
+["a567450324",53.956385,17.917654,{"name":"Zajazd Pod Śluzą","amenity":"restaurant"}],
+["a836522858",53.956291,17.915425,{"name":"Karczma \"Złota Rybka\"","amenity":"pub","addr:housenumber":"4a","addr:place":"Jeziorna","outdoor_seating":"yes"}],
+["a836522860",53.955808,17.913943,{"name":"Wdzydzana","amenity":"restaurant","outdoor_seating":"yes"}],
+["n7038016164",53.987891,17.925283,{"name":"Restauracja Półwysep Lipa","amenity":"restaurant","cuisine":"regional;ice_cream;coffee_shop","opening_hours":"Mo-Fr 12:00-18:00; Sa,Su 10:00-19:00","phone":"+48 605 44 66 55","website":"https://www.polwyseplipa.pl/restauracja.html","addr:housenumber":"2","addr:place":"Lipa"}],
+["w241230830",53.96017,17.922886,{"name":"Leśna Przystań u Joli","amenity":"restaurant","outdoor_seating":"yes"}],
+["w283725162",53.956385,17.917654,{"name":"Zajazd Pod Śluzą","amenity":"restaurant"}],
+["w418261429",53.956291,17.915425,{"name":"Karczma \"Złota Rybka\"","amenity":"pub","addr:housenumber":"4a","addr:place":"Jeziorna","outdoor_seating":"yes"}],
+["w418261430",53.955808,17.913943,{"name":"Wdzydzana","amenity":"restaurant","outdoor_seating":"yes"}]
+]

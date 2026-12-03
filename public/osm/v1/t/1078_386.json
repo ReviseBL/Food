@@ -1,0 +1,10 @@
+[
+["a1793625064",53.921031,19.343512,{"name":"Pizzeria Prowansalska","amenity":"restaurant","cuisine":"pizza","phone":"+48 55 276 01 65","addr:street":"Juliusza Słowackiego","addr:housenumber":"19"}],
+["n12189989299",53.923337,19.349468,{"name":"Dzierzgoński Smaczek","amenity":"restaurant","cuisine":"regional"}],
+["n12652602227",53.922366,19.346404,{"name":"BD Star Kebab","amenity":"fast_food","cuisine":"kebab;burger","phone":"+48 729 676 701"}],
+["n1305082730",53.926281,19.343682,{"name":"Borys","shop":"alcohol"}],
+["n14287059983",53.921067,19.347168,{"name":"Bistro Staropolskie Smaki","amenity":"restaurant","cuisine":"regional","phone":"+48 725 705 527","addr:street":"Odrodzenia","addr:housenumber":"4","outdoor_seating":"no"}],
+["n2429449050",53.920398,19.34859,{"name":"Kawiarnia","amenity":"cafe"}],
+["n9277972618",53.922944,19.346283,{"name":"Pierożek","amenity":"fast_food","cuisine":"regional;burger","phone":"+48 55 276 25 44","addr:street":"Plac Wolności","addr:housenumber":"2"}],
+["w896812532",53.921031,19.343512,{"name":"Pizzeria Prowansalska","amenity":"restaurant","cuisine":"pizza","phone":"+48 55 276 01 65","addr:street":"Juliusza Słowackiego","addr:housenumber":"19"}]
+]

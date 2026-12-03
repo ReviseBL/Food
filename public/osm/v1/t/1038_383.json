@@ -1,0 +1,5 @@
+[
+["a973389944",51.94474,19.180482,{"name":"KFC","brand":"KFC","operator":"Amrest","amenity":"fast_food","cuisine":"chicken","phone":"+48713861394","website":"https://kfc.pl/","addr:housenumber":"18","addr:place":"Stary Chrząstów","outdoor_seating":"yes"}],
+["n1474877079",51.94455,19.174653,{"name":"Burger King","brand":"Burger King","operator":"AmRest","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 08:00-22:00","website":"http://www.burgerking.com.pl","addr:housenumber":"17","addr:place":"Stary Chrząstów"}],
+["w486694972",51.94474,19.180482,{"name":"KFC","brand":"KFC","operator":"Amrest","amenity":"fast_food","cuisine":"chicken","phone":"+48713861394","website":"https://kfc.pl/","addr:housenumber":"18","addr:place":"Stary Chrząstów","outdoor_seating":"yes"}]
+]

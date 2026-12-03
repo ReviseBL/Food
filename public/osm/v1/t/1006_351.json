@@ -1,0 +1,16 @@
+[
+["a724465712",50.319189,17.596641,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["a797113428",50.319722,17.57603,{"name":"Restauracja Parkowa","amenity":"restaurant","cuisine":"regional;pizza","addr:street":"Parkowa","addr:housenumber":"2","outdoor_seating":"yes"}],
+["a809934054",50.314258,17.563603,{"name":"Procent","shop":"alcohol","addr:street":"Strzelecka","addr:housenumber":"23"}],
+["n12698117964",50.321774,17.594199,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n12698117966",50.321646,17.594979,{"name":"Bar Orientalny QUANG-NGOC","amenity":"restaurant","cuisine":"vietnamese"}],
+["n4013153568",50.32204,17.580517,{"name":"Casa di Polka","amenity":"restaurant","phone":"+48 883 044 099"}],
+["n4013626367",50.321088,17.580728,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/"}],
+["n4013626379",50.320977,17.581095,{"name":"Marco","shop":"alcohol"}],
+["n4013626388",50.320961,17.581148,{"name":"Bar Olimpijka (Pierogarnia)","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Fr 09:00-17:00; Sa 09:00-14:00"}],
+["n4173130927",50.342901,17.5587,{"name":"Ostoja","amenity":"restaurant","cuisine":"regional"}],
+["n7573512153",50.321559,17.573189,{"name":"Bueno","amenity":"restaurant","opening_hours":"Mo-Su 12:00-22:00","addr:street":"Tadeusza Kościuszki","addr:housenumber":"24"}],
+["w362232856",50.319189,17.596641,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["w398556714",50.319722,17.57603,{"name":"Restauracja Parkowa","amenity":"restaurant","cuisine":"regional;pizza","addr:street":"Parkowa","addr:housenumber":"2","outdoor_seating":"yes"}],
+["w404967027",50.314258,17.563603,{"name":"Procent","shop":"alcohol","addr:street":"Strzelecka","addr:housenumber":"23"}]
+]

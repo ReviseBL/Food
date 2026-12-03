@@ -1,0 +1,12 @@
+[
+["a1518865882",50.434667,23.421188,{"name":"Z Pieca i Gara","operator":"Anna Wolanin","amenity":"restaurant","opening_hours":"Mo 10:00-22:00; Tu-Sa 10:00-23:00","phone":"+48 880 122 422","website":"https://zpiecaigara.pl/","addr:street":"Lwowska","addr:housenumber":"133A"}],
+["n11741217073",50.448792,23.415942,{"name":"Fresh Kebab 3","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Th 10:00:22:00; Fr-Su 10:00-22:30","phone":"+48 786 611 601"}],
+["n12289982238",50.434758,23.418082,{"name":"Roztocze","shop":"alcohol","opening_hours":"Mo-Fr 07:00-17:00; Sa 07:00-13:00","phone":"+48 84 664 30 14; +48 84 665 80 99","website":"https://roztoczesj.pl","addr:street":"Lwowska","addr:housenumber":"126h"}],
+["n12289982241",50.436752,23.420299,{"name":"Między Talerzami","amenity":"restaurant","addr:street":"Rolnicza","addr:housenumber":"1"}],
+["n9046089582",50.43462,23.420129,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Jan 25,Mar 29,Apr 26,Jun 28,Aug 30,Dec 06,Dec 13,Dec 20 Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/sklep/ID09101,tomaszow-lubelski-ul-lwowska-126c"}],
+["n9588022510",50.443498,23.41775,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 08:00-20:00","website":"https://zabka.pl","addr:street":"Lwowska","addr:housenumber":"81"}],
+["n9588049717",50.448252,23.416284,{"name":"Żabka","brand":"Żabka","operator":"Żabka Polska SA","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","website":"https://zabka.pl"}],
+["n9590205776",50.449577,23.41872,{"name":"Pizzeria \"Pod Piątką","amenity":"fast_food","opening_hours":"Mo-Fr 10:00-21:00; Sa-Su 12:00-21:00","phone":"+48 661 603 859","website":"https://www.facebook.com/pizzeriapod5","addr:street":"Lwowska","addr:housenumber":"37a"}],
+["n9669612301",50.446366,23.416784,{"name":"Deshi Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Fr 10:00-23:00; Sa 11:00-24:00; Su 12:00-23:00","phone":"+48 727 834 868","website":"https://deshikebab-kebabshop.business.site/","addr:street":"Stefana Żeromskiego","addr:housenumber":"2A"}],
+["w759432941",50.434667,23.421188,{"name":"Z Pieca i Gara","operator":"Anna Wolanin","amenity":"restaurant","opening_hours":"Mo 10:00-22:00; Tu-Sa 10:00-23:00","phone":"+48 880 122 422","website":"https://zpiecaigara.pl/","addr:street":"Lwowska","addr:housenumber":"133A"}]
+]

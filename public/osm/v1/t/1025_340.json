@@ -1,0 +1,7 @@
+[
+["a1855409142",51.262424,17.043183,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken"}],
+["a1920277796",51.258335,17.044418,{"name":"Stop Cafe","brand":"Stop Cafe","amenity":"restaurant","shop":"convenience","opening_hours":"PH,Mo-Su 00:00-24:00"}],
+["n7787547537",51.259906,17.045835,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 07:00-22:00","addr:housenumber":"4","addr:place":"Wisznia Mała","outdoor_seating":"yes"}],
+["w927704571",51.262424,17.043183,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken"}],
+["w960138898",51.258335,17.044418,{"name":"Stop Cafe","brand":"Stop Cafe","amenity":"restaurant","shop":"convenience","opening_hours":"PH,Mo-Su 00:00-24:00"}]
+]

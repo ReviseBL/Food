@@ -1,0 +1,22 @@
+[
+["a1891803720",51.959456,15.49702,{"name":"Kuri  Kebab","amenity":"fast_food","cuisine":"kebab","phone":"+48 662 770 939","website":"https://kurikebab.pl/","addr:street":"Technologów","addr:housenumber":"1A"}],
+["a2731018236",51.950067,15.495218,{"name":"Sphinx","brand":"Sphinx","amenity":"restaurant","cuisine":"middle_eastern;steak"}],
+["a2844662902",51.976396,15.488318,{"name":"\"Może kebsa?\" kebab Czarkowo","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 12:00-21:00","phone":"+48784059287","website":"https://www.facebook.com/kebabmozekebsa","addr:street":"Łężyca-Apartamentowa","addr:housenumber":"2"}],
+["a476792726",51.9682,15.450022,{"name":"Pizzeria Magdalena","amenity":"fast_food"}],
+["a500589832",51.976508,15.467729,{"name":"Restauracja Aeroplan","amenity":"restaurant","url":"https://polska-org.pl/11011321,Zielona_Gora,Restauracja_Aeroplan.html","addr:street":"Przylep-Skokowa","addr:housenumber":"18B"}],
+["a766649596",51.952528,15.482072,{"name":"An-Son","amenity":"restaurant","cuisine":"asian","website":"https://www.an-son.pl/","addr:street":"Chemiczna","addr:housenumber":"5"}],
+["n10985377332",51.979563,15.487414,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"Łężyca-Budowlanych","addr:housenumber":"7C/1U"}],
+["n12416756038",51.957372,15.491869,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Jana Zamoyskiego","addr:housenumber":"5/7"}],
+["n13701963801",51.979544,15.486855,{"name":"An-Son","amenity":"fast_food","cuisine":"asian","opening_hours":"Mo-Fr 09:00-21:00","addr:street":"Łężyca-Budowlanych","addr:housenumber":"5/8"}],
+["n4453943912",51.953618,15.486568,{"name":"Flamingo","amenity":"restaurant"}],
+["n5262806078",51.958874,15.49737,{"name":"AS","shop":"alcohol"}],
+["n5262806082",51.959219,15.497787,{"name":"Max","shop":"alcohol"}],
+["n5869696081",51.952471,15.490013,{"name":"Nova Shusi","amenity":"fast_food","cuisine":"sushi","phone":"+48 451 076 427","website":"https://www.novasushi.pl/zielona-gora/","addr:street":"Zjednoczenia","addr:housenumber":"102"}],
+["n7620532648",51.976644,15.487496,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 00:00-23:59","addr:street":"Łężyca-Geologów","addr:housenumber":"2"}],
+["w1365509118",51.950067,15.495218,{"name":"Sphinx","brand":"Sphinx","amenity":"restaurant","cuisine":"middle_eastern;steak"}],
+["w1422331451",51.976396,15.488318,{"name":"\"Może kebsa?\" kebab Czarkowo","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 12:00-21:00","phone":"+48784059287","website":"https://www.facebook.com/kebabmozekebsa","addr:street":"Łężyca-Apartamentowa","addr:housenumber":"2"}],
+["w238396363",51.9682,15.450022,{"name":"Pizzeria Magdalena","amenity":"fast_food"}],
+["w250294916",51.976508,15.467729,{"name":"Restauracja Aeroplan","amenity":"restaurant","url":"https://polska-org.pl/11011321,Zielona_Gora,Restauracja_Aeroplan.html","addr:street":"Przylep-Skokowa","addr:housenumber":"18B"}],
+["w383324798",51.952528,15.482072,{"name":"An-Son","amenity":"restaurant","cuisine":"asian","website":"https://www.an-son.pl/","addr:street":"Chemiczna","addr:housenumber":"5"}],
+["w945901860",51.959456,15.49702,{"name":"Kuri  Kebab","amenity":"fast_food","cuisine":"kebab","phone":"+48 662 770 939","website":"https://kurikebab.pl/","addr:street":"Technologów","addr:housenumber":"1A"}]
+]

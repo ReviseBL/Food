@@ -1,0 +1,9 @@
+[
+["a536742642",49.977732,21.290194,{"name":"Pappas Pizza&Cafe","amenity":"restaurant","cuisine":"pizza","opening_hours":"10:00-22:00","phone":"+48 14 672 27 22","website":"https://www.pappas.pl/","addr:street":"Tadeusza Kościuszki","addr:housenumber":"2"}],
+["a676657478",49.979962,21.28974,{"name":"Euforia Kebab","amenity":"fast_food","website":"https://www.facebook.com/Euforia-Kebab-Pilzno-486625018405166","addr:street":"Jana Kilińskiego","addr:housenumber":"2"}],
+["n10937164405",49.979548,21.288938,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n10937164406",49.979782,21.28741,{"name":"Arena Bar","amenity":"fast_food","cuisine":"pizza;burger"}],
+["n583144111",49.9894,21.273443,{"name":"Bar Taurus","amenity":"fast_food","addr:street":"Legionów","addr:housenumber":"58"}],
+["w268371321",49.977732,21.290194,{"name":"Pappas Pizza&Cafe","amenity":"restaurant","cuisine":"pizza","opening_hours":"10:00-22:00","phone":"+48 14 672 27 22","website":"https://www.pappas.pl/","addr:street":"Tadeusza Kościuszki","addr:housenumber":"2"}],
+["w338328739",49.979962,21.28974,{"name":"Euforia Kebab","amenity":"fast_food","website":"https://www.facebook.com/Euforia-Kebab-Pilzno-486625018405166","addr:street":"Jana Kilińskiego","addr:housenumber":"2"}]
+]

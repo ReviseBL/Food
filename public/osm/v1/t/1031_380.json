@@ -1,0 +1,8 @@
+[
+["a446761878",51.591843,19.034461,{"name":"Skorpion","amenity":"restaurant","website":"http://www.barskorpion.com","addr:housenumber":"72","addr:place":"Michałów"}],
+["a503058268",51.574243,19.010288,{"name":"Kuchnia Czarownic","amenity":"restaurant","opening_hours":"Mo-Fr 12:00-16:30","addr:street":"Bolesława Leśmiana","addr:housenumber":"3"}],
+["n12348735896",51.576869,19.006644,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0A500-zdunska-wola-ul-grunwaldzka-2a/","addr:street":"Grunwaldzka","addr:housenumber":"2a"}],
+["n2322987950",51.591274,19.024401,{"name":"Ostrówek","amenity":"restaurant","addr:housenumber":"16","addr:place":"Ostrówek"}],
+["w223380939",51.591843,19.034461,{"name":"Skorpion","amenity":"restaurant","website":"http://www.barskorpion.com","addr:housenumber":"72","addr:place":"Michałów"}],
+["w251529134",51.574243,19.010288,{"name":"Kuchnia Czarownic","amenity":"restaurant","opening_hours":"Mo-Fr 12:00-16:30","addr:street":"Bolesława Leśmiana","addr:housenumber":"3"}]
+]

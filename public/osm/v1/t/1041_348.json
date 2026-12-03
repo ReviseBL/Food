@@ -1,0 +1,8 @@
+[
+["a1349067114",52.089472,17.406979,{"name":"Laskówka","amenity":"restaurant","opening_hours":"Mo-Su 12:00-22:00","phone":"+48 61 287 40 04","addr:street":"Poznańska","addr:housenumber":"16","diet:vegan":"no","diet:vegetarian":"yes"}],
+["a1352470912",52.09304,17.401137,{"name":"Tawerna Czarny Bocian","amenity":"restaurant","cuisine":"regional","opening_hours":"Tu-Su 12:00-20:00","phone":"+48 61 287 03 40","website":"http://www.marina-podczarnymbocianem.pl","addr:street":"Poznańska","addr:housenumber":"42 C","diet:vegan":"no","diet:vegetarian":"yes"}],
+["n3647458353",52.08361,17.402803,{"name":"Zajazd Morena","amenity":"restaurant","opening_hours":"Mo-Su 08:00-22:00","phone":"+48612874102","addr:street":"Słoneczna","addr:housenumber":"45"}],
+["n5667097479",52.095448,17.442998,{"name":"Hermanów","amenity":"restaurant","cuisine":"polish"}],
+["w674533557",52.089472,17.406979,{"name":"Laskówka","amenity":"restaurant","opening_hours":"Mo-Su 12:00-22:00","phone":"+48 61 287 40 04","addr:street":"Poznańska","addr:housenumber":"16","diet:vegan":"no","diet:vegetarian":"yes"}],
+["w676235456",52.09304,17.401137,{"name":"Tawerna Czarny Bocian","amenity":"restaurant","cuisine":"regional","opening_hours":"Tu-Su 12:00-20:00","phone":"+48 61 287 03 40","website":"http://www.marina-podczarnymbocianem.pl","addr:street":"Poznańska","addr:housenumber":"42 C","diet:vegan":"no","diet:vegetarian":"yes"}]
+]

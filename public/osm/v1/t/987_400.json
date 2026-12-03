@@ -1,0 +1,16 @@
+[
+["a886901142",49.370108,20.004862,{"name":"Karczma Polaniorka","amenity":"restaurant","cuisine":"regional;polish","opening_hours":"Mo-Su 11:00-22:00","website":"https://polaniorka.pl/","addr:street":"Jana Pawła II","addr:housenumber":"312"}],
+["a886902446",49.398831,20.013481,{"name":"Farmhouse","amenity":"cafe","opening_hours":"Mo-Sa 12:00-20:00; Su 12:00-17:00","outdoor_seating":"yes"}],
+["n10279478709",49.371384,20.007118,{"name":"Karczma u Furtoka","amenity":"restaurant","cuisine":"polish","addr:street":"Jana Pawła II","addr:housenumber":"290"}],
+["n11888639620",49.38298,20.013465,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID0A558-bialy-dunajec-ul-jana-pawla-ii-145b/","addr:street":"Jana Pawła II","addr:housenumber":"145B"}],
+["n11889076070",49.380242,20.013011,{"name":"Kawiarnia Mimoza","amenity":"cafe","opening_hours":"Mo-Sa 11:00-19:00; Su 10:30-19:00","website":"https://www.facebook.com/p/Mimoza-100057497137259","addr:street":"Jana Pawła II","addr:housenumber":"177","outdoor_seating":"yes"}],
+["n2241267438",49.38031,20.01459,{"name":"Miedzuch Pizza & Burger","amenity":"restaurant","cuisine":"pizza","addr:street":"Jana Pawła II","addr:housenumber":"167"}],
+["n2241297812",49.353922,20.042053,{"name":"Pub Magnes","operator":"Anna Klimas","amenity":"pub","phone":"+48 88 699 29 19","addr:street":"Jurzyste","addr:housenumber":"43"}],
+["n4712078888",49.399875,20.022551,{"name":"Beef Master","amenity":"restaurant","cuisine":"steak_house;pizza;burger;polish","phone":"+48 733 333 118","website":"https://www.goracypotok.pl/beefmaster"}],
+["n5884414121",49.351889,20.046223,{"name":"Sklep wielobranżowy","operator":"Janina Bocheńczak","shop":"convenience","opening_hours":"Mo-Sa 06:30-21:00; Su off","addr:street":"Jurzyste","addr:housenumber":"26","alcohol":"yes"}],
+["n6179172452",49.361922,20.00433,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"Tadeusza Kościuszki","addr:housenumber":"1"}],
+["n9181212568",49.399918,20.022519,{"name":"Bistro","amenity":"restaurant"}],
+["n9441836853",49.364013,20.005685,{"name":"Pizzeria U Janusza","amenity":"restaurant","cuisine":"pizza","addr:street":"Tadeusza Kościuszki","addr:housenumber":"23"}],
+["w443450571",49.370108,20.004862,{"name":"Karczma Polaniorka","amenity":"restaurant","cuisine":"regional;polish","opening_hours":"Mo-Su 11:00-22:00","website":"https://polaniorka.pl/","addr:street":"Jana Pawła II","addr:housenumber":"312"}],
+["w443451223",49.398831,20.013481,{"name":"Farmhouse","amenity":"cafe","opening_hours":"Mo-Sa 12:00-20:00; Su 12:00-17:00","outdoor_seating":"yes"}]
+]

@@ -1,0 +1,9 @@
+[
+["a1657518258",51.377026,23.118272,{"name":"Pychotka","amenity":"bar","addr:housenumber":"58","addr:place":"Grabniak"}],
+["a1657616464",51.377775,23.118236,{"name":"Kebab bar","amenity":"fast_food","cuisine":"kebab"}],
+["n5599784621",51.39633,23.122145,{"name":"Przystań Spławy","amenity":"cafe","cuisine":"ice_cream;coffee_shop","outdoor_seating":"yes"}],
+["n7736926336",51.381828,23.116922,{"name":"Zielona Chata","amenity":"bar","opening_hours":"Mo-Su 10:00-22:00","website":"https://www.facebook.com/barzielonachata/"}],
+["n7736930822",51.376799,23.11824,{"name":"Ośrodek Wypoczynkowy Grabniak","name:en":"Holiday Grabniak Resort","amenity":"restaurant","opening_hours":"Mo-Su 10:00-19:00","phone":"+48 513 437 233","website":"https://owgrabniak.pl/","addr:housenumber":"57","addr:place":"Grabniak"}],
+["w828759129",51.377026,23.118272,{"name":"Pychotka","amenity":"bar","addr:housenumber":"58","addr:place":"Grabniak"}],
+["w828808232",51.377775,23.118236,{"name":"Kebab bar","amenity":"fast_food","cuisine":"kebab"}]
+]

@@ -1,0 +1,16 @@
+[
+["a286045096",50.848965,15.596105,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Kryształowa","addr:housenumber":"47"}],
+["a287082820",50.848958,15.594009,{"name":"BAR Odnova","amenity":"restaurant","phone":"+48 501 336 348","website":"www.facebook.com/odnovabar","addr:street":"Kryształowa","addr:housenumber":"55"}],
+["a289448292",50.847814,15.576471,{"name":"Pizzeria u Bazyla","amenity":"restaurant","cuisine":"pizza","phone":"+48757611033","addr:street":"Kryształowa","addr:housenumber":"106"}],
+["a525882260",50.840861,15.555649,{"name":"Chata Izerska","amenity":"restaurant","opening_hours":"Mo-Su 13:00-18:30"}],
+["n11010722870",50.839027,15.552269,{"name":"Bistro za płotem","amenity":"cafe","phone":"+48 535 016 847","website":"https://www.facebook.com/bistrozaplotem/?locale=pl_PL","addr:street":"Ludwika Waryńskiego","addr:housenumber":"12/3","outdoor_seating":"yes"}],
+["n13884560235",50.839091,15.582264,{"name":"Teatralna1","amenity":"restaurant","cuisine":"polish","phone":"+48 690 645 356","website":"https://www.teatralna1.pl/","addr:street":"Teatralna","addr:housenumber":"1"}],
+["n13931420102",50.839086,15.582262,{"name":"Teatralna","amenity":"restaurant","cuisine":"polish","website":"https://www.teatralna1.pl/","addr:street":"Teatralna","addr:housenumber":"1"}],
+["n14058826396",50.833572,15.550981,{"name":"WŁÓCZYKIJ","amenity":"cafe","cuisine":"waffle","opening_hours":"Mo-Su 10:00-17:00 open \"Zamknięte przy złej pogodzie. \", SH,PH open \"Otwarte przy dobrej pogodzie. \"","diet:vegetarian":"no"}],
+["n1427275713",50.848644,15.59487,{"name":"U Jolki","amenity":"pub"}],
+["n3022211015",50.830065,15.555507,{"name":"Kochanówka","amenity":"bar"}],
+["w143022548",50.848965,15.596105,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Kryształowa","addr:housenumber":"47"}],
+["w143541410",50.848958,15.594009,{"name":"BAR Odnova","amenity":"restaurant","phone":"+48 501 336 348","website":"www.facebook.com/odnovabar","addr:street":"Kryształowa","addr:housenumber":"55"}],
+["w144724146",50.847814,15.576471,{"name":"Pizzeria u Bazyla","amenity":"restaurant","cuisine":"pizza","phone":"+48757611033","addr:street":"Kryształowa","addr:housenumber":"106"}],
+["w262941130",50.840861,15.555649,{"name":"Chata Izerska","amenity":"restaurant","opening_hours":"Mo-Su 13:00-18:30"}]
+]

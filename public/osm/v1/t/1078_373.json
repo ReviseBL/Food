@@ -1,0 +1,11 @@
+[
+["a1776421546",53.926045,18.687219,{"name":"Sanczes BurgerBar","amenity":"fast_food","cuisine":"burger;chicken;american","addr:street":"Bolesława Limanowskiego","addr:housenumber":"7a"}],
+["a343677756",53.931523,18.697067,{"name":"Zajazd Solecki","amenity":"restaurant","opening_hours":"Mo-Su 09:00-18:00","phone":"+48 58 536 17 44","website":"https://www.facebook.com/p/Zajazd-Solecki-Pelplin-100071539035034/"}],
+["n11945901846",53.927589,18.699279,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0A904-pelplin-ul-adama-mickiewicza-9/"}],
+["n12061882408",53.922655,18.69356,{"name":"Bistro na Ostrym Rogu","amenity":"fast_food","opening_hours":"Mo-Fr 11:00-19:00; Sa12:00-20:00; Su 12:00-18:00","phone":"+48 888 577 811","website":"https://www.facebook.com/people/Bistro-na-Ostrym-Rogu/100063570911780/","addr:street":"Tadeusza Kościuszki","addr:housenumber":"25"}],
+["n13258153944",53.92464,18.691238,{"name":"Kawiarnia Cysterska w Ogrodzie Biskupim - Meler","amenity":"cafe","cuisine":"regional;ice_cream;coffee_shop;dessert;cake;pastry;torty","opening_hours":"Mo-Fr 10:00-19:00; Sa, Su 10:00-20:00","phone":"+48 667 195 995","website":"https://melerpelplin.pl/","addr:street":"Ogród Biskupi","addr:housenumber":"4","outdoor_seating":"yes"}],
+["n13948128893",53.925547,18.684053,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n14201572273",53.928286,18.698424,{"name":"Kawiarnia Pod Zegarem","amenity":"cafe","opening_hours":"Tu 10:00-18:00; We09:00-17:00; Th-Fr10:00-17:00; Sa08:00-16:00","website":"https://biblioteka.epelplin.pl/kawiarenka-pod-zegarem/","addr:street":"Plac Grunwaldzki","addr:housenumber":"9"}],
+["w171838878",53.931523,18.697067,{"name":"Zajazd Solecki","amenity":"restaurant","opening_hours":"Mo-Su 09:00-18:00","phone":"+48 58 536 17 44","website":"https://www.facebook.com/p/Zajazd-Solecki-Pelplin-100071539035034/"}],
+["w888210773",53.926045,18.687219,{"name":"Sanczes BurgerBar","amenity":"fast_food","cuisine":"burger;chicken;american","addr:street":"Bolesława Limanowskiego","addr:housenumber":"7a"}]
+]

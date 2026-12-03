@@ -1,0 +1,13 @@
+[
+["n1080228509",54.258411,18.672835,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID05409-pruszcz-gdanski-andrzeja-frycza-modrzewskiego-55/"}],
+["n12878043501",54.267435,18.675776,{"name":"Z ikrą","amenity":"restaurant","cuisine":"pizza;seafood","phone":"+48 724 603 000","website":"https://www.restauracjazikra.pl/"}],
+["n12878043814",54.261881,18.656706,{"name":"Wok","amenity":"restaurant","opening_hours":"Mo-Su 12:00-18:00","website":"https://wok-aura.pl/"}],
+["n13189156469",54.269914,18.677539,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 08:00-22:00","website":"https://www.zabka.pl/znajdz-sklep/ID0E955-rokitnica-ul-cyprysowa-81-83/","addr:street":"Cyprysowa","addr:housenumber":"81-83"}],
+["n1434163393",54.263059,18.65979,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0C323-pruszcz-gdanski-ul-kopernika-39/"}],
+["n1434163396",54.260614,18.651976,{"name":"Izmir","amenity":"fast_food","cuisine":"kebab"}],
+["n2035558205",54.265323,18.66319,{"name":"Kebab Sułtan","amenity":"fast_food","cuisine":"kebab"}],
+["n3929110444",54.259334,18.650919,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID01189-pruszcz-gdanski-zwirki-i-wigury-1a/"}],
+["n3931278601",54.260618,18.656784,{"name":"Club 27","amenity":"nightclub","website":"http://club27.pl/","addr:street":"Jana Kochanowskiego","addr:housenumber":"27"}],
+["n6825086382",54.264448,18.664092,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n974826729",54.265432,18.659566,{"name":"Mąka i Piwo","amenity":"fast_food","cuisine":"pizza","addr:street":"Henryka Sienkiewicza","addr:housenumber":"14"}]
+]

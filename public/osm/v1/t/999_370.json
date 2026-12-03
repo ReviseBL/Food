@@ -1,0 +1,14 @@
+[
+["a1391750844",49.96884,18.510161,{"name":"Dom przyjęć \"Atmosfera\"","amenity":"restaurant","cuisine":"regional;polish","phone":"+48509310800","website":"https://www.atmosferaprzyjecia.pl/","addr:street":"1 Maja","addr:housenumber":"157A"}],
+["a2981999452",49.97218,18.537683,{"name":"Burger King","brand":"Burger King","amenity":"fast_food","cuisine":"burger"}],
+["a2981999454",49.971708,18.537405,{"name":"Popeyes","brand":"Popeyes","amenity":"fast_food","cuisine":"chicken"}],
+["n10678098309",49.976276,18.501815,{"name":"Proporcja Bistro&Pizza","amenity":"bar","opening_hours":"Tu-Fr 13:00-20:00; Su,Sa 13:00-22:00"}],
+["n12773069335",49.960966,18.526328,{"name":"Wild Bean Cafe","brand":"Wild Bean Cafe","amenity":"cafe","cuisine":"coffee_shop","outdoor_seating":"no"}],
+["n2125382777",49.969366,18.527566,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID03455-mszana-1-maja-88/"}],
+["n3987316182",49.961117,18.526539,{"name":"Leśne Runo","amenity":"restaurant","addr:street":"Autostrada Bursztynowa","outdoor_seating":"no"}],
+["n6541038453",49.976208,18.525895,{"name":"Chata Staropolska","amenity":"restaurant","phone":"+48324745137","website":"http://chatastaropolska.pl/","addr:street":"Wodzisławska","addr:housenumber":"39"}],
+["n6545692489",49.965257,18.544683,{"name":"Bar Bistro","amenity":"restaurant"}],
+["w1490999726",49.97218,18.537683,{"name":"Burger King","brand":"Burger King","amenity":"fast_food","cuisine":"burger"}],
+["w1490999727",49.971708,18.537405,{"name":"Popeyes","brand":"Popeyes","amenity":"fast_food","cuisine":"chicken"}],
+["w695875422",49.96884,18.510161,{"name":"Dom przyjęć \"Atmosfera\"","amenity":"restaurant","cuisine":"regional;polish","phone":"+48509310800","website":"https://www.atmosferaprzyjecia.pl/","addr:street":"1 Maja","addr:housenumber":"157A"}]
+]

@@ -1,0 +1,11 @@
+[
+["a355934086",50.306031,18.73306,{"name":"Burger NonStop","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Fr 06:00-21:30; Sa 10:00-22:00; Su 11:00-22:00","phone":"+48 573 402 697","addr:street":"Chorzowska","addr:housenumber":"153c"}],
+["n11281168967",50.338822,18.709326,{"name":"Antonio","amenity":"restaurant","cuisine":"italian;greek","opening_hours":"Mo-Sa 13:00-22:00; Su 12:00-20:00","phone":"+48 570 999 977","website":"https://restauracjaantonio.pl/","addr:street":"Sosnowa","addr:housenumber":"2","outdoor_seating":"yes"}],
+["n11752533699",50.33619,18.712999,{"name":"Zodiak","amenity":"restaurant","opening_hours":"Mo-Sa 07:30-09:00; Mo-Sa 12:00-20:00; Su 11:00+-20:00; ","phone":"+48 32 230 64 99","website":"https://www.zodiak.gliwice.pl/","addr:street":"Tarnogórska","addr:housenumber":"12a"}],
+["n13397145322",50.315212,18.748523,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/slaskie/zabrze/zabrze-ul-srebrna-4b"}],
+["n2695159645",50.304238,18.735695,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n2965223019",50.314936,18.741545,{"name":"Bistro Szyb Maciej","amenity":"cafe","opening_hours":"Su-Th 12:00-21:00; Fr-Sa 12:00-22:00","contact:phone":"+48 32 323 14 75","website":"https://www.szybmaciej.pl/bistro"}],
+["n2965223020",50.314987,18.741547,{"name":"Restauracja Szyb Maciej","amenity":"restaurant","opening_hours":"Tu-Su 13:00-21:00","contact:phone":"+48 32 323 14 75","website":"https://www.szybmaciej.pl/restauracja"}],
+["n6395563689",50.347455,18.733887,{"name":"Żabka","name:en":"Żabka","brand":"Żabka","shop":"convenience"}],
+["w177967043",50.306031,18.73306,{"name":"Burger NonStop","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Fr 06:00-21:30; Sa 10:00-22:00; Su 11:00-22:00","phone":"+48 573 402 697","addr:street":"Chorzowska","addr:housenumber":"153c"}]
+]

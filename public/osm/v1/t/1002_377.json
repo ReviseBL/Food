@@ -1,0 +1,11 @@
+[
+["a584390082",50.106572,18.853945,{"name":"Stara Chata","amenity":"restaurant","addr:street":"Rybnicka","addr:housenumber":"178"}],
+["a605671502",50.128115,18.86799,{"name":"Pod Białym Orłem","amenity":"restaurant","cuisine":"regional","addr:street":"Lasoki","addr:housenumber":"1C"}],
+["n11455769271",50.136668,18.87172,{"name":"Deren Kebab","amenity":"fast_food","cuisine":"kebab;burger","phone":"+48 531 011 092","website":"https://www.derenkebab.pl"}],
+["n13095197467",50.137768,18.866044,{"name":"Zahan Kebab & Grill","amenity":"fast_food","cuisine":"kebab","phone":"+48579317745","website":"https://www.zahankebabandgrill.pl/","addr:street":"Świętej Barbary","addr:housenumber":"12D"}],
+["n1776124771",50.105688,18.869556,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Rybnicka","addr:housenumber":"80"}],
+["n4200377992",50.12368,18.873161,{"name":"Bar Zacisze ","amenity":"bar"}],
+["n4200504651",50.140938,18.868254,{"name":"Gagalon","shop":"alcohol","website":"www.gagalon.pl"}],
+["w292195041",50.106572,18.853945,{"name":"Stara Chata","amenity":"restaurant","addr:street":"Rybnicka","addr:housenumber":"178"}],
+["w302835751",50.128115,18.86799,{"name":"Pod Białym Orłem","amenity":"restaurant","cuisine":"regional","addr:street":"Lasoki","addr:housenumber":"1C"}]
+]

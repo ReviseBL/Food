@@ -1,0 +1,12 @@
+[
+["a1667619526",50.079237,18.442355,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Raciborska","addr:housenumber":"364"}],
+["a2371586262",50.073027,18.415784,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-00:00","website":"https://mcdonalds.pl/restauracje/slaskie/rydultowy/rydultowy-ul-ladna-2a","addr:street":"Ładna","addr:housenumber":"2A"}],
+["a608718518",50.092916,18.431593,{"name":"Słoneczna Hacjenda","amenity":"restaurant","cuisine":"pizza","phone":"+48324305700","website":"http://www.sloneczna-hacjenda.pl","addr:street":"Rydułtowska","addr:housenumber":"21"}],
+["n11576343055",50.058742,18.417329,{"name":"Paradiso","amenity":"restaurant","opening_hours":"Fr-Th 12:00-21:00; Fr-Sa 12:00-22:00; Su 12:00-21:00","phone":"+48324579966","website":"https://www.pizzeria-paradiso.pl/","addr:street":"Generała Józefa Bema","addr:housenumber":"4"}],
+["n11786727781",50.058586,18.417511,{"name":"Arczi Kebab","amenity":"restaurant","cuisine":"kebab","opening_hours":"Mo-Th 11:00-23:00; Fr-Sa 11:00-02:00; Su 11:00-24:00","phone":"+48519764089","addr:street":"Generała Józefa Bema","addr:housenumber":"2"}],
+["n5658832212",50.058022,18.41806,{"name":"Aromat Cafe","amenity":"cafe","outdoor_seating":"yes"}],
+["n6514804781",50.074623,18.423721,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"Osiedle Orłowiec","addr:housenumber":"20"}],
+["w1185793131",50.073027,18.415784,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-00:00","website":"https://mcdonalds.pl/restauracje/slaskie/rydultowy/rydultowy-ul-ladna-2a","addr:street":"Ładna","addr:housenumber":"2A"}],
+["w304359259",50.092916,18.431593,{"name":"Słoneczna Hacjenda","amenity":"restaurant","cuisine":"pizza","phone":"+48324305700","website":"http://www.sloneczna-hacjenda.pl","addr:street":"Rydułtowska","addr:housenumber":"21"}],
+["w833809763",50.079237,18.442355,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Raciborska","addr:housenumber":"364"}]
+]

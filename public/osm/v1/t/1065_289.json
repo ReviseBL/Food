@@ -1,0 +1,16 @@
+[
+["n13647246826",53.256801,14.487251,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 10:00-20:00","website":"https://www.zabka.pl/","addr:street":"Flisacza","addr:housenumber":"15a"}],
+["n13647246827",53.253419,14.488191,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 10:00-20:00","website":"https://www.zabka.pl/","addr:street":"Tadeusza Kościuszki","addr:housenumber":"15"}],
+["n13647250010",53.255585,14.499498,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 10:00-20:00","website":"https://www.zabka.pl/","addr:street":"Zygmunta Krasińskiego","addr:housenumber":"82/U"}],
+["n2521614052",53.256562,14.491787,{"name":"Gastromex","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Fr 12:00-16:30; Sa 12:00-14:30","phone":"+48 91 415 27 21","website":"http://www.gastromex-gryfino.pl","addr:street":"Grunwaldzka","addr:housenumber":"12a"}],
+["n4023279260",53.258213,14.489262,{"name":"U Suszka","amenity":"pub"}],
+["n472665997",53.252264,14.486964,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"06:00-23:00","phone":"+48 61 856 37 00","website":"https://www.zabka.pl/pl","addr:street":"Piastów","addr:housenumber":"8"}],
+["n4988336627",53.256132,14.48936,{"name":"Zalipie","amenity":"restaurant","cuisine":"regional","outdoor_seating":"yes"}],
+["n5084415923",53.25824,14.490264,{"name":"Pizzeria Koszyk & Koszyk","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th 12:00-00:00; Fr-Sa 12:00-01:00; Su 12:00-00:00","phone":"+48 731 731 735;+48 799 194 197","website":"http://www.pizzakoszyk.pl/","addr:street":"Szczecińska","addr:housenumber":"8A"}],
+["n5663370528",53.254041,14.489176,{"name":"Artisan","amenity":"cafe"}],
+["n5742912122",53.254216,14.490744,{"name":"Asprod","amenity":"cafe"}],
+["n5742921521",53.254922,14.489258,{"name":"Bar Powszechny","operator":"PSS Społem","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Fr 09:00-17:00","phone":"+48 91 416 22 55","website":"http://www.spolem-gryfino.pl/","addr:street":"Bolesława Chrobrego","addr:housenumber":"44"}],
+["n6486407117",53.252182,14.488457,{"name":"Na Deptaku","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 12:00-22:00","phone":"+48 516 981 818","outdoor_seating":"yes"}],
+["n7205725185",53.254425,14.49659,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 10:00-20:00","website":"https://www.zabka.pl/","addr:street":"Zygmunta Krasińskiego","addr:housenumber":"66-68"}],
+["n7652127074",53.257091,14.489109,{"name":"Zacisze","amenity":"fast_food"}]
+]

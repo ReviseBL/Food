@@ -1,0 +1,9 @@
+[
+["a3103981458",49.865119,19.911484,{"name":"Popeyes","brand":"Popeyes","amenity":"fast_food","cuisine":"chicken","outdoor_seating":"yes"}],
+["a3103981460",49.865151,19.91159,{"name":"Burger King","brand":"Burger King","amenity":"fast_food","cuisine":"burger","outdoor_seating":"yes"}],
+["n2609320027",49.866087,19.910918,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","addr:street":"Zakręty","addr:housenumber":"1"}],
+["n3276215255",49.866036,19.910883,{"name":"McCafé","brand":"McCafé","amenity":"cafe","cuisine":"coffee_shop","addr:street":"Zakręty","addr:housenumber":"1"}],
+["n8768363198",49.864594,19.906378,{"name":"Tonix Pizza","amenity":"restaurant","cuisine":"italian;american;fast_food"}],
+["w1551990729",49.865119,19.911484,{"name":"Popeyes","brand":"Popeyes","amenity":"fast_food","cuisine":"chicken","outdoor_seating":"yes"}],
+["w1551990730",49.865151,19.91159,{"name":"Burger King","brand":"Burger King","amenity":"fast_food","cuisine":"burger","outdoor_seating":"yes"}]
+]

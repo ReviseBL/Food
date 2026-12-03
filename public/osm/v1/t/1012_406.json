@@ -1,0 +1,12 @@
+[
+["n13462342222",50.639413,20.30347,{"name":"Stara Piekarnia","amenity":"restaurant","cuisine":"pizza"}],
+["n13462342224",50.638993,20.303093,{"name":"DaMi's","amenity":"restaurant","cuisine":"chinese"}],
+["n13462342226",50.638208,20.302166,{"name":"MoLTo bENe","amenity":"fast_food"}],
+["n13462357622",50.639497,20.303726,{"name":"Pod Zegarem","amenity":"fast_food"}],
+["n13462360549",50.638686,20.30549,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n13462360550",50.638684,20.305084,{"name":"Pierogarnia M&M","amenity":"fast_food"}],
+["n2752391138",50.640996,20.302372,{"name":"Górnikowska","shop":"alcohol"}],
+["n2753846807",50.640403,20.304951,{"name":"Cztery Pory Roku","amenity":"cafe"}],
+["n2753967624",50.638506,20.302356,{"name":"Milusio","amenity":"cafe"}],
+["n2756331208",50.641412,20.301742,{"name":"Mahir","amenity":"fast_food","cuisine":"kebab","addr:street":"Prosta","addr:housenumber":"2"}]
+]

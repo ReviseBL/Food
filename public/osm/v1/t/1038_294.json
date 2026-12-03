@@ -1,0 +1,23 @@
+[
+["a1043327462",51.948381,14.73238,{"name":"Zenek","amenity":"fast_food","addr:street":"Stanisława Wyspiańskiego","addr:housenumber":"15"}],
+["a247376908",51.949242,14.7225,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/lubuskie/gubin/gubin-ul-ulanow-karpackich-9","addr:street":"Budziszyńska","addr:housenumber":"9"}],
+["a2497319644",51.940486,14.703602,{"name":"Döner Box 24","amenity":"fast_food","opening_hours":"Mo-Fr 10:00-21:00; Sa 10:00-21:00; PH closed","mobile":"+49 1523 1601376","addr:street":"Kaltenborner Straße","addr:housenumber":"70","outdoor_seating":"yes"}],
+["a2497319646",51.940433,14.703569,{"name":"Asia Imbiss","amenity":"fast_food","opening_hours":"Mo-Fr 10:00-19:00; Sa 10:00-19:00; PH closed","contact:mobile":"+49 1522 3490907","addr:street":"Kaltenborner Straße","addr:housenumber":"70"}],
+["a280303466",51.93161,14.700916,{"name":"Spielbörse","amenity":"pub","phone":"+49 3561 433070","addr:street":"Forster Straße","addr:housenumber":"64"}],
+["n12638273599",51.947778,14.731546,{"name":"Gastro na GAZIE","amenity":"restaurant"}],
+["n14081401696",51.945368,14.705925,{"name":"Restaurant & Café Wilhelm","amenity":"restaurant","opening_hours":"Tu-Su 11:00-21:00","phone":"+49 35615199159","website":"https://www.wilhelm-guben.de","outdoor_seating":"yes"}],
+["n1779094741",51.944484,14.708793,{"name":"Wok Fuxing Restaurant","amenity":"restaurant","opening_hours":"Mo-Su 11:00-14:30,17:00-22:30; PH closed","phone":"+49 3561 6857498","website":"https://wok-fuxing.eatbu.com","addr:street":"Kaltenborner Straße","addr:housenumber":"32"}],
+["n1779095463",51.946979,14.714896,{"name":"Schanklokal Busching","amenity":"restaurant","cuisine":"regional","opening_hours":"We-Fr,Su 17:00-18:00+","phone":"+49 3561 3352"}],
+["n3474187218",51.94962,14.722075,{"name":"Retro","amenity":"restaurant","opening_hours":"Su-Mo 11:00-22:00; Tu-Th 10:00-22:00; Fr-Sa 10:00-24:00","website":"https://retrogubin.pl/wordpress/uber-uns-2/","url":"https://polska-org.pl/7479319,Gubin,Restauracja_Retro.html","addr:street":"Fryderyka Chopina","addr:housenumber":"1"}],
+["n3857546053",51.949955,14.727074,{"name":"Fiamp","shop":"alcohol","addr:street":"Obrońców Pokoju","addr:housenumber":"13"}],
+["n3863033240",51.949248,14.726397,{"name":"Schneider","shop":"alcohol"}],
+["n3863033251",51.949993,14.724627,{"name":"Miyagi Sushi","amenity":"restaurant","cuisine":"sushi","addr:street":"Obrońców Pokoju","addr:housenumber":"21"}],
+["n4469421461",51.949554,14.724538,{"name":"Century Kebab & Grill","amenity":"fast_food","cuisine":"kebab","addr:street":"Obrońców Pokoju","addr:housenumber":"21"}],
+["n5290655256",51.908772,14.718543,{"name":"Bistro u Seby","amenity":"restaurant"}],
+["n5969037783",51.949887,14.725086,{"name":"Pizzeria u Zeusa","amenity":"fast_food","cuisine":"pizza","opening_hours":"Mo-Su 12:00-23:00","phone":"+48665565571","outdoor_seating":"yes"}],
+["w123688454",51.949242,14.7225,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/lubuskie/gubin/gubin-ul-ulanow-karpackich-9","addr:street":"Budziszyńska","addr:housenumber":"9"}],
+["w1248659822",51.940486,14.703602,{"name":"Döner Box 24","amenity":"fast_food","opening_hours":"Mo-Fr 10:00-21:00; Sa 10:00-21:00; PH closed","mobile":"+49 1523 1601376","addr:street":"Kaltenborner Straße","addr:housenumber":"70","outdoor_seating":"yes"}],
+["w1248659823",51.940433,14.703569,{"name":"Asia Imbiss","amenity":"fast_food","opening_hours":"Mo-Fr 10:00-19:00; Sa 10:00-19:00; PH closed","contact:mobile":"+49 1522 3490907","addr:street":"Kaltenborner Straße","addr:housenumber":"70"}],
+["w140151733",51.93161,14.700916,{"name":"Spielbörse","amenity":"pub","phone":"+49 3561 433070","addr:street":"Forster Straße","addr:housenumber":"64"}],
+["w521663731",51.948381,14.73238,{"name":"Zenek","amenity":"fast_food","addr:street":"Stanisława Wyspiańskiego","addr:housenumber":"15"}]
+]

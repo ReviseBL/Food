@@ -1,0 +1,11 @@
+[
+["a787096818",49.852145,18.760422,{"name":"Kasztanka","amenity":"restaurant","addr:street":"Główna","addr:housenumber":"201","outdoor_seating":"yes"}],
+["a828444906",49.869617,18.75436,{"name":"Adrono","amenity":"restaurant","cuisine":"Domowe_obiady","opening_hours":"Mo-Fr 12:00-15:00; Sa 12:00-14:00","phone":"+48 723 151 734; +48 516 135 652","addr:street":"Owocowa","addr:housenumber":"2","outdoor_seating":"no"}],
+["a872382284",49.852013,18.787092,{"name":"Pod Borem","amenity":"restaurant","addr:street":"Podbór","addr:housenumber":"43"}],
+["n12770901435",49.899145,18.778247,{"name":"Kawiarna U-Greg","amenity":"cafe","phone":"+48 338570452"}],
+["n12770901442",49.869455,18.757363,{"name":"Sytosfera","amenity":"restaurant","cuisine":"pizza;kebab;salad","opening_hours":"Mo-Su 14:00-19:00","phone":"+48 795340846"}],
+["n1768796358",49.855111,18.760634,{"name":"it me!","amenity":"restaurant"}],
+["w393548409",49.852145,18.760422,{"name":"Kasztanka","amenity":"restaurant","addr:street":"Główna","addr:housenumber":"201","outdoor_seating":"yes"}],
+["w414222453",49.869617,18.75436,{"name":"Adrono","amenity":"restaurant","cuisine":"Domowe_obiady","opening_hours":"Mo-Fr 12:00-15:00; Sa 12:00-14:00","phone":"+48 723 151 734; +48 516 135 652","addr:street":"Owocowa","addr:housenumber":"2","outdoor_seating":"no"}],
+["w436191142",49.852013,18.787092,{"name":"Pod Borem","amenity":"restaurant","addr:street":"Podbór","addr:housenumber":"43"}]
+]

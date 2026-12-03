@@ -1,0 +1,22 @@
+[
+["a573862864",51.302682,16.913327,{"name":"Perła","amenity":"restaurant","phone":"+48 71 310 98 49","website":"https://restauracjaperla.eu/","addr:street":"Ofiar Katynia","addr:housenumber":"9"}],
+["a573867532",51.301779,16.912975,{"name":"Stop Cafe","brand":"Stop Cafe","amenity":"cafe","shop":"convenience","cuisine":"coffee_shop","opening_hours":"24/7","addr:street":"Józefa Piłsudskiego","addr:housenumber":"17"}],
+["a573928030",51.305717,16.906701,{"name":"Pizzeria Pauza","amenity":"restaurant","cuisine":"pizza","addr:street":"Dębowa","addr:housenumber":"30"}],
+["a573972736",51.301351,16.915401,{"name":"Stara rozlewnia","amenity":"pub","addr:street":"Marii Skłodowskiej-Curie","addr:housenumber":"6"}],
+["a580129914",51.301599,16.9115,{"name":"Hot Wook","amenity":"restaurant","cuisine":"chinese","addr:street":"Józefa Piłsudskiego","addr:housenumber":"14"}],
+["n10047275368",51.300568,16.918342,{"name":"Izmir Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n12732875205",51.300729,16.917309,{"name":"Menzurka Cafe","amenity":"pub"}],
+["n2906042949",51.309893,16.904128,{"name":"Pizzeria \"Milana\"","amenity":"restaurant","cuisine":"pizza","addr:street":"Dworcowa","addr:housenumber":"26","outdoor_seating":"yes"}],
+["n2906141958",51.300325,16.912145,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep","disused:amenity":"pharmacy"}],
+["n2928048652",51.301139,16.915133,{"name":"Stara Rozlewnia","amenity":"restaurant","phone":"+48 71 310 16 98","addr:street":"Marii Skłodowskiej-Curie","addr:housenumber":"2"}],
+["n5473223610",51.300987,16.913169,{"name":"Restauracja \"Retro\"","amenity":"restaurant","phone":"+48 71 310 13 92","website":"https://www.restauracjaretro.pl/","addr:street":"Józefa Piłsudskiego","addr:housenumber":"8"}],
+["n5473223611",51.300975,16.913038,{"name":"Pizza On The Way","amenity":"restaurant","opening_hours":"Su-Th 12:00-21:00; Fr-Sa 12:00-23:00","phone":"+48 71 310 27 04","addr:street":"Józefa Piłsudskiego","addr:housenumber":"8"}],
+["n6875992186",51.300732,16.917269,{"name":"Menzurka Cafe","amenity":"cafe","opening_hours":"Mo-Fr 10:00-18:00; Sa 10:00-20:00; Su 12:00-18:00"}],
+["n7589331970",51.300547,16.916288,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep","disused:amenity":"pharmacy"}],
+["n8795185540",51.318394,16.946008,{"name":"Akademia Kuraszków","amenity":"food_court","website":"https://www.akademiakuraszkow.pl"}],
+["w286931432",51.302682,16.913327,{"name":"Perła","amenity":"restaurant","phone":"+48 71 310 98 49","website":"https://restauracjaperla.eu/","addr:street":"Ofiar Katynia","addr:housenumber":"9"}],
+["w286933766",51.301779,16.912975,{"name":"Stop Cafe","brand":"Stop Cafe","amenity":"cafe","shop":"convenience","cuisine":"coffee_shop","opening_hours":"24/7","addr:street":"Józefa Piłsudskiego","addr:housenumber":"17"}],
+["w286964015",51.305717,16.906701,{"name":"Pizzeria Pauza","amenity":"restaurant","cuisine":"pizza","addr:street":"Dębowa","addr:housenumber":"30"}],
+["w286986368",51.301351,16.915401,{"name":"Stara rozlewnia","amenity":"pub","addr:street":"Marii Skłodowskiej-Curie","addr:housenumber":"6"}],
+["w290064957",51.301599,16.9115,{"name":"Hot Wook","amenity":"restaurant","cuisine":"chinese","addr:street":"Józefa Piłsudskiego","addr:housenumber":"14"}]
+]

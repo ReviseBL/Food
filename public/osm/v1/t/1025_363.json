@@ -1,0 +1,11 @@
+[
+["n10058589552",51.295121,18.160722,{"name":"GoodFood Fast Casual","amenity":"restaurant","opening_hours":"Mo-Sa 10:00-22:00; Su 11:00-22:00","phone":"+48 664 839 999"}],
+["n10058589553",51.29446,18.158074,{"name":"Kebab Pyramids","amenity":"fast_food","cuisine":"kebab","phone":"+48 513 359 949"}],
+["n12886637427",51.297043,18.162044,{"name":"Kebab Pyramids","amenity":"fast_food","cuisine":"kebab"}],
+["n1442149700",51.29462,18.151232,{"name":"Restauracja \"u starej Kozy\"","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 12:30-22:00","addr:street":"Rynek","addr:housenumber":"10"}],
+["n5055463227",51.294437,18.160709,{"name":"Z pieca brane","amenity":"restaurant","addr:street":"Warszawska","addr:housenumber":"66"}],
+["n9141587564",51.296582,18.162036,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n9239150098",51.294149,18.163609,{"name":"Tam Gdzie Zawsze","amenity":"fast_food","cuisine":"burger","opening_hours":"Tu-Th 14:00-21:00; Fr,Sa 14:00-22:00; Su 14:00-21:00"}],
+["n9288899876",51.29318,18.163062,{"name":"Bar Orientalny Azja","amenity":"fast_food","cuisine":"asian","opening_hours":"Mo-Th 11:00-22:00; Fr,Sa 11:00-22:00; Su 12:00-21:00","phone":"+48 881 388 355"}],
+["n9792708932",51.292416,18.169494,{"name":"Żabka","brand":"Żabka","shop":"convenience"}]
+]

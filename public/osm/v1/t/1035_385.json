@@ -1,0 +1,8 @@
+[
+["a1005724236",51.755607,19.287576,{"name":"Sala Bankietowa Żabiczki","amenity":"restaurant","addr:street":"Lutomierska","addr:housenumber":"119"}],
+["a1007930834",51.764706,19.29029,{"name":"Chata Wuja Toma","amenity":"restaurant","cuisine":"polish","opening_hours":"Tu-Sa 11:30-18:00; Su 12:00-17:00","phone":"+48 42 211 15 40","website":"https://www.chatawujatoma.pl/","addr:street":"Sosnowa","addr:housenumber":"11"}],
+["a946621952",51.796764,19.278928,{"name":"Klisza","amenity":"restaurant","phone":"+48696422202","website":"http://restauracja-klisza.pl","addr:street":"Wolska","addr:housenumber":"90"}],
+["w473310976",51.796764,19.278928,{"name":"Klisza","amenity":"restaurant","phone":"+48696422202","website":"http://restauracja-klisza.pl","addr:street":"Wolska","addr:housenumber":"90"}],
+["w502862118",51.755607,19.287576,{"name":"Sala Bankietowa Żabiczki","amenity":"restaurant","addr:street":"Lutomierska","addr:housenumber":"119"}],
+["w503965417",51.764706,19.29029,{"name":"Chata Wuja Toma","amenity":"restaurant","cuisine":"polish","opening_hours":"Tu-Sa 11:30-18:00; Su 12:00-17:00","phone":"+48 42 211 15 40","website":"https://www.chatawujatoma.pl/","addr:street":"Sosnowa","addr:housenumber":"11"}]
+]

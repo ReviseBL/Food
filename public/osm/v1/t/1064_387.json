@@ -1,0 +1,5 @@
+[
+["n2289994659",53.244369,19.396716,{"name":"Barbados & Karaoke Bar","amenity":"bar","addr:street":"Podgórna","addr:housenumber":"41"}],
+["n9552953835",53.24743,19.398221,{"name":"Sushi Shari","amenity":"restaurant","cuisine":"sushi","opening_hours":"Mo-Su 12:00-22:00","mobile":"+48 571 903 998","website":"https://www.sharisushi.pl/","addr:street":"Podgórna","addr:housenumber":"20","outdoor_seating":"no","microbrewery":"no"}],
+["n9916551706",53.203384,19.382238,{"name":"Restauracja Zacisze","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Sa 09:00-20:00; Su 09:00-18:00; PH off","phone":"+48123456789","website":"https://zacisze-gorczenica.eatbu.com","addr:housenumber":"30","addr:place":"Gorczenica"}]
+]

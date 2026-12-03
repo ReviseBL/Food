@@ -1,0 +1,13 @@
+[
+["a1056371762",50.222047,18.609504,{"name":"Karczma Wrazidlok","amenity":"restaurant","cuisine":"regional","opening_hours":"Fr-Sa 10:00-21:00; Su-Th 10:00-20:00","phone":"+48 32 235 69 90","website":"https://wrazidlok.pl/","addr:street":"Kasztanowa","addr:housenumber":"1"}],
+["a2459749196",50.214786,18.646982,{"name":"Dom Przyjęć Dominium","amenity":"restaurant","phone":"+48 32 235 07 99"}],
+["a447111646",50.213462,18.634903,{"name":"Bar Bierawka","amenity":"bar","addr:street":"Rybnicka","addr:housenumber":"66a"}],
+["n12487011946",50.209393,18.642616,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n13413154288",50.21492,18.648623,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n1643525849",50.224875,18.615676,{"name":"Sielanka","amenity":"restaurant","cuisine":"regional","addr:street":"Krywałdzka","addr:housenumber":"1"}],
+["n1651616911",50.21405,18.649642,{"name":"Zacisze Leśne","amenity":"restaurant","cuisine":"international"}],
+["n2672295873",50.248908,18.614313,{"name":"Zacisze","amenity":"pub"}],
+["w1229874598",50.214786,18.646982,{"name":"Dom Przyjęć Dominium","amenity":"restaurant","phone":"+48 32 235 07 99"}],
+["w223555823",50.213462,18.634903,{"name":"Bar Bierawka","amenity":"bar","addr:street":"Rybnicka","addr:housenumber":"66a"}],
+["w528185881",50.222047,18.609504,{"name":"Karczma Wrazidlok","amenity":"restaurant","cuisine":"regional","opening_hours":"Fr-Sa 10:00-21:00; Su-Th 10:00-20:00","phone":"+48 32 235 69 90","website":"https://wrazidlok.pl/","addr:street":"Kasztanowa","addr:housenumber":"1"}]
+]

@@ -1,0 +1,21 @@
+[
+["a3071918108",51.080089,16.185263,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 07:00-23:00","phone":"+48 889 087 500","addr:street":"Lubińska","addr:housenumber":"25"}],
+["a358660434",51.050664,16.193833,{"name":"Magmar","amenity":"fast_food","addr:street":"Rynek","addr:housenumber":"38"}],
+["a362953516",51.061809,16.191742,{"name":"Ha-Noi","amenity":"restaurant","cuisine":"asian","diet:vegan":"no","diet:vegetarian":"yes"}],
+["n10645290867",51.053809,16.185215,{"name":"Restauracja Sobieska","amenity":"restaurant"}],
+["n11050867781",51.056861,16.195681,{"name":"Bafra Kebab","brand":"Bafra Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n11050867787",51.057341,16.196391,{"name":"Smakosz","amenity":"fast_food"}],
+["n12694939507",51.055858,16.194506,{"name":"Ali Kebab","amenity":"fast_food","cuisine":"kebab","phone":"+48 663 182 628"}],
+["n2346541151",51.053712,16.190675,{"name":"Cafe Augusta Victoria","amenity":"restaurant"}],
+["n5842693610",51.050355,16.193329,{"name":"Ratuszowa","amenity":"restaurant"}],
+["n7888752785",51.057535,16.187409,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/"}],
+["n7888752885",51.057204,16.188547,{"name":"Duży Ben","brand":"Duży Ben","shop":"alcohol"}],
+["n7891041586",51.054471,16.191711,{"name":"Smaki Esty","amenity":"restaurant","cuisine":"polish;mediterranean;burger;pizza;fries","opening_hours":"Su-Th 12:00-21:00; Fr,Sa 12:00-23:00"}],
+["n8432984318",51.059234,16.1849,{"name":"Mariani","amenity":"restaurant"}],
+["n8432988717",51.059092,16.184794,{"name":"Bar Skarbek","amenity":"bar"}],
+["n8582848949",51.054862,16.184566,{"name":"Szamaj.to","amenity":"restaurant","opening_hours":"Mo-Fr 09:00-16:00","phone":"+48 796 943 724","website":"https://szamaj.to/","addr:street":"Stanisława Wokulskiego","addr:housenumber":"5","diet:vegan":"yes"}],
+["n8624396274",51.054561,16.19358,{"name":"Dukat","amenity":"restaurant","website":"http://www.dukat-jawor.pl"}],
+["w1535959054",51.080089,16.185263,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 07:00-23:00","phone":"+48 889 087 500","addr:street":"Lubińska","addr:housenumber":"25"}],
+["w179330217",51.050664,16.193833,{"name":"Magmar","amenity":"fast_food","addr:street":"Rynek","addr:housenumber":"38"}],
+["w181476758",51.061809,16.191742,{"name":"Ha-Noi","amenity":"restaurant","cuisine":"asian","diet:vegan":"no","diet:vegetarian":"yes"}]
+]

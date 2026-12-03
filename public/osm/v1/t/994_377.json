@@ -1,0 +1,9 @@
+[
+["a343465366",49.721959,18.854238,{"name":"Dwór Skibówki","amenity":"restaurant","cuisine":"polish","phone":"+48602 218 918","website":"https://www.dworskibowki.pl/"}],
+["a343465374",49.719655,18.852019,{"name":"Gościniec Równica","amenity":"restaurant","phone":"+48 33 854 24 48","website":"https://gosciniecrownica-schronisko.pl/","addr:street":"Równica","addr:housenumber":"27"}],
+["a575350180",49.721206,18.85728,{"name":"Zbójnicka Chata","amenity":"restaurant","cuisine":"regional","website":"http://www.zbojnicka-chata.com.pl","addr:street":"Równica","addr:housenumber":"34"}],
+["n14140250273",49.719029,18.851366,{"name":"Równianka","amenity":"restaurant","phone":"+48 509 437 666","outdoor_seating":"yes"}],
+["w171732683",49.721959,18.854238,{"name":"Dwór Skibówki","amenity":"restaurant","cuisine":"polish","phone":"+48602 218 918","website":"https://www.dworskibowki.pl/"}],
+["w171732687",49.719655,18.852019,{"name":"Gościniec Równica","amenity":"restaurant","phone":"+48 33 854 24 48","website":"https://gosciniecrownica-schronisko.pl/","addr:street":"Równica","addr:housenumber":"27"}],
+["w287675090",49.721206,18.85728,{"name":"Zbójnicka Chata","amenity":"restaurant","cuisine":"regional","website":"http://www.zbojnicka-chata.com.pl","addr:street":"Równica","addr:housenumber":"34"}]
+]

@@ -1,0 +1,12 @@
+[
+["a1214897678",51.158766,21.651207,{"name":"Domino","amenity":"fast_food","cuisine":"pizza;kebab;burger","addr:street":"Tadeusza Kościuszki","addr:housenumber":"8A"}],
+["a1253922260",51.159148,21.650994,{"name":"Budka","amenity":"fast_food","addr:street":"1 Maja"}],
+["a502512230",51.159544,21.651056,{"name":"Budka","amenity":"fast_food","addr:street":"1 Maja"}],
+["a755227158",51.159131,21.650445,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0B427-lipsko-ul-rynek-32/"}],
+["n6698973680",51.162278,21.650645,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID05670-lipsko-zwolenska-21/"}],
+["n8573145117",51.160363,21.656668,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID09413-lipsko-ul-sniadeckiego-5/"}],
+["w251256115",51.159544,21.651056,{"name":"Budka","amenity":"fast_food","addr:street":"1 Maja"}],
+["w377613579",51.159131,21.650445,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0B427-lipsko-ul-rynek-32/"}],
+["w607448839",51.158766,21.651207,{"name":"Domino","amenity":"fast_food","cuisine":"pizza;kebab;burger","addr:street":"Tadeusza Kościuszki","addr:housenumber":"8A"}],
+["w626961130",51.159148,21.650994,{"name":"Budka","amenity":"fast_food","addr:street":"1 Maja"}]
+]

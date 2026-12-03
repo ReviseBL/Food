@@ -1,0 +1,12 @@
+[
+["a490706386",50.189763,19.103166,{"name":"Nemrut Kebab","amenity":"fast_food","cuisine":"kebab","phone":"+48505170697","addr:street":"Pocztowa","addr:housenumber":"1"}],
+["a493210528",50.197189,19.12548,{"name":"Lari","amenity":"restaurant","addr:street":"Laryska","addr:housenumber":"105"}],
+["a776298520",50.15101,19.134035,{"name":"Gagalon","shop":"alcohol","opening_hours":"Mo-Sa 08:00-20:00","addr:street":"Hołdunowska","addr:housenumber":"61"}],
+["n5520522631",50.190818,19.10031,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Aleja Spacerowa","addr:housenumber":"10A"}],
+["n5612233700",50.190571,19.104884,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00"}],
+["n6658032158",50.181871,19.107899,{"name":"Mini-bar","amenity":"fast_food"}],
+["n7728765985",50.171238,19.147364,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/sklep/ID0B378,myslowice-ul-koscielniaka-91g"}],
+["w245353193",50.189763,19.103166,{"name":"Nemrut Kebab","amenity":"fast_food","cuisine":"kebab","phone":"+48505170697","addr:street":"Pocztowa","addr:housenumber":"1"}],
+["w246605264",50.197189,19.12548,{"name":"Lari","amenity":"restaurant","addr:street":"Laryska","addr:housenumber":"105"}],
+["w388149260",50.15101,19.134035,{"name":"Gagalon","shop":"alcohol","opening_hours":"Mo-Sa 08:00-20:00","addr:street":"Hołdunowska","addr:housenumber":"61"}]
+]

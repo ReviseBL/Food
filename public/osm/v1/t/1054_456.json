@@ -1,0 +1,10 @@
+[
+["a441649442",52.74208,22.837815,{"name":"Gazi Kebab","amenity":"fast_food","cuisine":"kebab","phone":"+48729236071","addr:street":"Henryka Sienkiewicza","addr:housenumber":"36","diet:vegetarian":"yes"}],
+["n13395998596",52.745835,22.842518,{"name":"Paola","amenity":"restaurant","cuisine":"pizza","addr:street":"Tadeusza Kościuszki","addr:housenumber":"10"}],
+["n13395998598",52.746402,22.842974,{"name":"Żabka","brand":"Żabka","operator":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0F340-bransk-jagiellonska-1/","addr:street":"Jagiellońska","addr:housenumber":"1"}],
+["n13423576324",52.744082,22.83677,{"name":"Gama alkohole","shop":"alcohol","addr:street":"Adama Mickiewicza","addr:housenumber":"17"}],
+["n13423576326",52.742768,22.840307,{"name":"U Pawlaka","amenity":"fast_food","cuisine":"kebab","addr:street":"Henryka Sienkiewicza","addr:housenumber":"7"}],
+["n13423576330",52.741513,22.837982,{"name":"Restauracja Ziemia Brańska","amenity":"restaurant","addr:street":"Rynek","addr:housenumber":"12"}],
+["n2302626629",52.74903,22.836964,{"name":"Stop Cafe","amenity":"cafe"}],
+["w220824721",52.74208,22.837815,{"name":"Gazi Kebab","amenity":"fast_food","cuisine":"kebab","phone":"+48729236071","addr:street":"Henryka Sienkiewicza","addr:housenumber":"36","diet:vegetarian":"yes"}]
+]

@@ -1,0 +1,15 @@
+[
+["n10105996654",53.360574,20.424457,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00"}],
+["n14315769264",53.358258,20.41925,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n14315920963",53.363698,20.425912,{"name":"Mono","amenity":"cafe"}],
+["n14316260660",53.359646,20.425314,{"name":"Bar Ratuszowy","amenity":"fast_food"}],
+["n14316260661",53.358987,20.42633,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n2442875036",53.363556,20.412213,{"name":"VIP Club","amenity":"nightclub","addr:street":"Olsztyńska","addr:housenumber":"5"}],
+["n2673187883",53.360606,20.425753,{"name":"Pomarańcza","amenity":"pub"}],
+["n3754829403",53.358657,20.425016,{"name":"Gruby Benek","amenity":"fast_food","cuisine":"pizza","opening_hours":"11:00-22:00; Fr,Sa 10:00-23:00","contact:phone":"+48 511 015 810","contact:website":"https://www.grubybenek.pl/restauracja/gruby-benek-nidzica","outdoor_seating":"yes"}],
+["n4350329995",53.358685,20.428131,{"name":"Komturia","amenity":"restaurant","cuisine":"pizza","addr:street":"Juliusza Słowackiego","addr:housenumber":"17"}],
+["n476214303",53.359566,20.428833,{"name":"Ordo","amenity":"restaurant","opening_hours":"Mo-Th 12:00-20:00; Fr-Su 10:00-21:00","phone":"+48 692 643 224","addr:street":"Zamkowa","addr:housenumber":"2"}],
+["n476214568",53.36109,20.42741,{"name":"Biała","amenity":"restaurant","phone":"+48896258286","addr:street":"Juliusza Słowackiego","addr:housenumber":"7"}],
+["n6832838508",53.35942,20.426322,{"name":"Kamieniczka","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Th 11:00-22:00; Fr-Sa 11:00-23:00; Su 11:00-22:00"}],
+["n8946463163",53.363455,20.426761,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su,PH 09:00-19:00"}]
+]

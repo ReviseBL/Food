@@ -1,0 +1,6 @@
+[
+["a394689614",50.245922,16.630211,{"name":"Restauracja \"Teatralna\"","amenity":"restaurant","addr:street":"Leśna","addr:housenumber":"4"}],
+["n1883816345",50.243755,16.632658,{"name":"Horus","operator":"Michał Orzechowski","amenity":"cafe","cuisine":"burger;steak_house","opening_hours":"Mo-Su 14:00-22:00","phone":"+48 74 813 91 36","addr:street":"Zdrojowa","addr:housenumber":"21"}],
+["n4853389654",50.245307,16.63176,{"name":"Zdrojowa","amenity":"cafe","opening_hours":"Mo-Tu off; We 15:00-18:00; Th-Fr 16:00-22:00; Sa-Su 14:00-23:00"}],
+["w197344807",50.245922,16.630211,{"name":"Restauracja \"Teatralna\"","amenity":"restaurant","addr:street":"Leśna","addr:housenumber":"4"}]
+]

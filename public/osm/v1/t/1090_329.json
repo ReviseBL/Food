@@ -1,0 +1,11 @@
+[
+["a662643994",54.507403,16.467102,{"name":"MAgdalena","amenity":"restaurant"}],
+["a662861500",54.506649,16.473075,{"name":"Bosmanka","amenity":"restaurant","opening_hours":"Mo-Su 13:00-20:00","addr:street":"Słoneczna","addr:housenumber":"10","outdoor_seating":"yes"}],
+["n1475329059",54.507134,16.466607,{"name":"BAR PIZZERIA SMAŻALNIA","amenity":"restaurant","cuisine":"pizza"}],
+["n1475329067",54.50259,16.464863,{"name":"Tawerna Punta","amenity":"restaurant","cuisine":"regional;pizza;polish","opening_hours":"Mo-Su 12:00-22:00","addr:street":"Wczasowa","addr:housenumber":"13"}],
+["n6739497548",54.503613,16.465806,{"name":"Pizza Helikopter","amenity":"restaurant","cuisine":"pizza","addr:street":"Wczasowa","addr:housenumber":"6"}],
+["n6740178494",54.501484,16.463541,{"name":"Stołówka Czarski","amenity":"restaurant","cuisine":"regional;polish","opening_hours":"Mo-Su 13:30-15:00","addr:street":"Wczasowa","addr:housenumber":"23"}],
+["n6740178500",54.505469,16.468355,{"name":"Bar w kratkę","amenity":"restaurant","cuisine":"polish","addr:street":"Wczasowa","addr:housenumber":"3"}],
+["w331321997",54.507403,16.467102,{"name":"MAgdalena","amenity":"restaurant"}],
+["w331430750",54.506649,16.473075,{"name":"Bosmanka","amenity":"restaurant","opening_hours":"Mo-Su 13:00-20:00","addr:street":"Słoneczna","addr:housenumber":"10","outdoor_seating":"yes"}]
+]

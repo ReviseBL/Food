@@ -1,0 +1,12 @@
+[
+["a452110100",52.836017,14.118986,{"name":"Gärtnerei & Pension Müller","amenity":"cafe","addr:street":"Neuglietzener Straße","addr:housenumber":"30a"}],
+["a722427170",52.842689,14.130688,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 07:00-02:00","website":"https://mcdonalds.pl/restauracje/zachodniopomorskie/osinow-dolny/osinow-dolny-osinow-dolny-52","addr:housenumber":"52","addr:place":"Osinów Dolny","diet:vegan":"no","diet:vegetarian":"yes","outdoor_seating":"yes"}],
+["n11847013413",52.846563,14.122606,{"name":"Zur Fährbuhne","amenity":"restaurant","opening_hours":"Mo-We off; Th-Su 11:30-16:00 || \"nach Vereinbarung\"","phone":"+49 33368 5050","website":"https://www.hotel-faehrbuhne.de/","addr:street":"Fährweg","addr:housenumber":"17","outdoor_seating":"yes"}],
+["n12089083320",52.844134,14.130033,{"name":"Dicker Mann","amenity":"restaurant","cuisine":"regional;german","outdoor_seating":"yes"}],
+["n1769347046",52.84291,14.116011,{"name":"Bahnhof Nr.1","amenity":"restaurant","cuisine":"german"}],
+["n4383582190",52.831479,14.143307,{"name":"Gasthaus Kristina's","amenity":"restaurant","cuisine":"fish"}],
+["n754029861",52.836143,14.121093,{"name":"Fuchsbau","operator":"Olaf Grafe","amenity":"restaurant","opening_hours":"Mo,Tu 10:00-12:00,15:00-22:00; We-Su,PH 10:00-22:00","phone":"+49 33368 283"}],
+["n855008437",52.836259,14.119196,{"name":"Karbe's Gasthof an der Oder","amenity":"restaurant","cuisine":"german","addr:street":"Neuglietzener Straße","addr:housenumber":"32"}],
+["w226055050",52.836017,14.118986,{"name":"Gärtnerei & Pension Müller","amenity":"cafe","addr:street":"Neuglietzener Straße","addr:housenumber":"30a"}],
+["w361213585",52.842689,14.130688,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 07:00-02:00","website":"https://mcdonalds.pl/restauracje/zachodniopomorskie/osinow-dolny/osinow-dolny-osinow-dolny-52","addr:housenumber":"52","addr:place":"Osinów Dolny","diet:vegan":"no","diet:vegetarian":"yes","outdoor_seating":"yes"}]
+]

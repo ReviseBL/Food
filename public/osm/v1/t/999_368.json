@@ -1,0 +1,19 @@
+[
+["a1918102920",49.961377,18.426185,{"name":"Queen of Montenegro","amenity":"restaurant"}],
+["a422384750",49.971479,18.442278,{"name":"Dom Przyjęć Monika","amenity":"restaurant","addr:street":"Powstańców","addr:housenumber":"9"}],
+["a738690402",49.982988,18.408879,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Dworcowa","addr:housenumber":"11"}],
+["a738699568",49.986142,18.402501,{"name":"Krystyna i córki","amenity":"cafe","phone":"+48 513 139 302","website":"http://www.krystynaicorki.pl/","addr:street":"Rogowska","addr:housenumber":"9"}],
+["a982295710",49.97963,18.444743,{"name":"Dom przyjęć Gonsior","amenity":"restaurant","addr:street":"Księdza Ewalda Kasperczyka","addr:housenumber":"16"}],
+["n11049902193",49.986082,18.401447,{"name":"Pizzeria Zenoni","amenity":"restaurant","cuisine":"pizza","phone":"+48 32 451 34 81","website":"http://www.zenoni.pl/menu"}],
+["n2112159833",49.97224,18.436665,{"name":"Bar Piwnica","amenity":"bar"}],
+["n2122605106",49.960284,18.402488,{"name":"Zajazd Stary Dom","amenity":"restaurant","opening_hours":"Mo-Sa 14:00-22:00; Su 12:00-22:00","addr:street":"Rybnicka"}],
+["n4369183790",49.971544,18.433929,{"name":"Karczma pod Sandaczem","amenity":"restaurant","cuisine":"fish;ice_cream;fish_and_chips;polish;friture;coffee_shop","opening_hours":"Mo-Su 11:00-22:00","website":"http://karczma.turza.pl","addr:street":"Bogumińska","addr:housenumber":"57a"}],
+["n4387530192",49.993773,18.442064,{"name":"Alpejska Chata","amenity":"restaurant","addr:street":"Czyżowicka","addr:housenumber":"65B"}],
+["n4387530194",49.988907,18.428882,{"name":"Mustang","amenity":"restaurant","addr:street":"Czyżowicka","addr:housenumber":"120"}],
+["n6720634582",49.993944,18.436431,{"name":"Cafe Emi","amenity":"cafe"}],
+["w211192375",49.971479,18.442278,{"name":"Dom Przyjęć Monika","amenity":"restaurant","addr:street":"Powstańców","addr:housenumber":"9"}],
+["w369345201",49.982988,18.408879,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Dworcowa","addr:housenumber":"11"}],
+["w369349784",49.986142,18.402501,{"name":"Krystyna i córki","amenity":"cafe","phone":"+48 513 139 302","website":"http://www.krystynaicorki.pl/","addr:street":"Rogowska","addr:housenumber":"9"}],
+["w491147855",49.97963,18.444743,{"name":"Dom przyjęć Gonsior","amenity":"restaurant","addr:street":"Księdza Ewalda Kasperczyka","addr:housenumber":"16"}],
+["w959051460",49.961377,18.426185,{"name":"Queen of Montenegro","amenity":"restaurant"}]
+]

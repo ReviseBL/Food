@@ -1,0 +1,16 @@
+[
+["a1048349894",52.653507,16.823767,{"name":"Marcus","amenity":"restaurant","addr:street":"Kowanowska","addr:housenumber":"7B"}],
+["a583433862",52.682323,16.842679,{"name":"Kava","amenity":"cafe","opening_hours":"Mo-Fr 10:00-18:00; PH,Sa,Su 11:00-18:00"}],
+["a878692530",52.650029,16.814266,{"name":"irBiD KEBAB","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Th 10:00-22:00; Fr,Sa 10:00-23:00; Su 11:00-22:00","phone":"+48 662 847 158"}],
+["n10109686686",52.682849,16.844913,{"name":"Stołówka","amenity":"restaurant","opening_hours":"PH,Mo-Su 07:30-13:30"}],
+["n1068463333",52.652273,16.816978,{"name":"Żabka","brand":"Żabka","operator":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID01575-oborniki-pilsudskiego-51/"}],
+["n12315919023",52.6536,16.805873,{"name":"Manufaktura Pizzy","amenity":"fast_food","cuisine":"pizza;noodle","opening_hours":"Mo-Th 12:00-22:00; Fr-Sa 12:00-23:00; Sa 14:00-21:00","phone":"+48 530 222 629","website":"https://www.manufakturapizzyoborniki.pl/","addr:street":"Czarnkowska","addr:housenumber":"84","outdoor_seating":"yes"}],
+["n1280313604",52.65292,16.820232,{"name":"Żabka","brand":"Żabka","operator":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID03094-oborniki-ul-kowanowska-1-2/"}],
+["n4945815225",52.651153,16.811602,{"name":"Kuchnia & strych","amenity":"restaurant","opening_hours":"Tu-Th 12:00-21:00; Fr-Sa 12:00-23:00; Su 12:00-20:00","website":"https://www.facebook.com/kuchniaistrych/","addr:street":"Chłopska","addr:housenumber":"1"}],
+["n5100730423",52.650257,16.816932,{"name":"Kalina cafe","amenity":"cafe"}],
+["n830790083",52.656051,16.823913,{"name":"Bar Magnat","amenity":"fast_food"}],
+["n9212008087",52.6657,16.842029,{"name":"LaVender","amenity":"restaurant","mobile":"+48 609 299 007; +48 511 487 706"}],
+["w291716931",52.682323,16.842679,{"name":"Kava","amenity":"cafe","opening_hours":"Mo-Fr 10:00-18:00; PH,Sa,Su 11:00-18:00"}],
+["w439346265",52.650029,16.814266,{"name":"irBiD KEBAB","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Th 10:00-22:00; Fr,Sa 10:00-23:00; Su 11:00-22:00","phone":"+48 662 847 158"}],
+["w524174947",52.653507,16.823767,{"name":"Marcus","amenity":"restaurant","addr:street":"Kowanowska","addr:housenumber":"7B"}]
+]

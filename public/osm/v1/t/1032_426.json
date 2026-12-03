@@ -1,0 +1,9 @@
+[
+["a1377665622",51.623091,21.316088,{"name":"Andzia Bistro n 1","amenity":"restaurant","cuisine":"kebab;chicken;sandwich","opening_hours":"Mo-Su 10:00-20:00","phone":"+48 505 666 558","addr:street":"Rynek","addr:housenumber":"24"}],
+["n13294456667",51.624477,21.31641,{"name":"Restauracja Źródłowa","amenity":"restaurant"}],
+["n4044626218",51.623106,21.316141,{"name":"Bistro N 1","amenity":"fast_food","cuisine":"burger;kebaby;wrapy","opening_hours":"Mo-Sa 10:00-20:00","phone":"+48 508 540 997","addr:street":"Rynek","addr:housenumber":"24"}],
+["n867186973",51.609039,21.339717,{"name":"U Krysi","amenity":"restaurant"}],
+["n8938269217",51.623,21.317637,{"name":"NaRogu","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Sa 10:00-21:00, Su 12:00-21:00","phone":"+48 48 389 37 47","addr:street":"Kozienicka","addr:housenumber":"53"}],
+["n9522111711",51.605208,21.343877,{"name":"Kebab Brzóza","amenity":"fast_food","cuisine":"kebab;kurczak"}],
+["w688832811",51.623091,21.316088,{"name":"Andzia Bistro n 1","amenity":"restaurant","cuisine":"kebab;chicken;sandwich","opening_hours":"Mo-Su 10:00-20:00","phone":"+48 505 666 558","addr:street":"Rynek","addr:housenumber":"24"}]
+]

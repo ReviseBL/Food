@@ -1,0 +1,10 @@
+[
+["a670233204",51.616593,20.583554,{"name":"Gastrofaza","amenity":"restaurant","cuisine":"pizza","opening_hours":"12:00-22:00","addr:street":"Plac Tadeusza Kościuszki","addr:housenumber":"9A"}],
+["n1017863777",51.617288,20.583831,{"name":"Cafe Vegas","amenity":"cafe"}],
+["n1017863816",51.608972,20.571729,{"name":"Dworek nad Pilicą","amenity":"restaurant"}],
+["n11111674505",51.613412,20.553886,{"name":"FAT PIG food truck","amenity":"restaurant"}],
+["n13105652103",51.617916,20.585493,{"name":"Pilizza Pizzeria","operator":"Pilizza Pizzeria","amenity":"fast_food","cuisine":"pizza","opening_hours":"Th-Tu 13:00-21:00; We closed","phone":"+48 666 393 857","website":"https://www.facebook.com/61560415972977/","addr:street":"Warszawska","addr:housenumber":"51"}],
+["n3810794905",51.608055,20.573915,{"name":"Pod Wyciśniętą Cytryną","amenity":"fast_food"}],
+["n4421965539",51.613757,20.579487,{"name":"Na zakręcie","amenity":"fast_food"}],
+["w335116602",51.616593,20.583554,{"name":"Gastrofaza","amenity":"restaurant","cuisine":"pizza","opening_hours":"12:00-22:00","addr:street":"Plac Tadeusza Kościuszki","addr:housenumber":"9A"}]
+]

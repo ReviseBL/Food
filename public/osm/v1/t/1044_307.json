@@ -1,0 +1,9 @@
+[
+["a473801374",52.233502,15.382268,{"name":"Przystań pod linem","amenity":"restaurant"}],
+["n3453611951",52.220172,15.389648,{"name":"MAK Pizzeria","operator":"Kormoran Niesulice","amenity":"restaurant","cuisine":"pizza","opening_hours":"Su-Th 12:00-22:00; Fr,Sa 12:00-23:00","outdoor_seating":"yes"}],
+["n3453614783",52.220212,15.389884,{"name":"MAK Kawiarnia","amenity":"bar","opening_hours":"Su-Th 12:00-22:00; Fr,Sa 12:00-23:00","outdoor_seating":"yes"}],
+["n3453616399",52.220048,15.394034,{"name":"Mak Kawiarnia","amenity":"cafe","opening_hours":"Mo-Su 08:00-20:00","outdoor_seating":"yes"}],
+["n3453616680",52.220172,15.393774,{"name":"MAK Stołówka","amenity":"restaurant","opening_hours":"Mo-Su 08:00-20:00","outdoor_seating":"yes"}],
+["n6708286324",52.208484,15.373334,{"name":"19th Hole","amenity":"restaurant"}],
+["w236900687",52.233502,15.382268,{"name":"Przystań pod linem","amenity":"restaurant"}]
+]

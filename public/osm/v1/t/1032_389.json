@@ -1,0 +1,20 @@
+[
+["a1828465916",51.646323,19.491695,{"name":"Karczma Pod Strzechą","amenity":"restaurant","addr:street":"Tuszyńska"}],
+["a2816537016",51.647858,19.487862,{"name":"Sushi Go","amenity":"restaurant","cuisine":"sushi","opening_hours":"Mo-Fr 10:00-21:00 Sa 09:00-21:00"}],
+["a2816537018",51.647864,19.488119,{"name":"Lokum Cafe&Kiosk","amenity":"cafe","opening_hours":"Mo-Fr 10:00-21:00, Sa 09:00-21:00"}],
+["a2816537068",51.646575,19.487867,{"name":"Costa","brand":"Costa","amenity":"cafe","cuisine":"coffee_shop","opening_hours":"Mo-Fr 10:00-21:00 Sa 09:00-21:00","phone":"+48 42 231 41 26","website":"https://www.costacoffee.pl/","outdoor_seating":"no"}],
+["a2816537164",51.64749,19.488443,{"name":"YANEK","amenity":"fast_food","cuisine":"burger;hot_dog;fries","opening_hours":"Mo-Fr 10:00-21:00 Sa 09:00-21:00","phone":"+48 533 345 903"}],
+["a2816537166",51.647558,19.488379,{"name":"Kebab House","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Fr 10:00-21:00 Sa 09:00-21:00","phone":"+48 42 231 41 39"}],
+["a2816537168",51.64763,19.488313,{"name":"Thai BOX","amenity":"restaurant","cuisine":"thai","opening_hours":"Mo-Fr 10:00-21:00 Sa 09:00-21:00","phone":"+48 888 210 899"}],
+["a2816537170",51.647715,19.488236,{"name":"Charlie Food&Friends","amenity":"fast_food","cuisine":"polish","opening_hours":"Mo-Fr 10:00-21:00 Sa 09:00-21:00","phone":"+48 699 825 157"}],
+["a613351968",51.648276,19.489242,{"name":"KFC","brand":"KFC","operator":"AmRest","amenity":"fast_food","cuisine":"chicken","addr:street":"Rzemieślnicza","addr:housenumber":"35","outdoor_seating":"yes"}],
+["w1408268508",51.647858,19.487862,{"name":"Sushi Go","amenity":"restaurant","cuisine":"sushi","opening_hours":"Mo-Fr 10:00-21:00 Sa 09:00-21:00"}],
+["w1408268509",51.647864,19.488119,{"name":"Lokum Cafe&Kiosk","amenity":"cafe","opening_hours":"Mo-Fr 10:00-21:00, Sa 09:00-21:00"}],
+["w1408268534",51.646575,19.487867,{"name":"Costa","brand":"Costa","amenity":"cafe","cuisine":"coffee_shop","opening_hours":"Mo-Fr 10:00-21:00 Sa 09:00-21:00","phone":"+48 42 231 41 26","website":"https://www.costacoffee.pl/","outdoor_seating":"no"}],
+["w1408268582",51.64749,19.488443,{"name":"YANEK","amenity":"fast_food","cuisine":"burger;hot_dog;fries","opening_hours":"Mo-Fr 10:00-21:00 Sa 09:00-21:00","phone":"+48 533 345 903"}],
+["w1408268583",51.647558,19.488379,{"name":"Kebab House","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Fr 10:00-21:00 Sa 09:00-21:00","phone":"+48 42 231 41 39"}],
+["w1408268584",51.64763,19.488313,{"name":"Thai BOX","amenity":"restaurant","cuisine":"thai","opening_hours":"Mo-Fr 10:00-21:00 Sa 09:00-21:00","phone":"+48 888 210 899"}],
+["w1408268585",51.647715,19.488236,{"name":"Charlie Food&Friends","amenity":"fast_food","cuisine":"polish","opening_hours":"Mo-Fr 10:00-21:00 Sa 09:00-21:00","phone":"+48 699 825 157"}],
+["w306675984",51.648276,19.489242,{"name":"KFC","brand":"KFC","operator":"AmRest","amenity":"fast_food","cuisine":"chicken","addr:street":"Rzemieślnicza","addr:housenumber":"35","outdoor_seating":"yes"}],
+["w914232958",51.646323,19.491695,{"name":"Karczma Pod Strzechą","amenity":"restaurant","addr:street":"Tuszyńska"}]
+]

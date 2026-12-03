@@ -1,0 +1,10 @@
+[
+["a2865478012",50.038555,22.070204,{"name":"Fresh Bufet","amenity":"fast_food"}],
+["a2865478024",50.038358,22.070392,{"name":"Big City Pizza","amenity":"restaurant","cuisine":"pizza"}],
+["a699568732",50.048827,22.089971,{"name":"Żabka","brand":"Żabka","operator":"Żabka","shop":"convenience","addr:housenumber":"240","addr:place":"Krasne"}],
+["n13746839409",50.035439,22.063596,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 08:00-22:00","website":"https://www.zabka.pl/znajdz-sklep/ID0B644-rzeszow-ul-sw-kingi-24-lok-u2/"}],
+["n2270543742",50.000982,22.069056,{"name":"Pizzeria Ustanka","amenity":"bar"}],
+["w1432739006",50.038555,22.070204,{"name":"Fresh Bufet","amenity":"fast_food"}],
+["w1432739012",50.038358,22.070392,{"name":"Big City Pizza","amenity":"restaurant","cuisine":"pizza"}],
+["w349784366",50.048827,22.089971,{"name":"Żabka","brand":"Żabka","operator":"Żabka","shop":"convenience","addr:housenumber":"240","addr:place":"Krasne"}]
+]

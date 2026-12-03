@@ -1,0 +1,10 @@
+[
+["n11066691064",52.250928,21.224205,{"name":"Qushi - Sushi Restaurant","amenity":"restaurant","cuisine":"sushi"}],
+["n12151399587",52.250028,21.223878,{"name":"Cafe Bujalska","amenity":"cafe"}],
+["n12925605934",52.251184,21.224521,{"name":"Bastardo","amenity":"restaurant"}],
+["n13021812096",52.251022,21.224121,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 08:00-20:00","website":"https://www.zabka.pl/znajdz-sklep/ID0A937-warszawa-1-praskiego-pulku-wp-17-lok-9-10/"}],
+["n2025128471",52.25361,21.224162,{"name":"Planet alkohole 24h","shop":"alcohol","opening_hours":"24/7","addr:street":"1 Praskiego Pułku WP","addr:housenumber":"1"}],
+["n2025549428",52.2531,21.22376,{"name":"Pizzeria \"Maestro\"","amenity":"restaurant","cuisine":"pizza;italian","opening_hours":"Mo-Su 10:00-22:00","addr:street":"1 Praskiego Pułku WP","addr:housenumber":"4","outdoor_seating":"yes"}],
+["n5237121372",52.250428,21.243929,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00"}],
+["n7158046702",52.253695,21.223706,{"name":"Klimat","amenity":"restaurant","cuisine":"pizza"}]
+]

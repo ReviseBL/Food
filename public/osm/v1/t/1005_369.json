@@ -1,0 +1,9 @@
+[
+["a335611810",50.279118,18.470837,{"name":"Zajazd Idylla","amenity":"restaurant","cuisine":"regional","website":"http://www.zajazdidylla.o12.pl/","addr:street":"Kozielska","addr:housenumber":"2b"}],
+["a335725624",50.280046,18.469826,{"name":"Smażalnia Ryb","operator":"Dylla, Andrzej","amenity":"restaurant","opening_hours":"Mo-Su 10:00-20:00","addr:street":"Wiejska","addr:housenumber":"7"}],
+["a338941432",50.295326,18.495204,{"name":"Karczma Familijna","amenity":"restaurant","cuisine":"regional","addr:street":"Wiejska","addr:housenumber":"12"}],
+["n9852702005",50.27988,18.470879,{"name":"Browar Welders","craft":"brewery","opening_hours":"We-Fr 16:00-22:00; Sa 12:00-22:00; Su 12:00-21:00","contact:phone":"+48 667 702 158","website":"https://www.browarwelders.pl/"}],
+["w167805905",50.279118,18.470837,{"name":"Zajazd Idylla","amenity":"restaurant","cuisine":"regional","website":"http://www.zajazdidylla.o12.pl/","addr:street":"Kozielska","addr:housenumber":"2b"}],
+["w167862812",50.280046,18.469826,{"name":"Smażalnia Ryb","operator":"Dylla, Andrzej","amenity":"restaurant","opening_hours":"Mo-Su 10:00-20:00","addr:street":"Wiejska","addr:housenumber":"7"}],
+["w169470716",50.295326,18.495204,{"name":"Karczma Familijna","amenity":"restaurant","cuisine":"regional","addr:street":"Wiejska","addr:housenumber":"12"}]
+]

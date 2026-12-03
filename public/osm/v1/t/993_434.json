@@ -1,0 +1,16 @@
+[
+["n11163642480",49.683892,21.741076,{"name":"Odlotova","amenity":"fast_food","cuisine":"pizza","outdoor_seating":"yes"}],
+["n11950436420",49.694422,21.748267,{"name":"Zapiekanki z Tradycją","amenity":"fast_food"}],
+["n12049054906",49.694494,21.748353,{"name":"Zapiekanki od Pokoleń","amenity":"fast_food"}],
+["n13917110686",49.69256,21.746766,{"name":"Swój Smak","amenity":"restaurant"}],
+["n4236800394",49.658152,21.749714,{"name":"Pizzeria Karpiel","amenity":"restaurant","outdoor_seating":"yes"}],
+["n5613978921",49.694443,21.747015,{"name":"Bar Max","amenity":"bar","cuisine":"diner;regional"}],
+["n6657888824",49.695353,21.747812,{"name":"Falafel Kebab","amenity":"fast_food","cuisine":"kebab","addr:street":"Naftowa","addr:housenumber":"19c"}],
+["n6657888827",49.694816,21.749457,{"name":"Świat alkoholi","shop":"alcohol","addr:street":"Kolejowa","addr:housenumber":"27"}],
+["n7945985195",49.694936,21.748032,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n7945985213",49.695289,21.747839,{"name":"Bar Mleczny","amenity":"fast_food","addr:street":"Naftowa","addr:housenumber":"19a"}],
+["n9387941979",49.692968,21.720168,{"name":"Picolo","amenity":"restaurant","cuisine":"pizza"}],
+["n9410676605",49.695034,21.749069,{"name":"Krokiecik","amenity":"fast_food","outdoor_seating":"no"}],
+["n9442799850",49.681786,21.720965,{"name":"Elwit","amenity":"restaurant"}],
+["n9686395629",49.686312,21.74924,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","phone":"+48618563700","website":"https://www.zabka.pl/","addr:street":"Składowa","addr:housenumber":"5A"}]
+]

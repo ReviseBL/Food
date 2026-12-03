@@ -1,0 +1,9 @@
+[
+["a1285292040",50.976556,16.365289,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-24:00","phone":"+48 784 981 100","website":"https://mcdonalds.pl/restauracje/dolnoslaskie/strzegom/strzegom-al-wojska-polskiego-80h","addr:street":"Aleja Wojska Polskiego","addr:housenumber":"80H","outdoor_seating":"yes"}],
+["a447551956",50.965905,16.395925,{"name":"Pałac Morawa","operator":"Fundacja św. Jadwigi","amenity":"restaurant","cuisine":"regional","phone":"+48 748549730","website":"https://morawa.org/","addr:housenumber":"1a","addr:place":"Morawa"}],
+["n1880149802",50.9681,16.350275,{"name":"Stragona","amenity":"restaurant"}],
+["n1889017881",50.967772,16.35092,{"name":"Przystanek Alaska","amenity":"bar"}],
+["n9851301058",50.960131,16.350355,{"name":"Bar Mleczny \"Bonżurek\"","amenity":"fast_food"}],
+["w223775978",50.965905,16.395925,{"name":"Pałac Morawa","operator":"Fundacja św. Jadwigi","amenity":"restaurant","cuisine":"regional","phone":"+48 748549730","website":"https://morawa.org/","addr:housenumber":"1a","addr:place":"Morawa"}],
+["w642646020",50.976556,16.365289,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-24:00","phone":"+48 784 981 100","website":"https://mcdonalds.pl/restauracje/dolnoslaskie/strzegom/strzegom-al-wojska-polskiego-80h","addr:street":"Aleja Wojska Polskiego","addr:housenumber":"80H","outdoor_seating":"yes"}]
+]

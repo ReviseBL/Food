@@ -1,0 +1,9 @@
+[
+["a794872048",50.969541,15.383605,{"name":"Paprotka","amenity":"restaurant","opening_hours":"Mo-Su 13:00-22:00","addr:street":"Tadeusza Kościuszki","addr:housenumber":"1"}],
+["a794872162",50.969808,15.383837,{"name":"Retro","amenity":"restaurant","opening_hours":"PN-Nd 10-22","url":"https://polska-org.pl/552849,Mirsk,Kamienica_nr_31.html","addr:street":"Plac Wolności","addr:housenumber":"31"}],
+["a794879932",50.970954,15.383296,{"name":"Astra","amenity":"restaurant","url":"https://polska-org.pl/552732,Mirsk,Kamienica_nr_7.html","addr:street":"Kapitana Stanisława Betleja","addr:housenumber":"7"}],
+["n9181248789",50.965617,15.378635,{"name":"bistro","amenity":"restaurant","cuisine":"regional"}],
+["w397436024",50.969541,15.383605,{"name":"Paprotka","amenity":"restaurant","opening_hours":"Mo-Su 13:00-22:00","addr:street":"Tadeusza Kościuszki","addr:housenumber":"1"}],
+["w397436081",50.969808,15.383837,{"name":"Retro","amenity":"restaurant","opening_hours":"PN-Nd 10-22","url":"https://polska-org.pl/552849,Mirsk,Kamienica_nr_31.html","addr:street":"Plac Wolności","addr:housenumber":"31"}],
+["w397439966",50.970954,15.383296,{"name":"Astra","amenity":"restaurant","url":"https://polska-org.pl/552732,Mirsk,Kamienica_nr_7.html","addr:street":"Kapitana Stanisława Betleja","addr:housenumber":"7"}]
+]

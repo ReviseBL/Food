@@ -1,0 +1,12 @@
+[
+["a940356278",51.819707,19.284134,{"name":"Ranczo","amenity":"bar","addr:street":"Wierzbińska","addr:housenumber":"82"}],
+["a940483868",51.820808,19.281827,{"name":"Bar pod 99","amenity":"restaurant","addr:street":"Wierzbińska","addr:housenumber":"99"}],
+["a940483874",51.820798,19.28154,{"name":"Bar pod 99","amenity":"biergarten"}],
+["a940984578",51.818225,19.294377,{"name":"Sala Victoria","amenity":"restaurant","phone":"+48427121710","website":"http://www.victoria-sala.pl/","addr:street":"Wierzbińska","addr:housenumber":"41"}],
+["a947108884",51.801102,19.262748,{"name":"Sala weselna Vivat","amenity":"restaurant","phone":"+48427128568","website":"http://www.salaweselna.pl/","addr:housenumber":"9","addr:place":"Grunwald"}],
+["w470178139",51.819707,19.284134,{"name":"Ranczo","amenity":"bar","addr:street":"Wierzbińska","addr:housenumber":"82"}],
+["w470241934",51.820808,19.281827,{"name":"Bar pod 99","amenity":"restaurant","addr:street":"Wierzbińska","addr:housenumber":"99"}],
+["w470241937",51.820798,19.28154,{"name":"Bar pod 99","amenity":"biergarten"}],
+["w470492289",51.818225,19.294377,{"name":"Sala Victoria","amenity":"restaurant","phone":"+48427121710","website":"http://www.victoria-sala.pl/","addr:street":"Wierzbińska","addr:housenumber":"41"}],
+["w473554442",51.801102,19.262748,{"name":"Sala weselna Vivat","amenity":"restaurant","phone":"+48427128568","website":"http://www.salaweselna.pl/","addr:housenumber":"9","addr:place":"Grunwald"}]
+]

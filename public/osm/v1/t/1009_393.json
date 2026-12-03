@@ -1,0 +1,9 @@
+[
+["a575510592",50.466268,19.654572,{"name":"Pod Kolumnami","amenity":"restaurant","phone":"+48 696 428 234","website":"https://podkolumnami.pl/","addr:street":"Senatorska","addr:housenumber":"13"}],
+["n14121311833",50.467836,19.656599,{"name":"GO KEBAB","amenity":"fast_food"}],
+["n14121778934",50.46847,19.656867,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n256209947",50.467226,19.658278,{"name":"U Ryśka","amenity":"restaurant","phone":"+48 691 478 602","addr:street":"Armii Krajowej","addr:housenumber":"2"}],
+["n2805953044",50.468655,19.657129,{"name":"Pizzeria \"Na Rynku\"","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Fr 13:00-22:00, Sa-Su 15:00-22:00","phone":"+48 32 670 73 96","website":"http://www.pizzerianarynku.pl/pilica/index.html","addr:street":"Plac Adama Mickiewicza","addr:housenumber":"47a"}],
+["n6074264324",50.468509,19.658358,{"name":"SmakLand","amenity":"fast_food","opening_hours":"13:00-22:00","addr:street":"Żarnowiecka","addr:housenumber":"5"}],
+["w287755296",50.466268,19.654572,{"name":"Pod Kolumnami","amenity":"restaurant","phone":"+48 696 428 234","website":"https://podkolumnami.pl/","addr:street":"Senatorska","addr:housenumber":"13"}]
+]

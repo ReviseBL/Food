@@ -1,0 +1,7 @@
+[
+["a1207492206",53.860423,21.281888,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-00:00","phone":"+48 660 421 812","addr:street":"Olsztyńska","addr:housenumber":"21","outdoor_seating":"yes"}],
+["a2719424702",53.859947,21.283156,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 08:00-23:00","phone":"+48 572 508 814","addr:street":"Olsztyńska","addr:housenumber":"17"}],
+["n7625506878",53.864047,21.293237,{"name":"L's Kitchen","amenity":"restaurant","cuisine":"regional","opening_hours":"11:00-20:00","phone":"+48 570 888 199","website":"https://lskitchen.pl/","addr:street":"Brzozowa","addr:housenumber":"16"}],
+["w1359712351",53.859947,21.283156,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 08:00-23:00","phone":"+48 572 508 814","addr:street":"Olsztyńska","addr:housenumber":"17"}],
+["w603746103",53.860423,21.281888,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-00:00","phone":"+48 660 421 812","addr:street":"Olsztyńska","addr:housenumber":"21","outdoor_seating":"yes"}]
+]

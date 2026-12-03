@@ -1,0 +1,9 @@
+[
+["a240793944",51.706872,18.620798,{"name":"Restauracja Smakosz","amenity":"restaurant","addr:street":"Przedwiośnie","addr:housenumber":"2"}],
+["a288768618",51.701923,18.62398,{"name":"Dom Weselny Pod Wiatrakiem","amenity":"restaurant","phone":"+48 43 829 52 62;+48 609 420 400","website":"https://www.podwiatrakiem.com/","addr:street":"Terenowa","addr:housenumber":"6"}],
+["n13811759180",51.708139,18.62454,{"name":"Pizzeria K-2","amenity":"fast_food","cuisine":"pizza"}],
+["n6524248502",51.710251,18.623821,{"name":"Złoty Róg","amenity":"restaurant","opening_hours":"Mo-Fr 11:00-16:00; PH closed","phone":"+48882443348"}],
+["n6918060881",51.71033,18.623734,{"name":"La Maddalena","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th 12:00-20:00; Fr-Sa 12:00-22:00; PH closed; Su 12:00-21:00"}],
+["w120396972",51.706872,18.620798,{"name":"Restauracja Smakosz","amenity":"restaurant","addr:street":"Przedwiośnie","addr:housenumber":"2"}],
+["w144384309",51.701923,18.62398,{"name":"Dom Weselny Pod Wiatrakiem","amenity":"restaurant","phone":"+48 43 829 52 62;+48 609 420 400","website":"https://www.podwiatrakiem.com/","addr:street":"Terenowa","addr:housenumber":"6"}]
+]

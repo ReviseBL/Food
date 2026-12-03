@@ -1,0 +1,7 @@
+[
+["n11631463937",50.931305,20.567085,{"name":"Pizzeria Oregano","amenity":"restaurant","cuisine":"pizza"}],
+["n12331936318",50.926085,20.597366,{"name":"Anatomia Smaku","amenity":"restaurant","mobile":"+48 504 784 337","website":"https://anatomiasmaku.pl"}],
+["n13686585415",50.929934,20.564599,{"name":"Chodź na kebsa","amenity":"fast_food"}],
+["n7799355429",50.93232,20.565551,{"name":"Pizzeria Oregano","amenity":"restaurant","cuisine":"pizza;fast_food","opening_hours":"Mo 13:00-21:00; Tu off; We-Th 13:00-21:00; Fr-Sa 13:00-23:00; Su 15:00-21:00","contact:mobile":"+48 661 451 578","addr:street":"Tumlińska","addr:housenumber":"7A"}],
+["n8740769417",50.907762,20.59111,{"name":"Blue Line","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 12:00-22:00","addr:street":"Przęsłowa","addr:housenumber":"4"}]
+]

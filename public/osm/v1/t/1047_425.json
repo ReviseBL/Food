@@ -1,0 +1,20 @@
+[
+["a2741895902",52.356259,21.258056,{"name":"So! Coffee","amenity":"cafe"}],
+["a2741895990",52.355777,21.257456,{"name":"Mleczak Polski","amenity":"restaurant"}],
+["a2741895994",52.355705,21.257359,{"name":"Sadaż Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["a2741895996",52.355666,21.257273,{"name":"Silver Dragon","amenity":"fast_food","cuisine":"vietnamese"}],
+["a2741895998",52.355655,21.257211,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken"}],
+["a2741896002",52.355941,21.257292,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0C382-wolomin-ul-geodetow-2/"}],
+["a2741896012",52.355809,21.257018,{"name":"Pizza Hut","brand":"Pizza Hut","amenity":"restaurant","cuisine":"pizza"}],
+["n10682999561",52.350708,21.253494,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su,PH 10:00-20:00","website":"https://www.zabka.pl/znajdz-sklep/ID0B832-wolomin-ul-reja-5c/","addr:street":"Mikołaja Reja","addr:housenumber":"5C"}],
+["n11219686568",52.358994,21.250706,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su,PH 11:00-20:00","website":"https://www.zabka.pl/znajdz-sklep/ID09740-wolomin-ul-geodetow-9a/"}],
+["n13038749453",52.354455,21.257573,{"name":"Stacja Zapiekanka","amenity":"fast_food","cuisine":"sandwich","opening_hours":"Mo-Fr 12:00-21:00, Sa 12:00-00:00, Su 12:00-20:00","phone":"+48 453 142 301","website":"https://www.facebook.com/p/Stacja-Zapiekanka-61572907524410/","addr:street":"al. Niepodległości","addr:housenumber":"2B"}],
+["n6645974352",52.353466,21.262664,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID04407-wolomin-szosa-jadowska-11/"}],
+["w1370947951",52.356259,21.258056,{"name":"So! Coffee","amenity":"cafe"}],
+["w1370947995",52.355777,21.257456,{"name":"Mleczak Polski","amenity":"restaurant"}],
+["w1370947997",52.355705,21.257359,{"name":"Sadaż Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["w1370947998",52.355666,21.257273,{"name":"Silver Dragon","amenity":"fast_food","cuisine":"vietnamese"}],
+["w1370947999",52.355655,21.257211,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken"}],
+["w1370948001",52.355941,21.257292,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0C382-wolomin-ul-geodetow-2/"}],
+["w1370948006",52.355809,21.257018,{"name":"Pizza Hut","brand":"Pizza Hut","amenity":"restaurant","cuisine":"pizza"}]
+]

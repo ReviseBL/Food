@@ -1,0 +1,16 @@
+[
+["a677980966",49.588946,20.727078,{"name":"Klub Muzyczny Zgrzyt","amenity":"pub","phone":"+48 18 443 99 32","website":"http://www.zgrzyt.eu/","addr:street":"Mieczysława Szurmiaka","addr:housenumber":"25"}],
+["a677980970",49.589428,20.727724,{"name":"Dom Weselny Finezja","amenity":"restaurant","phone":"+48 18 443 99 32; +48 513 080 595","website":"https://domweselnyfinezja.pl/","addr:street":"Kamienna","addr:housenumber":"2"}],
+["a715677628",49.586827,20.734749,{"name":"Dom Weselny Stary Młyn","amenity":"restaurant","cuisine":"regional,polish","phone":"+48 603 599 244; +48 603 599 220","website":"http://www.domweselnystarymlyn.pl/galeria.html","addr:street":"Leona Wyczółkowskiego","addr:housenumber":"6"}],
+["a801530594",49.589735,20.725139,{"name":"KFC Nowy Sącz","amenity":"fast_food","opening_hours":"Mo-Su 08:00-23:59"}],
+["n11222919695",49.590324,20.725731,{"name":"Shot Market Alkohole","shop":"alcohol"}],
+["n12185372073",49.590074,20.725171,{"name":"Ole Alkohole","shop":"alcohol"}],
+["n3386748497",49.590542,20.712415,{"name":"Rypsówka","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Fr 15:00-23:00","phone":"+48 785 924 647; +48 18 443 97 15","addr:street":"Graniczna","addr:housenumber":"95"}],
+["n3996443590",49.575983,20.732411,{"name":"Pizzeria Maximus","amenity":"pub","opening_hours":"Mo-Th 11:00-22:00; Fr-Sa 12:00-23:00; Su 13:00-22:00","phone":"+48 507 302 507","website":"https://pizzeria-maximus.eu/"}],
+["n4032581212",49.560624,20.745036,{"name":"Restauracja Nawojka","amenity":"restaurant","cuisine":"regional","addr:street":"Krynicka","addr:housenumber":"1"}],
+["n5863349803",49.599512,20.726881,{"name":"Zielony Domek","amenity":"restaurant","addr:street":"Magazynowa","addr:housenumber":"7"}],
+["w338990483",49.588946,20.727078,{"name":"Klub Muzyczny Zgrzyt","amenity":"pub","phone":"+48 18 443 99 32","website":"http://www.zgrzyt.eu/","addr:street":"Mieczysława Szurmiaka","addr:housenumber":"25"}],
+["w338990485",49.589428,20.727724,{"name":"Dom Weselny Finezja","amenity":"restaurant","phone":"+48 18 443 99 32; +48 513 080 595","website":"https://domweselnyfinezja.pl/","addr:street":"Kamienna","addr:housenumber":"2"}],
+["w357838814",49.586827,20.734749,{"name":"Dom Weselny Stary Młyn","amenity":"restaurant","cuisine":"regional,polish","phone":"+48 603 599 244; +48 603 599 220","website":"http://www.domweselnystarymlyn.pl/galeria.html","addr:street":"Leona Wyczółkowskiego","addr:housenumber":"6"}],
+["w400765297",49.589735,20.725139,{"name":"KFC Nowy Sącz","amenity":"fast_food","opening_hours":"Mo-Su 08:00-23:59"}]
+]

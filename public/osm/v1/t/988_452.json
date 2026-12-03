@@ -1,0 +1,7 @@
+[
+["n10308755860",49.407341,22.638152,{"name":"Pizzeria Italia Belvedere","amenity":"restaurant","cuisine":"pizza","addr:housenumber":"1A","addr:place":"Hoszów"}],
+["n13384179585",49.424295,22.607538,{"name":"Przystanek na szlaku","amenity":"cafe","cuisine":"posiłki_domowe","phone":"+48 53 76 60 808","addr:street":"Generała Józefa Dwernickiego","addr:housenumber":"18"}],
+["n3431313747",49.429541,22.603041,{"name":"Młyn","amenity":"restaurant","opening_hours":"Mo-Su 10:00-22:00","phone":"+48 13 461 15 84;+48 607 477 110","website":"http://ustrzyki-dolne.tubywam.pl/kawiarnia-w-mlynie","addr:street":"Fabryczna","addr:housenumber":"12"}],
+["n3467677046",49.4024,22.649168,{"name":"Zajazd ,,Bieszczadzka Ostoja\"","amenity":"restaurant","cuisine":"regional","phone":"+48 13 307 51 00","website":"https://www.bieszczadzka-ostoja.pl/","addr:housenumber":"10A","addr:place":"Hoszów"}],
+["n3605601737",49.424184,22.60035,{"name":"Karczma \"U Gały\"","amenity":"restaurant"}]
+]

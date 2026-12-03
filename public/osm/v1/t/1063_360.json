@@ -1,0 +1,16 @@
+[
+["a330341676",53.162936,18.038575,{"name":"Bar u Marka","amenity":"biergarten"}],
+["a330341740",53.162685,18.038389,{"name":"Garden 4 You","amenity":"biergarten"}],
+["a589559404",53.167231,18.039433,{"name":"Restauracja Sielsko Smaki Regionu","amenity":"restaurant","cuisine":"regional","opening_hours":"Su-Th 11:00-20:00; Fr-Sa 11:00-21:00","phone":"+48 538 993 211","website":"https://restauracjasielsko.pl/","addr:street":"Konna","addr:housenumber":"14"}],
+["a594476558",53.166462,18.044306,{"name":"Soplica","amenity":"restaurant","cuisine":"regional;polish","opening_hours":"Mo-Su 11:00-21:00","website":"gosciniecsoplica.pl","addr:street":"Gdańska","addr:housenumber":"181","outdoor_seating":"yes"}],
+["a978188078",53.163138,18.037032,{"name":"Grucha i Pietrucha Bistro","amenity":"restaurant","opening_hours":"Mo-Su 09:00-20:00+"}],
+["n11982892671",53.182551,18.033536,{"name":"Café Niemczyk","amenity":"cafe","website":"https://www.facebook.com/cafeniemczyk/"}],
+["n13063355665",53.182662,18.033569,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID06317-niemcz-ul-bydgoska-52/"}],
+["n14005415235",53.194447,18.040783,{"name":"sushi Garden.","amenity":"restaurant"}],
+["n3047933724",53.16313,18.039546,{"name":"Grill pod Strzechą","amenity":"biergarten"}],
+["w165170838",53.162936,18.038575,{"name":"Bar u Marka","amenity":"biergarten"}],
+["w165170870",53.162685,18.038389,{"name":"Garden 4 You","amenity":"biergarten"}],
+["w294779702",53.167231,18.039433,{"name":"Restauracja Sielsko Smaki Regionu","amenity":"restaurant","cuisine":"regional","opening_hours":"Su-Th 11:00-20:00; Fr-Sa 11:00-21:00","phone":"+48 538 993 211","website":"https://restauracjasielsko.pl/","addr:street":"Konna","addr:housenumber":"14"}],
+["w297238279",53.166462,18.044306,{"name":"Soplica","amenity":"restaurant","cuisine":"regional;polish","opening_hours":"Mo-Su 11:00-21:00","website":"gosciniecsoplica.pl","addr:street":"Gdańska","addr:housenumber":"181","outdoor_seating":"yes"}],
+["w489094039",53.163138,18.037032,{"name":"Grucha i Pietrucha Bistro","amenity":"restaurant","opening_hours":"Mo-Su 09:00-20:00+"}]
+]

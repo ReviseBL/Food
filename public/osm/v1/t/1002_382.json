@@ -1,0 +1,10 @@
+[
+["n12696114903",50.142044,19.131276,{"name":"Lody u Janka Fastfoody u Bożyny","amenity":"fast_food"}],
+["n3073671060",50.125939,19.106678,{"name":"Bar Anita","amenity":"bar","addr:street":"Lędzińska","addr:housenumber":"179"}],
+["n3073672609",50.146502,19.134946,{"name":"Restauracja Pinocy","amenity":"restaurant","addr:street":"Ludwika Waryńskiego","addr:housenumber":"35"}],
+["n3073673289",50.147216,19.128393,{"name":"Dom przyjęć okolicznościowych \"Oliwia\"","amenity":"restaurant","addr:street":"Gajowa","addr:housenumber":"6"}],
+["n3073673656",50.142027,19.131239,{"name":"Pizzeria Gratka","amenity":"restaurant","addr:street":"Aleksandra Fredry","addr:housenumber":"8"}],
+["n3699630377",50.129458,19.105961,{"name":"Restauracja Bohema","amenity":"restaurant","opening_hours":"10:00-20:00","addr:street":"Lędzińska","addr:housenumber":"88"}],
+["n6132524973",50.141639,19.132572,{"name":"Kebab Marmaris","amenity":"fast_food","cuisine":"kebab","addr:street":"Aleksandra Fredry","addr:housenumber":"6d"}],
+["n6771413975",50.12394,19.124979,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-22:00; Su 11:00-20:00"}]
+]

@@ -1,0 +1,10 @@
+[
+["a802869690",52.578714,15.683436,{"name":"Zielona Gęś","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Sa 07:00-22:00; Su 08:00-22:00","website":"http://www.zielona-ges.pl","addr:street":"Główna","addr:housenumber":"39"}],
+["a803009248",52.578018,15.688915,{"name":"Oaza - smażalnia ryb","amenity":"fast_food","cuisine":"fish","addr:street":"Główna","addr:housenumber":"22","outdoor_seating":"yes"}],
+["n11979218231",52.577562,15.678259,{"name":"Hong Ha1","amenity":"restaurant"}],
+["n11979249673",52.577908,15.6824,{"name":"Pomidorro","amenity":"restaurant","cuisine":"pizza"}],
+["n11979249674",52.577962,15.682529,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0D093-przytoczna-ul-glowna-19/"}],
+["n4042136962",52.576662,15.673404,{"name":"ZaZa Kebab","amenity":"fast_food"}],
+["w401434845",52.578714,15.683436,{"name":"Zielona Gęś","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Sa 07:00-22:00; Su 08:00-22:00","website":"http://www.zielona-ges.pl","addr:street":"Główna","addr:housenumber":"39"}],
+["w401504624",52.578018,15.688915,{"name":"Oaza - smażalnia ryb","amenity":"fast_food","cuisine":"fish","addr:street":"Główna","addr:housenumber":"22","outdoor_seating":"yes"}]
+]

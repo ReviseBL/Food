@@ -1,0 +1,7 @@
+[
+["a1363202336",49.934595,19.954746,{"name":"Easy Food","amenity":"fast_food","cuisine":"kebab"}],
+["a414254666",49.905081,19.994991,{"name":"Restauracja Pod Słońcem","amenity":"restaurant","addr:street":"Kawęciny","addr:housenumber":"10"}],
+["n12003540536",49.904042,19.995872,{"name":"Bistro Palce Lizać","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Fr 08:30-17:00; Sa-Su 10:00-19:00","phone":"+48 518 590 699","website":"https://www.bistropalcelizac.pl/","addr:street":"Kawęciny","addr:housenumber":"24","diet:vegan":"yes","diet:vegetarian":"yes","outdoor_seating":"yes"}],
+["w207127333",49.905081,19.994991,{"name":"Restauracja Pod Słońcem","amenity":"restaurant","addr:street":"Kawęciny","addr:housenumber":"10"}],
+["w681601168",49.934595,19.954746,{"name":"Easy Food","amenity":"fast_food","cuisine":"kebab"}]
+]

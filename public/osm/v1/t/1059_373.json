@@ -1,0 +1,9 @@
+[
+["a950598382",52.960563,18.686341,{"name":"Bonus","amenity":"fast_food","addr:street":"Łódzka","addr:housenumber":"16"}],
+["a950598388",52.961357,18.685718,{"name":"Smacznie i Szybko","amenity":"fast_food","addr:street":"Łódzka","addr:housenumber":"14","outdoor_seating":"yes"}],
+["n10929129882",52.975583,18.677555,{"name":"Magda","amenity":"restaurant"}],
+["n3931952564",52.983232,18.688277,{"name":"kawiarnia Zacisze","operator":"Sznura","amenity":"cafe","outdoor_seating":"yes"}],
+["n3931952759",52.982622,18.684881,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-22:00","website":"https://www.zabka.pl/znajdz-sklep/ID02584-torun-ul-wloclawska-224-224c-lok-nr-4/","addr:street":"Włocławska","addr:housenumber":"224c"}],
+["w475299191",52.960563,18.686341,{"name":"Bonus","amenity":"fast_food","addr:street":"Łódzka","addr:housenumber":"16"}],
+["w475299194",52.961357,18.685718,{"name":"Smacznie i Szybko","amenity":"fast_food","addr:street":"Łódzka","addr:housenumber":"14","outdoor_seating":"yes"}]
+]

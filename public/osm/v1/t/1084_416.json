@@ -1,0 +1,20 @@
+[
+["a1408212216",54.249554,20.81758,{"name":"Smażalnia Ryb","amenity":"fast_food","cuisine":"fish_and_chips","addr:street":"Kętrzyńska","addr:housenumber":"42"}],
+["a495757856",54.248629,20.807454,{"name":"ROMA","amenity":"nightclub","addr:street":"Warszawska","addr:housenumber":"2"}],
+["a496129966",54.24326,20.807547,{"name":"Promyk","amenity":"restaurant","addr:street":"Tartaczna","addr:housenumber":"4","outdoor_seating":"yes"}],
+["a498690218",54.249178,20.804486,{"name":"Restauracja U Św. Mikołaja","amenity":"restaurant"}],
+["n13306343178",54.249412,20.80623,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID09751-bartoszyce-ul-poniatowskiego-21/"}],
+["n13363757931",54.249641,20.817362,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0E436-bartoszyce-ul-ketrzynska-38/"}],
+["n2548497481",54.249482,20.806982,{"name":"Cezar","amenity":"restaurant","addr:street":"Księcia Józefa Poniatowskiego","addr:housenumber":"21A"}],
+["n2549246012",54.235041,20.811743,{"name":"Bar Pami","amenity":"fast_food","opening_hours":"24/7"}],
+["n8909591257",54.24944,20.806511,{"name":"Alkohole Świata","shop":"alcohol"}],
+["n8909591262",54.247192,20.807923,{"name":"Paka Pizza - Pizzeria Więzienna","amenity":"fast_food","cuisine":"pizza","addr:street":"Warszawska","addr:housenumber":"5"}],
+["n8909591265",54.241415,20.808561,{"name":"Bar Alicja","amenity":"restaurant","addr:street":"Warszawska","addr:housenumber":"22 a"}],
+["n8909591268",54.244924,20.813942,{"name":"Pizza Factory","amenity":"fast_food","cuisine":"pizza","opening_hours":"Su-Th 12:00-22:00; Fr-Sa 12:00-23:00","phone":"+48 89 762 10 20","website":"https://pizzafactory.pl/","addr:street":"Wincentego Witosa","addr:housenumber":"5"}],
+["n8909591276",54.248559,20.809085,{"name":"Express Pizza","amenity":"restaurant","cuisine":"pizza"}],
+["n9960335461",54.244827,20.807551,{"name":"Żabka","brand":"Żabka","shop":"convenience","phone":"+48 61 856 37 00","addr:street":"Warszawska","addr:housenumber":"23"}],
+["w247878928",54.248629,20.807454,{"name":"ROMA","amenity":"nightclub","addr:street":"Warszawska","addr:housenumber":"2"}],
+["w248064983",54.24326,20.807547,{"name":"Promyk","amenity":"restaurant","addr:street":"Tartaczna","addr:housenumber":"4","outdoor_seating":"yes"}],
+["w249345109",54.249178,20.804486,{"name":"Restauracja U Św. Mikołaja","amenity":"restaurant"}],
+["w704106108",54.249554,20.81758,{"name":"Smażalnia Ryb","amenity":"fast_food","cuisine":"fish_and_chips","addr:street":"Kętrzyńska","addr:housenumber":"42"}]
+]

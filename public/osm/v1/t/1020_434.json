@@ -1,0 +1,5 @@
+[
+["n11989975141",51.00089,21.714355,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID0A948-tarlow-ul-rynek-8/"}],
+["n12730585003",51.001567,21.714522,{"name":"Wielka Micha u Mamy","amenity":"restaurant","opening_hours":"Mo-Su 11:00-18:00","phone":"+48 512 003 598","website":"http://wielkamicha.pl","addr:street":"Rynek","addr:housenumber":"36","outdoor_seating":"no"}],
+["n12730612401",51.001179,21.714664,{"name":"Pizzeria Quatro","amenity":"fast_food","cuisine":"pizza","phone":"+48 15 832 06 76","addr:street":"Rynek","addr:housenumber":"34","outdoor_seating":"yes"}]
+]

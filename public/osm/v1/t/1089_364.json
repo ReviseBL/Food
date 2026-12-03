@@ -1,0 +1,9 @@
+[
+["a1475193238",54.493436,18.206421,{"name":"Gościnna Przystań","amenity":"restaurant"}],
+["a1859862592",54.486483,18.222331,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID0E006-szemud-ul-wejherowska-42/","addr:street":"Wejherowska","addr:housenumber":"42"}],
+["a1859863334",54.486544,18.2239,{"name":"Mika kebab","amenity":"fast_food","addr:street":"Wejherowska","addr:housenumber":"50"}],
+["n5613264892",54.486185,18.228081,{"name":"U Zbynia","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Fr 11:00-22:00; Sa-Su 12:00-22:00","outdoor_seating":"yes"}],
+["w737596619",54.493436,18.206421,{"name":"Gościnna Przystań","amenity":"restaurant"}],
+["w929931296",54.486483,18.222331,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID0E006-szemud-ul-wejherowska-42/","addr:street":"Wejherowska","addr:housenumber":"42"}],
+["w929931667",54.486544,18.2239,{"name":"Mika kebab","amenity":"fast_food","addr:street":"Wejherowska","addr:housenumber":"50"}]
+]

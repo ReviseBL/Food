@@ -1,0 +1,10 @@
+[
+["a1946280610",54.135829,19.412305,{"name":"Belgijki","amenity":"fast_food","cuisine":"burger"}],
+["a2516433832",54.136575,19.414025,{"name":"KFC","amenity":"restaurant"}],
+["a463079732",54.136567,19.415738,{"name":"Nowa Holandia","amenity":"restaurant","addr:housenumber":"1B","addr:place":"Nowe Pole"}],
+["n11157987505",54.147306,19.407758,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID0A480-elblag-ul-mielczarskiego-27/"}],
+["n14006858588",54.145401,19.442807,{"name":"Agawa Bistro","amenity":"restaurant","opening_hours":"Mo-Fr 08:00-18:00","phone":"+48 798 529 949","addr:street":"Rawska","addr:housenumber":"2-4"}],
+["w1258216916",54.136575,19.414025,{"name":"KFC","amenity":"restaurant"}],
+["w231539866",54.136567,19.415738,{"name":"Nowa Holandia","amenity":"restaurant","addr:housenumber":"1B","addr:place":"Nowe Pole"}],
+["w973140305",54.135829,19.412305,{"name":"Belgijki","amenity":"fast_food","cuisine":"burger"}]
+]

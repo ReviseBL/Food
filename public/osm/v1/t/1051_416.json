@@ -1,0 +1,14 @@
+[
+["a1563221686",52.588597,20.820701,{"name":"Bistro PrzySłowie","amenity":"restaurant","phone":"+48 502788333","addr:street":"Warszawska","addr:housenumber":"84"}],
+["a2816850608",52.58805,20.830395,{"name":"Bafra Kebab","brand":"Bafra Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Fr 10:00-21:00; Sa 11:00-21:00","phone":"+48 791 961 252","website":"https://www.bafrakebab-nasielsk.pl/","addr:street":"Warszawska","addr:housenumber":"128"}],
+["a717878566",52.589873,20.805026,{"name":"Przystanek Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo,Fr,Sa,Su 11:00-21:00; Tu-Th 11:00-20:00","phone":"+48794266272","addr:street":"Warszawska","addr:housenumber":"4"}],
+["n12941538661",52.589567,20.809144,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-20:00","website":"https://www.zabka.pl/znajdz-sklep/ID06824-nasielsk-ul-kilinskiego-22a/","addr:street":"Jana Kilińskiego","addr:housenumber":"22A"}],
+["n12941538662",52.590634,20.802427,{"name":"Żabka","brand":"Żabka","operator":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00","website":"https://www.zabka.pl/znajdz-sklep/ID0D854-nasielsk-ul-kosciuszki-19/","addr:street":"Tadeusza Kościuszki","addr:housenumber":"19"}],
+["n12943538898",52.589387,20.810075,{"name":"Alkoshop 24h","shop":"alcohol","opening_hours":"24/7","phone":"+48 604443887","addr:street":"Warszawska","addr:housenumber":"40"}],
+["n12943589103",52.589498,20.806373,{"name":"Salermo Pizzeria","amenity":"restaurant","cuisine":"pizza","addr:street":"Warszawska","addr:housenumber":"18a"}],
+["n12943589104",52.589145,20.809389,{"name":"Pizza u Kabana","amenity":"restaurant","cuisine":"pizza","phone":"+48 604103275","website":"https://pl-pl.facebook.com/Pizzeria-U-Kabana-1762155927211762/","addr:street":"Warszawska","addr:housenumber":"38"}],
+["n12943589111",52.590768,20.805853,{"name":"Century Kebab","amenity":"fast_food","cuisine":"kebab","phone":"+48 570320230","website":"https://www.facebook.com/share/p/omeqz1kuQBBCfWGg/","addr:street":"Młynarska","addr:housenumber":"11"}],
+["w1408425304",52.58805,20.830395,{"name":"Bafra Kebab","brand":"Bafra Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Fr 10:00-21:00; Sa 11:00-21:00","phone":"+48 791 961 252","website":"https://www.bafrakebab-nasielsk.pl/","addr:street":"Warszawska","addr:housenumber":"128"}],
+["w358939283",52.589873,20.805026,{"name":"Przystanek Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo,Fr,Sa,Su 11:00-21:00; Tu-Th 11:00-20:00","phone":"+48794266272","addr:street":"Warszawska","addr:housenumber":"4"}],
+["w781610843",52.588597,20.820701,{"name":"Bistro PrzySłowie","amenity":"restaurant","phone":"+48 502788333","addr:street":"Warszawska","addr:housenumber":"84"}]
+]

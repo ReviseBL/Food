@@ -1,0 +1,11 @@
+[
+["a509333240",51.074865,21.014557,{"name":"Lubię słodkie","amenity":"cafe","opening_hours":"Mo-Sa 12:00-20:00; Su 10:00-20:00","outdoor_seating":"yes"}],
+["a671339660",51.072733,21.013942,{"name":"Pauza","amenity":"fast_food","cuisine":"pizza","addr:street":"Krótka","addr:housenumber":"1"}],
+["a671432700",51.074117,21.01144,{"name":"Bar u Maksyma","amenity":"bar","opening_hours":"Mo-Fr 09:00-15:00","phone":"+48 517 239 192"}],
+["a896188014",51.076844,21.014264,{"name":"Bar \"Żarcik\"","amenity":"fast_food","cuisine":"burger","opening_hours":"11:00-22:00","addr:street":"Kolejowa"}],
+["n9572338472",51.073435,21.011641,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00"}],
+["w254666620",51.074865,21.014557,{"name":"Lubię słodkie","amenity":"cafe","opening_hours":"Mo-Sa 12:00-20:00; Su 10:00-20:00","outdoor_seating":"yes"}],
+["w335669830",51.072733,21.013942,{"name":"Pauza","amenity":"fast_food","cuisine":"pizza","addr:street":"Krótka","addr:housenumber":"1"}],
+["w335716350",51.074117,21.01144,{"name":"Bar u Maksyma","amenity":"bar","opening_hours":"Mo-Fr 09:00-15:00","phone":"+48 517 239 192"}],
+["w448094007",51.076844,21.014264,{"name":"Bar \"Żarcik\"","amenity":"fast_food","cuisine":"burger","opening_hours":"11:00-22:00","addr:street":"Kolejowa"}]
+]

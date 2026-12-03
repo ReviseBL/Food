@@ -1,0 +1,12 @@
+[
+["a449291206",50.462333,17.00459,{"name":"Bistro Pizzeria „U Niemca”","amenity":"restaurant","cuisine":"burger;kebab;pizza;polish","phone":"+48 534 957 047","addr:street":"Henryka Sienkiewicza","addr:housenumber":"1a","outdoor_seating":"yes"}],
+["a451992390",50.461174,17.017105,{"name":"Restauracja Paczkowska","amenity":"restaurant","addr:street":"Wojska Polskiego","addr:housenumber":"40","outdoor_seating":"yes"}],
+["n11233724777",50.46375,17.008484,{"name":"Pizzeria Kamienica","amenity":"restaurant","opening_hours":"Mo-Fr 12:00-21:00; Sa 12:00-22:00"}],
+["n12131072909",50.463534,17.005566,{"name":"Zabka","shop":"supermarket","addr:street":"Rynek","addr:housenumber":"55"}],
+["n12944848421",50.465244,17.005267,{"name":"Czarna Kawka","amenity":"cafe"}],
+["n1417493454",50.462852,17.004713,{"name":"Obiady domowe","amenity":"restaurant","opening_hours":"Mo-Fr 08:00-16:00; Sa 08:00-14:00","addr:street":"Gabriela Narutowicza","addr:housenumber":"17"}],
+["n7519506693",50.464163,17.006572,{"name":"Kawiarnia Palona Kawa","amenity":"cafe","opening_hours":"Mo-Sa 10:00-18:00; Su 11:30-19:00","phone":"+48 504 537 004","website":"https://kawiarnia-palona-kawa.business.site/"}],
+["n9162535838",50.464424,17.000889,{"name":"Hople - Winnica Poraj Paczków","operator":"Poraj-Paczków J. Biernacka Spółka Jawna","shop":"wine","craft":"winery","opening_hours":"Mo-Fr 07:00-15:00","phone":"+48 693 552 443","website":"https://www.hople.pl"}],
+["w224645603",50.462333,17.00459,{"name":"Bistro Pizzeria „U Niemca”","amenity":"restaurant","cuisine":"burger;kebab;pizza;polish","phone":"+48 534 957 047","addr:street":"Henryka Sienkiewicza","addr:housenumber":"1a","outdoor_seating":"yes"}],
+["w225996195",50.461174,17.017105,{"name":"Restauracja Paczkowska","amenity":"restaurant","addr:street":"Wojska Polskiego","addr:housenumber":"40","outdoor_seating":"yes"}]
+]

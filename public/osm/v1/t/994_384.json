@@ -1,0 +1,11 @@
+[
+["a1431824330",49.715515,19.209395,{"name":"Tawerna u Bosmana","amenity":"pub"}],
+["a389522162",49.738794,19.21436,{"name":"Yacht Klub Polski Bielsko","amenity":"fast_food","addr:street":"Krakowska","addr:housenumber":"139"}],
+["a762009958",49.705856,19.233358,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Marii Dąbrowskiej","addr:housenumber":"1"}],
+["n14101885843",49.714192,19.237921,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n1997874370",49.744978,19.209921,{"name":"Zajazd na Zaporze","amenity":"restaurant","opening_hours":"Mo-Su 09:00-22:00","phone":"+48 33 8 66 21 12","website":"https://zajazdnazaporze.com/"}],
+["n9766872135",49.702456,19.201127,{"name":"Bar Źródełko","amenity":"bar","outdoor_seating":"yes"}],
+["w194761081",49.738794,19.21436,{"name":"Yacht Klub Polski Bielsko","amenity":"fast_food","addr:street":"Krakowska","addr:housenumber":"139"}],
+["w381004979",49.705856,19.233358,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Marii Dąbrowskiej","addr:housenumber":"1"}],
+["w715912165",49.715515,19.209395,{"name":"Tawerna u Bosmana","amenity":"pub"}]
+]

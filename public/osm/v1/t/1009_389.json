@@ -1,0 +1,14 @@
+[
+["a473053412",50.475477,19.463757,{"name":"Browar na Jurze","craft":"brewery","phone":"+48326715356","website":"https://www.browarnajurze.com/","addr:street":"Ignacego Jana Paderewskiego","addr:housenumber":"114"}],
+["a534068100",50.46026,19.496123,{"name":"Sale Bankietowe JURA","amenity":"restaurant","website":"http://www.jura-centrum.pl","addr:street":"Tadeusza Kościuszki","addr:housenumber":"107"}],
+["a629260426",50.493261,19.49379,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Filaretów","addr:housenumber":"2"}],
+["a755301208",50.478248,19.45178,{"name":"Kebab Mido 24/7","amenity":"restaurant","addr:street":"Ignacego Jana Paderewskiego","addr:housenumber":"63a"}],
+["n12349085173",50.493506,19.49285,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 10:00-20:00","addr:street":"Targowa","addr:housenumber":"7"}],
+["n2445486719",50.475996,19.463705,{"name":"Karczma u Stacha","amenity":"restaurant","cuisine":"regional","addr:street":"Ignacego Jana Paderewskiego","addr:housenumber":"114","microbrewery":"yes"}],
+["n2476420677",50.477386,19.470988,{"name":"Pizzeria Soprano","amenity":"restaurant","cuisine":"pizza","phone":"+48 32 677 52 26","addr:street":"Ignacego Jana Paderewskiego","addr:housenumber":"134"}],
+["n2476420679",50.477378,19.470906,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Ignacego Jana Paderewskiego","addr:housenumber":"134"}],
+["w236526706",50.475477,19.463757,{"name":"Browar na Jurze","craft":"brewery","phone":"+48326715356","website":"https://www.browarnajurze.com/","addr:street":"Ignacego Jana Paderewskiego","addr:housenumber":"114"}],
+["w267034050",50.46026,19.496123,{"name":"Sale Bankietowe JURA","amenity":"restaurant","website":"http://www.jura-centrum.pl","addr:street":"Tadeusza Kościuszki","addr:housenumber":"107"}],
+["w314630213",50.493261,19.49379,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Filaretów","addr:housenumber":"2"}],
+["w377650604",50.478248,19.45178,{"name":"Kebab Mido 24/7","amenity":"restaurant","addr:street":"Ignacego Jana Paderewskiego","addr:housenumber":"63a"}]
+]

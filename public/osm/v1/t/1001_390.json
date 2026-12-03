@@ -1,0 +1,13 @@
+[
+["a622351038",50.060287,19.537557,{"name":"Pizzeria Alchemia","amenity":"fast_food","cuisine":"pizza","opening_hours":"Mo-Su 13:00-23:00","phone":"+48 12 283 2277","website":"http://pizzeriaalchemia.pl","addr:street":"Adama Mickiewicza","addr:housenumber":"4"}],
+["a813677378",50.059827,19.547966,{"name":"Restauracja Cztery Pory Roku Sala Weselna","amenity":"restaurant","cuisine":"polish","phone":"+48 504 916 848","website":"https://cztery-pory-roku.com/","addr:street":"Adama Mickiewicza","addr:housenumber":"1e"}],
+["n10281853409",50.059546,19.539286,{"name":"MUMU Burguers","amenity":"fast_food"}],
+["n10572902172",50.055301,19.523975,{"name":"Antidotum","amenity":"restaurant","opening_hours":"Mo-Su 12:00-22:00","phone":"+48 12 307 23 73","addr:street":"Karola Olszewskiego","addr:housenumber":"34"}],
+["n10739764987",50.082523,19.528739,{"name":"Amici MK","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Fr 11:00-22:00; Sa 11:00-23:00; Su 11:00-22:00","phone":"+48 787 912 697","website":"https://www.amicimk.pl","addr:street":"Aleja Jana Pawła II","addr:housenumber":"1"}],
+["n3354574439",50.062008,19.544504,{"name":"Pizzeria Ramzes","amenity":"restaurant","cuisine":"pizza","phone":"+48 12 283 3287","website":"http://www.pizzeriaramzes.pl/"}],
+["n4217064911",50.062971,19.542742,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Osiedle Chemików","addr:housenumber":"5"}],
+["n7041046586",50.060266,19.541703,{"name":"Pizzeria MAK","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Sa 11:00-21:00, Su 12:00-21:00","phone":"+48 791 995 477","addr:street":"Marii Skłodowskiej-Curie","addr:housenumber":"14A"}],
+["n7824473084",50.060306,19.53755,{"name":"Alchemia","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 12:00-22:00","phone":"+48 12 283 22 77","website":"http://pizzeriaalchemia.pl/"}],
+["w311175519",50.060287,19.537557,{"name":"Pizzeria Alchemia","amenity":"fast_food","cuisine":"pizza","opening_hours":"Mo-Su 13:00-23:00","phone":"+48 12 283 2277","website":"http://pizzeriaalchemia.pl","addr:street":"Adama Mickiewicza","addr:housenumber":"4"}],
+["w406838689",50.059827,19.547966,{"name":"Restauracja Cztery Pory Roku Sala Weselna","amenity":"restaurant","cuisine":"polish","phone":"+48 504 916 848","website":"https://cztery-pory-roku.com/","addr:street":"Adama Mickiewicza","addr:housenumber":"1e"}]
+]

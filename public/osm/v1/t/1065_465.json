@@ -1,0 +1,10 @@
+[
+["a2215021102",53.299801,23.272737,{"name":"Browar Waszczukowe","craft":"brewery","website":"https://www.waszczukowe.pl/","addr:street":"Fabryczna","addr:housenumber":"34a"}],
+["a595551742",53.298606,23.284512,{"name":"Restauracja Skorpion","amenity":"restaurant","addr:street":"Stefana Żeromskiego","addr:housenumber":"7"}],
+["a991901254",53.296579,23.297006,{"name":"Bar Max","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Fr 08:00-22:00; Sa-Su 10:00-22:00","phone":"+48 85 710 29 57","addr:street":"Białostocka","addr:housenumber":"12C"}],
+["n12290233036",53.298474,23.28628,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Henryka Sienkiewicza","addr:housenumber":"5"}],
+["n8122369124",53.299185,23.283649,{"name":"RoyalMax kebab","amenity":"fast_food","cuisine":"kebab","addr:street":"Stefana Żeromskiego","addr:housenumber":"10"}],
+["w1107510551",53.299801,23.272737,{"name":"Browar Waszczukowe","craft":"brewery","website":"https://www.waszczukowe.pl/","addr:street":"Fabryczna","addr:housenumber":"34a"}],
+["w297775871",53.298606,23.284512,{"name":"Restauracja Skorpion","amenity":"restaurant","addr:street":"Stefana Żeromskiego","addr:housenumber":"7"}],
+["w495950627",53.296579,23.297006,{"name":"Bar Max","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Fr 08:00-22:00; Sa-Su 10:00-22:00","phone":"+48 85 710 29 57","addr:street":"Białostocka","addr:housenumber":"12C"}]
+]

@@ -1,0 +1,19 @@
+[
+["a524547760",49.383823,20.080609,{"name":"Karczma Widokowa Kotelnica","amenity":"restaurant","cuisine":"regional;fast_food","outdoor_seating":"yes"}],
+["n10289947718",49.364585,20.091589,{"name":"Karczma widokowa Polana","name:en":"Polana Panoramic Inn","amenity":"fast_food"}],
+["n10289947723",49.372106,20.093456,{"name":"Remiaszówka","name:en":"Remiaszówka","amenity":"fast_food"}],
+["n10777637115",49.390184,20.088436,{"name":"Zielona Chatka","amenity":"fast_food","cuisine":"grill;regional;fast_food","opening_hours":"Mo-Fr 09:00-22:00","phone":"+48 693 459 766"}],
+["n10777637118",49.38382,20.080653,{"name":"Karczma Widokowa Kotelnica","amenity":"fast_food","cuisine":"regional;fast_food;grill","outdoor_seating":"yes"}],
+["n10777637122",49.390067,20.097399,{"name":"Karczma Hajnos","amenity":"fast_food","cuisine":"regional","phone":"+48 18 263 70 46","website":"https://www.karcmahajnos.pl/","addr:street":"Środkowa","addr:housenumber":"206a"}],
+["n13787288401",49.371323,20.066268,{"name":"Downe Casy","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Sa 12:00-17:00","phone":"+48 18 265 66 83","addr:street":"Jana Kazimierza","addr:housenumber":"56"}],
+["n14107512907",49.390016,20.097836,{"name":"Kotelnica Café","name:en":"Kotelnica Café","amenity":"cafe","cuisine":"pizza;burger;coffee_shop;tea;regional;chicken"}],
+["n14107512908",49.39064,20.097299,{"name":"Karczma Kotelnica","amenity":"restaurant","cuisine":"regional"}],
+["n14108208709",49.3723,20.079331,{"name":",,Zowierucha\"","amenity":"restaurant"}],
+["n14109503243",49.367445,20.092591,{"name":"Owczarnia","name:en":"Owczarnia","amenity":"fast_food","cuisine":"pizza","phone":"+48695387938"}],
+["n14109503244",49.380817,20.088947,{"name":"PasIeka","name:en":"\"PasIeka\"","amenity":"fast_food","cuisine":"pizza;burger;regional"}],
+["n4676124149",49.373798,20.077647,{"name":"Jankulakowski Wierch","name:en":"Jankulakowski Wierch","amenity":"restaurant"}],
+["n6174901996",49.351165,20.053303,{"name":"abc","brand":"abc","shop":"convenience","opening_hours":"Mo-Su 06:30-22:00","alcohol":"yes"}],
+["n6699969446",49.387251,20.099166,{"name":"Bar wodny","amenity":"bar"}],
+["n7184189657",49.352694,20.09777,{"name":"Karczma Rusiński","amenity":"restaurant","cuisine":"sausage;chicken;crepe;pizza;polish;regional","addr:street":"Wierch Rusiński","addr:housenumber":"70","outdoor_seating":"yes","microbrewery":"yes"}],
+["w262273880",49.383823,20.080609,{"name":"Karczma Widokowa Kotelnica","amenity":"restaurant","cuisine":"regional;fast_food","outdoor_seating":"yes"}]
+]

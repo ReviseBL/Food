@@ -1,0 +1,20 @@
+[
+["a1380124270",51.95746,15.524517,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/lubuskie/zielona-gora/zielona-gora-ul-sulechowska-43","url":"https://lubuskie.fotopolska.eu/498456,obiekt.html?map_z=17","addr:street":"Sulechowska","addr:housenumber":"43"}],
+["a2677994744",51.956625,15.522385,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 08:00-23:00","website":"https://kfc.pl/restauracje/kfc-zielona-gora-sulechowska-1435","addr:street":"Sulechowska","addr:housenumber":"36B","outdoor_seating":"yes"}],
+["a2844760052",51.966309,15.532591,{"name":"Papierówka","amenity":"cafe"}],
+["a762040322",51.962796,15.528791,{"name":"Tawerna Cicha Przystań","amenity":"restaurant","addr:street":"Jodłowa","addr:housenumber":"1"}],
+["a764710444",51.963726,15.529832,{"name":"La Siarrra Ristorante","amenity":"restaurant","addr:street":"Truskawkowa","addr:housenumber":"1a"}],
+["n11150340483",51.969435,15.540847,{"name":"Hong-Ha 1","amenity":"restaurant"}],
+["n13151556942",51.950071,15.50039,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n3771709413",51.9659,15.533768,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 10:00-21:00"}],
+["n3773877282",51.957451,15.50386,{"name":"Pesto","amenity":"restaurant","cuisine":"italian","addr:street":"Franciszka Rzeźniczaka","addr:housenumber":"3A"}],
+["n3775758930",51.951988,15.501226,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Obywatelska","addr:housenumber":"29A"}],
+["n3775758931",51.957155,15.501879,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n3808566926",51.956473,15.524837,{"name":"H2O","amenity":"restaurant","opening_hours":"10:00-21:00","addr:street":"Sulechowska","addr:housenumber":"41"}],
+["n6961061185",51.959109,15.535402,{"name":"PMpizza - Makro","amenity":"restaurant","cuisine":"pizza;pasta;italian","opening_hours":"Mo-Fr 11:00-19:00","phone":"+48 881 60 61 64","website":"http://www.PMpizza.pl","addr:street":"Gorzowska","addr:housenumber":"2"}],
+["w1338997372",51.956625,15.522385,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 08:00-23:00","website":"https://kfc.pl/restauracje/kfc-zielona-gora-sulechowska-1435","addr:street":"Sulechowska","addr:housenumber":"36B","outdoor_seating":"yes"}],
+["w1422380026",51.966309,15.532591,{"name":"Papierówka","amenity":"cafe"}],
+["w381020161",51.962796,15.528791,{"name":"Tawerna Cicha Przystań","amenity":"restaurant","addr:street":"Jodłowa","addr:housenumber":"1"}],
+["w382355222",51.963726,15.529832,{"name":"La Siarrra Ristorante","amenity":"restaurant","addr:street":"Truskawkowa","addr:housenumber":"1a"}],
+["w690062135",51.95746,15.524517,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/lubuskie/zielona-gora/zielona-gora-ul-sulechowska-43","url":"https://lubuskie.fotopolska.eu/498456,obiekt.html?map_z=17","addr:street":"Sulechowska","addr:housenumber":"43"}]
+]

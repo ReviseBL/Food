@@ -1,0 +1,17 @@
+[
+["a2011325264",52.091792,21.203463,{"name":"Full Gassy","amenity":"cafe","opening_hours":"Mo-Fr 10:00-19:00; Sa,Su 09:00-20:00","phone":"+48519602492","website":"http://gorakawiarnia.pl/","addr:housenumber":"27","addr:place":"Czernidła","outdoor_seating":"yes"}],
+["a654828896",52.057198,21.248051,{"name":"Lipowy Gościniec","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 12:00-22:00","website":"https://lipowygosciniec.pl/"}],
+["a737864422",52.0546,21.221317,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","addr:street":"Główna","addr:housenumber":"51C"}],
+["a853338194",52.098886,21.24883,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 08:00-20:00","website":"https://www.zabka.pl/znajdz-sklep/ID0F646-otwock-ul-stefana-okrzei-123a/","addr:street":"Stefana Okrzei","addr:housenumber":"123a"}],
+["a853338224",52.099494,21.249746,{"name":"Świat Alkoholi","shop":"alcohol","opening_hours":"24/7"}],
+["n12341075295",52.093201,21.241394,{"name":"Costa Coffee","amenity":"cafe","cuisine":"ice_cream","website":"https://www.costacoffee.pl/","outdoor_seating":"yes"}],
+["n12341075296",52.093378,21.240956,{"name":"Bafra Kebab","amenity":"fast_food","cuisine":"kebab","website":"https://bafrakebab.pl/"}],
+["n2157103527",52.07562,21.24858,{"name":"Max-Win","shop":"alcohol","opening_hours":"24/7","addr:street":"Rynek Zygmunta Starego","addr:housenumber":"4"}],
+["n5794144553",52.096581,21.247095,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID06908-otwock-ul-hallera-7-lok-s3/","addr:street":"Generała Józefa Hallera","addr:housenumber":"7"}],
+["n9870515052",52.081661,21.240035,{"name":"Shahi Kebab & Grill","amenity":"fast_food","cuisine":"kebab","phone":"+48 729 587 369"}],
+["w1005662632",52.091792,21.203463,{"name":"Full Gassy","amenity":"cafe","opening_hours":"Mo-Fr 10:00-19:00; Sa,Su 09:00-20:00","phone":"+48519602492","website":"http://gorakawiarnia.pl/","addr:housenumber":"27","addr:place":"Czernidła","outdoor_seating":"yes"}],
+["w327414448",52.057198,21.248051,{"name":"Lipowy Gościniec","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 12:00-22:00","website":"https://lipowygosciniec.pl/"}],
+["w368932211",52.0546,21.221317,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","addr:street":"Główna","addr:housenumber":"51C"}],
+["w426669097",52.098886,21.24883,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 08:00-20:00","website":"https://www.zabka.pl/znajdz-sklep/ID0F646-otwock-ul-stefana-okrzei-123a/","addr:street":"Stefana Okrzei","addr:housenumber":"123a"}],
+["w426669112",52.099494,21.249746,{"name":"Świat Alkoholi","shop":"alcohol","opening_hours":"24/7"}]
+]

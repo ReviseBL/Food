@@ -1,0 +1,10 @@
+[
+["a601629972",53.405429,22.80187,{"name":"Pizzeria Chata","amenity":"restaurant","opening_hours":"Mo-Sa 12:00-21:00; Su 12:00-21:00","phone":"+48 731 743 720","website":"https://pizzeriachatamonki.pl/","addr:street":"Tysiąclecia","addr:housenumber":"11b","outdoor_seating":"no"}],
+["a601637076",53.404384,22.803331,{"name":"Dobry Kebab","amenity":"fast_food","cuisine":"kebab","addr:street":"Tysiąclecia","addr:housenumber":"12c"}],
+["n11928328063",53.405284,22.81002,{"name":"Żabka","shop":"convenience"}],
+["n13130412990",53.405652,22.800684,{"name":"MIKRUS","amenity":"fast_food","cuisine":"pizza"}],
+["n1868880803",53.404895,22.810984,{"name":"Bar pod Gajem","amenity":"bar"}],
+["n3050437113",53.401835,22.800326,{"name":"Kebab King","brand":"Kebab King","amenity":"fast_food","cuisine":"kebab"}],
+["w300814986",53.405429,22.80187,{"name":"Pizzeria Chata","amenity":"restaurant","opening_hours":"Mo-Sa 12:00-21:00; Su 12:00-21:00","phone":"+48 731 743 720","website":"https://pizzeriachatamonki.pl/","addr:street":"Tysiąclecia","addr:housenumber":"11b","outdoor_seating":"no"}],
+["w300818538",53.404384,22.803331,{"name":"Dobry Kebab","amenity":"fast_food","cuisine":"kebab","addr:street":"Tysiąclecia","addr:housenumber":"12c"}]
+]

@@ -1,0 +1,8 @@
+[
+["a2362038696",51.473814,19.997935,{"name":"Tawerna \"Maruś\"","amenity":"bar"}],
+["n1270829106",51.475655,19.998728,{"name":"Kruk","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Su 12:00-20:00"}],
+["n2985582518",51.478505,19.971578,{"name":"Bar naleśnikowy Creps","amenity":"bar","opening_hours":"11:00-22:00","website":"http://www.bar-nalesnikowy-creps.cba.pl","addr:street":"Trzciniec","addr:housenumber":"7"}],
+["n683184864",51.474541,19.97699,{"name":"Restauracja (nieczynna, budynek spalony)","amenity":"pub","addr:street":"Trzciniec"}],
+["n683184920",51.477712,19.980051,{"name":"Kubani Borki","amenity":"bar","phone":"+48501395983","addr:street":"Trzciniec","addr:housenumber":"67"}],
+["w1181019348",51.473814,19.997935,{"name":"Tawerna \"Maruś\"","amenity":"bar"}]
+]

@@ -1,0 +1,23 @@
+[
+["a1067971426",50.035244,19.819846,{"name":"KFC","brand":"KFC","operator":"Amrest","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 07:00-25:00","addr:street":"Mirowska","addr:housenumber":"203","outdoor_seating":"yes"}],
+["a1068267184",50.02035,19.802292,{"name":"Przystań pod Lutym Turem","amenity":"fast_food","cuisine":"barbecue","opening_hours":"PH,Mo-Su 10:00-21:00","phone":"+48 888 842 731","outdoor_seating":"yes"}],
+["a1435672770",50.020994,19.803787,{"name":"Browar Tyniecki","craft":"brewery","addr:street":"Promowa","addr:housenumber":"10"}],
+["a2828951282",50.035047,19.819391,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID0B250-krakow-ul-mirowska-203a/","addr:street":"Mirowska","addr:housenumber":"203A"}],
+["a464163378",50.043684,19.847464,{"name":"Srebrna Góra","amenity":"restaurant","cuisine":"regional","phone":"+48 124297123","website":"https://www.srebrnagora.net/","addr:street":"Księcia Józefa","addr:housenumber":"120"}],
+["a464169494",50.043125,19.820478,{"name":"Shot Market","shop":"alcohol","addr:street":"Księcia Józefa","addr:housenumber":"196a"}],
+["a466752690",50.015615,19.808693,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://zabka.pl/","addr:street":"Bogucianka","addr:housenumber":"2"}],
+["a557729862",50.020769,19.803474,{"name":"Tarasy Tynieckie","amenity":"restaurant","opening_hours":"Mo-Su 11:00-20:00","phone":"+48 661 112 834","addr:street":"Promowa","addr:housenumber":"8","outdoor_seating":"yes"}],
+["n10049249020",50.042836,19.833869,{"name":"Winnica Srebrna Góra","shop":"wine","website":"https://winnicasrebrnagora.pl/kontakt/"}],
+["n11056814305",50.041694,19.820591,{"name":"Cuore Pizza & Cucina","amenity":"fast_food","cuisine":"pizza","opening_hours":"Mo off; Tu-Th 13:00-21:30; Fr-Su 12:00-21:30","website":"https://www.cuorepizzacucina-krakow.pl/","addr:street":"Sokola","addr:housenumber":"58A"}],
+["n5387395066",50.018762,19.801443,{"name":"Kawiarnia Benedyktyńska","amenity":"cafe","addr:street":"Benedyktyńska","outdoor_seating":"yes"}],
+["n6578588385",50.035182,19.841202,{"name":"Przystanek Kolna","amenity":"cafe","cuisine":"coffee_shop;diner;grill;polish","website":"https://przystanek-kolna.business.site/"}],
+["n8360604009",50.026378,19.844002,{"name":"Żabka","brand":"Żabka","operator":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00; PH 13:00-21:00","website":"https://zabka.pl/"}],
+["w1414475641",50.035047,19.819391,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID0B250-krakow-ul-mirowska-203a/","addr:street":"Mirowska","addr:housenumber":"203A"}],
+["w232081689",50.043684,19.847464,{"name":"Srebrna Góra","amenity":"restaurant","cuisine":"regional","phone":"+48 124297123","website":"https://www.srebrnagora.net/","addr:street":"Księcia Józefa","addr:housenumber":"120"}],
+["w232084747",50.043125,19.820478,{"name":"Shot Market","shop":"alcohol","addr:street":"Księcia Józefa","addr:housenumber":"196a"}],
+["w233376345",50.015615,19.808693,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://zabka.pl/","addr:street":"Bogucianka","addr:housenumber":"2"}],
+["w278864931",50.020769,19.803474,{"name":"Tarasy Tynieckie","amenity":"restaurant","opening_hours":"Mo-Su 11:00-20:00","phone":"+48 661 112 834","addr:street":"Promowa","addr:housenumber":"8","outdoor_seating":"yes"}],
+["w533985713",50.035244,19.819846,{"name":"KFC","brand":"KFC","operator":"Amrest","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 07:00-25:00","addr:street":"Mirowska","addr:housenumber":"203","outdoor_seating":"yes"}],
+["w534133592",50.02035,19.802292,{"name":"Przystań pod Lutym Turem","amenity":"fast_food","cuisine":"barbecue","opening_hours":"PH,Mo-Su 10:00-21:00","phone":"+48 888 842 731","outdoor_seating":"yes"}],
+["w717836385",50.020994,19.803787,{"name":"Browar Tyniecki","craft":"brewery","addr:street":"Promowa","addr:housenumber":"10"}]
+]

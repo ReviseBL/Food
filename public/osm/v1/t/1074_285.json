@@ -1,0 +1,18 @@
+[
+["a528037172",53.725127,14.278526,{"name":"Barkas","amenity":"bar","addr:street":"Tadeusza Kościuszki","outdoor_seating":"yes"}],
+["a528037174",53.725066,14.278706,{"name":"U Magdy","amenity":"fast_food","cuisine":"polish","opening_hours":"Mo 13:00-19:00; Tu-Fr 10:00-20:00; Sa,Su 10:00-20:00","addr:street":"Tadeusza Kościuszki","diet:vegetarian":"yes","outdoor_seating":"terrace"}],
+["n12236230643",53.739082,14.269909,{"name":"Haffküste","amenity":"restaurant","opening_hours":"Tu-Su 11:00-21:00"}],
+["n13674699151",53.725398,14.279634,{"name":"Art Laguna","amenity":"cafe"}],
+["n13937840849",53.722732,14.283725,{"name":"Bar u Ani","amenity":"bar"}],
+["n2384740656",53.725908,14.282455,{"name":"Tawerna","amenity":"bar"}],
+["n2384740703",53.724619,14.282195,{"name":"Z miłości do słodkości","amenity":"cafe","opening_hours":"Mo-Su 11:00-20:00","diet:vegan":"no","diet:vegetarian":"yes","outdoor_seating":"no"}],
+["n3100362788",53.740898,14.262665,{"name":"Familien Fischerei Zach","amenity":"restaurant","cuisine":"fish","website":"https://www.familienfischereizach.de/","addr:street":"Sandweg","addr:housenumber":"118"}],
+["n3100367629",53.740751,14.265101,{"name":"Gregors Fischgaststätte","amenity":"restaurant","cuisine":"fish","website":"https://gregors-fischgaststaette.de/","addr:street":"Sandweg","addr:housenumber":"109b","diet:vegetarian":"no","outdoor_seating":"yes"}],
+["n3100369815",53.743478,14.264715,{"name":"Haff-Stübchen","amenity":"restaurant","cuisine":"seafood","contact:phone":"+49 39773 20528","addr:street":"Seestraße","addr:housenumber":"43","outdoor_seating":"yes"}],
+["n3732577953",53.726378,14.27968,{"name":"Ryby Wedzone","amenity":"fast_food","cuisine":"regional"}],
+["n6816865721",53.743346,14.266203,{"name":"Eis Café","amenity":"cafe"}],
+["n6816865735",53.739253,14.269779,{"name":"Gregors Hafenbistro","amenity":"fast_food","opening_hours":"Tu-Th,Sa,Su 11:00-17:00"}],
+["n7678493767",53.725226,14.279191,{"name":"PiMaSa","amenity":"fast_food"}],
+["w264018586",53.725127,14.278526,{"name":"Barkas","amenity":"bar","addr:street":"Tadeusza Kościuszki","outdoor_seating":"yes"}],
+["w264018587",53.725066,14.278706,{"name":"U Magdy","amenity":"fast_food","cuisine":"polish","opening_hours":"Mo 13:00-19:00; Tu-Fr 10:00-20:00; Sa,Su 10:00-20:00","addr:street":"Tadeusza Kościuszki","diet:vegetarian":"yes","outdoor_seating":"terrace"}]
+]

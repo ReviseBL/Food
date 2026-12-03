@@ -1,0 +1,7 @@
+[
+["n11047742996",52.196879,23.208399,{"name":"Stajnia","amenity":"restaurant","outdoor_seating":"yes"}],
+["n12104350468",52.197152,23.209424,{"name":"Ale Kebs","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 11:00-20:00; Su 12:00-20:00","outdoor_seating":"yes"}],
+["n3207114031",52.196489,23.208572,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-22:00","addr:street":"Plac Partyzantów","addr:housenumber":"3"}],
+["n4328211955",52.197949,23.200778,{"name":"Restauracja u Biskupów","amenity":"restaurant"}],
+["n7726497885",52.196822,23.208211,{"name":"Lody Gałkowe Włoskie","amenity":"fast_food","outdoor_seating":"yes"}]
+]

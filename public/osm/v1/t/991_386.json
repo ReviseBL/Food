@@ -1,0 +1,11 @@
+[
+["a760636870",49.566809,19.349926,{"name":"U Kuby","amenity":"restaurant","phone":"+48 509 402 552","website":"https://ukuby.com/","addr:street":"Szczyrbok","addr:housenumber":"1"}],
+["a760636978",49.56636,19.348381,{"name":"U Kuby","amenity":"restaurant","phone":"+48 508 316 200","website":"https://ukuby.com/","addr:street":"Szczyrbok","addr:housenumber":"5"}],
+["n2421206736",49.575054,19.343613,{"name":"Karczma Pod Borami","amenity":"restaurant","cuisine":"regional","phone":"+48 513 128 651; +48 513 128 650","website":"http://karczmapodborami.pl/index.html","addr:street":"Beskidzka","addr:housenumber":"88"}],
+["n2421206738",49.575541,19.343983,{"name":"Zajazd Smrek","amenity":"restaurant","cuisine":"regional","phone":"+48 33 863 4006","website":"http://www.smrek.pl/index.php","addr:street":"Beskidzka","addr:housenumber":"82"}],
+["n2427109197",49.572386,19.345138,{"name":"Jadło Góralskie","amenity":"restaurant","addr:street":"Beskidzka","addr:housenumber":"77"}],
+["n2427109201",49.567252,19.349905,{"name":"Pizzeria da Marco","amenity":"fast_food","cuisine":"pizza","phone":"+48 505 173 359","website":"https://mylak.pl/restauracja/"}],
+["n3385874436",49.59091,19.344581,{"name":"Restauracja Pstrąg","amenity":"restaurant","cuisine":"regional","phone":"+48 508534381","addr:street":"Jana Pawła II","addr:housenumber":"151","outdoor_seating":"yes"}],
+["w380318435",49.566809,19.349926,{"name":"U Kuby","amenity":"restaurant","phone":"+48 509 402 552","website":"https://ukuby.com/","addr:street":"Szczyrbok","addr:housenumber":"1"}],
+["w380318489",49.56636,19.348381,{"name":"U Kuby","amenity":"restaurant","phone":"+48 508 316 200","website":"https://ukuby.com/","addr:street":"Szczyrbok","addr:housenumber":"5"}]
+]

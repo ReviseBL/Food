@@ -1,0 +1,10 @@
+[
+["a666351934",51.389516,19.777585,{"name":"Kebab Burger Grill","amenity":"fast_food","addr:housenumber":"17","addr:place":"Korytnica"}],
+["a666351936",51.38948,19.779833,{"name":"Bar u Zasady","amenity":"restaurant","addr:housenumber":"18","addr:place":"Korytnica"}],
+["a666351942",51.385594,19.792864,{"name":"Zajazd Ranczo","amenity":"restaurant","addr:housenumber":"1A","addr:place":"Korytnica"}],
+["n13784420544",51.394585,19.764437,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n2960718402",51.387768,19.781901,{"name":"Zajazd Krokus","amenity":"restaurant","website":"http://www.zajazd-krokus.pl","addr:housenumber":"19","addr:place":"Korytnica"}],
+["w333175967",51.389516,19.777585,{"name":"Kebab Burger Grill","amenity":"fast_food","addr:housenumber":"17","addr:place":"Korytnica"}],
+["w333175968",51.38948,19.779833,{"name":"Bar u Zasady","amenity":"restaurant","addr:housenumber":"18","addr:place":"Korytnica"}],
+["w333175971",51.385594,19.792864,{"name":"Zajazd Ranczo","amenity":"restaurant","addr:housenumber":"1A","addr:place":"Korytnica"}]
+]

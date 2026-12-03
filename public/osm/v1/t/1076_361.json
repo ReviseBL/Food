@@ -1,0 +1,8 @@
+[
+["a1059050106",53.828058,18.061481,{"name":"Burger Hause","amenity":"fast_food","cuisine":"burger"}],
+["a876587958",53.844864,18.090765,{"name":"Kawiarnia \"Pod Świerkami\"","amenity":"cafe","cuisine":"regional","addr:street":"Okrężna","addr:housenumber":"6"}],
+["n5139544893",53.847391,18.091076,{"name":"Kociewska","amenity":"restaurant","website":"http://restauracja.ugotuj.to/restauracja/158154255/Restauracja+Kociewska/miasto-Czarna+Woda/p/","addr:street":"Adama Mickiewicza","addr:housenumber":"7"}],
+["n7777525119",53.837669,18.085643,{"name":"Bistro & Gril Cafe","amenity":"restaurant","outdoor_seating":"yes"}],
+["w438293979",53.844864,18.090765,{"name":"Kawiarnia \"Pod Świerkami\"","amenity":"cafe","cuisine":"regional","addr:street":"Okrężna","addr:housenumber":"6"}],
+["w529525053",53.828058,18.061481,{"name":"Burger Hause","amenity":"fast_food","cuisine":"burger"}]
+]

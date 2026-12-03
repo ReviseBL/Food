@@ -1,0 +1,23 @@
+[
+["a23658265",51.971938,18.790096,{"name":"Termalna","amenity":"restaurant","cuisine":"regional"}],
+["a342496850",51.963267,18.792102,{"name":"Zagroda Młynarska","amenity":"restaurant","phone":"+48 506 090 199","website":"https://www.termyuniejow.pl/pl/zagroda-mlynarska","addr:street":"Arcybiskupa Jakuba Świnki","addr:housenumber":"1"}],
+["a342506214",51.962234,18.789603,{"name":"Lawendowe Termy","amenity":"restaurant","phone":"+48 882 194 285; +48 42 233 47 00","website":"https://lawendowetermy.pl/","addr:street":"Arcybiskupa Jakuba Świnki","addr:housenumber":"10"}],
+["a802533828",51.972691,18.789749,{"name":"Dom Pracy Twórczej","amenity":"restaurant","phone":"+48 63 288 96 91; +48 601 440 581","website":"https://www.termyuniejow.pl/pl/dom-pracy-tworczej","addr:street":"Zamkowa","addr:housenumber":"2A"}],
+["n11394546622",51.976335,18.791972,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Targowa","addr:housenumber":"18"}],
+["n1773373137",51.973081,18.791864,{"name":"Asian","amenity":"fast_food","cuisine":"asian","addr:street":"Turecka","addr:housenumber":"10"}],
+["n1773373138",51.97281,18.789642,{"name":"Pizzeria K-2","amenity":"restaurant","cuisine":"pizza"}],
+["n1773373139",51.974495,18.793595,{"name":"Pizzeria Twister","amenity":"restaurant","cuisine":"pizza","addr:street":"Rynek","addr:housenumber":"9"}],
+["n1773373142",51.973388,18.793495,{"name":"Zorbas","amenity":"restaurant","addr:street":"Błogosławionego Bogumiła","addr:housenumber":"9"}],
+["n1773373146",51.973835,18.792775,{"name":"Chatka Puchatka","amenity":"fast_food"}],
+["n1773373147",51.974014,18.793787,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Rynek"}],
+["n3445464213",51.97297,18.788896,{"name":"Herbowa","amenity":"restaurant","cuisine":"regional","addr:street":"Zamkowa","addr:housenumber":"2"}],
+["n3646044083",51.978962,18.796947,{"name":"Gospoda pod Brzozami","amenity":"restaurant","cuisine":"local","phone":"+48 63 2889584","website":"http://www.gospodapodbrzozami.pl","addr:street":"Dąbska","addr:housenumber":"26"}],
+["n5879751087",51.971643,18.794091,{"name":"LaRegina","amenity":"restaurant"}],
+["n6021700825",51.979284,18.796234,{"name":"Browar Wiatr","amenity":"restaurant","opening_hours":"Mo-Th 10:00-22:00; Fr-Sa 10:00-24:00; Su 10:00-22:00","phone":"+48 501 508 234","microbrewery":"yes"}],
+["n8963521542",51.975475,18.791967,{"name":"Galeria Alkoholi Carmen","shop":"alcohol","addr:street":"Ireny Bojakowskiej"}],
+["n8963521543",51.977362,18.790947,{"name":"Restora Kebab","amenity":"fast_food","cuisine":"kebab;turkish","website":"https://www.facebook.com/RestoraKebabUniejow","addr:street":"Zielona"}],
+["n8963521546",51.980967,18.78951,{"name":"Miejscówka","amenity":"restaurant","cuisine":"pizza;burger;coffee_shop;italian;regional","opening_hours":"Su-Th 12:00-22:00; Fr-Sa 12:00-23:00","website":"https://www.facebook.com/miejscowka54","addr:street":"Targowa","addr:housenumber":"54"}],
+["w171248425",51.963267,18.792102,{"name":"Zagroda Młynarska","amenity":"restaurant","phone":"+48 506 090 199","website":"https://www.termyuniejow.pl/pl/zagroda-mlynarska","addr:street":"Arcybiskupa Jakuba Świnki","addr:housenumber":"1"}],
+["w171253107",51.962234,18.789603,{"name":"Lawendowe Termy","amenity":"restaurant","phone":"+48 882 194 285; +48 42 233 47 00","website":"https://lawendowetermy.pl/","addr:street":"Arcybiskupa Jakuba Świnki","addr:housenumber":"10"}],
+["w401266914",51.972691,18.789749,{"name":"Dom Pracy Twórczej","amenity":"restaurant","phone":"+48 63 288 96 91; +48 601 440 581","website":"https://www.termyuniejow.pl/pl/dom-pracy-tworczej","addr:street":"Zamkowa","addr:housenumber":"2A"}]
+]

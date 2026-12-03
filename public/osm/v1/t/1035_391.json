@@ -1,0 +1,15 @@
+[
+["a784894012",51.751573,19.589495,{"name":"Peperoncini","amenity":"restaurant","cuisine":"italian","opening_hours":"Mo-Th 12:00-21:00, Tu 12:00-22:00; Fr-Sa 12:00-22:00; Su 12:00-20:00","addr:street":"Rokicińska","addr:housenumber":"228/230","outdoor_seating":"no"}],
+["n10754022550",51.79199,19.588726,{"name":"Smaki aromaty Nowosolna","shop":"alcohol","website":"https://m.facebook.com/100076266639050/"}],
+["n11338038378",51.793554,19.591096,{"name":"Bar Asjan","amenity":"fast_food","cuisine":"asian","opening_hours":"Mo-Su 10:00-21:00; Su 12:00-21:00","phone":"+48 789 084 555","addr:housenumber":"2","addr:place":"Rynek Nowosolna"}],
+["n11499469039",51.792755,19.587957,{"name":"Black Burger","amenity":"restaurant","opening_hours":"Mo-Fr 11:00-21:00","phone":"+48 531 572 572","website":"https://black-burger.pl","addr:street":"Jugosłowiańska","addr:housenumber":"1a"}],
+["n11499469040",51.792307,19.588097,{"name":"NovoCafe&More","amenity":"restaurant","opening_hours":"Mo-Su 07:00-18:00","phone":"+48 509 292 999","addr:street":"Jugosłowiańska","addr:housenumber":"1b"}],
+["n11499469042",51.791758,19.58912,{"name":"House of Sushi Nowosolna Restauracja Japońska","amenity":"restaurant","cuisine":"sushi"}],
+["n12839727407",51.797919,19.589652,{"name":"NovoSpot","amenity":"restaurant","addr:street":"Grabińska","addr:housenumber":"3a"}],
+["n2389210526",51.792645,19.590929,{"name":"Kebab, Pierogi, Kurczak","amenity":"restaurant","cuisine":"regional"}],
+["n3599544556",51.753128,19.566631,{"name":"Beza Krówka - naturalne lody rzemieślnicze","amenity":"cafe","cuisine":"ice_cream"}],
+["n7098457408",51.793344,19.590585,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n9731963700",51.793417,19.588424,{"name":"Da Grasso","brand":"Da Grasso","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th 11:00-22:00; Fr-Sa 11:00-23:00; Su 12:00-22:00","phone":"+48 573 000 570","website":"https://www.dagrasso.pl/lodz-nowosolna","addr:street":"Rynek Nowosolna","addr:housenumber":"8","diet:vegetarian":"yes"}],
+["n989417258",51.793646,19.590727,{"name":"Pizzeria Nowosolna","amenity":"restaurant","cuisine":"pizza;regional","opening_hours":"Su - Th 12:00 - 22:00, Fr - Sa 12:00 - 23:00","phone":"+48 42 671 34 44","website":"https://www.pizzerianowosolna.pl/","addr:street":"Rynek Nowosolna","addr:housenumber":"2","diet:vegetarian":"yes","outdoor_seating":"yes"}],
+["w392447006",51.751573,19.589495,{"name":"Peperoncini","amenity":"restaurant","cuisine":"italian","opening_hours":"Mo-Th 12:00-21:00, Tu 12:00-22:00; Fr-Sa 12:00-22:00; Su 12:00-20:00","addr:street":"Rokicińska","addr:housenumber":"228/230","outdoor_seating":"no"}]
+]

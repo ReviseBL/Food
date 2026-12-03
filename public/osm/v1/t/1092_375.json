@@ -1,0 +1,7 @@
+[
+["a560135958",54.608383,18.799888,{"name":"Tawerna Helios","amenity":"restaurant","addr:street":"Lipowa","addr:housenumber":"2A","outdoor_seating":"yes"}],
+["n13992179768",54.608674,18.797007,{"name":"Kawa na początku","amenity":"cafe","opening_hours":"Mo-Su 09:00-18:00","website":"https://www.instagram.com/kawanapoczatku/","addr:street":"Portowa","addr:housenumber":"4A","outdoor_seating":"yes"}],
+["n2830366663",54.607962,18.799115,{"name":"Fala Smażalnia Ryb","amenity":"restaurant","cuisine":"fish_and_chips","phone":"+48 602 114 828","website":"https://fala.balticfoods.pl/","addr:street":"Lipowa","addr:housenumber":"7","diet:vegan":"yes","diet:vegetarian":"yes","outdoor_seating":"yes","brewery":"various"}],
+["n3415934236",54.608825,18.798859,{"name":"U Marioli","amenity":"pub"}],
+["w280067979",54.608383,18.799888,{"name":"Tawerna Helios","amenity":"restaurant","addr:street":"Lipowa","addr:housenumber":"2A","outdoor_seating":"yes"}]
+]

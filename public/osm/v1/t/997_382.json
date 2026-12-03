@@ -1,0 +1,11 @@
+[
+["a217267662",49.851209,19.133002,{"name":"U Marcela","amenity":"bar","addr:street":"Jana III Sobieskiego","addr:housenumber":"43"}],
+["a217267980",49.85123,19.132144,{"name":"Alaska","amenity":"bar","addr:street":"Jana III Sobieskiego","addr:housenumber":"55"}],
+["a322059332",49.880423,19.14588,{"name":"Herbaciarnia Satomi","amenity":"cafe","addr:street":"Ogrodnicza","addr:housenumber":"3"}],
+["n10132189619",49.873044,19.147793,{"name":"Kogucik","amenity":"cafe","website":"https://facebook.com/kogucik.pisarzowice/"}],
+["n4797311930",49.867334,19.116173,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n5641871778",49.851398,19.133774,{"name":"TerElla","amenity":"food_court","opening_hours":"Mo-Tu,Th-Fr 08:00-16:00; Sa 09:00-12:00; We 08:00-18:00"}],
+["w108633831",49.851209,19.133002,{"name":"U Marcela","amenity":"bar","addr:street":"Jana III Sobieskiego","addr:housenumber":"43"}],
+["w108633990",49.85123,19.132144,{"name":"Alaska","amenity":"bar","addr:street":"Jana III Sobieskiego","addr:housenumber":"55"}],
+["w161029666",49.880423,19.14588,{"name":"Herbaciarnia Satomi","amenity":"cafe","addr:street":"Ogrodnicza","addr:housenumber":"3"}]
+]

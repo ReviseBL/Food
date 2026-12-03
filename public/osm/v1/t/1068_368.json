@@ -1,0 +1,20 @@
+[
+["a1444997936",53.448109,18.416736,{"name":"Kawarnia Kociewska Polana","amenity":"cafe","cuisine":"regional","outdoor_seating":"yes"}],
+["a499477740",53.40437,18.448535,{"name":"Przystań nad Wdą","amenity":"restaurant"}],
+["n12497688062",53.408914,18.448948,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Klasztorna","addr:housenumber":"13"}],
+["n12572270296",53.408533,18.448372,{"name":"Cortez","shop":"alcohol"}],
+["n12572270297",53.406993,18.432252,{"name":"Cortez","shop":"alcohol"}],
+["n1844870289",53.431843,18.435765,{"name":"Barcik","amenity":"bar"}],
+["n2538916221",53.409275,18.445273,{"name":"Da Grasso","amenity":"restaurant","cuisine":"pizza","phone":"+48 52 331 18 00"}],
+["n2538916228",53.409299,18.445454,{"name":"KardamonBar","amenity":"restaurant"}],
+["n2538916233",53.409258,18.447295,{"name":"Stare Miasto","amenity":"restaurant","opening_hours":"Su-Th 12:00-21:00; Fr,Sa 12:00-22:00"}],
+["n599466745",53.407449,18.43518,{"name":"Pizzeria Lucky-Luck","amenity":"restaurant","cuisine":"pizza","phone":"+48523314141"}],
+["n599466753",53.407444,18.43471,{"name":"Restauracja Stylowa","amenity":"restaurant","phone":"+48523311954"}],
+["n599466778",53.410919,18.429208,{"name":"Restauracja Orientalna Jaśmin","amenity":"pub","phone":"+48523311215"}],
+["n599466899",53.4081,18.44,{"name":"Bar Elta","amenity":"fast_food","phone":"+48525626886"}],
+["n599466927",53.408426,18.443614,{"name":"Bar Hamburger","amenity":"fast_food","cuisine":"burger"}],
+["n599467008",53.409631,18.446962,{"name":"Cafe Kultura","amenity":"cafe","phone":"+48523333655","addr:street":"Wojska Polskiego","addr:housenumber":"139"}],
+["n599467085",53.41267,18.44982,{"name":"Wehikuł Czasu","amenity":"restaurant","phone":"+48523304347","addr:street":"Generała Józefa Hallera","addr:housenumber":"8"}],
+["w249738870",53.40437,18.448535,{"name":"Przystań nad Wdą","amenity":"restaurant"}],
+["w722498968",53.448109,18.416736,{"name":"Kawarnia Kociewska Polana","amenity":"cafe","cuisine":"regional","outdoor_seating":"yes"}]
+]

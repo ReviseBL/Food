@@ -1,0 +1,17 @@
+[
+["a2482563218",50.378355,19.095055,{"name":"U Czarnego kebab & burger","amenity":"fast_food","cuisine":"kebab"}],
+["a438606938",50.355077,19.092021,{"name":"Pizzeria Veneto","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 12:00-22:00","phone":"+48 667 995 879","website":"http://www.pizzeriaveneto.pl/","addr:street":"Wojska Polskiego","addr:housenumber":"39"}],
+["a438632476",50.351482,19.083036,{"name":"Duży Ben","brand":"Duży Ben","shop":"alcohol","opening_hours":"Mo-Th 10:00-23:00; Fr 10:00-01:00; Sa 10:00-23:30","phone":"+48 519 036 232","website":"https://duzyben.pl/","addr:street":"Norberta Barlickiego","addr:housenumber":"14"}],
+["a438633372",50.353605,19.07808,{"name":"Jedyna","amenity":"restaurant","opening_hours":"Fr-Su 17:00-22:00","phone":"+48 571 219 790","addr:street":"Górnicza","addr:housenumber":"1"}],
+["a438635456",50.387123,19.081652,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 10:00-20:00","website":"https://www.zabka.pl/","addr:street":"Belna","addr:housenumber":"34a"}],
+["n10775584241",50.351501,19.083027,{"name":"Duży Ben","brand":"Duży Ben","shop":"alcohol","opening_hours":"Mo-Th 10:00-23:00; Fr 10:00-01:00; Sa 10:00-23:30","phone":"+48 519 036 232","website":"https://duzyben.pl/","addr:street":"Norberta Barlickiego","addr:housenumber":"14"}],
+["n10775666881",50.35329,19.077074,{"name":"Bistro Moje smaki","amenity":"restaurant","opening_hours":"Mo-Fr 11:00-16:00","phone":"+48 601 679 735","addr:street":"Norberta Barlickiego","addr:housenumber":"26"}],
+["n3507590476",50.353288,19.076874,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-22:00, Su 08:00-22:00","addr:street":"Norberta Barlickiego"}],
+["n5030184278",50.35113,19.083878,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00"}],
+["n8900593856",50.360298,19.055128,{"name":"Maximus","amenity":"restaurant","cuisine":"pizza","addr:street":"Króla Jana III Sobieskiego","addr:housenumber":"56"}],
+["w1241281609",50.378355,19.095055,{"name":"U Czarnego kebab & burger","amenity":"fast_food","cuisine":"kebab"}],
+["w219303469",50.355077,19.092021,{"name":"Pizzeria Veneto","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 12:00-22:00","phone":"+48 667 995 879","website":"http://www.pizzeriaveneto.pl/","addr:street":"Wojska Polskiego","addr:housenumber":"39"}],
+["w219316238",50.351482,19.083036,{"name":"Duży Ben","brand":"Duży Ben","shop":"alcohol","opening_hours":"Mo-Th 10:00-23:00; Fr 10:00-01:00; Sa 10:00-23:30","phone":"+48 519 036 232","website":"https://duzyben.pl/","addr:street":"Norberta Barlickiego","addr:housenumber":"14"}],
+["w219316686",50.353605,19.07808,{"name":"Jedyna","amenity":"restaurant","opening_hours":"Fr-Su 17:00-22:00","phone":"+48 571 219 790","addr:street":"Górnicza","addr:housenumber":"1"}],
+["w219317728",50.387123,19.081652,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 10:00-20:00","website":"https://www.zabka.pl/","addr:street":"Belna","addr:housenumber":"34a"}]
+]

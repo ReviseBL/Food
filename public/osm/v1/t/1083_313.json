@@ -1,0 +1,8 @@
+[
+["n11262648229",54.192657,15.667213,{"name":"Green Port","amenity":"restaurant"}],
+["n13069181021",54.192054,15.665385,{"name":"Bukowina","amenity":"restaurant","addr:street":"Wileńska","addr:housenumber":"9","outdoor_seating":"yes"}],
+["n13938259832",54.192709,15.666421,{"name":"Smaczne GO!","amenity":"restaurant","addr:street":"Lwowska","addr:housenumber":"9"}],
+["n13938259844",54.192434,15.665352,{"name":"Sorrento Pizzeria","amenity":"restaurant","cuisine":"pizza","opening_hours":"Th-Su 13:00-21:00","phone":"+48 732775779","addr:street":"Lwowska","addr:housenumber":"8"}],
+["n6432714886",54.197532,15.660308,{"name":"Beach Bar","amenity":"fast_food","opening_hours":"Mo-Su 09:00-24:00,09:30-22:00","phone":"+48 500 008 961","website":"https://beach-bar-podczele.eatbu.com/?lang=pl","outdoor_seating":"yes"}],
+["n6434351785",54.190822,15.664612,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID06582-kolobrzeg-ul-nowogrodzka-4-lok-f-i-g/","access":"customers"}]
+]

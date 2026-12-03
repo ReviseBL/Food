@@ -1,0 +1,14 @@
+[
+["a556003176",50.425313,21.287133,{"name":"Pizza Havana","amenity":"restaurant","cuisine":"pizza"}],
+["n12161530296",50.428298,21.277568,{"name":"Raymond Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n2838435835",50.433225,21.281363,{"name":"Manufaktura smaków","amenity":"restaurant","phone":"+48 666 337 202","website":"https://www.facebook.com/profile.php?id=100082960160673","addr:street":"Plac Uniwersału Połanieckiego","addr:housenumber":"1"}],
+["n2840592691",50.424444,21.282564,{"name":"Syta Chata","amenity":"restaurant","opening_hours":"Mo-Fr 09:00-20:00; Sa 09:00-20:00; Su 11:00-20:00","phone":"+48 884 656 527","website":"https://sytachata.pl/","addr:street":"Jana Kilińskiego","addr:housenumber":"1"}],
+["n2840615173",50.433165,21.281793,{"name":"Łata","amenity":"fast_food"}],
+["n2840615174",50.433045,21.281721,{"name":"Korek","shop":"alcohol"}],
+["n2840615175",50.432614,21.281455,{"name":"Sihem","amenity":"fast_food"}],
+["n2840615176",50.431365,21.275343,{"name":"Max Pizza","amenity":"fast_food","cuisine":"pizza"}],
+["n2840615179",50.432359,21.28125,{"name":"Lody","amenity":"bar"}],
+["n7366933775",50.428292,21.277632,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n9966748744",50.428801,21.273917,{"name":"Wild Bean Cafe","brand":"Wild Bean Cafe","amenity":"cafe","cuisine":"coffee_shop","opening_hours":"24/7","addr:street":"Stefana Czarnieckiego","addr:housenumber":"2A"}],
+["w278001588",50.425313,21.287133,{"name":"Pizza Havana","amenity":"restaurant","cuisine":"pizza"}]
+]

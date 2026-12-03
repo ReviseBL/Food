@@ -1,0 +1,15 @@
+[
+["a2199878228",54.162226,15.602755,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"PH,Mo-Su 06:00-24:00","phone":"+48510848959","website":"https://mcdonalds.pl/restauracje/zachodniopomorskie/kolobrzeg/kolobrzeg-ul-boleslawa-krzywoustego-115","addr:street":"Bolesława Krzywoustego","addr:housenumber":"115","outdoor_seating":"yes"}],
+["n11343283032",54.190441,15.608689,{"name":"Promenada Bar","amenity":"bar"}],
+["n12148077068",54.189521,15.60813,{"name":"Eleven Club","amenity":"cafe","opening_hours":"10:00-22:00","phone":"+48 94 353 21 74","website":"https://www.arka-mega.pl/gastronomiczny/eleven-club/"}],
+["n13075793493",54.189602,15.605453,{"name":"On-The-Wave","amenity":"restaurant"}],
+["n13075793494",54.189636,15.605617,{"name":"Atrium","amenity":"bar"}],
+["n13075793496",54.189876,15.605475,{"name":"On-The-Wave","amenity":"fast_food","cuisine":"burger","outdoor_seating":"yes"}],
+["n13139818590",54.189847,15.602593,{"name":"Beach Bar Marine","amenity":"fast_food"}],
+["n13294692901",54.188314,15.645785,{"name":"Smażalnia Ryb","amenity":"fast_food","cuisine":"diner;fish;fish_and_chips;friture;local;polish","opening_hours":"Mo-Su 11:00-17:00","phone":"+48 668 597 357","addr:street":"Na Grobli","addr:housenumber":"1"}],
+["n1386064488",54.189393,15.6039,{"name":"Marini Cafe","amenity":"cafe","cuisine":"cake;ice_cream;coffee_shop","opening_hours":"Mo-Su 11:00-23:00","phone":"+48 94 35 34 350"}],
+["n2692371096",54.189255,15.603828,{"name":"MarinGo","amenity":"nightclub"}],
+["n2776694315",54.180406,15.601726,{"name":"Ibis","amenity":"bar","outdoor_seating":"yes"}],
+["n4257189759",54.189301,15.60396,{"name":"Lobster Restaurant","amenity":"restaurant","cuisine":"fish;regional;grill;seafood;steak_house;pasta;fine_dining;buschenschank;polish","opening_hours":"Mo-Su 13:00-23:00","phone":"+48 94 35 34 440","website":"https://marinehotel.pl/","diet:vegetarian":"no"}],
+["w1099939114",54.162226,15.602755,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"PH,Mo-Su 06:00-24:00","phone":"+48510848959","website":"https://mcdonalds.pl/restauracje/zachodniopomorskie/kolobrzeg/kolobrzeg-ul-boleslawa-krzywoustego-115","addr:street":"Bolesława Krzywoustego","addr:housenumber":"115","outdoor_seating":"yes"}]
+]

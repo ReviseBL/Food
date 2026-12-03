@@ -1,0 +1,11 @@
+[
+["a2654567048",51.732592,19.504988,{"name":"Kebab Badis","amenity":"fast_food","cuisine":"kebab"}],
+["a357075922",51.738847,19.500589,{"name":"Żabka","shop":"convenience","addr:street":"Juliusza Kossaka","addr:housenumber":"13"}],
+["n10811831964",51.735044,19.505262,{"name":"MORNING coffee & more","amenity":"cafe","cuisine":"breakfast;salad;coffee","opening_hours":"Mo-Fr 08:00-19:00; Sa 09:00-19:00; Su 09:00-16:00","phone":"+48796996323","website":"https://www.facebook.com/morning.coffeeandmore","addr:street":"Poli Gojawiczyńskiej","addr:housenumber":"1/3"}],
+["n12735263940",51.730348,19.504425,{"name":"Boska Włoska","amenity":"restaurant","cuisine":"pizza;noodle","opening_hours":"Su-Th 12:00-21:00; Fr-Sa 12:00-22:00","phone":"+48 70707","website":"https://www.boskawloska.com.pl/menu","addr:street":"Poli Gojawiczyńskiej","addr:housenumber":"22"}],
+["n13506396741",51.707987,19.514299,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n2279897239",51.737683,19.525131,{"name":"Centrum Konferencyjno-Bankietowe Rubin","operator":"Wędlinka Teresa i Jan Kordus Sp. J.","amenity":"restaurant","phone":"+48 42 677 99 00","website":"https://www.ckbrubin.pl/","addr:street":"Lodowa","addr:housenumber":"94"}],
+["n2607386242",51.735,19.500068,{"name":"Pizzeria Sapori","amenity":"restaurant","cuisine":"pizza;italian","opening_hours":"Mo-Th 11:00-22:00, Fr- Sa 11:00-23:00, Su 11:00-22:00","phone":"+48 731 278 498","website":"https://www.pizzeriasapori.pl/","addr:street":"Lucjana Rydla","addr:housenumber":"27a/27b","outdoor_seating":"no"}],
+["w1327283524",51.732592,19.504988,{"name":"Kebab Badis","amenity":"fast_food","cuisine":"kebab"}],
+["w178537961",51.738847,19.500589,{"name":"Żabka","shop":"convenience","addr:street":"Juliusza Kossaka","addr:housenumber":"13"}]
+]

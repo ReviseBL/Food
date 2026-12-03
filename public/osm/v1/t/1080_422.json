@@ -1,0 +1,10 @@
+[
+["n12723897242",54.049118,21.146692,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 10:00-20:00","website":"https://www.zabka.pl/znajdz-sklep/ID0D502-reszel-ul-rynek-14/","addr:street":"Rynek","addr:housenumber":"14"}],
+["n13100089755",54.048183,21.145717,{"name":"Kafejka","amenity":"cafe"}],
+["n2986767718",54.049071,21.147004,{"name":"Kebab Daniello","amenity":"fast_food"}],
+["n5839901363",54.048153,21.145556,{"name":"Dolce Vita","amenity":"cafe"}],
+["n5839904215",54.048159,21.145894,{"name":"Kafejka","amenity":"cafe"}],
+["n6138775600",54.048382,21.148079,{"name":"Siedem Kotów","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 09:00-22:00","website":"https://zamekreszel.pl/restauracja/siedem-kotow","addr:street":"Podzamcze","addr:housenumber":"3"}],
+["n6594431437",54.048794,21.146633,{"name":"Bar pod warkoczem","amenity":"restaurant"}],
+["n8714931804",54.049279,21.145644,{"name":"Feniks","operator":"no","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo,We-Su 11:30-22:00","phone":"+48 607243364","website":"https://facebook.com/pizzeriafeniks/?locale2=pl_PL"}]
+]

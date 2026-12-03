@@ -1,0 +1,17 @@
+[
+["a1314853020",53.314513,17.929955,{"name":"Restauracja Diabelski Młyn","amenity":"restaurant","addr:street":"Nakielska","addr:housenumber":"11"}],
+["a1408500710",53.309948,17.942194,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 10:00-18:00","website":"https://www.zabka.pl/znajdz-sklep/ID05711-koronowo-witosa-1k/"}],
+["a1408738842",53.309513,17.94202,{"name":"Mchicken Koronowo","amenity":"fast_food","cuisine":"burger;kebab","opening_hours":"Mo-Tu 11:00-22:00, Fr-Sa 11:00-23:00; Su 12:00-22:00","phone":"+48 536 475 949","website":"https://www.mchicken.pl/"}],
+["a1412239074",53.308855,17.941737,{"name":"Bystro Bar","amenity":"fast_food","phone":"+48 790 441 442","website":"https://bystrobar.pl/","outdoor_seating":"yes"}],
+["a1620932248",53.320845,17.926297,{"name":"Browar Regionalny Koronowo","craft":"brewery","addr:street":"Fabryczna","addr:housenumber":"6"}],
+["a1620933010",53.320926,17.926282,{"name":"Sklep firmowy","shop":"alcohol","addr:street":"Fabryczna","addr:housenumber":"6"}],
+["n4225311612",53.308917,17.942421,{"name":"Restauracja Rampa","amenity":"restaurant"}],
+["n4225311764",53.314309,17.936334,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 11:00-21:00; PH open","website":"https://www.zabka.pl/znajdz-sklep/ID06815-koronowo-pl-zwyciestwa-17/"}],
+["n904989557",53.3064,17.945566,{"name":"Pizzeria Wenecja","amenity":"restaurant"}],
+["w657426510",53.314513,17.929955,{"name":"Restauracja Diabelski Młyn","amenity":"restaurant","addr:street":"Nakielska","addr:housenumber":"11"}],
+["w704250355",53.309948,17.942194,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 10:00-18:00","website":"https://www.zabka.pl/znajdz-sklep/ID05711-koronowo-witosa-1k/"}],
+["w704369421",53.309513,17.94202,{"name":"Mchicken Koronowo","amenity":"fast_food","cuisine":"burger;kebab","opening_hours":"Mo-Tu 11:00-22:00, Fr-Sa 11:00-23:00; Su 12:00-22:00","phone":"+48 536 475 949","website":"https://www.mchicken.pl/"}],
+["w706119537",53.308855,17.941737,{"name":"Bystro Bar","amenity":"fast_food","phone":"+48 790 441 442","website":"https://bystrobar.pl/","outdoor_seating":"yes"}],
+["w810466124",53.320845,17.926297,{"name":"Browar Regionalny Koronowo","craft":"brewery","addr:street":"Fabryczna","addr:housenumber":"6"}],
+["w810466505",53.320926,17.926282,{"name":"Sklep firmowy","shop":"alcohol","addr:street":"Fabryczna","addr:housenumber":"6"}]
+]

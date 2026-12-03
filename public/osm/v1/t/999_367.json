@@ -1,0 +1,12 @@
+[
+["a738690296",49.984014,18.397861,{"name":"Rancho Western","amenity":"restaurant","opening_hours":"Mo-Fr 15:00-21:00; Sa,Su 12:00-21:00","phone":"+48 782 327 890","website":"https://facebook.com/rancho.western.1/","addr:street":"Bełsznicka","addr:housenumber":"29b"}],
+["a740674056",49.989551,18.351491,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID02077-rogow-raciborska-56/","addr:street":"Raciborska","addr:housenumber":"56"}],
+["a783236286",49.96181,18.388269,{"name":"Mirjana","amenity":"restaurant","phone":"+48 4511 847","website":"http://mirjana.pl","addr:street":"Raciborska","addr:housenumber":"63"}],
+["n1387202605",49.988397,18.362188,{"name":"Park Leśny","amenity":"restaurant"}],
+["n2102731195",49.959446,18.39607,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID03198-gorzyce-ul-raciborska-32/","addr:street":"Raciborska","addr:housenumber":"32"}],
+["n2283032071",49.958876,18.398046,{"name":"Kaman","amenity":"restaurant","cuisine":"pizza","phone":"+48 32 451 40 97"}],
+["n9524058283",49.978701,18.362593,{"name":"Dom przyjęć \"Diament\"","amenity":"restaurant","addr:street":"Raciborska","addr:housenumber":"45"}],
+["w369345148",49.984014,18.397861,{"name":"Rancho Western","amenity":"restaurant","opening_hours":"Mo-Fr 15:00-21:00; Sa,Su 12:00-21:00","phone":"+48 782 327 890","website":"https://facebook.com/rancho.western.1/","addr:street":"Bełsznicka","addr:housenumber":"29b"}],
+["w370337028",49.989551,18.351491,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID02077-rogow-raciborska-56/","addr:street":"Raciborska","addr:housenumber":"56"}],
+["w391618143",49.96181,18.388269,{"name":"Mirjana","amenity":"restaurant","phone":"+48 4511 847","website":"http://mirjana.pl","addr:street":"Raciborska","addr:housenumber":"63"}]
+]

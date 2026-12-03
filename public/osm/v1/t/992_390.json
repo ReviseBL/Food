@@ -1,0 +1,12 @@
+[
+["a528632934",49.625406,19.528884,{"name":"Karczma „Dzika Chata”","operator":"F.H.U. Styrnol Witold Budzowski","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su,PH 11:00-21:00","website":"http://dzikachata.com","addr:housenumber":"2035","addr:place":"Zawoja"}],
+["a528635532",49.631913,19.528723,{"name":"Karczma \" Tabakowy Chodnik\"","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 11:00-21:00","website":"https://karczma-tabakowy-chodnik.business.site/","addr:housenumber":"1822","addr:place":"Zawoja"}],
+["a529249118",49.64024,19.546933,{"name":"Pstrąg Zawojski","amenity":"restaurant","addr:housenumber":"1346A","addr:place":"Zawoja"}],
+["n1863529097",49.624302,19.518918,{"name":"Fantazja","amenity":"pub","opening_hours":"Mo-Su 19:00+"}],
+["n1863529100",49.631148,19.522116,{"name":"Jawor","amenity":"restaurant","cuisine":"regional","website":"https://www.pensjonat-jawor.pl/pl-restauracja.html"}],
+["n1863529124",49.624256,19.518879,{"name":"Pizzeria Fantazja","amenity":"fast_food","cuisine":"pizza","opening_hours":"Mo-Sa 12:00-22:00; Su 11:00-22:00","contact:phone":"+48 518647790"}],
+["n9083759870",49.637891,19.532727,{"name":"Obłędny Bycek","amenity":"fast_food","cuisine":"burger","opening_hours":"Tu-Fr 11:00-20:00; Sa, Su 10:00-21:00","outdoor_seating":"yes"}],
+["w264316467",49.625406,19.528884,{"name":"Karczma „Dzika Chata”","operator":"F.H.U. Styrnol Witold Budzowski","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su,PH 11:00-21:00","website":"http://dzikachata.com","addr:housenumber":"2035","addr:place":"Zawoja"}],
+["w264317766",49.631913,19.528723,{"name":"Karczma \" Tabakowy Chodnik\"","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 11:00-21:00","website":"https://karczma-tabakowy-chodnik.business.site/","addr:housenumber":"1822","addr:place":"Zawoja"}],
+["w264624559",49.64024,19.546933,{"name":"Pstrąg Zawojski","amenity":"restaurant","addr:housenumber":"1346A","addr:place":"Zawoja"}]
+]

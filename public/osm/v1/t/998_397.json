@@ -1,0 +1,21 @@
+[
+["a1358437116",49.943951,19.878789,{"name":"Grand House","amenity":"restaurant","website":"https://grand-house.pl/","addr:housenumber":"100","addr:place":"Osiedle Parkowe Wzgórze"}],
+["a1809726974",49.947999,19.88821,{"name":"Sztos Pizzeria","amenity":"restaurant","cuisine":"pizza","opening_hours":"Su-Th 11:00-20:45; Fr-Sa 11:00-21:45","phone":"+48 12 381 82 01","website":"https://www.pizza-sztos.pl/","addr:street":"Krakowska","addr:housenumber":"20"}],
+["a2689140902",49.948849,19.888795,{"name":"Popeyes","brand":"Popeyes","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 08:00-00:00","phone":"+48 509 671 730","website":"https://www.popeyeschicken.pl/"}],
+["a2697348068",49.944742,19.883924,{"name":"Shot market","shop":"alcohol"}],
+["a2758622820",49.942951,19.884648,{"name":"Stara Portiernia Pierogarnia","amenity":"fast_food"}],
+["a699101390",49.949001,19.889666,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Fr 00:00-01:00,05:00-24:00; Sa-Su 00:00-04:00,05:00-24:00","contact:phone":"+48 694495941","website":"https://mcdonalds.pl/restauracje/malopolskie/mogilany/mogilany-ul-krakowska-24a","addr:street":"Krakowska","addr:housenumber":"24A","outdoor_seating":"yes"}],
+["a783495992",49.904865,19.869264,{"name":"Nowina","amenity":"restaurant","cuisine":"regional","phone":"+48122737715","website":"https://restauracja-nowina.pl/","addr:street":"Głogoczów","addr:housenumber":"1"}],
+["n12771975586",49.946684,19.886917,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 09:00-21:00","website":"https://www.zabka.pl/znajdz-sklep/ID0A880-mogilany-ul-krakowska-31/"}],
+["n12772101225",49.942724,19.884948,{"name":"Mogilanka","amenity":"cafe","opening_hours":"Mo-Sa 09:00-18:00; Su 10:00-18:00","website":"https://www.facebook.com/KawiarniaMogilanka/"}],
+["n2823523779",49.915653,19.873829,{"name":"Trawa Cytrynowa","amenity":"restaurant","addr:housenumber":"434","addr:place":"Głogoczów"}],
+["n555405289",49.902628,19.870768,{"name":"Chłopskie Jadło","amenity":"restaurant","cuisine":"polish","addr:housenumber":"196","addr:place":"Głogoczów"}],
+["n555663562",49.94901,19.889662,{"name":"McCafé","brand":"McCafé","amenity":"cafe","cuisine":"coffee_shop","opening_hours":"24/7","website":"https://mcdonalds.pl/restauracje/malopolskie/mogilany/mogilany-ul-krakowska-24a","outdoor_seating":"yes"}],
+["w1344570451",49.948849,19.888795,{"name":"Popeyes","brand":"Popeyes","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 08:00-00:00","phone":"+48 509 671 730","website":"https://www.popeyeschicken.pl/"}],
+["w1348674034",49.944742,19.883924,{"name":"Shot market","shop":"alcohol"}],
+["w1379311410",49.942951,19.884648,{"name":"Stara Portiernia Pierogarnia","amenity":"fast_food"}],
+["w349550695",49.949001,19.889666,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Fr 00:00-01:00,05:00-24:00; Sa-Su 00:00-04:00,05:00-24:00","contact:phone":"+48 694495941","website":"https://mcdonalds.pl/restauracje/malopolskie/mogilany/mogilany-ul-krakowska-24a","addr:street":"Krakowska","addr:housenumber":"24A","outdoor_seating":"yes"}],
+["w391747996",49.904865,19.869264,{"name":"Nowina","amenity":"restaurant","cuisine":"regional","phone":"+48122737715","website":"https://restauracja-nowina.pl/","addr:street":"Głogoczów","addr:housenumber":"1"}],
+["w679218558",49.943951,19.878789,{"name":"Grand House","amenity":"restaurant","website":"https://grand-house.pl/","addr:housenumber":"100","addr:place":"Osiedle Parkowe Wzgórze"}],
+["w904863487",49.947999,19.88821,{"name":"Sztos Pizzeria","amenity":"restaurant","cuisine":"pizza","opening_hours":"Su-Th 11:00-20:45; Fr-Sa 11:00-21:45","phone":"+48 12 381 82 01","website":"https://www.pizza-sztos.pl/","addr:street":"Krakowska","addr:housenumber":"20"}]
+]

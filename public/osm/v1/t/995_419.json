@@ -1,0 +1,14 @@
+[
+["a626213982",49.783213,20.965575,{"name":"Smakosz","amenity":"restaurant","phone":"+48 14 651 00 52","addr:street":"Krynicka","addr:housenumber":"33"}],
+["a629387368",49.784881,20.962654,{"name":"Zajazd \"Relax\"","amenity":"restaurant","phone":"+48 14 651 02 80","website":"https://www.zajazdrelax.pl/","addr:street":"Jana Brońka","addr:housenumber":"6"}],
+["a727592530",49.784462,20.973717,{"name":"Restauracja Pod Wodospadem","amenity":"restaurant"}],
+["n10591376348",49.786333,20.97382,{"name":"Spiżarnia w Ratuszu","amenity":"restaurant","opening_hours":"Mo-Sa 09:00-21:00; Su 12:00-21:00"}],
+["n13442495528",49.785567,20.973354,{"name":"Żabka","operator":"Żabka","shop":"supermarket","opening_hours":"Mo-Sa 06:00-23:00; Su 08:00-21:00","addr:street":"Rynek","addr:housenumber":"22"}],
+["n4315165550",49.76285,20.966522,{"name":"Spiżarnia","amenity":"restaurant"}],
+["n639326055",49.776564,20.964328,{"name":"Bar pod Grunwaldem","amenity":"restaurant"}],
+["n8789679573",49.785184,20.967131,{"name":"Burgerownia","amenity":"fast_food","cuisine":"burger;pizza","phone":"+48 14 651 00 47","outdoor_seating":"yes"}],
+["n9595231834",49.789078,20.973394,{"name":"Pizzeria \"Siciliana\"","amenity":"fast_food","phone":"+48 14 677 29 80","addr:street":"3 Maja"}],
+["w313106991",49.783213,20.965575,{"name":"Smakosz","amenity":"restaurant","phone":"+48 14 651 00 52","addr:street":"Krynicka","addr:housenumber":"33"}],
+["w314693684",49.784881,20.962654,{"name":"Zajazd \"Relax\"","amenity":"restaurant","phone":"+48 14 651 02 80","website":"https://www.zajazdrelax.pl/","addr:street":"Jana Brońka","addr:housenumber":"6"}],
+["w363796265",49.784462,20.973717,{"name":"Restauracja Pod Wodospadem","amenity":"restaurant"}]
+]

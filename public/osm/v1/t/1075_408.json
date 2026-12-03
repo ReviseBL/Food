@@ -1,0 +1,22 @@
+[
+["a1447711092",53.789591,20.444468,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID02644-olsztyn-ul-baltycka-18a/"}],
+["a2511353952",53.789371,20.444548,{"name":"Kebab Super King","amenity":"fast_food","cuisine":"kebab","addr:street":"Bałtycka","addr:housenumber":"18","outdoor_seating":"no"}],
+["a2626136426",53.769218,20.417319,{"name":"Restauracja Patio36","amenity":"restaurant","cuisine":"italian","opening_hours":"12:00-21:00","phone":"+48 690 932 223","website":"https://patio36.com/","addr:street":"Sielska","addr:housenumber":"36D","outdoor_seating":"yes"}],
+["a318983602",53.790798,20.439922,{"name":"Da Alessandro","amenity":"restaurant","cuisine":"pizza","opening_hours":"Su-Th 12:00-20:00; Fr-Sa 12:00-21:00","addr:street":"Bałtycka","addr:housenumber":"47"}],
+["a391645032",53.781328,20.449363,{"name":"Tiffi","amenity":"restaurant","addr:street":"Żeglarska","addr:housenumber":"7"}],
+["a966349576",53.762432,20.425527,{"name":"ToTo Sushi","amenity":"restaurant","cuisine":"sushi","contact:phone":"+48737887307"}],
+["n12106846810",53.799998,20.43737,{"name":"Sapore Mio!","amenity":"restaurant","cuisine":"pizza","website":"https://www.saporemio.pl/"}],
+["n1579915775",53.76566,20.429543,{"name":"Pizza Napoli","amenity":"fast_food","cuisine":"pizza","opening_hours":"Mo-Sa 12:00-21:00","website":"https://www.pizzanapoli.pl/","addr:street":"Żytnia","addr:housenumber":"70h"}],
+["n2861529768",53.797797,20.426439,{"name":"Pirat","amenity":"restaurant"}],
+["n2861529769",53.796303,20.429066,{"name":"Kur","amenity":"restaurant"}],
+["n3158964721",53.777605,20.449309,{"name":"Plankton","amenity":"restaurant","opening_hours":"Mo-Su 08:00-21:00"}],
+["n4758452510",53.76493,20.418864,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"06:00-23:00","addr:street":"Rolna","addr:housenumber":"109B"}],
+["n4759273479",53.778751,20.42536,{"name":"Słoneczna Przystań","amenity":"restaurant"}],
+["n5993807533",53.765538,20.427806,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00"}],
+["w1255676976",53.789371,20.444548,{"name":"Kebab Super King","amenity":"fast_food","cuisine":"kebab","addr:street":"Bałtycka","addr:housenumber":"18","outdoor_seating":"no"}],
+["w1313068213",53.769218,20.417319,{"name":"Restauracja Patio36","amenity":"restaurant","cuisine":"italian","opening_hours":"12:00-21:00","phone":"+48 690 932 223","website":"https://patio36.com/","addr:street":"Sielska","addr:housenumber":"36D","outdoor_seating":"yes"}],
+["w159491801",53.790798,20.439922,{"name":"Da Alessandro","amenity":"restaurant","cuisine":"pizza","opening_hours":"Su-Th 12:00-20:00; Fr-Sa 12:00-21:00","addr:street":"Bałtycka","addr:housenumber":"47"}],
+["w195822516",53.781328,20.449363,{"name":"Tiffi","amenity":"restaurant","addr:street":"Żeglarska","addr:housenumber":"7"}],
+["w483174788",53.762432,20.425527,{"name":"ToTo Sushi","amenity":"restaurant","cuisine":"sushi","contact:phone":"+48737887307"}],
+["w723855546",53.789591,20.444468,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID02644-olsztyn-ul-baltycka-18a/"}]
+]

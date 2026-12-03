@@ -1,0 +1,10 @@
+[
+["a1380866624",49.83785,19.962577,{"name":"Restauracja Spontiusz","amenity":"restaurant","cuisine":"polish;traditional","opening_hours":"24/7","phone":"+48 882 083 793","website":"https://restauracjaspontiusz.pl/","addr:street":"Juliusza Słowackiego","addr:housenumber":"112"}],
+["a702458852",49.836721,19.959791,{"name":"Duo Bis","amenity":"restaurant","cuisine":"regional;polish","opening_hours":"Mo-Su 10:00-18:00","website":"https://www.facebook.com/RestauracjaDuoBis","addr:street":"Juliusza Słowackiego","addr:housenumber":"100"}],
+["a702459058",49.84067,19.96072,{"name":"VIP Sponti","amenity":"restaurant","cuisine":"polish;traditional"}],
+["n11447144264",49.838699,19.976478,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:housenumber":"416","addr:place":"Osieczany"}],
+["n4769647898",49.832425,19.952807,{"name":"Bar Smaczek","amenity":"fast_food"}],
+["w351229426",49.836721,19.959791,{"name":"Duo Bis","amenity":"restaurant","cuisine":"regional;polish","opening_hours":"Mo-Su 10:00-18:00","website":"https://www.facebook.com/RestauracjaDuoBis","addr:street":"Juliusza Słowackiego","addr:housenumber":"100"}],
+["w351229529",49.84067,19.96072,{"name":"VIP Sponti","amenity":"restaurant","cuisine":"polish;traditional"}],
+["w690433312",49.83785,19.962577,{"name":"Restauracja Spontiusz","amenity":"restaurant","cuisine":"polish;traditional","opening_hours":"24/7","phone":"+48 882 083 793","website":"https://restauracjaspontiusz.pl/","addr:street":"Juliusza Słowackiego","addr:housenumber":"112"}]
+]

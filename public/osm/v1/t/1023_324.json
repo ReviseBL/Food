@@ -1,0 +1,10 @@
+[
+["a2129780432",51.199978,16.212994,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 08:00-23:00","phone":"+48 571 420 781","website":"https://kfc.pl/","addr:street":"Generała Władysława Sikorskiego","addr:housenumber":"3"}],
+["n12122717087",51.198686,16.210583,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 10:00-22:00"}],
+["n12285870961",51.199325,16.219392,{"name":"Pierogowa Sielanka z Magdą","amenity":"restaurant","cuisine":"dumplings","phone":"+48 530 291 140"}],
+["n12309772027",51.198669,16.22027,{"name":"Duży Ben","brand":"Duży Ben","shop":"alcohol","mobile":"+48 539 096 051"}],
+["n12309772034",51.198891,16.220542,{"name":"Obiad-owo","amenity":"restaurant","cuisine":"polish","mobile":"+48 533 641 641","website":"https://www.obiadowo.legnica.pl/"}],
+["n5623044522",51.199238,16.219405,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n691671746",51.154526,16.231087,{"name":"Dworek","amenity":"restaurant","cuisine":"polish"}],
+["w1064890216",51.199978,16.212994,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 08:00-23:00","phone":"+48 571 420 781","website":"https://kfc.pl/","addr:street":"Generała Władysława Sikorskiego","addr:housenumber":"3"}]
+]

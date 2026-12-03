@@ -1,0 +1,6 @@
+[
+["a484217634",50.161791,19.175862,{"name":"Zajazd w Lesie","operator":"Black Horse Kotus Grzegorz","amenity":"fast_food","cuisine":"polish","opening_hours":"Mo-Fr 09:00-19:00 Su-Sa 10:00-18:00","mobile":"+48 798 773 797","addr:street":"Imielińska","addr:housenumber":"1","outdoor_seating":"yes"}],
+["a565348680",50.16173,19.175818,{"name":"Zajazd w Lesie","amenity":"fast_food","opening_hours":"Mo-Fr 09:00-19:00; Sa,Su,PH 10:00-19:00","addr:street":"Imielińska","addr:housenumber":"1","outdoor_seating":"yes"}],
+["w242108817",50.161791,19.175862,{"name":"Zajazd w Lesie","operator":"Black Horse Kotus Grzegorz","amenity":"fast_food","cuisine":"polish","opening_hours":"Mo-Fr 09:00-19:00 Su-Sa 10:00-18:00","mobile":"+48 798 773 797","addr:street":"Imielińska","addr:housenumber":"1","outdoor_seating":"yes"}],
+["w282674340",50.16173,19.175818,{"name":"Zajazd w Lesie","amenity":"fast_food","opening_hours":"Mo-Fr 09:00-19:00; Sa,Su,PH 10:00-19:00","addr:street":"Imielińska","addr:housenumber":"1","outdoor_seating":"yes"}]
+]

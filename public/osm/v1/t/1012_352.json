@@ -1,0 +1,10 @@
+[
+["a524781148",50.641451,17.630226,{"name":"Hollywood","amenity":"nightclub","addr:street":"Opolska","addr:housenumber":"9"}],
+["n11571012725",50.640381,17.629427,{"name":"Zohaib Kebab Niemodlin","amenity":"fast_food","cuisine":"kebab"}],
+["n11957874249",50.641855,17.620483,{"name":"Restauracja Zamkowa","amenity":"restaurant","opening_hours":"Mo-Th 11:00-21:00; Fr-Sa 11:00-23:00; Su 11:00-21:00","phone":"+48666377266","addr:street":"Rynek","addr:housenumber":"9"}],
+["n12327025688",50.64041,17.626497,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n12328257566",50.642592,17.617555,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n2566090234",50.639275,17.628813,{"name":"Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n2566091596",50.642381,17.620159,{"name":"Primavera","amenity":"restaurant","cuisine":"pizza"}],
+["w262390574",50.641451,17.630226,{"name":"Hollywood","amenity":"nightclub","addr:street":"Opolska","addr:housenumber":"9"}]
+]

@@ -1,0 +1,13 @@
+[
+["a1354910884",50.068908,21.016489,{"name":"Warszawska91","amenity":"restaurant","addr:street":"Warszawska","addr:housenumber":"91"}],
+["a670887322",50.087725,21.000961,{"name":"139 multi club","amenity":"nightclub"}],
+["a670887514",50.08751,21.001055,{"name":"139 multiclub","amenity":"nightclub","addr:housenumber":"242/3","addr:place":"Śmigno"}],
+["a793948234",50.082225,21.02467,{"name":"Bar Bistro","amenity":"fast_food","addr:street":"Tarnowska","addr:housenumber":"4"}],
+["n12674251462",50.058129,21.010904,{"name":"Faraon Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n13241025945",50.082805,21.024751,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n9887052894",50.082713,21.025693,{"name":"Pizzeria AGAPI","amenity":"restaurant","cuisine":"pizza","addr:street":"Henryka Sucharskiego","addr:housenumber":"2"}],
+["w335443661",50.087725,21.000961,{"name":"139 multi club","amenity":"nightclub"}],
+["w335443757",50.08751,21.001055,{"name":"139 multiclub","amenity":"nightclub","addr:housenumber":"242/3","addr:place":"Śmigno"}],
+["w396974117",50.082225,21.02467,{"name":"Bar Bistro","amenity":"fast_food","addr:street":"Tarnowska","addr:housenumber":"4"}],
+["w677455442",50.068908,21.016489,{"name":"Warszawska91","amenity":"restaurant","addr:street":"Warszawska","addr:housenumber":"91"}]
+]

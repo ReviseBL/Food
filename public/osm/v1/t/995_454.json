@@ -1,0 +1,8 @@
+[
+["a1812595776",49.792282,22.722415,{"name":"Pyszne Caffe","amenity":"cafe"}],
+["a776515392",49.78863,22.727061,{"name":"Murowanka","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 10:00-22:00; Su 11:00-22:00","phone":"+48 16 675 71 04","website":"https://restauracjamurowanka.pl/","addr:street":"Węgierska","addr:housenumber":"231a","addr:place":"Ostrów"}],
+["n2423959326",49.782614,22.748356,{"name":"Nad Sanem","amenity":"fast_food"}],
+["n9977957143",49.782594,22.74862,{"name":"Garmażerka","amenity":"fast_food","cuisine":"regional"}],
+["w388257696",49.78863,22.727061,{"name":"Murowanka","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 10:00-22:00; Su 11:00-22:00","phone":"+48 16 675 71 04","website":"https://restauracjamurowanka.pl/","addr:street":"Węgierska","addr:housenumber":"231a","addr:place":"Ostrów"}],
+["w906297888",49.792282,22.722415,{"name":"Pyszne Caffe","amenity":"cafe"}]
+]

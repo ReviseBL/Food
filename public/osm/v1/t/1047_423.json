@@ -1,0 +1,11 @@
+[
+["a2594803296",52.399176,21.197618,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/mazowieckie/ciemne/ciemne-wolominska-85","addr:street":"Wołomińska","addr:housenumber":"85"}],
+["a3101689106",52.399809,21.198064,{"name":"Popeyes","brand":"Popeyes","amenity":"fast_food","cuisine":"chicken","addr:street":"Wołomińska","addr:housenumber":"85"}],
+["a874988370",52.378267,21.151559,{"name":"Zajazd \"Kalwados\"","amenity":"restaurant","website":"https://zajazdkalwados.waw.pl/","addr:street":"Aleja Jana Pawła II","addr:housenumber":"23","outdoor_seating":"yes"}],
+["n10654199760",52.397967,21.167736,{"name":"Basico","amenity":"restaurant","cuisine":"italian;pizza;pasta","opening_hours":"Mo-Th 12:00-22:00; Fr 12:00-23:00; Sa 10:30-23:00; Su 10:30-22:00","phone":"+48 22 599 61 52","website":"https://www.scenacegielnia.pl/restauracja"}],
+["n390308073",52.387181,21.15744,{"name":"Bar 7","amenity":"pub"}],
+["n5890188427",52.386038,21.158033,{"name":"Pizzeria Słupecka","amenity":"restaurant","cuisine":"pizza","addr:street":"Aleja Jana Pawła II","addr:housenumber":"68"}],
+["w1297401648",52.399176,21.197618,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/mazowieckie/ciemne/ciemne-wolominska-85","addr:street":"Wołomińska","addr:housenumber":"85"}],
+["w1550844553",52.399809,21.198064,{"name":"Popeyes","brand":"Popeyes","amenity":"fast_food","cuisine":"chicken","addr:street":"Wołomińska","addr:housenumber":"85"}],
+["w437494185",52.378267,21.151559,{"name":"Zajazd \"Kalwados\"","amenity":"restaurant","website":"https://zajazdkalwados.waw.pl/","addr:street":"Aleja Jana Pawła II","addr:housenumber":"23","outdoor_seating":"yes"}]
+]

@@ -1,0 +1,23 @@
+[
+["a1395666368",54.829674,18.08497,{"name":"Desperados","amenity":"restaurant","cuisine":"pizza","opening_hours":"Su-Th 12:00-20:00; Fr,Sa 12:00-21:00","website":"https://www.debki.pl/desperados-restauracja-debki-884f867","addr:street":"Spacerowa","addr:housenumber":"24","diet:vegetarian":"yes"}],
+["a1398161392",54.833453,18.079061,{"name":"Kontener Dębki","amenity":"bar","website":"https://www.facebook.com/KONTENER.DEBKI"}],
+["a216256168",54.828534,18.087029,{"name":"BAR Holstein","amenity":"restaurant","cuisine":"regional","addr:street":"Morska","addr:housenumber":"2"}],
+["a880419028",54.829965,18.0763,{"name":"Pan Kurczak","amenity":"restaurant","cuisine":"regional;italian;pizza;steak_house;international","addr:street":"Spacerowa","addr:housenumber":"57a","outdoor_seating":"yes"}],
+["n11309033917",54.829253,18.087666,{"name":"Chyba Ryba Bistro","amenity":"restaurant","contact:phone":"+48 514 787 484","website":"https://chyba-ryba-sc.business.site/"}],
+["n4286197380",54.829163,18.090139,{"name":"Obiady domowe u Hani","amenity":"restaurant"}],
+["n4320869397",54.828602,18.090935,{"name":"Wędzone Ryby","operator":"Gospodarstwo Rybackie Dębki","amenity":"fast_food","cuisine":"fish","opening_hours":"Mo-Su 18:00-20:00","addr:street":"Sosnowa"}],
+["n6564354136",54.828819,18.087074,{"name":"u Grubego","amenity":"fast_food","cuisine":"burger","addr:street":"Morska"}],
+["n6564354140",54.829441,18.086008,{"name":"Bar Rybka","amenity":"fast_food","cuisine":"fish_and_chips","addr:street":"Spacerowa"}],
+["n6564354141",54.829299,18.085681,{"name":"Naleśnikarnia","amenity":"restaurant","addr:street":"Spacerowa"}],
+["n6564699764",54.829538,18.08085,{"name":"Kartoflisko","amenity":"restaurant","cuisine":"fish_and_chips","addr:street":"Spacerowa"}],
+["n6565181752",54.830247,18.074731,{"name":"orange Cafe","amenity":"restaurant","cuisine":"regional;fish_and_chips","addr:street":"Spacerowa"}],
+["n6741923952",54.829814,18.088497,{"name":"Smażalnia ryb u Kaszuba","amenity":"restaurant","cuisine":"fish","phone":"+48506439341","website":"https://www.debki.pl/smazalnia-ryb-u-kaszuba-46223bf4"}],
+["n6741936189",54.829528,18.088766,{"name":"Pizzeria La Costa","amenity":"restaurant"}],
+["n6741946913",54.829564,18.088401,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID06330-debki-ul-spacerowa-18/"}],
+["n6749931204",54.829726,18.088491,{"name":"Wędzarnia ryb u Kaszuba","amenity":"restaurant","cuisine":"fish","phone":"+48506439341","website":"https://www.debki.pl/wedzarnia-u-kaszuba-c3ca3d5f"}],
+["n8993363276",54.825352,18.084219,{"name":"Obiady domowe Korab","amenity":"restaurant","cuisine":"polish","addr:street":"Kaczeńcowa","addr:housenumber":"2","outdoor_seating":"yes"}],
+["w108128084",54.828534,18.087029,{"name":"BAR Holstein","amenity":"restaurant","cuisine":"regional","addr:street":"Morska","addr:housenumber":"2"}],
+["w440209514",54.829965,18.0763,{"name":"Pan Kurczak","amenity":"restaurant","cuisine":"regional;italian;pizza;steak_house;international","addr:street":"Spacerowa","addr:housenumber":"57a","outdoor_seating":"yes"}],
+["w697833184",54.829674,18.08497,{"name":"Desperados","amenity":"restaurant","cuisine":"pizza","opening_hours":"Su-Th 12:00-20:00; Fr,Sa 12:00-21:00","website":"https://www.debki.pl/desperados-restauracja-debki-884f867","addr:street":"Spacerowa","addr:housenumber":"24","diet:vegetarian":"yes"}],
+["w699080696",54.833453,18.079061,{"name":"Kontener Dębki","amenity":"bar","website":"https://www.facebook.com/KONTENER.DEBKI"}]
+]

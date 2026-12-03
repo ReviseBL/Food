@@ -1,0 +1,14 @@
+[
+["a747252528",51.396324,16.198994,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["a790670990",51.374672,16.151156,{"name":"Stare Mury","amenity":"restaurant","phone":"+48605919100","website":"https://www.staremury.eu/","addr:street":"Brzozowa","addr:housenumber":"2"}],
+["n13257904966",51.399053,16.199196,{"name":"KawoWiniarnia","amenity":"cafe","opening_hours":"Mo-Th 08:00-22:00; Fr,Sa 08:00-23:00; Su 08:00-22:00"}],
+["n14306834413",51.398842,16.187693,{"name":"Drevny Kocur","amenity":"restaurant","cuisine":"czech"}],
+["n14362299574",51.399279,16.196886,{"name":"Browar Gwarek Taproom & Pizza","amenity":"pub","cuisine":"pizza","opening_hours":"Tu,We,Th 13:00-22:00; Fr,Sa 13:00-00:00; Su 13:00-21:00; Mo off","phone":"+48790 206 255","website":"browargwarek.pl","addr:street":"1-go Maja 3A","brewery":"various;gwarek"}],
+["n1976952753",51.396616,16.194769,{"name":"Dworcowa","amenity":"restaurant"}],
+["n3770683215",51.396334,16.196275,{"name":"Siesta","amenity":"restaurant","cuisine":"pizza"}],
+["n4874602919",51.393216,16.197853,{"name":"Ranczo Lubin","amenity":"restaurant","phone":"+48603999288","website":"http://ranczo-lubin.pl/","addr:street":"Odrodzenia","addr:housenumber":"28b"}],
+["n7310042954",51.380817,16.195515,{"name":"Pizzeria Tutti Santi","amenity":"restaurant","phone":"+48 734 107 208","website":"https://tuttisanti.pl/restauracje/lubin"}],
+["n9879343476",51.380342,16.198001,{"name":"Leśny Zakątek","amenity":"cafe","opening_hours":"Mo-Su 11:00-19:00","outdoor_seating":"yes"}],
+["w373626264",51.396324,16.198994,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["w395335495",51.374672,16.151156,{"name":"Stare Mury","amenity":"restaurant","phone":"+48605919100","website":"https://www.staremury.eu/","addr:street":"Brzozowa","addr:housenumber":"2"}]
+]

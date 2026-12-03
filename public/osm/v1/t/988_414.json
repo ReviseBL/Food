@@ -1,0 +1,12 @@
+[
+["n12047776451",49.437148,20.713141,{"name":"Antalya Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n12126134665",49.440377,20.714762,{"name":"Słodkie Babki","amenity":"cafe","opening_hours":"Mo-Sa 09:30-17:00; Su 10:30-17:00"}],
+["n2825016004",49.440171,20.713704,{"name":"Pod Kasztanami","amenity":"restaurant","opening_hours":"Mo-Fr 09:00-20:00; Sa,Su 09:00-21:00","url":"http://www.pod-kasztanami.com.pl/"}],
+["n3688508774",49.413865,20.716215,{"name":"Bistro Bar","amenity":"cafe","cuisine":"bistro;hot_dog;burger;dessert;chips;coffee_shop","outdoor_seating":"yes"}],
+["n4340791561",49.434789,20.7018,{"name":"Unibar Czercz","amenity":"restaurant","cuisine":"fish;regional;pancake;polish;friture;local","opening_hours":"09:00-20:00","addr:street":"Szczawnicka","addr:housenumber":"40","outdoor_seating":"yes"}],
+["n4344089636",49.445423,20.719443,{"name":"Pijalnia Artystyczna","amenity":"bar"}],
+["n4344107664",49.440369,20.713082,{"name":"Sobieski","amenity":"restaurant"}],
+["n4346296400",49.414478,20.71659,{"name":"Hranica","amenity":"restaurant","cuisine":"regional","opening_hours":"We-Fr 15:00-22:00; Sa,Su 12:00-22:00","phone":"+421 917 784 918","outdoor_seating":"yes"}],
+["n4346296401",49.421423,20.725065,{"name":"Majerzanka","amenity":"restaurant"}],
+["n5058682270",49.404352,20.702463,{"name":"Restaurant u Dietricha","amenity":"restaurant","cuisine":"regional;game;pizza;burger","opening_hours":"Mo-Su 11:00-21:00","phone":"+421 52 439 51 60","outdoor_seating":"yes"}]
+]

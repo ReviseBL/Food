@@ -1,0 +1,18 @@
+[
+["a1356455566",54.596033,18.122708,{"name":"Chata","amenity":"restaurant","addr:street":"Gdańska","addr:housenumber":"2"}],
+["a1365690614",54.595413,18.104498,{"name":"Pizza&Cafe","amenity":"restaurant","addr:street":"Wiejska","addr:housenumber":"29"}],
+["a1372581022",54.553962,18.134031,{"name":"Róża Wiatrów","amenity":"restaurant","addr:street":"Kaszubska","addr:housenumber":"33"}],
+["a1372585740",54.56106,18.139813,{"name":"Słowiczanka","amenity":"restaurant","addr:street":"Dworska","addr:housenumber":"10"}],
+["a877118896",54.561408,18.104333,{"name":"Restauracja Luzińska","amenity":"restaurant","opening_hours":"Tu-Su 12:00-21:00","website":"https://www.restauracjaluzinska.pl/","addr:street":"Kościelna","addr:housenumber":"1"}],
+["a942454998",54.566071,18.106621,{"name":"Sorento","amenity":"fast_food","cuisine":"pizza","addr:street":"3 Maja","addr:housenumber":"4"}],
+["n11942752972",54.568668,18.103907,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID03600-luzino-wilczka-7/"}],
+["n11942752973",54.565647,18.106395,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0D388-luzino-ul-mlynska-6/"}],
+["n12886877399",54.56273,18.10261,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0E148-luzino-ul-narcyzowa-50/"}],
+["n14239936576",54.555161,18.100686,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","addr:street":"Ofiar Stutthofu","addr:housenumber":"49"}],
+["w438559448",54.561408,18.104333,{"name":"Restauracja Luzińska","amenity":"restaurant","opening_hours":"Tu-Su 12:00-21:00","website":"https://www.restauracjaluzinska.pl/","addr:street":"Kościelna","addr:housenumber":"1"}],
+["w471227499",54.566071,18.106621,{"name":"Sorento","amenity":"fast_food","cuisine":"pizza","addr:street":"3 Maja","addr:housenumber":"4"}],
+["w678227783",54.596033,18.122708,{"name":"Chata","amenity":"restaurant","addr:street":"Gdańska","addr:housenumber":"2"}],
+["w682845307",54.595413,18.104498,{"name":"Pizza&Cafe","amenity":"restaurant","addr:street":"Wiejska","addr:housenumber":"29"}],
+["w686290511",54.553962,18.134031,{"name":"Róża Wiatrów","amenity":"restaurant","addr:street":"Kaszubska","addr:housenumber":"33"}],
+["w686292870",54.56106,18.139813,{"name":"Słowiczanka","amenity":"restaurant","addr:street":"Dworska","addr:housenumber":"10"}]
+]

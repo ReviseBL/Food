@@ -1,0 +1,10 @@
+[
+["n10053692797",50.425938,18.127919,{"name":"Żabka","shop":"convenience"}],
+["n10053692798",50.423467,18.123305,{"name":"Żabka","shop":"convenience"}],
+["n10053692799",50.422272,18.122123,{"name":"Żabka","shop":"convenience"}],
+["n10743098653",50.423901,18.125816,{"name":"Kurczak z grilla","amenity":"fast_food"}],
+["n12181001616",50.425457,18.121066,{"name":"Peron","amenity":"restaurant","cuisine":"polish","opening_hours":"We-Su 14:00-22:00","addr:street":"Górna","addr:housenumber":"2"}],
+["n13808119385",50.437458,18.140105,{"name":"Restauracja Bazylia","amenity":"restaurant","opening_hours":"12:00-22:00","phone":"+48 77 484 50 01","website":"https://www.restauracjabazylia","addr:street":"Pionierów","addr:housenumber":"2a"}],
+["n4396000986",50.401507,18.12538,{"name":"Lucio's Jack and Restaurant","amenity":"restaurant"}],
+["n4405181367",50.421596,18.121143,{"name":"Qbryk","amenity":"restaurant"}]
+]

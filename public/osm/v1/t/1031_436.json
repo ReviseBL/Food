@@ -1,0 +1,16 @@
+[
+["a2975222666",51.562347,21.835126,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["a673480670",51.56495,21.840076,{"name":"Zajazd na Towarowej","amenity":"restaurant","addr:street":"Towarowa","addr:housenumber":"5"}],
+["a673497908",51.561279,21.831515,{"name":"Restauracja nad Wisłą","amenity":"restaurant","opening_hours":"Mo-Th 10:00-20:00; Fr 10:00-23:00; Sa 12:00-23:00; Su 13:00-20:00","phone":"+48 503 708 034","website":"https://nad-wisla.pl","addr:street":"15 Pułku Piechoty \"Wilków\"","addr:housenumber":"11a"}],
+["a673957332",51.561635,21.838208,{"name":"Spar","shop":"alcohol","addr:street":"15 Pułku Piechoty \"Wilków\"","addr:housenumber":"8"}],
+["a696027018",51.569749,21.83458,{"name":"Ewex","amenity":"restaurant","addr:street":"Wiślana","addr:housenumber":"58"}],
+["n362753698",51.576833,21.834895,{"name":"Pod Semaforem","amenity":"fast_food","cuisine":"regional","opening_hours":"Mo-Su 10:00-22:00","phone":"+48 509 43 43 13","website":"https://www.facebook.com/Pod-Semaforem-1594100520633749/","addr:street":"Dworcowa"}],
+["n3985251008",51.567941,21.833013,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n6236180631",51.562499,21.836858,{"name":"A  nóż widelec","amenity":"restaurant","opening_hours":"Mo-Fr 11:00-18:00; Sa 11:00-16:00","phone":"+48570303120","website":"http://www.anozwidelec.com.pl","addr:street":"15 Pułku Piechoty \"Wilków\""}],
+["n6639954885",51.577692,21.833657,{"name":"Jagódka","amenity":"fast_food"}],
+["w1487611333",51.562347,21.835126,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["w336740335",51.56495,21.840076,{"name":"Zajazd na Towarowej","amenity":"restaurant","addr:street":"Towarowa","addr:housenumber":"5"}],
+["w336748954",51.561279,21.831515,{"name":"Restauracja nad Wisłą","amenity":"restaurant","opening_hours":"Mo-Th 10:00-20:00; Fr 10:00-23:00; Sa 12:00-23:00; Su 13:00-20:00","phone":"+48 503 708 034","website":"https://nad-wisla.pl","addr:street":"15 Pułku Piechoty \"Wilków\"","addr:housenumber":"11a"}],
+["w336978666",51.561635,21.838208,{"name":"Spar","shop":"alcohol","addr:street":"15 Pułku Piechoty \"Wilków\"","addr:housenumber":"8"}],
+["w348013509",51.569749,21.83458,{"name":"Ewex","amenity":"restaurant","addr:street":"Wiślana","addr:housenumber":"58"}]
+]

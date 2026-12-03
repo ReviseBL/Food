@@ -1,0 +1,13 @@
+[
+["a666813972",52.811546,21.892028,{"name":"Bar WAM","amenity":"bar"}],
+["a668437108",52.800469,21.893783,{"name":"Black Burger","amenity":"restaurant","cuisine":"american;burger","opening_hours":"Mo-Su 02:00-21:00","phone":"+48 889 212 687","website":"https://www.blackburger.pl/","addr:street":"Ludwika Mieczkowskiego","addr:housenumber":"11"}],
+["n11123576525",52.827652,21.880903,{"name":"Usługi Hotelowe 17","amenity":"restaurant","opening_hours":"07:00-22:00","phone":"+48 793 007 117","website":"http://www.uslugihotelowe17.pl","addr:street":"Lubiejewska","addr:housenumber":"158"}],
+["n11894122581",52.800668,21.889161,{"name":"Pierożki ze Stolnicy","amenity":"restaurant","cuisine":"pierogi;polish","opening_hours":"Mo-Fr 10:00-18:00; Sa 10:00-16:00","website":"https://www.facebook.com/PierozkizeStolnicy"}],
+["n11894122582",52.800421,21.888788,{"name":"PORKURATURA kebab & chicken","amenity":"restaurant"}],
+["n1899162596",52.825435,21.884817,{"name":"Bar Przystanek","amenity":"restaurant","opening_hours":"24/7"}],
+["n2892532054",52.80486,21.89874,{"name":"Fajne miejsce Cafe","amenity":"cafe","addr:street":"Tadeusza Kościuszki","addr:housenumber":"34"}],
+["n4938592708",52.821773,21.887059,{"name":"Maxim bar","amenity":"restaurant","opening_hours":"24/7","phone":"+48 29 745 69 09"}],
+["n9893191822",52.835486,21.871788,{"name":"Bar Czynny","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo 12:00-21:00; Tu-Fr 06:00-21:00; Sa-Su 08:00-18:00"}],
+["w333406986",52.811546,21.892028,{"name":"Bar WAM","amenity":"bar"}],
+["w334218554",52.800469,21.893783,{"name":"Black Burger","amenity":"restaurant","cuisine":"american;burger","opening_hours":"Mo-Su 02:00-21:00","phone":"+48 889 212 687","website":"https://www.blackburger.pl/","addr:street":"Ludwika Mieczkowskiego","addr:housenumber":"11"}]
+]

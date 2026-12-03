@@ -1,0 +1,10 @@
+[
+["a1755954726",52.561979,17.609246,{"name":"KFC","brand":"KFC","operator":"KFC","amenity":"fast_food","cuisine":"chicken","website":"https://kfc.pl/main/home/restaurants","addr:street":"Pałucka"}],
+["n11047216512",52.550292,17.6042,{"name":"Biesiadowo","amenity":"restaurant","cuisine":"pizza"}],
+["n1278623430",52.556857,17.609408,{"name":"Dziki Dwór pod Kaczką","amenity":"restaurant","cuisine":"polish;regional","opening_hours":"Mo-Su 12:00-20:00","phone":"+48 607 592 238","website":"https://leolibra.gniezno.pl/","addr:street":"Spichrzowa","addr:housenumber":"1"}],
+["n13340664466",52.587793,17.617359,{"name":"Zajazd przy Kominku","amenity":"restaurant","cuisine":"polish","outdoor_seating":"yes"}],
+["n13456865031",52.550655,17.610976,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n3694149813",52.550596,17.610921,{"name":"Setka","amenity":"bar","outdoor_seating":"yes"}],
+["n7089944785",52.561294,17.612798,{"name":"Greco","amenity":"restaurant","cuisine":"greek"}],
+["w877977363",52.561979,17.609246,{"name":"KFC","brand":"KFC","operator":"KFC","amenity":"fast_food","cuisine":"chicken","website":"https://kfc.pl/main/home/restaurants","addr:street":"Pałucka"}]
+]

@@ -1,0 +1,16 @@
+[
+["a517874210",50.24375,19.158564,{"name":"Club Wygoda","amenity":"fast_food","addr:street":"Wygoda","addr:housenumber":"1"}],
+["a760793518",50.203867,19.152502,{"name":"U kucharza","amenity":"restaurant","addr:street":"Laryska","addr:housenumber":"40"}],
+["n11197342637",50.24202,19.17453,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Su-Fr 06:00-23:00; Sa 09:00-21:00","addr:street":"Biała Przemsza","addr:housenumber":"25"}],
+["n12871853931",50.22865,19.175489,{"name":"Thaiexpress","amenity":"restaurant","cuisine":"vietnamese;fast_food;asian"}],
+["n12871853933",50.228636,19.175715,{"name":"Big Beef Burger","amenity":"fast_food","cuisine":"burger"}],
+["n2194223032",50.218302,19.157395,{"name":"Delikatesy \"Smakołyki\"","amenity":"restaurant","shop":"convenience","opening_hours":"Mo-Fr 07:30-17:30, Sa 07:30-13:00","addr:street":"Generała Jerzego Ziętka","addr:housenumber":"59b"}],
+["n3605802517",50.241205,19.150467,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n3898926748",50.217641,19.15744,{"name":"HOI AN Bar","amenity":"restaurant","cuisine":"asian","addr:street":"Generała Jerzego Ziętka","addr:housenumber":"63B"}],
+["n6537584399",50.217467,19.157521,{"name":"Relax","amenity":"pub","outdoor_seating":"yes"}],
+["n7305634259",50.218517,19.157332,{"name":"KWANT","shop":"alcohol"}],
+["n778540412",50.217035,19.156966,{"name":"Nemrut Kebab","amenity":"fast_food"}],
+["n778574740",50.218463,19.157163,{"name":"Osteria Fenicottero","amenity":"restaurant","website":"https://www.facebook.com/osteriafenicottero/","outdoor_seating":"yes"}],
+["w258937105",50.24375,19.158564,{"name":"Club Wygoda","amenity":"fast_food","addr:street":"Wygoda","addr:housenumber":"1"}],
+["w380396759",50.203867,19.152502,{"name":"U kucharza","amenity":"restaurant","addr:street":"Laryska","addr:housenumber":"40"}]
+]

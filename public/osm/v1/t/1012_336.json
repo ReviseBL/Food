@@ -1,0 +1,7 @@
+[
+["a2456037210",50.607152,16.821479,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Tu 08:00-23:00; We 08:00-00:00; Th-Su 08:00-23:00","phone":"+48225363636","website":"https://kfc.pl/en/restaurants/kfc-zabkowice-slaskie-wroclawska-1395","addr:street":"Wrocławska","addr:housenumber":"31C"}],
+["a370539808",50.646072,16.82864,{"name":"Apollo","amenity":"restaurant","addr:housenumber":"26","addr:place":"Szklary-Huta"}],
+["n13666258710",50.607171,16.821404,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken"}],
+["w1228018605",50.607152,16.821479,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Tu 08:00-23:00; We 08:00-00:00; Th-Su 08:00-23:00","phone":"+48225363636","website":"https://kfc.pl/en/restaurants/kfc-zabkowice-slaskie-wroclawska-1395","addr:street":"Wrocławska","addr:housenumber":"31C"}],
+["w185269904",50.646072,16.82864,{"name":"Apollo","amenity":"restaurant","addr:housenumber":"26","addr:place":"Szklary-Huta"}]
+]

@@ -1,0 +1,10 @@
+[
+["a627147198",52.452103,20.956683,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Modlińska","addr:housenumber":"131B"}],
+["n2125278939",52.452688,20.951025,{"name":"Restauracja Soprano","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 12:00-22:00","phone":"+48 661 707 717","addr:street":"Modlińska","addr:housenumber":"150A"}],
+["n5959810640",52.484616,20.969735,{"name":"Restauracja Mak's","amenity":"restaurant","website":"https://www.warszawianka.pl/","addr:street":"Zegrzyńska","addr:housenumber":"77","diet:vegan":"yes","diet:vegetarian":"yes"}],
+["n5959810660",52.482339,20.966758,{"name":"Restauracja Chata","amenity":"restaurant","opening_hours":"Fr 13:00-22:00; Sa 12:00-22:00; Su 12:00-20:00; Mo-Th off","phone":"+48 22 768 94 61","website":"https://www.warszawianka.pl/kuchnia/restauracja-chata","diet:vegetarian":"yes","outdoor_seating":"garden"}],
+["n5959810703",52.482091,20.96462,{"name":"Yacht Club","amenity":"restaurant","diet:vegetarian":"yes"}],
+["n5959810705",52.484792,20.969928,{"name":"Club 77","amenity":"pub"}],
+["n8742596000",52.452213,20.955918,{"name":"Pizzeria Topolino","amenity":"restaurant","cuisine":"italian;pizza;pasta","contact:phone":"+48 515 800 515","addr:street":"Modlińska","addr:housenumber":"135"}],
+["w313573599",52.452103,20.956683,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Modlińska","addr:housenumber":"131B"}]
+]

@@ -1,0 +1,16 @@
+[
+["a337215666",54.340591,18.352216,{"name":"Karczma Sidło","amenity":"restaurant","cuisine":"polish","phone":"+48 668 525 541","website":"https://www.karczma-sidlo.pl/","addr:street":"Gdańska","addr:housenumber":"72"}],
+["n10300563505",54.347202,18.366254,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID07398-zukowo-ul-gdynska-24a/"}],
+["n10300590629",54.348351,18.367548,{"name":"Pastelowa","amenity":"restaurant","phone":"+48 58 681 84 53","mobile":"+48 783 134 048"}],
+["n10301112417",54.347162,18.365202,{"name":"U Michała","shop":"alcohol"}],
+["n10742925896",54.342173,18.356636,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID05662-zukowo-gdanska-62-lok-a-i-b/"}],
+["n11671638164",54.345165,18.363619,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0C923-zukowo-ul-ksiazat-pomorskich-2f/"}],
+["n12033934104",54.347345,18.365537,{"name":"Kebab Jerusalem","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Fr 10:00-24:00; Sa 00:00-01:00,10:00-24:00; Su 00:00-01:00,10:00-23:00","phone":"+48 729 345 161","website":"https://www.facebook.com/profile.php?id=100039535164543","addr:street":"Gdyńska","addr:housenumber":"39","outdoor_seating":"no"}],
+["n12321101511",54.342056,18.356401,{"name":"Kebab AmAm","amenity":"fast_food","cuisine":"kebab"}],
+["n1765224959",54.341994,18.365555,{"name":"Bar Bistro","amenity":"restaurant"}],
+["n1765234678",54.343076,18.360606,{"name":"Czerwony Widelec","amenity":"restaurant","addr:street":"Gdańska","addr:housenumber":"48A"}],
+["n8073650509",54.342178,18.361638,{"name":"Gryf","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Su 10:00-19:00","phone":"+48 58 681 87 50","website":"https://www.facebook.com/restauracjagryf/"}],
+["n8208397518",54.342219,18.359266,{"name":"Speedy Gonzalez","amenity":"restaurant","cuisine":"burger;kebab;noodle;pasta;mexican;pizza;fish;italian","opening_hours":"Mo-Su 12:00-21:15","phone":"+48 58 681 85 81","website":"https://www.gonzalez.pl/"}],
+["n9125661646",54.342681,18.365207,{"name":"Ideolo","amenity":"restaurant","cuisine":"pizza;pasta;salad;italian","opening_hours":"Mo-Su 12:00-21:30; Fr,Sa 12:00-22:30","phone":"+48 577 700 663","website":"https://ideolo-pizza.pl/","addr:street":"Gdyńska","addr:housenumber":"6"}],
+["w168607833",54.340591,18.352216,{"name":"Karczma Sidło","amenity":"restaurant","cuisine":"polish","phone":"+48 668 525 541","website":"https://www.karczma-sidlo.pl/","addr:street":"Gdańska","addr:housenumber":"72"}]
+]

@@ -1,0 +1,10 @@
+[
+["a437420966",53.388731,19.153976,{"name":"Borys Monopolowy","shop":"alcohol"}],
+["n11973857797",53.388832,19.15404,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n12702937874",53.390506,19.158894,{"name":"Dobry Czas","amenity":"fast_food","cuisine":"burger;pizza;kebab","website":"https://www.facebook.com/profile.php?id=100038994229192","addr:street":"Rynek","addr:housenumber":"10","outdoor_seating":"no"}],
+["n12702937881",53.391971,19.159373,{"name":"Vista","amenity":"restaurant","cuisine":"burger;chicken;pizza","addr:street":"Kolejowa","addr:housenumber":"14","outdoor_seating":"no"}],
+["n13028643593",53.385933,19.155138,{"name":"Stop Cafe","brand":"Stop Cafe","amenity":"cafe","cuisine":"coffee_shop","opening_hours":"24/7","website":"https://stopcafe.pl/","addr:street":"Grudziądzka","addr:housenumber":"33","diet:vegan":"yes","diet:vegetarian":"yes","outdoor_seating":"no"}],
+["n13059974041",53.389063,19.154598,{"name":"Kebab Wielki","amenity":"fast_food","cuisine":"kebab"}],
+["n2279380501",53.391089,19.154957,{"name":"Kebab Budka","amenity":"fast_food","cuisine":"kebab"}],
+["w218710483",53.388731,19.153976,{"name":"Borys Monopolowy","shop":"alcohol"}]
+]

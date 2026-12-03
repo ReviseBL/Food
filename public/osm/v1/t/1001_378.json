@@ -1,0 +1,15 @@
+[
+["a583960810",50.05913,18.933913,{"name":"Pod Sikorką","amenity":"restaurant","cuisine":"regional","addr:street":"Centralna","addr:housenumber":"1","microbrewery":"no"}],
+["a627749790",50.05471,18.949423,{"name":"Karczma Tatrzańska","amenity":"restaurant","cuisine":"regional","addr:street":"Beskidzka","addr:housenumber":"5","outdoor_seating":"yes"}],
+["a656047722",50.067031,18.917274,{"name":"Dom Przyjęć Okolicznościowych \"Olimpia\"","amenity":"restaurant","phone":"+48 32 2188685","addr:street":"Żołędziowa","addr:housenumber":"6"}],
+["n11190815456",50.058413,18.928093,{"name":"Drink Bar U Adama","amenity":"biergarten","opening_hours":"Sa 12:00-23:00; Su 12:00-22:00; Mo-Th 14:00-22:00; Fr 14:00-23:00"}],
+["n11191194360",50.058376,18.928169,{"name":"Drink Bar u Adama","amenity":"pub"}],
+["n11191194361",50.056059,18.935956,{"name":"Karmelove","amenity":"cafe"}],
+["n11948275560",50.059706,18.933659,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n11948275561",50.059703,18.933539,{"name":"Pod Zegarem","amenity":"restaurant"}],
+["n12189761856",50.06167,18.922585,{"name":"Cug do pizzy","amenity":"fast_food","cuisine":"pizza","opening_hours":"Mo off; Tu-Th 12:00-20:00; Fr-Sa 12:00-21:00; Su 12:00-20:00","phone":"+48 789 572 650","website":"https://cugdopizzy.pl/","addr:street":"Leśników","addr:housenumber":"3","outdoor_seating":"yes"}],
+["n12685366598",50.064482,18.92106,{"name":"Kobiórska Dartownia","amenity":"pub","opening_hours":"Tu-Th 12:00-22:00; Fr,Sa 11:00-00:00; Su 11:00-23:00","phone":"+48 453202401","website":"https://dartownia.pl/","addr:street":"Centralna","addr:housenumber":"117"}],
+["w291980405",50.05913,18.933913,{"name":"Pod Sikorką","amenity":"restaurant","cuisine":"regional","addr:street":"Centralna","addr:housenumber":"1","microbrewery":"no"}],
+["w313874895",50.05471,18.949423,{"name":"Karczma Tatrzańska","amenity":"restaurant","cuisine":"regional","addr:street":"Beskidzka","addr:housenumber":"5","outdoor_seating":"yes"}],
+["w328023861",50.067031,18.917274,{"name":"Dom Przyjęć Okolicznościowych \"Olimpia\"","amenity":"restaurant","phone":"+48 32 2188685","addr:street":"Żołędziowa","addr:housenumber":"6"}]
+]

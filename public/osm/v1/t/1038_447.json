@@ -1,0 +1,12 @@
+[
+["a878519866",51.926055,22.365612,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 07:00-23:00","website":"https://mcdonalds.pl/restauracje/lubelskie/lukow/lukow-warszawska-84","addr:street":"Warszawska","addr:housenumber":"84"}],
+["n11422412626",51.935086,22.379749,{"name":"Inumazu","amenity":"restaurant","cuisine":"thai;sushi","opening_hours":"Mo-Th,Su 12:00-21:00; Fr-Sa 12:00-22:00"}],
+["n11422489874",51.926512,22.382073,{"name":"Coffee Room","amenity":"cafe","opening_hours":"Mo-Fr 09:00-19:00; Sa 11:00-19:00; Su 12:30-19:00"}],
+["n13831236595",51.938386,22.384929,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n2759381100",51.925972,22.369286,{"name":"Da Grasso","amenity":"restaurant","addr:street":"Warszawska","addr:housenumber":"64"}],
+["n5008771622",51.91829,22.373832,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl","addr:street":"Kiernickich","addr:housenumber":"12"}],
+["n6290785386",51.932146,22.378765,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00"}],
+["n6431328455",51.936685,22.398092,{"name":"Sala bankietowa \"Bajeczna\"","amenity":"restaurant","addr:street":"Międzyrzecka","addr:housenumber":"106"}],
+["n8240196839",51.932458,22.378276,{"name":"Księciunio Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["w439259933",51.926055,22.365612,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 07:00-23:00","website":"https://mcdonalds.pl/restauracje/lubelskie/lukow/lukow-warszawska-84","addr:street":"Warszawska","addr:housenumber":"84"}]
+]

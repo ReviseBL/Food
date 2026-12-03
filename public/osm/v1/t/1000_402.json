@@ -1,0 +1,12 @@
+[
+["a625131500",50.016426,20.139417,{"name":"Bar Taurus","amenity":"fast_food"}],
+["a625131502",50.017772,20.141384,{"name":"Bar Taurus","amenity":"fast_food","opening_hours":"24/7","outdoor_seating":"yes"}],
+["a791474442",50.010362,20.148175,{"name":"Uczta Smaków","amenity":"restaurant","addr:housenumber":"293","addr:place":"Zakrzów"}],
+["n10159728585",50.014968,20.111596,{"name":"Bafra Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n10161492327",50.015025,20.111931,{"name":"Królewska","amenity":"cafe","opening_hours":"Mo-Fr 08:00-18:00; Sa 09:00-18:00; Su 10:00-18:00"}],
+["n2812392750",50.038449,20.147132,{"name":"Nadwiślanka Jazz","amenity":"restaurant","opening_hours":"Mo-Th 11:30-20:00; Fr11:30-21:00; Sa 10:30-21:00; Su 10:30-20:00","phone":"+48 572 376 276","website":"https://nadwislankajazz.pl","addr:street":"Krakowska","addr:housenumber":"46"}],
+["n3100309268",50.014737,20.105172,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00"}],
+["w312565750",50.016426,20.139417,{"name":"Bar Taurus","amenity":"fast_food"}],
+["w312565751",50.017772,20.141384,{"name":"Bar Taurus","amenity":"fast_food","opening_hours":"24/7","outdoor_seating":"yes"}],
+["w395737221",50.010362,20.148175,{"name":"Uczta Smaków","amenity":"restaurant","addr:housenumber":"293","addr:place":"Zakrzów"}]
+]

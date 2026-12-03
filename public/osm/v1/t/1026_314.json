@@ -1,0 +1,13 @@
+[
+["a2416029856",51.306856,15.724844,{"name":"Grill ale Bale","amenity":"restaurant"}],
+["a504485614",51.301702,15.721271,{"name":"Grażka","amenity":"restaurant","addr:housenumber":"118","addr:place":"Szczytnica"}],
+["a504485668",51.303337,15.726837,{"name":"KFC","brand":"KFC","operator":"AmRest","amenity":"fast_food","cuisine":"chicken","addr:housenumber":"1G","addr:place":"Osła"}],
+["a504485670",51.303382,15.725993,{"name":"Arica","amenity":"restaurant"}],
+["a852241256",51.302174,15.726368,{"name":"Bar A4","amenity":"restaurant","addr:housenumber":"1F","addr:place":"Osła"}],
+["n5454010821",51.302706,15.72587,{"name":"Grill Pod Wrzosem","amenity":"restaurant"}],
+["w1208014928",51.306856,15.724844,{"name":"Grill ale Bale","amenity":"restaurant"}],
+["w252242807",51.301702,15.721271,{"name":"Grażka","amenity":"restaurant","addr:housenumber":"118","addr:place":"Szczytnica"}],
+["w252242834",51.303337,15.726837,{"name":"KFC","brand":"KFC","operator":"AmRest","amenity":"fast_food","cuisine":"chicken","addr:housenumber":"1G","addr:place":"Osła"}],
+["w252242835",51.303382,15.725993,{"name":"Arica","amenity":"restaurant"}],
+["w426120628",51.302174,15.726368,{"name":"Bar A4","amenity":"restaurant","addr:housenumber":"1F","addr:place":"Osła"}]
+]

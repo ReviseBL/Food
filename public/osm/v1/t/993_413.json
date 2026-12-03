@@ -1,0 +1,8 @@
+[
+["a1402327170",49.69644,20.659786,{"name":"Bar u Ryby","amenity":"fast_food"}],
+["a721100070",49.671673,20.686672,{"name":"Dom Weselny Alfa","amenity":"restaurant","cuisine":"regional","phone":"+48 18 548 94 99; +48 508 254 382","website":"https://domweselnyalfa.pl/","addr:housenumber":"282","addr:place":"Wielogłowy"}],
+["a855638272",49.675223,20.689878,{"name":"Wiśniowscy - Cukiernia & Restauracja","amenity":"restaurant","addr:housenumber":"303","addr:place":"Wielogłowy"}],
+["w360550035",49.671673,20.686672,{"name":"Dom Weselny Alfa","amenity":"restaurant","cuisine":"regional","phone":"+48 18 548 94 99; +48 508 254 382","website":"https://domweselnyalfa.pl/","addr:housenumber":"282","addr:place":"Wielogłowy"}],
+["w427819136",49.675223,20.689878,{"name":"Wiśniowscy - Cukiernia & Restauracja","amenity":"restaurant","addr:housenumber":"303","addr:place":"Wielogłowy"}],
+["w701163585",49.69644,20.659786,{"name":"Bar u Ryby","amenity":"fast_food"}]
+]

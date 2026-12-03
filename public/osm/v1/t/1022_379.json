@@ -1,0 +1,20 @@
+[
+["a2293518796",51.146533,18.995597,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["a2685068428",51.145598,18.999186,{"name":"Azhir Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["a2726207888",51.141377,18.999897,{"name":"Bongo Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["a703488662",51.147745,18.989935,{"name":"Pizzeria & Restauracja Ricco","amenity":"restaurant","cuisine":"pizza","addr:street":"Henryka Sienkiewicza","addr:housenumber":"1"}],
+["a703729252",51.146351,18.994836,{"name":"La Famiglia","amenity":"restaurant","addr:street":"Tadeusza Kościuszki","addr:housenumber":"66"}],
+["a704719942",51.147545,18.997791,{"name":"Gastro Pajęczno","amenity":"food_court","addr:street":"Wiśniowa","addr:housenumber":"6"}],
+["n12330849319",51.149063,18.987402,{"name":"Bafra Kebab","brand":"Bafra Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n12330849335",51.144169,18.976324,{"name":"Ale Sajgon","amenity":"restaurant","phone":"+48 666112203","addr:street":"Wieluńska","addr:housenumber":"118"}],
+["n12527034435",51.146369,18.995425,{"name":"BUKHARI Spiecy Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n12629164620",51.147692,18.990965,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n12703234603",51.147954,18.990383,{"name":"Kebab BOSS","amenity":"fast_food","cuisine":"kebab"}],
+["n12873561307",51.141209,18.966713,{"name":"Bollywood Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["w1146759398",51.146533,18.995597,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["w1342534214",51.145598,18.999186,{"name":"Azhir Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["w1363103944",51.141377,18.999897,{"name":"Bongo Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["w351744331",51.147745,18.989935,{"name":"Pizzeria & Restauracja Ricco","amenity":"restaurant","cuisine":"pizza","addr:street":"Henryka Sienkiewicza","addr:housenumber":"1"}],
+["w351864626",51.146351,18.994836,{"name":"La Famiglia","amenity":"restaurant","addr:street":"Tadeusza Kościuszki","addr:housenumber":"66"}],
+["w352359971",51.147545,18.997791,{"name":"Gastro Pajęczno","amenity":"food_court","addr:street":"Wiśniowa","addr:housenumber":"6"}]
+]

@@ -1,0 +1,20 @@
+[
+["a1756102858",50.607523,18.482355,{"name":"Szuwarek","amenity":"cafe","cuisine":"ice_cream;cafe;burger","opening_hours":"Tu-Sa 15:00-22:00; Su 15:00-21:00","phone":"+48 512 254 482","website":"https://pl-pl.facebook.com/szuwarek.zawadzkie/","addr:street":"Stawowa","addr:housenumber":"1","outdoor_seating":"yes"}],
+["a724585062",50.614911,18.468688,{"name":"Smakosz","shop":"alcohol","opening_hours":"Mo-Su 10:00-21:00","addr:street":"Opolska","addr:housenumber":"1d"}],
+["a724585092",50.615058,18.467425,{"name":"Flinstones","amenity":"restaurant","cuisine":"pizza","addr:street":"Nowe Osiedle","addr:housenumber":"2a"}],
+["a870077804",50.610385,18.474722,{"name":"Lido","amenity":"restaurant","opening_hours":"Mo-Su 08:00-18:00","addr:street":"Opolska","addr:housenumber":"18a"}],
+["a870077836",50.609684,18.476165,{"name":"Karczma Stodoła","amenity":"restaurant","addr:street":"Dworcowa","addr:housenumber":"12a"}],
+["a870077898",50.609442,18.475627,{"name":"Promil","shop":"alcohol","opening_hours":"Mo-Sa 09:00-23:00; Su 12:00-22:00","addr:street":"Dworcowa","addr:housenumber":"10"}],
+["n10760834143",50.605504,18.485976,{"name":"Pierożek","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Fr 11:00-17:00","phone":"+48 500 041 583","addr:street":"Powstańców Śląskich","addr:housenumber":"3"}],
+["n10760859433",50.603873,18.48644,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n12487275095",50.605089,18.486827,{"name":"Daniels","shop":"alcohol"}],
+["n2124869537",50.643402,18.479533,{"name":"Restauracja „U Tomanów”","amenity":"restaurant","phone":"+48 48343537554","website":"http://www.utomanow.pl","addr:street":"Figla","addr:housenumber":"20"}],
+["n2188405575",50.609599,18.475928,{"name":"Blues Bar Bilard","amenity":"bar","opening_hours":"Su-Th 09:00-17:00, Fr 17:00-03:00","contact:phone":"+48 661 220 936","website":"https://www.bluesbar.pl/","addr:street":"Dworcowa","addr:housenumber":"12a","brewery":"various;zywiec;namyslow"}],
+["n8169119789",50.611661,18.473829,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["w362292531",50.614911,18.468688,{"name":"Smakosz","shop":"alcohol","opening_hours":"Mo-Su 10:00-21:00","addr:street":"Opolska","addr:housenumber":"1d"}],
+["w362292546",50.615058,18.467425,{"name":"Flinstones","amenity":"restaurant","cuisine":"pizza","addr:street":"Nowe Osiedle","addr:housenumber":"2a"}],
+["w435038902",50.610385,18.474722,{"name":"Lido","amenity":"restaurant","opening_hours":"Mo-Su 08:00-18:00","addr:street":"Opolska","addr:housenumber":"18a"}],
+["w435038918",50.609684,18.476165,{"name":"Karczma Stodoła","amenity":"restaurant","addr:street":"Dworcowa","addr:housenumber":"12a"}],
+["w435038949",50.609442,18.475627,{"name":"Promil","shop":"alcohol","opening_hours":"Mo-Sa 09:00-23:00; Su 12:00-22:00","addr:street":"Dworcowa","addr:housenumber":"10"}],
+["w878051429",50.607523,18.482355,{"name":"Szuwarek","amenity":"cafe","cuisine":"ice_cream;cafe;burger","opening_hours":"Tu-Sa 15:00-22:00; Su 15:00-21:00","phone":"+48 512 254 482","website":"https://pl-pl.facebook.com/szuwarek.zawadzkie/","addr:street":"Stawowa","addr:housenumber":"1","outdoor_seating":"yes"}]
+]

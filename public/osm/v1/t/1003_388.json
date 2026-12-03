@@ -1,0 +1,12 @@
+[
+["a671303766",50.173552,19.403556,{"name":"Trattoria Mia Nonna","amenity":"restaurant","cuisine":"pizza","phone":"+48 534 550 220","website":"https://mianonna.pl/","addr:street":"Karola Marcinkowskiego","addr:housenumber":"1"}],
+["a702956062",50.19636,19.42666,{"name":"Restauracja Parkowa","amenity":"restaurant","cuisine":"polish","phone":"+48 505 036 017","website":"https://restauracja-parkowa.pl/","addr:street":"Grunwaldzka","addr:housenumber":"95"}],
+["a773761678",50.166659,19.446018,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"1 Maja","addr:housenumber":"51"}],
+["a777342122",50.164844,19.444872,{"name":"Restauracja \"Lir\"","amenity":"restaurant","addr:street":"Rafineryjna","addr:housenumber":"8"}],
+["n1780272274",50.151369,19.439812,{"name":"Karczma \"Swojskie Jadło\"","amenity":"restaurant","cuisine":"regional,polish","opening_hours":"Mo-Fr 07:00-24:00","phone":"+48 32 753 51 51","website":"https://www.swojskiejadlo.pl/","addr:street":"Długa","addr:housenumber":"125"}],
+["n3928343605",50.164809,19.444258,{"name":"Aqua Sfera","amenity":"cafe","addr:street":"Rafineryjna","addr:housenumber":"10a"}],
+["w335651883",50.173552,19.403556,{"name":"Trattoria Mia Nonna","amenity":"restaurant","cuisine":"pizza","phone":"+48 534 550 220","website":"https://mianonna.pl/","addr:street":"Karola Marcinkowskiego","addr:housenumber":"1"}],
+["w351478031",50.19636,19.42666,{"name":"Restauracja Parkowa","amenity":"restaurant","cuisine":"polish","phone":"+48 505 036 017","website":"https://restauracja-parkowa.pl/","addr:street":"Grunwaldzka","addr:housenumber":"95"}],
+["w386880839",50.166659,19.446018,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"1 Maja","addr:housenumber":"51"}],
+["w388671061",50.164844,19.444872,{"name":"Restauracja \"Lir\"","amenity":"restaurant","addr:street":"Rafineryjna","addr:housenumber":"8"}]
+]

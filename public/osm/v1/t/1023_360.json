@@ -1,0 +1,6 @@
+[
+["a850092030",51.16733,18.004277,{"name":"Pizzeria Seba","amenity":"fast_food","cuisine":"pizza","opening_hours":"Tu,Th,Fr,Sa 15:00-23:00; We,Su 15:00-22:00","phone":"+48 603 863 839","addr:street":"Lipowa","addr:housenumber":"2"}],
+["a850092550",51.169478,18.008473,{"name":"Żabka","shop":"convenience","addr:street":"Jana Pawła II","addr:housenumber":"41"}],
+["w425046015",51.16733,18.004277,{"name":"Pizzeria Seba","amenity":"fast_food","cuisine":"pizza","opening_hours":"Tu,Th,Fr,Sa 15:00-23:00; We,Su 15:00-22:00","phone":"+48 603 863 839","addr:street":"Lipowa","addr:housenumber":"2"}],
+["w425046275",51.169478,18.008473,{"name":"Żabka","shop":"convenience","addr:street":"Jana Pawła II","addr:housenumber":"41"}]
+]

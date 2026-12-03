@@ -1,0 +1,14 @@
+[
+["n10831850765",50.363284,18.76472,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n11160719314",50.365724,18.79757,{"name":"Duży Ben","brand":"Duży Ben","shop":"alcohol"}],
+["n13912391715",50.382531,18.764468,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n2973460656",50.366726,18.796443,{"name":"Komisariat","amenity":"pub","opening_hours":"Mo-Fr 10:00-24:00; Sa,Su 00:00-01:00,10:00-24:00","phone":"+48 537 878 788"}],
+["n3849972696",50.364938,18.796474,{"name":"Tutti Quanti","amenity":"restaurant","cuisine":"pizza","phone":"+48668669614","addr:street":"Kołobrzeska","addr:housenumber":"2"}],
+["n4651388748",50.365434,18.790589,{"name":"Cztery strony świata","amenity":"restaurant","opening_hours":"Mo-Su 12:00-22:00","addr:street":"Budowlana","addr:housenumber":"30B"}],
+["n4651388749",50.365514,18.790657,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00"}],
+["n4651388880",50.365673,18.790886,{"name":"F.H.U POTEMPA","shop":"alcohol","opening_hours":"Mo-Su 07:00-22:00"}],
+["n4651390920",50.365223,18.789198,{"name":"Garmażerka","amenity":"bar","opening_hours":"Mo-Fr 08:00-18:00; Sa 08:00-15:00; Su 10:00-14:00","phone":"+48 501 353 059","addr:street":"Budowlana","addr:housenumber":"2"}],
+["n5614718727",50.393381,18.798968,{"name":"Scena Kulinarna","amenity":"restaurant","opening_hours":"Tu-Fr 13:00-21:00; Sa-Su 12:00-20:00","phone":"+48 667 71 71 76","website":"https://scena-kulinarna.pl/"}],
+["n5902442988",50.365007,18.799694,{"name":"As fit","amenity":"restaurant","cuisine":"regional","addr:street":"Krakowska","addr:housenumber":"48","outdoor_seating":"yes"}],
+["n818912176",50.364074,18.785952,{"name":"Żabka","shop":"convenience"}]
+]

@@ -1,0 +1,6 @@
+[
+["a1991859190",51.834163,20.878188,{"name":"KFC","brand":"KFC","operator":"KFC","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 07:00-24:00","addr:housenumber":"84","addr:place":"Skurów","outdoor_seating":"yes"}],
+["a769095330",51.833303,20.876285,{"name":"U Jakuba","amenity":"restaurant","opening_hours":"Mo-Su 08:00-22:00","phone":"+48 600 052 583","website":"http://www.karczma.com.pl","addr:housenumber":"47","addr:place":"Skurów"}],
+["w384547665",51.833303,20.876285,{"name":"U Jakuba","amenity":"restaurant","opening_hours":"Mo-Su 08:00-22:00","phone":"+48 600 052 583","website":"http://www.karczma.com.pl","addr:housenumber":"47","addr:place":"Skurów"}],
+["w995929595",51.834163,20.878188,{"name":"KFC","brand":"KFC","operator":"KFC","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 07:00-24:00","addr:housenumber":"84","addr:place":"Skurów","outdoor_seating":"yes"}]
+]

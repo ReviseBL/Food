@@ -1,0 +1,19 @@
+[
+["a703395816",50.850675,19.974272,{"name":"Mahir Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n10159712974",50.851239,19.970346,{"name":"MaLajka","amenity":"restaurant"}],
+["n10940787827",50.851838,19.969396,{"name":"Żabka","brand":"Żabka","operator":"Żabka","shop":"convenience","addr:street":"Partyzantów","addr:housenumber":"16"}],
+["n1422213169",50.851871,19.968529,{"name":"Bar Gastronomiczny","amenity":"bar"}],
+["n1422249674",50.850435,19.965352,{"name":"Pizza u Stawki","amenity":"restaurant"}],
+["n1422249692",50.850641,19.966578,{"name":"Halo Pizza","amenity":"restaurant"}],
+["n2560888790",50.851663,19.966037,{"name":"Kebab Souse","amenity":"fast_food","cuisine":"kebab","addr:street":"Plac Wolności","addr:housenumber":"16"}],
+["n2560889847",50.850222,19.971304,{"name":"Zastava Bistro","amenity":"restaurant","addr:street":"Jana Kilińskiego","addr:housenumber":"38"}],
+["n2560890787",50.850939,19.977345,{"name":"Jadłodajnia Renee","amenity":"fast_food","addr:street":"Partyzantów","addr:housenumber":"83"}],
+["n3422754036",50.85111,19.9737,{"name":"Żabka","operator":"Żabka","shop":"supermarket","addr:street":"Partyzantów","addr:housenumber":"36"}],
+["n3422779700",50.85528,19.95982,{"name":"Krówka Polówka","amenity":"restaurant","addr:street":"Henryka Sienkiewicza","addr:housenumber":"54b"}],
+["n4728025594",50.852605,19.959779,{"name":"Żabka","brand":"Żabka","operator":"Żabka","shop":"convenience"}],
+["n7837112876",50.853577,19.96671,{"name":"Pierogarnia Kresowa","amenity":"restaurant"}],
+["n8717721434",50.854046,19.962269,{"name":"Black Diamond Kebab","amenity":"fast_food","cuisine":"kebab","phone":"+48 576 715 600","addr:street":"Henryka Sienkiewicza","addr:housenumber":"31"}],
+["n8829874727",50.850674,19.97425,{"name":"ARda Kebab","amenity":"fast_food","cuisine":"kebab","addr:street":"Plac Majora Mieczysława Tarchalskiego","addr:housenumber":"3"}],
+["n8829874739",50.850387,19.96761,{"name":"Restauracja Kameralna","amenity":"restaurant","addr:street":"Adama Mickiewicza","addr:housenumber":"16"}],
+["w351697908",50.850675,19.974272,{"name":"Mahir Kebab","amenity":"fast_food","cuisine":"kebab"}]
+]

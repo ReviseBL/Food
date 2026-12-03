@@ -1,0 +1,12 @@
+[
+["a572892906",49.933599,18.799052,{"name":"Pustelnik","amenity":"restaurant","phone":"+48 32 448 38 45","website":"http://www.pustelnik.com.pl","addr:street":"Pawia","addr:housenumber":"10"}],
+["n11207467679",49.91606,18.764827,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","addr:street":"Stanisława Łuczkiewicza","addr:housenumber":"5"}],
+["n13432298782",49.905951,18.775745,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 08:00-20:00","addr:street":"Bielska","addr:housenumber":"24"}],
+["n1439322276",49.917396,18.76341,{"name":"Strumienianka","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Sa 10:00-23:00, Su 11:00-23:00","addr:street":"Rynek","addr:housenumber":"10","outdoor_seating":"yes"}],
+["n1825340568",49.917407,18.763538,{"name":"Alkohole świata","shop":"alcohol","addr:street":"Rynek","addr:housenumber":"11"}],
+["n4013604006",49.915946,18.759728,{"name":"Amore Mio Restaurant & Pizza","amenity":"restaurant","phone":"+48 508 570 740","website":"https://www.facebook.com/Amore-Mio-Restaurant-Pizza-103438921984691/?ref=py_c","addr:street":"1 Maja","addr:housenumber":"15"}],
+["n4013604029",49.916227,18.760113,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID02670-strumien-ul-1-go-maja-13/","addr:street":"1 Maja"}],
+["n6367321544",49.921616,18.774942,{"name":"Wiktoria","amenity":"restaurant","cuisine":"pizza;kebab","opening_hours":"Mo off; Tu-Th 16:00-21:00; Fr 15:00-21:00; Sa-Su 12:00-21:00","phone":"+48 519 824 706","website":"https://www.facebook.com/pages/category/Restaurant/Wiktoria-1087421438003380/","addr:street":"Księdza Józefa Londzina","outdoor_seating":"yes"}],
+["n9577138201",49.916519,18.761346,{"name":"Cukiernia „u Szostka”","amenity":"cafe","outdoor_seating":"no"}],
+["w286446453",49.933599,18.799052,{"name":"Pustelnik","amenity":"restaurant","phone":"+48 32 448 38 45","website":"http://www.pustelnik.com.pl","addr:street":"Pawia","addr:housenumber":"10"}]
+]

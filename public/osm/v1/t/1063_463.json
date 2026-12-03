@@ -1,0 +1,22 @@
+[
+["a3075151252",53.151522,23.170737,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"06:00-24:00","phone":"+48 780 796 393","website":"https://mcdonalds.pl/restauracje/podlaskie/bialystok/bialystok-ul-gen-wladyslawa-andersa-34/","addr:street":"Generała Władysława Andersa","addr:housenumber":"34"}],
+["a474175586",53.18208,23.152688,{"name":"Folwark Nadawki","amenity":"restaurant","cuisine":"regional","addr:street":"Nadawki","addr:housenumber":"23"}],
+["a597350002",53.15486,23.186509,{"name":"Smakosz","amenity":"restaurant","cuisine":"regional","addr:street":"Łącznikowa","addr:housenumber":"42"}],
+["a599366426",53.160631,23.186945,{"name":"Magnolia. Sala bankietowa","amenity":"restaurant","addr:street":"Władysława Wysockiego","addr:housenumber":"88"}],
+["n11123987245",53.150659,23.187564,{"name":"Tomcio Paluch Gastro","amenity":"fast_food","cuisine":"burger;chicken;fish_and_chips;kebab;seafood","opening_hours":"Su 12:00-21:00; Mo-Sa 12:00-22:00","mobile":"+48791249290","website":"https://www.tomciopaluchgastro.pl/","contact:website":"https://www.tomciopaluchgastro.pl/","addr:street":"Władysława Raginisa","addr:housenumber":"5","outdoor_seating":"yes"}],
+["n12252893509",53.162223,23.183343,{"name":"Al.Capone","shop":"alcohol","opening_hours":"Mo-Su 09:00-23:00","phone":"+48 789 054 660","addr:street":"Władysława Wysockiego","addr:housenumber":"67"}],
+["n12280149051",53.162111,23.185168,{"name":"Gorący Trójkąt","amenity":"fast_food","cuisine":"pizza","opening_hours":"Mo-Su 09:00-22:00","mobile":"+48 730 757 505","website":"https://goracytrojkat.pl/","contact:website":"https://goracytrojkat.pl/","addr:street":"Władysława Wysockiego","addr:housenumber":"67"}],
+["n12290233053",53.181746,23.186625,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID06426-wasilkow-ul-bialostocka-104a-lok-u2-i-u6/","addr:street":"Białostocka","addr:housenumber":"104A"}],
+["n12290233054",53.196182,23.199074,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Emilii Plater","addr:housenumber":"2A"}],
+["n14006772398",53.196521,23.190797,{"name":"Na Fali Beach Bar","amenity":"bar","addr:street":"Jurowiecka","addr:housenumber":"37","outdoor_seating":"yes"}],
+["n14289730601",53.150073,23.156955,{"name":"Koku sushi","amenity":"restaurant","cuisine":"sushi","addr:street":"Aleja Tysiąclecia Państwa Polskiego","addr:housenumber":"8B"}],
+["n3098373451",53.163644,23.185977,{"name":"Savona","amenity":"fast_food","addr:street":"Władysława Wysockiego","addr:housenumber":"69"}],
+["n5661758101",53.151186,23.155153,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"Aleja Tysiąclecia Państwa Polskiego","addr:housenumber":"10"}],
+["n6213357079",53.151322,23.156805,{"name":"Cam On","amenity":"restaurant","cuisine":"vietnamese","opening_hours":"Mo-Th 11:00-20:45; Fr 11:00-21:45; Sa 12:00-21:45; Su 12:00-20:45","addr:street":"Kombatantów","addr:housenumber":"18A"}],
+["n8541364140",53.161684,23.199093,{"name":"Restauracja Tatarska HALVA","amenity":"restaurant","cuisine":"balkan;georgian;international;mediterranean;turkish","opening_hours":"Mo-Su 12:00-21:00","mobile":"+48 577 044 833","website":"https://www.pyszne.pl/menu/halva-restauracja-tatarska","contact:website":"https://www.pyszne.pl/menu/halva-restauracja-tatarska","addr:street":"Rycerska","addr:housenumber":"1/O"}],
+["n9376654311",53.155248,23.19995,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID06167-bialystok-ul-trawiasta-10-lok-u2-i-u3/","addr:street":"Trawiasta","addr:housenumber":"10"}],
+["w1537575626",53.151522,23.170737,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"06:00-24:00","phone":"+48 780 796 393","website":"https://mcdonalds.pl/restauracje/podlaskie/bialystok/bialystok-ul-gen-wladyslawa-andersa-34/","addr:street":"Generała Władysława Andersa","addr:housenumber":"34"}],
+["w237087793",53.18208,23.152688,{"name":"Folwark Nadawki","amenity":"restaurant","cuisine":"regional","addr:street":"Nadawki","addr:housenumber":"23"}],
+["w298675001",53.15486,23.186509,{"name":"Smakosz","amenity":"restaurant","cuisine":"regional","addr:street":"Łącznikowa","addr:housenumber":"42"}],
+["w299683213",53.160631,23.186945,{"name":"Magnolia. Sala bankietowa","amenity":"restaurant","addr:street":"Władysława Wysockiego","addr:housenumber":"88"}]
+]

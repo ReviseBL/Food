@@ -1,0 +1,12 @@
+[
+["a878238216",50.612552,17.895066,{"name":"M&W","amenity":"restaurant","cuisine":"pizza"}],
+["a878238234",50.604927,17.893514,{"name":"SAONA","shop":"beverages","phone":"+48 601 954 975","website":"https://www.proszkow.eu/katalog-firm/sklepy-spozywcze/saona-hurtownia-napojow","addr:street":"Opolska","addr:housenumber":"11a"}],
+["n2718723258",50.621896,17.859791,{"name":"Stary Dom","amenity":"restaurant","cuisine":"regional"}],
+["n2718726244",50.617803,17.860987,{"name":"Pizzeria Piramida","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Fr 15:00-21:00; Sa-Su 14:00-22:00","phone":"+48 77 465 41 06","website":"https://www.pizzeria-restauracja-piramida.pl/","addr:street":"Zamkowa","addr:housenumber":"1B"}],
+["n4358324069",50.643053,17.853084,{"name":"Karczma Biesiadna","amenity":"restaurant","phone":"+48 77 464 7450"}],
+["n4367521163",50.611216,17.894995,{"name":"Gościniec pod Różą","amenity":"restaurant"}],
+["n8973992669",50.647587,17.860076,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00"}],
+["n9272850490",50.648296,17.862793,{"name":"Pub Tramonto","amenity":"restaurant","cuisine":"pizza","addr:street":"Ogrodowa","addr:housenumber":"1a","outdoor_seating":"yes"}],
+["w439119108",50.612552,17.895066,{"name":"M&W","amenity":"restaurant","cuisine":"pizza"}],
+["w439119117",50.604927,17.893514,{"name":"SAONA","shop":"beverages","phone":"+48 601 954 975","website":"https://www.proszkow.eu/katalog-firm/sklepy-spozywcze/saona-hurtownia-napojow","addr:street":"Opolska","addr:housenumber":"11a"}]
+]

@@ -1,0 +1,9 @@
+[
+["a1061943728",51.522837,15.215215,{"name":"Kozacka Chata","amenity":"restaurant","cuisine":"regional","opening_hours":"24/7","addr:housenumber":"123","addr:place":"Czyżówek","outdoor_seating":"yes"}],
+["a1493553586",51.522891,15.215427,{"name":"Grill Bar \"U Wacka\"","amenity":"fast_food","cuisine":"polish","outdoor_seating":"yes"}],
+["n11200392524",51.500585,15.201342,{"name":"Pizzeria Da Luca","amenity":"restaurant","cuisine":"pizza","phone":"+48 576 566 368","website":"http://www.facebook.com/103948324734194"}],
+["n13143919057",51.524058,15.214268,{"name":"Rivista","amenity":"restaurant","outdoor_seating":"no"}],
+["n1778290100",51.501867,15.201029,{"name":"Victoria","amenity":"restaurant","cuisine":"pizza","addr:street":"Kazimierza Pułaskiego","addr:housenumber":"24"}],
+["w530971864",51.522837,15.215215,{"name":"Kozacka Chata","amenity":"restaurant","cuisine":"regional","opening_hours":"24/7","addr:housenumber":"123","addr:place":"Czyżówek","outdoor_seating":"yes"}],
+["w746776793",51.522891,15.215427,{"name":"Grill Bar \"U Wacka\"","amenity":"fast_food","cuisine":"polish","outdoor_seating":"yes"}]
+]

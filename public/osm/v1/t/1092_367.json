@@ -1,0 +1,20 @@
+[
+["a2491661028",54.602716,18.357774,{"name":"Pizza i spółka","amenity":"fast_food","cuisine":"pizza","opening_hours":"Tu-Th,Su 12:00-21:00; Fr,Sa 12:00-22:00","addr:street":"Łąkowa","addr:housenumber":"56;54"}],
+["a2492024116",54.611382,18.359421,{"name":"Casa di Paolo","amenity":"restaurant","cuisine":"pizza","phone":"+48 505 394 245","website":"https://casadipaolo.pl/","addr:street":"Topolowa","addr:housenumber":"55"}],
+["a279685228",54.602749,18.357482,{"name":"Delta Kebab","amenity":"fast_food","cuisine":"kebab","addr:street":"Łąkowa","addr:housenumber":"42;44"}],
+["n11622309748",54.609138,18.350113,{"name":"Verona","amenity":"restaurant","cuisine":"pizza","opening_hours":"Su-Th 11:00-21:00; Fr-Sa 11:00-22:00","phone":"+48 58 572 57 20","website":"https://pizzeria-verona.pl"}],
+["n11622968843",54.601906,18.355668,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00","website":"https://www.zabka.pl/znajdz-sklep/ID0D484-reda-ul-spokojna-29/","addr:street":"Spokojna","addr:housenumber":"29A"}],
+["n11669982877",54.603496,18.357568,{"name":"Dobra Strefa","operator":"MOSiR Reda","amenity":"restaurant"}],
+["n11952525381",54.603,18.352509,{"name":"Piknik","amenity":"restaurant","cuisine":"burger;pasta;pizza","opening_hours":"Mo-Su 12:00-22:00","phone":"+48 798 312 432","website":"https://www.bistropiknik.pl/"}],
+["n12176706579",54.602161,18.351755,{"name":"Lays Kebab & Burger","amenity":"fast_food","cuisine":"kebab"}],
+["n12192780864",54.602091,18.350202,{"name":"Bar U Sąsiada","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Fr 10:00-18:00","phone":"+48 796 748 676","website":"https://www.barusasiada.pl/","outdoor_seating":"no"}],
+["n12302408024",54.605446,18.363369,{"name":"Grillwóz","amenity":"fast_food"}],
+["n12886877394",54.645936,18.35298,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0D933-rekowo-gorne-ul-pucka-12/"}],
+["n13730813227",54.603046,18.362995,{"name":"winne pola","craft":"winery"}],
+["n2971997539",54.647894,18.372317,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0E701-polchowo-ul-dworcowa-1/"}],
+["n3506916312",54.603161,18.35484,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID02794-reda-ul-lakowa-35-2/"}],
+["n5265559193",54.60238,18.352497,{"name":"Asia Hoanmy Reda","amenity":"restaurant","cuisine":"asian","opening_hours":"Mo-Su 11:00-21:00","phone":"+48 539 103 586","website":"https://reda.asia-hoanmy.pl","addr:housenumber":"6H"}],
+["w1245830514",54.602716,18.357774,{"name":"Pizza i spółka","amenity":"fast_food","cuisine":"pizza","opening_hours":"Tu-Th,Su 12:00-21:00; Fr,Sa 12:00-22:00","addr:street":"Łąkowa","addr:housenumber":"56;54"}],
+["w1246012058",54.611382,18.359421,{"name":"Casa di Paolo","amenity":"restaurant","cuisine":"pizza","phone":"+48 505 394 245","website":"https://casadipaolo.pl/","addr:street":"Topolowa","addr:housenumber":"55"}],
+["w139842614",54.602749,18.357482,{"name":"Delta Kebab","amenity":"fast_food","cuisine":"kebab","addr:street":"Łąkowa","addr:housenumber":"42;44"}]
+]

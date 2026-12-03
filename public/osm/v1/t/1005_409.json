@@ -1,0 +1,14 @@
+[
+["a654069636",50.278395,20.478503,{"name":"Bajka","amenity":"restaurant","addr:street":"Kolejowa","addr:housenumber":"31"}],
+["a862580532",50.254525,20.46964,{"name":"Zajazd słoneczny","amenity":"restaurant","opening_hours":"Mo-Su 09:00-21:00","phone":"+48 41 352 43 91","addr:housenumber":"133","addr:place":"Donosy"}],
+["n11188998077",50.271322,20.482782,{"name":"Me Thai","amenity":"restaurant","cuisine":"thai;vietnamese"}],
+["n12072358502",50.269411,20.484159,{"name":"GOL Kebab,Kazimierza Wielka","amenity":"fast_food","cuisine":"kebab"}],
+["n12072358581",50.263695,20.492868,{"name":"Dede Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n12072358586",50.264013,20.492137,{"name":"Al.Capone","shop":"alcohol"}],
+["n12072358587",50.264061,20.492562,{"name":"Bajeczka Fast Food","amenity":"bar"}],
+["n12072394214",50.264528,20.493074,{"name":"Fuks. Bistro bar","amenity":"fast_food"}],
+["n12072394215",50.264686,20.493204,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n8846111026",50.268804,20.48467,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Partyzantów","addr:housenumber":"28M"}],
+["w327034818",50.278395,20.478503,{"name":"Bajka","amenity":"restaurant","addr:street":"Kolejowa","addr:housenumber":"31"}],
+["w431290266",50.254525,20.46964,{"name":"Zajazd słoneczny","amenity":"restaurant","opening_hours":"Mo-Su 09:00-21:00","phone":"+48 41 352 43 91","addr:housenumber":"133","addr:place":"Donosy"}]
+]

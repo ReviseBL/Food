@@ -1,0 +1,12 @@
+[
+["a2617623636",50.060758,19.452338,{"name":"Stop Cafe","brand":"Stop Cafe","amenity":"cafe","cuisine":"coffee_shop"}],
+["a671310038",50.098846,19.464548,{"name":"OAZA","amenity":"cafe","phone":"+48 535 811 113","addr:street":"Wita Stwosza","addr:housenumber":"2A","outdoor_seating":"yes"}],
+["a773989364",50.095659,19.461371,{"name":"Pizzeria Puglia","amenity":"restaurant","opening_hours":"Mo off; Tu-We 12:00-21:00; Th off; Fr-Su 12:00-21:00","mobile":"+48 665 646 771","addr:street":"Lipowiecka","addr:housenumber":"36"}],
+["n13061446352",50.06392,19.492098,{"name":"Żabka","brand":"Żabka","operator":"CVC Capital Partners","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00","website":"https://www.zabka.pl/","addr:street":"Krakowska","addr:housenumber":"2"}],
+["n14378652890",50.053798,19.452537,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06: 00-20:30; Su 10:00-18:00","website":"https://www.zabka.pl/","addr:street":"Zatorska","addr:housenumber":"19"}],
+["n2228565735",50.098517,19.463731,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Lipowiecka","addr:housenumber":"6"}],
+["n3172621986",50.063848,19.492319,{"name":"Restauracja \"Gala\"","amenity":"restaurant","cuisine":"pizza;polish","mobile":"+48 793 578 793","website":"http://noclegigala.pl/","addr:street":"Krakowska","addr:housenumber":"2"}],
+["w1308811818",50.060758,19.452338,{"name":"Stop Cafe","brand":"Stop Cafe","amenity":"cafe","cuisine":"coffee_shop"}],
+["w335655019",50.098846,19.464548,{"name":"OAZA","amenity":"cafe","phone":"+48 535 811 113","addr:street":"Wita Stwosza","addr:housenumber":"2A","outdoor_seating":"yes"}],
+["w386994682",50.095659,19.461371,{"name":"Pizzeria Puglia","amenity":"restaurant","opening_hours":"Mo off; Tu-We 12:00-21:00; Th off; Fr-Su 12:00-21:00","mobile":"+48 665 646 771","addr:street":"Lipowiecka","addr:housenumber":"36"}]
+]

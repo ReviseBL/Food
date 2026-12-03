@@ -1,0 +1,16 @@
+[
+["a1683210056",50.84606,19.185794,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su off","addr:street":"Rędzińska","addr:housenumber":"115"}],
+["a1683210354",50.840685,19.175939,{"name":"Forfiter","shop":"alcohol","opening_hours":"24/7","addr:street":"Rędzińska","addr:housenumber":"32/2"}],
+["a2837737174",50.840564,19.175941,{"name":"Yalla Habibi","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 11:00-23:00; Su 14:00-22:00","mobile":"+48 514352896","website":"https://www.facebook.com/KebabHouseWyczerpy","addr:street":"Batalionów Chłopskich","addr:housenumber":"5/1","diet:vegetarian":"yes"}],
+["n10671195062",50.840233,19.172612,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"Rędzińska","addr:housenumber":"14"}],
+["n10671475409",50.838774,19.163471,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Cypriana Kamila Norwida","addr:housenumber":"11/15"}],
+["n10684108416",50.840776,19.175883,{"name":"Czas na kawę","amenity":"cafe","cuisine":"coffee_shop;cake;dessert;pancake;crepe"}],
+["n10702049860",50.840291,19.173821,{"name":"Oberża na rozdrożu","amenity":"restaurant","cuisine":"polish;regional;local","phone":"+48 34 360 41 67; +48 792 590 353","website":"https://www.oberzanarozdrozu.pl/","addr:street":"Rędzińska","addr:housenumber":"24"}],
+["n10891390882",50.840318,19.174154,{"name":"Kurczak z rożna","amenity":"fast_food","cuisine":"chicken"}],
+["n13006694378",50.836598,19.168698,{"name":"Magia Dobrego Smaku","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo,Tu,Th,Fr 11:00-16:00; We 11:30-16:00","mobile":"+48 570997887","website":"https://www.facebook.com/barmagiadobregosmaku/","diet:vegan":"yes","diet:vegetarian":"yes","outdoor_seating":"no"}],
+["n14349895638",50.804124,19.151054,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n7372719326",50.838626,19.158685,{"name":"Pizzeria Sicilia Ristorante","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo off; Tu-Su 14:00-22:00","phone":"+48730347301","website":"http://www.siciliapizzeria.pl/","addr:street":"Warszawska","addr:housenumber":"380"}],
+["w1418868587",50.840564,19.175941,{"name":"Yalla Habibi","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 11:00-23:00; Su 14:00-22:00","mobile":"+48 514352896","website":"https://www.facebook.com/KebabHouseWyczerpy","addr:street":"Batalionów Chłopskich","addr:housenumber":"5/1","diet:vegetarian":"yes"}],
+["w841605028",50.84606,19.185794,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su off","addr:street":"Rędzińska","addr:housenumber":"115"}],
+["w841605177",50.840685,19.175939,{"name":"Forfiter","shop":"alcohol","opening_hours":"24/7","addr:street":"Rędzińska","addr:housenumber":"32/2"}]
+]

@@ -1,0 +1,9 @@
+[
+["a329633774",54.608969,18.495807,{"name":"Lena Grill Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Su-Th 10:30-23:00; Fr 10:30-23:30; Sa 10:30-00:30","phone":"+48 690 605 905","addr:street":"Gdyńska","addr:housenumber":"5"}],
+["a329685598",54.631816,18.49673,{"name":"Przy Molo","amenity":"restaurant","opening_hours":"Mo-Su 12:00-20:00","phone":"+48 58 380 04 25"}],
+["n1350299759",54.608375,18.490438,{"name":"Zacisze","amenity":"pub","addr:street":"Ogrodowa","addr:housenumber":"22"}],
+["n3653865941",54.604847,18.497318,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"\"06:00 - 23:00 pn - sb, 08:00 - 21:00 ndz\"","website":"https://www.zabka.pl/znajdz-sklep/ID04510-mosty-wiazowa-2/"}],
+["n7685506944",54.608337,18.49689,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["w164816887",54.608969,18.495807,{"name":"Lena Grill Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Su-Th 10:30-23:00; Fr 10:30-23:30; Sa 10:30-00:30","phone":"+48 690 605 905","addr:street":"Gdyńska","addr:housenumber":"5"}],
+["w164842799",54.631816,18.49673,{"name":"Przy Molo","amenity":"restaurant","opening_hours":"Mo-Su 12:00-20:00","phone":"+48 58 380 04 25"}]
+]

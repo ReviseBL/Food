@@ -1,0 +1,9 @@
+[
+["a1058872098",53.93404,18.326346,{"name":"Pod Kasztanami","amenity":"restaurant","opening_hours":"Mo-Su 11:00-17:00","phone":"+48 512 391 433","website":"https://www.facebook.com/RestauracjaPodKasztanami/"}],
+["n12138437379",53.934581,18.329072,{"name":"Alko","shop":"alcohol","opening_hours":"Mo-Th 08:00-22:00; Fr-Sa 08:-23:00","addr:street":"Główna","addr:housenumber":"1C"}],
+["n12138437381",53.934031,18.32741,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n12861079960",53.93207,18.336424,{"name":"Döner King Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 11:00-21:00; Su 12:00-21:00","phone":"+48 728 215 102","website":"https://donerkingkebab.pl/zblewo/","outdoor_seating":"yes"}],
+["n3085612086",53.928838,18.315533,{"name":"Bar Szofera","amenity":"fast_food","cuisine":"pizza;kebab;polish","opening_hours":"Mo-Su 10:00-22:00","phone":"+48606294113","addr:street":"Polna","addr:housenumber":"1a"}],
+["n5894512090",53.925496,18.312961,{"name":"Grota Solna","amenity":"restaurant"}],
+["w529436049",53.93404,18.326346,{"name":"Pod Kasztanami","amenity":"restaurant","opening_hours":"Mo-Su 11:00-17:00","phone":"+48 512 391 433","website":"https://www.facebook.com/RestauracjaPodKasztanami/"}]
+]

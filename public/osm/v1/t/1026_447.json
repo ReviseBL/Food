@@ -1,0 +1,16 @@
+[
+["a379739148",51.327788,22.391255,{"name":"Karczma Bida","amenity":"restaurant","cuisine":"polish","opening_hours":"24/7"}],
+["a379741692",51.325553,22.39245,{"name":"Dom Weselny Pestka","amenity":"restaurant","addr:housenumber":"175a","addr:place":"Bogucin"}],
+["a379741746",51.327329,22.396506,{"name":"Dom Weselny Katarzynka II","amenity":"restaurant","addr:housenumber":"199","addr:place":"Bogucin"}],
+["a379741838",51.326572,22.395077,{"name":"Bar Katarzynka","amenity":"restaurant","addr:housenumber":"194","addr:place":"Bogucin"}],
+["a379769652",51.321418,22.387715,{"name":"Dom Weselny KaPaMa","amenity":"restaurant","addr:housenumber":"185","addr:place":"Bogucin"}],
+["a380934520",51.345224,22.363,{"name":"Bistro Podolanka","amenity":"restaurant","opening_hours":"Mo-Sa 06:00-24:00; Su 08:00-24:00","phone":"+48 698 081 555","website":"https://podolanka.bogucin.net/"}],
+["n1838765035",51.326716,22.39253,{"name":"Zajazd Biesiada","amenity":"restaurant"}],
+["n362747039",51.343454,22.368176,{"name":"Restauracja Dwór Bogucin","amenity":"restaurant","cuisine":"pizza;regional;burger;italian","opening_hours":"Mo-Th 12:00-21:00, Fr-Sa 12:00-22:00","website":"https://dworbogucin.pl/"}],
+["w189869574",51.327788,22.391255,{"name":"Karczma Bida","amenity":"restaurant","cuisine":"polish","opening_hours":"24/7"}],
+["w189870846",51.325553,22.39245,{"name":"Dom Weselny Pestka","amenity":"restaurant","addr:housenumber":"175a","addr:place":"Bogucin"}],
+["w189870873",51.327329,22.396506,{"name":"Dom Weselny Katarzynka II","amenity":"restaurant","addr:housenumber":"199","addr:place":"Bogucin"}],
+["w189870919",51.326572,22.395077,{"name":"Bar Katarzynka","amenity":"restaurant","addr:housenumber":"194","addr:place":"Bogucin"}],
+["w189884826",51.321418,22.387715,{"name":"Dom Weselny KaPaMa","amenity":"restaurant","addr:housenumber":"185","addr:place":"Bogucin"}],
+["w190467260",51.345224,22.363,{"name":"Bistro Podolanka","amenity":"restaurant","opening_hours":"Mo-Sa 06:00-24:00; Su 08:00-24:00","phone":"+48 698 081 555","website":"https://podolanka.bogucin.net/"}]
+]

@@ -1,0 +1,5 @@
+[
+["n4358792890",53.914587,19.933698,{"name":"Parkowa","amenity":"restaurant"}],
+["n4578292111",53.910503,19.937565,{"name":"Pizzeria Manufaktura","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th 11:00-21:00; Fr,Sa 11:00-21:45; Su 12:00-21:30","addr:street":"Adama Mickiewicza","addr:housenumber":"46"}],
+["n5584223073",53.913239,19.92914,{"name":"RiccoGusto","amenity":"fast_food","cuisine":"pizza","opening_hours":"Tu-Su 12:00-21:00; Mo 12:00-17:00","phone":"+48500320680","website":"https://facebook.com/pizzeriariccogusto/about/?section=hours&tab=page_info","outdoor_seating":"yes"}]
+]

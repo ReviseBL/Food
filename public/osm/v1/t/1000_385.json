@@ -1,0 +1,9 @@
+[
+["a1632624284",50.037812,19.270404,{"name":"Chemik","amenity":"fast_food"}],
+["a2074163442",50.030818,19.271573,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","addr:street":"Fabryczna","addr:housenumber":"1H"}],
+["n11610979617",50.038092,19.254004,{"name":"Kebab Kingdom","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Su 10:00-00:00","mobile":"+48 579 366 882","addr:street":"Chemików","addr:housenumber":"1A"}],
+["n12304245651",50.01083,19.28149,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Wadowicka"}],
+["n12811817757",50.029824,19.290895,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["w1037081721",50.030818,19.271573,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","addr:street":"Fabryczna","addr:housenumber":"1H"}],
+["w816312142",50.037812,19.270404,{"name":"Chemik","amenity":"fast_food"}]
+]

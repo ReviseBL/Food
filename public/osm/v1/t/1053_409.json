@@ -1,0 +1,7 @@
+[
+["a1598153092",52.692244,20.469855,{"name":"Pizzeria CAPRI","amenity":"restaurant","cuisine":"pizza","addr:street":"Henryka Sienkiewicza","addr:housenumber":"32"}],
+["a1598157034",52.689967,20.468985,{"name":"Bar Przystań","amenity":"restaurant","cuisine":"polish_food","phone":"+48 511 583 420","addr:street":"Nadrzeczna","addr:housenumber":"8"}],
+["n4063046544",52.68584,20.47066,{"name":"Wypożyczalnia kajków i Bar pod Akacjami","amenity":"restaurant","phone":"+48 608 365 418","website":"https://www.eldawkajaki.pl/","addr:street":"Płońska","addr:housenumber":"50"}],
+["w799076546",52.692244,20.469855,{"name":"Pizzeria CAPRI","amenity":"restaurant","cuisine":"pizza","addr:street":"Henryka Sienkiewicza","addr:housenumber":"32"}],
+["w799078517",52.689967,20.468985,{"name":"Bar Przystań","amenity":"restaurant","cuisine":"polish_food","phone":"+48 511 583 420","addr:street":"Nadrzeczna","addr:housenumber":"8"}]
+]

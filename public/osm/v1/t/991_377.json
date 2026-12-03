@@ -1,0 +1,17 @@
+[
+["a1006643614",49.574308,18.894007,{"name":"Zajazd \"Pecio\"","amenity":"restaurant","addr:housenumber":"1216","addr:place":"Istebna","outdoor_seating":"yes"}],
+["a121469450",49.573749,18.893182,{"name":"Pizzeria Werona","amenity":"fast_food","cuisine":"pizza","opening_hours":"Mo-Th 09:00-21:00; Fr-Su 09:00-22:00","addr:housenumber":"1150","addr:place":"Istebna"}],
+["n11205628554",49.565496,18.886253,{"name":"Jam Jam","amenity":"cafe","cuisine":"ice_cream","outdoor_seating":"yes"}],
+["n11205639697",49.566057,18.886444,{"name":"Jam Jam","amenity":"food_court","outdoor_seating":"yes"}],
+["n11914205416",49.564158,18.894012,{"name":"Don Camillo","amenity":"restaurant","cuisine":"pizza","opening_hours":"Tu-Fr 16:00-22:00; Fr-Su 12:00-23:00","phone":"+48 502 416 533"}],
+["n12087174069",49.566648,18.893066,{"name":"Dobra Nasza","amenity":"cafe","cuisine":"cake;coffee_shop;ice_cream;pancake;tea","opening_hours":"Mo-Fr 08:00-18:00; Sa 08:00-20:00; Su 09:00-19:00","phone":"+48 663 277 066","outdoor_seating":"yes"}],
+["n12345915923",49.566025,18.89446,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 10:00-20:00"}],
+["n12561024526",49.563366,18.892969,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n1760095706",49.563503,18.893478,{"name":"Karczma U Ujca","amenity":"restaurant","cuisine":"regional","opening_hours":"08:00-20:00","phone":"+4833 855 60 29","website":"http://www.uujca.pl"}],
+["n1760095749",49.564068,18.893943,{"name":"Złoty Groń","amenity":"pub"}],
+["n2037623069",49.563647,18.897592,{"name":"Leśniczówka","amenity":"restaurant","cuisine":"regional"}],
+["n4423443193",49.57395,18.89965,{"name":"Halniakowy Dwór","amenity":"restaurant","cuisine":"regional","opening_hours":"Sa-Su 00:00-24:00"}],
+["n7115442532",49.577799,18.89653,{"name":"Bukova","amenity":"restaurant","cuisine":"italian","opening_hours":"Mo-Su 12:00-22:00","phone":"+48 608 547 477","website":"https://www.srebrnybucznik.pl/restauracja"}],
+["w503321807",49.574308,18.894007,{"name":"Zajazd \"Pecio\"","amenity":"restaurant","addr:housenumber":"1216","addr:place":"Istebna","outdoor_seating":"yes"}],
+["w60734725",49.573749,18.893182,{"name":"Pizzeria Werona","amenity":"fast_food","cuisine":"pizza","opening_hours":"Mo-Th 09:00-21:00; Fr-Su 09:00-22:00","addr:housenumber":"1150","addr:place":"Istebna"}]
+]

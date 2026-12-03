@@ -1,0 +1,17 @@
+[
+["a1356495346",52.865211,21.096283,{"name":"Sklep u Karola","shop":"alcohol","addr:street":"Generała Kazimierza Pułaskiego","addr:housenumber":"2M"}],
+["a1382801334",52.860276,21.098382,{"name":"Restauracja Manhattan","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th 11:00-22:00,Fr11:00-23:00, Sa 11:00-00:00, Su 12:00-22:00","addr:street":"Armii Krajowej","addr:housenumber":"1"}],
+["a1556017088",52.865555,21.097918,{"name":"Snack Bar","amenity":"fast_food","cuisine":"burger;sandwich;regional","opening_hours":"Mo-Fr 10:00-17:00","phone":"+48 534 644 348"}],
+["a1847060504",52.85227,21.092369,{"name":"To-Tu","amenity":"fast_food","phone":"+48 604 509 241","addr:street":"Stanisława Moniuszki","addr:housenumber":"114"}],
+["a1849117204",52.864899,21.091676,{"name":"Snack Bar","amenity":"fast_food","cuisine":"burger;regional;sandwich","opening_hours":"Mo-Sa 09:00-21:00","phone":"+48 731 727 315","outdoor_seating":"no"}],
+["a727221510",52.866912,21.097361,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:30-21:00","addr:street":"Mikołaja Kopernika","addr:housenumber":"5B"}],
+["n13856080516",52.865088,21.098802,{"name":"CANVAS KEBAB","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Fr 10:30-24:00; Sa 10:30-01:00; Su 11:00-23:00"}],
+["n6112828609",52.865342,21.089063,{"name":"Indygo Bar","amenity":"restaurant","addr:street":"Słoniawska","addr:housenumber":"4"}],
+["n7882188762",52.864298,21.099836,{"name":"Bar Orientalny \"ASIA\"","amenity":"restaurant","cuisine":"chinese","opening_hours":"Mo-Sa 10:00-21:00; Su 11:00-21:00","diet:vegan":"yes","diet:vegetarian":"yes"}],
+["w363610755",52.866912,21.097361,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:30-21:00","addr:street":"Mikołaja Kopernika","addr:housenumber":"5B"}],
+["w678247673",52.865211,21.096283,{"name":"Sklep u Karola","shop":"alcohol","addr:street":"Generała Kazimierza Pułaskiego","addr:housenumber":"2M"}],
+["w691400667",52.860276,21.098382,{"name":"Restauracja Manhattan","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th 11:00-22:00,Fr11:00-23:00, Sa 11:00-00:00, Su 12:00-22:00","addr:street":"Armii Krajowej","addr:housenumber":"1"}],
+["w778008544",52.865555,21.097918,{"name":"Snack Bar","amenity":"fast_food","cuisine":"burger;sandwich;regional","opening_hours":"Mo-Fr 10:00-17:00","phone":"+48 534 644 348"}],
+["w923530252",52.85227,21.092369,{"name":"To-Tu","amenity":"fast_food","phone":"+48 604 509 241","addr:street":"Stanisława Moniuszki","addr:housenumber":"114"}],
+["w924558602",52.864899,21.091676,{"name":"Snack Bar","amenity":"fast_food","cuisine":"burger;regional;sandwich","opening_hours":"Mo-Sa 09:00-21:00","phone":"+48 731 727 315","outdoor_seating":"no"}]
+]

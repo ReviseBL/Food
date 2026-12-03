@@ -1,0 +1,8 @@
+[
+["a1065824226",52.954243,18.530937,{"name":"Grill bar","amenity":"fast_food"}],
+["a852067326",52.997957,18.505783,{"name":"Pizzeria Mamma Mia","amenity":"fast_food","cuisine":"pizza","opening_hours":"12:00-22:00","phone":"+48 609 481 454","website":"http://mammamiatorun.pl/","addr:street":"Toruńska","addr:housenumber":"17"}],
+["n10933417985",52.996585,18.509362,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 10:00-20:00","website":"https://www.zabka.pl/znajdz-sklep/ID0A130-wielka-nieszawka-ul-torunska-20/"}],
+["n12762275138",52.98906,18.544576,{"name":"Kuchnia Edyty","amenity":"restaurant"}],
+["w426033663",52.997957,18.505783,{"name":"Pizzeria Mamma Mia","amenity":"fast_food","cuisine":"pizza","opening_hours":"12:00-22:00","phone":"+48 609 481 454","website":"http://mammamiatorun.pl/","addr:street":"Toruńska","addr:housenumber":"17"}],
+["w532912113",52.954243,18.530937,{"name":"Grill bar","amenity":"fast_food"}]
+]

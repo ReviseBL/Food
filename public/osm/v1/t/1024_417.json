@@ -1,0 +1,19 @@
+[
+["a549774580",51.224609,20.857059,{"name":"Alak Kebab","amenity":"fast_food","cuisine":"kebab","phone":"+48 504 226 447","addr:street":"Plac Rynek Wielki","addr:housenumber":"9"}],
+["a564080922",51.231241,20.853072,{"name":"Dom weselny „Lodownia”","amenity":"restaurant","phone":"+48 601 312 355","website":"http://www.lodownia.com.pl/","addr:street":"Browarska","addr:housenumber":"6"}],
+["a916320162",51.224612,20.858034,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"Radomska","addr:housenumber":"2"}],
+["n11212100278",51.223921,20.856829,{"name":"Smaki Szydłowca","amenity":"restaurant","outdoor_seating":"yes","microbrewery":"no"}],
+["n11212100279",51.226452,20.853289,{"name":"Fosa Cafe","amenity":"cafe"}],
+["n11212147444",51.224053,20.858017,{"name":"Restauracja Susharnia","amenity":"restaurant"}],
+["n14372717049",51.224203,20.859157,{"name":"Kurtosz i Smaki","amenity":"cafe","opening_hours":"Mo 09:00-13:00; Tu-Fr 10:00-19:00; Sa 12:00-21:00; Su off"}],
+["n2772222057",51.224179,20.857383,{"name":"Piwnica Szydłowiecka - Pulcinella","amenity":"restaurant","cuisine":"regional","phone":"+48 48 617 02 24","website":"http://www.wirtualnastrefa.pl/?mod=82&cPath=73_1890&t=iP","addr:street":"Plac Rynek Wielki","addr:housenumber":"1"}],
+["n2799867077",51.230412,20.863589,{"name":"Kufelek","operator":"pizza","amenity":"restaurant","cuisine":"pizza","phone":"+48 48 617 18 36"}],
+["n2799867078",51.227654,20.862688,{"name":"Pizza Nova","brand":"Pizza Nova","operator":"pizza","amenity":"fast_food","cuisine":"pizza","phone":"+48 48 617 58 30"}],
+["n2799867081",51.226269,20.858131,{"name":"Szafran Kebab","amenity":"restaurant","cuisine":"kebab"}],
+["n368143757",51.226842,20.862206,{"name":"Primagor","amenity":"restaurant","cuisine":"italian"}],
+["n7594946293",51.224696,20.858009,{"name":"Imbiss Express","amenity":"restaurant"}],
+["n7594946294",51.22445,20.857995,{"name":"Kebab Stop","amenity":"fast_food","cuisine":"kebab","phone":"+48 514 856 560"}],
+["w274887290",51.224609,20.857059,{"name":"Alak Kebab","amenity":"fast_food","cuisine":"kebab","phone":"+48 504 226 447","addr:street":"Plac Rynek Wielki","addr:housenumber":"9"}],
+["w282040461",51.231241,20.853072,{"name":"Dom weselny „Lodownia”","amenity":"restaurant","phone":"+48 601 312 355","website":"http://www.lodownia.com.pl/","addr:street":"Browarska","addr:housenumber":"6"}],
+["w458160081",51.224612,20.858034,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"Radomska","addr:housenumber":"2"}]
+]

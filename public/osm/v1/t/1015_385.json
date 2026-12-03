@@ -1,0 +1,17 @@
+[
+["a1249621438",50.751716,19.277434,{"name":"Spichlerz","amenity":"restaurant","phone":"+48 34 328 64 85","website":"https://www.spichlerz.net/","addr:street":"Kazimierza Wielkiego","addr:housenumber":"2"}],
+["a1436377578",50.75034,19.270649,{"name":"Basteja","amenity":"restaurant"}],
+["a508121958",50.750129,19.269483,{"name":"Pod Zamkiem","amenity":"restaurant","cuisine":"pizza","addr:street":"Zamkowa","addr:housenumber":"2/4"}],
+["n14182486003",50.750145,19.270718,{"name":"Tygiel","amenity":"restaurant","opening_hours":"Tu-Th,Su 11:00-21:00; Fr,Sa 11:00-22:00"}],
+["n1832808213",50.750355,19.270011,{"name":"Gold Cafe Bistro","amenity":"cafe","addr:street":"Zamkowa","addr:housenumber":"9"}],
+["n1832808215",50.750133,19.27131,{"name":"Napoli Punto","amenity":"restaurant","cuisine":"italian","opening_hours":"Mo-Su 12:00-22:00","addr:street":"Zamkowa","addr:housenumber":"12"}],
+["n1962238602",50.752694,19.279894,{"name":"Zajazd u Hermanów","amenity":"restaurant","phone":"+48 34 3285 195","website":"https://www.zajazduhermanow.pl/","addr:street":"Kazimierza Wielkiego","addr:housenumber":"9"}],
+["n2009062489",50.750137,19.270351,{"name":"Bar Skałka","amenity":"restaurant","addr:street":"Zamkowa"}],
+["n3039742912",50.750395,19.269584,{"name":"Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n3039746066",50.750261,19.269808,{"name":"Consonni Olsztyn","amenity":"cafe","cuisine":"ice_cream","addr:street":"Zamkowa","addr:housenumber":"9"}],
+["n5900125433",50.753686,19.276524,{"name":"Jurajski Olsztyn","amenity":"restaurant","addr:street":"Karłowatej Sosny","addr:housenumber":"4"}],
+["n8387234706",50.750518,19.267813,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["w254060979",50.750129,19.269483,{"name":"Pod Zamkiem","amenity":"restaurant","cuisine":"pizza","addr:street":"Zamkowa","addr:housenumber":"2/4"}],
+["w624810719",50.751716,19.277434,{"name":"Spichlerz","amenity":"restaurant","phone":"+48 34 328 64 85","website":"https://www.spichlerz.net/","addr:street":"Kazimierza Wielkiego","addr:housenumber":"2"}],
+["w718188789",50.75034,19.270649,{"name":"Basteja","amenity":"restaurant"}]
+]

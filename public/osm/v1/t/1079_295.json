@@ -1,0 +1,23 @@
+[
+["a675248350",53.973301,14.767199,{"name":"Karczma Marina","amenity":"pub","addr:street":"Wilków Morskich","addr:housenumber":"2a","outdoor_seating":"yes"}],
+["n11046781597",53.973851,14.768736,{"name":"Manufaktura Lodów i Kawy","amenity":"cafe"}],
+["n11372900732",53.963981,14.777641,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0C099-kamien-pomorski-ul-szczecinska-12-lok-ab/"}],
+["n1885679833",53.972763,14.770364,{"name":"Tanie Faje","shop":"alcohol"}],
+["n1885799742",53.97005,14.76691,{"name":"Pizzeria Euforia","amenity":"restaurant","cuisine":"pizza","addr:street":"Józefa Wysockiego","addr:housenumber":"5"}],
+["n3027692671",53.972163,14.774933,{"name":"Bar Zachcianek","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Fr 11:00-18:00, Sa 11:00-16:00","outdoor_seating":"yes"}],
+["n3029507741",53.967231,14.773429,{"name":"Pizzeria Aleksandria","amenity":"restaurant","cuisine":"pizza","addr:street":"Jedności Narodowej","outdoor_seating":"yes"}],
+["n3029507742",53.971201,14.773394,{"name":"Pizzeria Pick","amenity":"restaurant","cuisine":"pizza","opening_hours":"Th-Tu 12:00-22:00"}],
+["n4299928714",53.972204,14.774188,{"name":"Cafe Venezia","amenity":"cafe"}],
+["n4940170070",53.971686,14.768107,{"name":"Bar mleczny ZAZIK NAD FOSĄ","operator":"Polskie Stowarzyszenie Na Rzecz Osób z Niepełnosprawnością Intelektualną, koło w Kamieniu Pomorskim","amenity":"fast_food","opening_hours":"09:00-16:00","addr:street":"Garncarska","addr:housenumber":"4","outdoor_seating":"no"}],
+["n4988733780",53.967191,14.769961,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID01331-kamien-pomorski-mieszka-i-4/"}],
+["n5133792021",53.969358,14.764134,{"name":"Ryby Zubowicz","amenity":"restaurant","cuisine":"fish","opening_hours":"Mo-Th 09:00-19:00; Fr,Sa 09:00-20:00; Su 10:00-19:00","addr:street":"Wilków Morskich","diet:vegetarian":"yes","outdoor_seating":"yes"}],
+["n5133792023",53.971221,14.773987,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID04492-kamien-pomorski-szpitalna-15/","addr:street":"Szpitalna"}],
+["n5792058393",53.974056,14.769263,{"name":"Messa","amenity":"restaurant","opening_hours":"Su-Th 12:00-21:00; Fr,Sa 12:00-23:00"}],
+["n5792058403",53.966955,14.769646,{"name":"Przystań","amenity":"biergarten"}],
+["n5792058408",53.972684,14.769648,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0A507-kamien-pomorski-ul-strzelecka-2/"}],
+["n6604488552",53.970375,14.767236,{"name":"Lezzet Kebab","amenity":"fast_food","cuisine":"kebab","addr:street":"Józefa Wysockiego","addr:housenumber":"8"}],
+["n7688565161",53.974502,14.769864,{"name":"Marina One","amenity":"restaurant"}],
+["n847651966",53.96775,14.772674,{"name":"Bar Pycha","amenity":"fast_food"}],
+["n9792098969",53.968049,14.77491,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID09465-kamien-pomorski-ul-dziwnowska-16/"}],
+["w337624175",53.973301,14.767199,{"name":"Karczma Marina","amenity":"pub","addr:street":"Wilków Morskich","addr:housenumber":"2a","outdoor_seating":"yes"}]
+]

@@ -1,0 +1,12 @@
+[
+["a2215889318",50.822834,16.301963,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/dolnoslaskie/walbrzych/walbrzych-ul-wroclawska-147a/","addr:street":"Wrocławska","addr:housenumber":"147A"}],
+["a2337927594",50.830101,16.309105,{"name":"Kawiarnia Pod Palmami","amenity":"food_court","outdoor_seating":"yes"}],
+["a704030136",50.81751,16.301276,{"name":"Pierogowa Chata","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Fr 11:00-19:00; Sa 13:00-19:00; Su 13:00-17:00","phone":"+48 74 661 88 97","addr:street":"Wrocławska","addr:housenumber":"82"}],
+["n10959653478",50.84981,16.309401,{"name":"U Dudka","amenity":"restaurant"}],
+["n12194211199",50.817562,16.301686,{"name":"Bar orientalny Mailinh","amenity":"bar","opening_hours":"Mo off; Tu-Sa 11:00-19:00; Su 12:00-19:00","phone":"+48698182082"}],
+["n13324475652",50.81158,16.301127,{"name":"GŁĘBIA","amenity":"nightclub","addr:street":"Stacyjna","addr:housenumber":"11"}],
+["n4309062793",50.822356,16.314457,{"name":"sobieski trade","shop":"wine","addr:street":"Uczniowska","addr:housenumber":"21b"}],
+["w1107944659",50.822834,16.301963,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/dolnoslaskie/walbrzych/walbrzych-ul-wroclawska-147a/","addr:street":"Wrocławska","addr:housenumber":"147A"}],
+["w1168963797",50.830101,16.309105,{"name":"Kawiarnia Pod Palmami","amenity":"food_court","outdoor_seating":"yes"}],
+["w352015068",50.81751,16.301276,{"name":"Pierogowa Chata","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Fr 11:00-19:00; Sa 13:00-19:00; Su 13:00-17:00","phone":"+48 74 661 88 97","addr:street":"Wrocławska","addr:housenumber":"82"}]
+]

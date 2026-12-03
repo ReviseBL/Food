@@ -1,0 +1,11 @@
+[
+["a1924735196",49.937047,18.934501,{"name":"BIKE PARK","amenity":"biergarten"}],
+["a623529994",49.925644,18.927825,{"name":"Jezioranka","amenity":"restaurant","addr:street":"Do Zapory","addr:housenumber":"78"}],
+["a623541564",49.918529,18.939731,{"name":"Kredensik","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo off; Tu-Fr 12:00-16:00; Sa-Su 12:00-20:00","mobile":"+48 575 370 865","addr:street":"Do Zapory","addr:housenumber":"29","outdoor_seating":"yes"}],
+["n12592900129",49.944477,18.936247,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Jeziorna","addr:housenumber":"52A"}],
+["n3964918762",49.912319,18.942498,{"name":"Paradise","amenity":"cafe"}],
+["n9037585148",49.944538,18.936575,{"name":"Piwiarnia „Makuś”","amenity":"pub","addr:street":"Szkolna","addr:housenumber":"150","outdoor_seating":"yes"}],
+["w311764997",49.925644,18.927825,{"name":"Jezioranka","amenity":"restaurant","addr:street":"Do Zapory","addr:housenumber":"78"}],
+["w311770782",49.918529,18.939731,{"name":"Kredensik","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo off; Tu-Fr 12:00-16:00; Sa-Su 12:00-20:00","mobile":"+48 575 370 865","addr:street":"Do Zapory","addr:housenumber":"29","outdoor_seating":"yes"}],
+["w962367598",49.937047,18.934501,{"name":"BIKE PARK","amenity":"biergarten"}]
+]

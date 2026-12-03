@@ -1,0 +1,9 @@
+[
+["n12188319895",50.564432,18.885871,{"name":"Pizzeria La Costa","amenity":"restaurant","opening_hours":"Mo-Su 12:00-22:00","contact:phone":"+48 795 07 47 47"}],
+["n1254468888",50.563916,18.888092,{"name":"Gościnna","amenity":"restaurant","opening_hours":"Mo off; Tu-Fr 13:00-20:00; Sa 12:00-21:00; Su 12:00-20:00","phone":"+48343577204","website":"https://goscinna.pl/","addr:street":"1 Maja"}],
+["n1647124728",50.563731,18.887099,{"name":"Figaro","amenity":"restaurant"}],
+["n1658039117",50.564081,18.885189,{"name":"Kebab BAR","amenity":"fast_food","cuisine":"kebab"}],
+["n2186035743",50.562035,18.893303,{"name":"Restauracja CASYNO","amenity":"restaurant"}],
+["n2749302545",50.558893,18.875187,{"name":"U Michała","amenity":"bar"}],
+["n3654030168",50.56226,18.881808,{"name":"Literatka","amenity":"restaurant","cuisine":"regional"}]
+]

@@ -1,0 +1,14 @@
+[
+["a675629668",51.562441,21.863207,{"name":"Dhaka Kebab","amenity":"restaurant","cuisine":"kebab","opening_hours":"Mo-Fr 09:00-24:00","phone":"+48 798 944 324","website":"https://www.dhakakebab.pl/","addr:street":"Warszawska","addr:housenumber":"4","outdoor_seating":"no"}],
+["a720977368",51.569096,21.85656,{"name":"Pizzeria & Pub","amenity":"restaurant","opening_hours":"Mo-Th,Su 12:30-23:00; Fr-Sa 12:30-24:00","phone":"+48818650888","website":"https://www.pizzeria77.pl/","addr:street":"1 Maja","addr:housenumber":"148"}],
+["a720977456",51.562682,21.863481,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID01902-deblin-okolna-1/"}],
+["n12098511222",51.563593,21.864885,{"name":"Ba Lan","amenity":"restaurant","cuisine":"asian"}],
+["n4754701166",51.550542,21.878298,{"name":"Bistro Bielik","amenity":"fast_food","opening_hours":"Mo-Fr 09:45-20:00; Sa-Su 11:00-20:00","phone":"+48 504 462 061","addr:street":"Pułkownika pilota Jerzego Rogowskiego"}],
+["n6223470428",51.56061,21.855401,{"name":"Kebab Alibaba","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Su 11:00-22:00","phone":"+48507330131","website":"https://www.facebook.com/pages/D%C4%99blin-Kebab-Alibaba/699596370205652"}],
+["n9739996781",51.550576,21.877731,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0A038-deblin-ul-scibiora-2-lok-l1/"}],
+["n9847852661",51.562826,21.866792,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n9895263202",51.564284,21.86462,{"name":"Ming Wok","amenity":"restaurant","opening_hours":"Mo-Su 11:00-22:00","phone":"+48 786 828 386"}],
+["w337814834",51.562441,21.863207,{"name":"Dhaka Kebab","amenity":"restaurant","cuisine":"kebab","opening_hours":"Mo-Fr 09:00-24:00","phone":"+48 798 944 324","website":"https://www.dhakakebab.pl/","addr:street":"Warszawska","addr:housenumber":"4","outdoor_seating":"no"}],
+["w360488684",51.569096,21.85656,{"name":"Pizzeria & Pub","amenity":"restaurant","opening_hours":"Mo-Th,Su 12:30-23:00; Fr-Sa 12:30-24:00","phone":"+48818650888","website":"https://www.pizzeria77.pl/","addr:street":"1 Maja","addr:housenumber":"148"}],
+["w360488728",51.562682,21.863481,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID01902-deblin-okolna-1/"}]
+]

@@ -1,0 +1,7 @@
+[
+["a756240626",49.87578,19.2896,{"name":"Czesterówka","amenity":"restaurant","cuisine":"polish","addr:street":"Bielska","addr:housenumber":"4"}],
+["n11330135593",49.877195,19.281757,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su,PH 06:00-23:00","addr:street":"Bielska","addr:housenumber":"50"}],
+["n11492298502",49.87403,19.294955,{"name":"Street Grill","amenity":"food_court","opening_hours":"Tu-Fr 11:00-20:00; Sa 11:00-17:00","addr:street":"Krakowska","addr:housenumber":"8"}],
+["n4641752168",49.878717,19.277025,{"name":"Restauracja \"Zacisze\"","amenity":"restaurant","cuisine":"polish","phone":"+48 500 600 695; +48 33 445 44 44","website":"http://bulowice.pl/zacisze/","addr:street":"Zacisze","addr:housenumber":"5","outdoor_seating":"yes"}],
+["w378120313",49.87578,19.2896,{"name":"Czesterówka","amenity":"restaurant","cuisine":"polish","addr:street":"Bielska","addr:housenumber":"4"}]
+]

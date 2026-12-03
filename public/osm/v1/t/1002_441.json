@@ -1,0 +1,14 @@
+[
+["a633531624",50.112544,22.054996,{"name":"Locanta","amenity":"fast_food","cuisine":"burger;pizza;kebab","opening_hours":"Mo-Fr 10:00-22:00; Sa 11:00-22:00; Su 13:00-22:00","contact:phone":"+48 504 100 656","contact:website":"https://locanta-jasionka.eatbu.com"}],
+["a723435450",50.112839,22.055508,{"name":"O, miska¡","amenity":"restaurant","opening_hours":"Mo-Fr 10:00-21:00; Sa 13:00-21:00; Su 13:00-18:00","phone":"+48 452 002 001","outdoor_seating":"garden"}],
+["a724069948",50.13605,22.068537,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:housenumber":"270","addr:place":"Stobierna"}],
+["n10903259731",50.1136,22.055013,{"name":"Boss","amenity":"fast_food","cuisine":"kebab;burger"}],
+["n3754897246",50.103681,22.056262,{"name":"Wysokie Loty","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Su 11:00-20:00","outdoor_seating":"patio"}],
+["n4552133989",50.100141,22.050505,{"name":"Terminal","amenity":"pub"}],
+["n5038614492",50.138457,22.069046,{"name":"Pizza Grande","amenity":"fast_food","cuisine":"pizza;burger;kebab"}],
+["n5038614866",50.127026,22.066545,{"name":"Anita","amenity":"fast_food"}],
+["n7021292685",50.11191,22.058411,{"name":"Karczma Przy Dworze","amenity":"restaurant","cuisine":"polish;local","opening_hours":"Mo-Su 12:00-21:00","phone":"+48177723405","website":"https://karczma.rzeszow.pl/","addr:housenumber":"1a","addr:place":"Jasionka"}],
+["w316765812",50.112544,22.054996,{"name":"Locanta","amenity":"fast_food","cuisine":"burger;pizza;kebab","opening_hours":"Mo-Fr 10:00-22:00; Sa 11:00-22:00; Su 13:00-22:00","contact:phone":"+48 504 100 656","contact:website":"https://locanta-jasionka.eatbu.com"}],
+["w361717725",50.112839,22.055508,{"name":"O, miska¡","amenity":"restaurant","opening_hours":"Mo-Fr 10:00-21:00; Sa 13:00-21:00; Su 13:00-18:00","phone":"+48 452 002 001","outdoor_seating":"garden"}],
+["w362034974",50.13605,22.068537,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:housenumber":"270","addr:place":"Stobierna"}]
+]

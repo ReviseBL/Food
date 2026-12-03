@@ -1,0 +1,11 @@
+[
+["a445776016",49.716909,22.011912,{"name":"Madina Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 11:00-21:00; Su 12:00-21:00","addr:housenumber":"690","addr:place":"Stara Wieś","diet:vegetarian":"yes"}],
+["a460545590",49.718416,22.045853,{"name":"Kawiarnia \"Całusek\"","amenity":"pub","addr:housenumber":"864","addr:place":"Przysietnica"}],
+["a799210110",49.713256,22.013394,{"name":"Jezuickie Centrum Turystyczno-Pielgrzymkowe \"Pod Parnasem\"","amenity":"fast_food","cuisine":"regional;Pierogi","phone":"+48 13 444 07 60","addr:housenumber":"779","addr:place":"Stara Wieś"}],
+["n3474606349",49.701932,22.016089,{"name":"Avatar","amenity":"nightclub","website":"http://www.avatarclub.pl/"}],
+["n6103093975",49.706718,22.014427,{"name":"Bar Skarbek","amenity":"restaurant"}],
+["n6103112918",49.71387,22.00617,{"name":"Pizzeria","amenity":"bar","outdoor_seating":"no"}],
+["w222888008",49.716909,22.011912,{"name":"Madina Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 11:00-21:00; Su 12:00-21:00","addr:housenumber":"690","addr:place":"Stara Wieś","diet:vegetarian":"yes"}],
+["w230272795",49.718416,22.045853,{"name":"Kawiarnia \"Całusek\"","amenity":"pub","addr:housenumber":"864","addr:place":"Przysietnica"}],
+["w399605055",49.713256,22.013394,{"name":"Jezuickie Centrum Turystyczno-Pielgrzymkowe \"Pod Parnasem\"","amenity":"fast_food","cuisine":"regional;Pierogi","phone":"+48 13 444 07 60","addr:housenumber":"779","addr:place":"Stara Wieś"}]
+]

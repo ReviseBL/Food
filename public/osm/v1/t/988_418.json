@@ -1,0 +1,8 @@
+[
+["n1036620120",49.43486,20.93616,{"name":"Bar Juhas","amenity":"fast_food","addr:street":"Słotwińska"}],
+["n6232752759",49.433114,20.935522,{"name":"Słotwiny Arena - Restauracja Widokowa","amenity":"restaurant","cuisine":"polish;pizza;regional;ice_cream","website":"https://slotwinyarena.pl/restauracja/","addr:street":"Słotwińska","addr:housenumber":"51A"}],
+["n6811931928",49.407545,20.932424,{"name":"Restauracja Kiepura","amenity":"restaurant","opening_hours":"Mo-Su 13:00-22:00"}],
+["n6811931929",49.408967,20.931753,{"name":"Restauracja Włoska","amenity":"restaurant","opening_hours":"Mo-Su 13:00-21:00"}],
+["n6811939369",49.407599,20.932144,{"name":"Restauracja Chopin","amenity":"restaurant","opening_hours":"Mo-Su 13:00-22:00"}],
+["n6811953917",49.40743,20.932192,{"name":"Lobby bar","amenity":"bar","opening_hours":"Mo-Su 09:00-23:00"}]
+]

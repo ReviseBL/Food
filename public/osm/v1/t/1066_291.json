@@ -1,0 +1,7 @@
+[
+["a700891916",53.306468,14.581529,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/zachodniopomorskie/gryfino/gryfino-stare-brynki-27","addr:housenumber":"27","addr:place":"Stare Brynki"}],
+["a826322258",53.306367,14.585212,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","phone":"+48 71 386 16 06","website":"https://kfc.pl","addr:housenumber":"31","addr:place":"Stare Brynki"}],
+["n9459048267",53.305862,14.582078,{"name":"Subway","brand":"Subway","amenity":"fast_food","cuisine":"sandwich"}],
+["w350445958",53.306468,14.581529,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/zachodniopomorskie/gryfino/gryfino-stare-brynki-27","addr:housenumber":"27","addr:place":"Stare Brynki"}],
+["w413161129",53.306367,14.585212,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","phone":"+48 71 386 16 06","website":"https://kfc.pl","addr:housenumber":"31","addr:place":"Stare Brynki"}]
+]

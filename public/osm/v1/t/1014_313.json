@@ -1,0 +1,5 @@
+[
+["n14381887538",50.734374,15.696884,{"name":"Bufet  Luční bouda","amenity":"fast_food","cuisine":"soup;sausage;dessert","opening_hours":"Mo-Su 10:00-22:00","phone":"+420 733 740 888","website":"https://www.lucnibouda.cz/cs/restaurace-a-bufet/","outdoor_seating":"yes","brewery":"Paroháč"}],
+["n5045520403",50.734478,15.696704,{"name":"Paroháč","craft":"brewery"}],
+["n5045520405",50.734379,15.69713,{"name":"Restaurace Luční bouda","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 10:00-22:00","phone":"+420 733 740 888","website":"https://www.lucnibouda.cz/cs/restaurace-a-bufet/","brewery":"Paroháč"}]
+]

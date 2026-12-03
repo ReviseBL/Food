@@ -1,0 +1,9 @@
+[
+["n10066682013",51.80343,15.692431,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 07:00-22:00","addr:housenumber":"13C","addr:place":"Osiedle Konstytucji 3 Maja"}],
+["n10066682016",51.803312,15.692281,{"name":"Fiamp","shop":"alcohol","addr:housenumber":"13F","addr:place":"Osiedle Konstytucji 3 Maja"}],
+["n10066682719",51.805295,15.694387,{"name":"Maurizio","amenity":"restaurant","cuisine":"pizza","addr:housenumber":"28A","addr:place":"Osiedle Konstytucji 3 Maja"}],
+["n3506918153",51.80751,15.696918,{"name":"Mikuliszyn","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Sa 09:00-20:00; Su 10:00-18:00","addr:street":"Stanisława Staszica","addr:housenumber":"6"}],
+["n5646154537",51.807747,15.695641,{"name":"Kurka Pieczona","amenity":"fast_food"}],
+["n6501103087",51.801648,15.692828,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"1 Maja","addr:housenumber":"24"}],
+["n6566261185",51.804353,15.696752,{"name":"U Profesora trattoria - pizzeria","amenity":"restaurant","opening_hours":"Fr-Sa 12:00-23:00; Su-Th 12:00-22:00","phone":"+48683535120"}]
+]

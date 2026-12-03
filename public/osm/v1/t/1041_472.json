@@ -1,0 +1,15 @@
+[
+["a1167007830",52.07412,23.603913,{"name":"Justa Kebs","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 09:00-21:00; Su 11:00-21:00","phone":"+48 798 887 513","addr:street":"Czerwonego Krzyża","addr:housenumber":"1B"}],
+["a2034434012",52.074448,23.617185,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0A813-terespol-ul-wojska-polskiego-175/"}],
+["a583964254",52.075029,23.615438,{"name":"Galeria Smaków","amenity":"restaurant","phone":"+48502504956","addr:street":"Wojska Polskiego","addr:housenumber":"132","outdoor_seating":"yes"}],
+["a632470360",52.074058,23.614326,{"name":"BD Kebab","brand":"Groszek","amenity":"fast_food","cuisine":"kebab","url":"https://fotopolska.eu/Mini_Delikatesy_Terespol?map_z=18","addr:street":"Wojska Polskiego","addr:housenumber":"141"}],
+["n10804012107",52.069841,23.603141,{"name":"Restauracja MagRoza","amenity":"restaurant"}],
+["n4322948984",52.0723,23.605354,{"name":"Żabka","brand":"Żabka","operator":"Żabka","shop":"convenience"}],
+["n4927462721",52.068513,23.640801,{"name":"Agrostop II Katarzyna Grabowska","amenity":"restaurant","cuisine":"polish"}],
+["n5035523953",52.097245,23.649477,{"name":"Балдини","amenity":"cafe"}],
+["n7551594585",52.074067,23.60904,{"name":"Palermo","amenity":"restaurant","cuisine":"italian_pizza;pizza","phone":"+48 881 766 419"}],
+["w1017217006",52.074448,23.617185,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0A813-terespol-ul-wojska-polskiego-175/"}],
+["w291982127",52.075029,23.615438,{"name":"Galeria Smaków","amenity":"restaurant","phone":"+48502504956","addr:street":"Wojska Polskiego","addr:housenumber":"132","outdoor_seating":"yes"}],
+["w316235180",52.074058,23.614326,{"name":"BD Kebab","brand":"Groszek","amenity":"fast_food","cuisine":"kebab","url":"https://fotopolska.eu/Mini_Delikatesy_Terespol?map_z=18","addr:street":"Wojska Polskiego","addr:housenumber":"141"}],
+["w583503915",52.07412,23.603913,{"name":"Justa Kebs","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 09:00-21:00; Su 11:00-21:00","phone":"+48 798 887 513","addr:street":"Czerwonego Krzyża","addr:housenumber":"1B"}]
+]

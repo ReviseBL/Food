@@ -1,0 +1,22 @@
+[
+["a549592056",51.029873,15.41616,{"name":"Bistro64","amenity":"fast_food","cuisine":"kebab","phone":"+48 889 515 058","website":"https://bistro64-gryfow-slaski.eatbu.com/","addr:street":"Kolejowa","addr:housenumber":"64","outdoor_seating":"no"}],
+["a802842410",51.030646,15.416229,{"name":"Sklep Monopolowo-Spożywczy","shop":"alcohol","addr:street":"Kolejowa","addr:housenumber":"11"}],
+["a802844720",51.028187,15.415256,{"name":"Piwniczka","name:en":"Piwniczka","shop":"alcohol","opening_hours":"Mo-Th 08:00-20:00; Fr-Sa 08:00-21:30; Su 10:00-20:00","phone":"+48 884 851 047","website":"https://m.facebook.com/koszeprezentowesklep/","addr:street":"Rynek","addr:housenumber":"31"}],
+["a802844722",51.02833,15.415345,{"name":"Coffee Street","amenity":"restaurant","cuisine":"pizza;ice_cream;coffee","opening_hours":"Mo-Su 12:00-21:30","phone":"+48 75 781 23 39","website":"http://coffeestreet.com.pl","addr:street":"Felczerska","addr:housenumber":"13","outdoor_seating":"no"}],
+["a802845212",51.02809,15.413992,{"name":"AliBaba Kebab House","name:en":"Alibaba Kebab House","amenity":"restaurant","cuisine":"kebab;pizza;turkish","opening_hours":"Mo-Th 11:00-22:00; Fr-Sa 10:30-23:00; Sa 12:00-22:00","phone":"+48 451 585 485","url":"https://restaurantguru.com/Ali-Baba-Kebab-House-Gryfow-Slaski","addr:street":"Rynek","addr:housenumber":"14","outdoor_seating":"yes","microbrewery":"no"}],
+["a802886058",51.031688,15.411364,{"name":"Restauracja Obora","amenity":"restaurant","cuisine":"regional;fine_dining;polish","opening_hours":"Tu-Su 12:00-18:00","phone":"+48 697 055 751","website":"http://restauracjaobora.pl","addr:street":"Floriańska","addr:housenumber":"15","diet:vegetarian":"yes"}],
+["a888699188",51.028802,15.414001,{"name":"Żubr","amenity":"biergarten"}],
+["a888699190",51.028826,15.413981,{"name":"Żubr","amenity":"bar"}],
+["n11700593338",51.028431,15.415228,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00"}],
+["n3736187876",51.010925,15.444375,{"name":"Zajazd Zornica","amenity":"restaurant","phone":"+48 695 077 555","website":"http://zornica.pl","addr:housenumber":"90a","addr:place":"Krzewie Wielkie"}],
+["n8175094125",51.033205,15.424917,{"name":"Pasja","amenity":"restaurant","opening_hours":"Mo-Su 13:00-22:00","phone":"+48 75 781 13 00","website":"http://www.restauracja-pasja.pl/","addr:street":"Kolejowa","addr:housenumber":"25"}],
+["n9313181725",51.027581,15.420833,{"name":"La Storia","amenity":"restaurant","cuisine":"pizza;italian","opening_hours":"Mo 13:00-22:00; We-Su 13:00-22:00","phone":"+48 75 781 11 93","website":"https://lastoria.eu","addr:street":"Wojska Polskiego","addr:housenumber":"25","outdoor_seating":"yes"}],
+["w274796028",51.029873,15.41616,{"name":"Bistro64","amenity":"fast_food","cuisine":"kebab","phone":"+48 889 515 058","website":"https://bistro64-gryfow-slaski.eatbu.com/","addr:street":"Kolejowa","addr:housenumber":"64","outdoor_seating":"no"}],
+["w401421205",51.030646,15.416229,{"name":"Sklep Monopolowo-Spożywczy","shop":"alcohol","addr:street":"Kolejowa","addr:housenumber":"11"}],
+["w401422360",51.028187,15.415256,{"name":"Piwniczka","name:en":"Piwniczka","shop":"alcohol","opening_hours":"Mo-Th 08:00-20:00; Fr-Sa 08:00-21:30; Su 10:00-20:00","phone":"+48 884 851 047","website":"https://m.facebook.com/koszeprezentowesklep/","addr:street":"Rynek","addr:housenumber":"31"}],
+["w401422361",51.02833,15.415345,{"name":"Coffee Street","amenity":"restaurant","cuisine":"pizza;ice_cream;coffee","opening_hours":"Mo-Su 12:00-21:30","phone":"+48 75 781 23 39","website":"http://coffeestreet.com.pl","addr:street":"Felczerska","addr:housenumber":"13","outdoor_seating":"no"}],
+["w401422606",51.02809,15.413992,{"name":"AliBaba Kebab House","name:en":"Alibaba Kebab House","amenity":"restaurant","cuisine":"kebab;pizza;turkish","opening_hours":"Mo-Th 11:00-22:00; Fr-Sa 10:30-23:00; Sa 12:00-22:00","phone":"+48 451 585 485","url":"https://restaurantguru.com/Ali-Baba-Kebab-House-Gryfow-Slaski","addr:street":"Rynek","addr:housenumber":"14","outdoor_seating":"yes","microbrewery":"no"}],
+["w401443029",51.031688,15.411364,{"name":"Restauracja Obora","amenity":"restaurant","cuisine":"regional;fine_dining;polish","opening_hours":"Tu-Su 12:00-18:00","phone":"+48 697 055 751","website":"http://restauracjaobora.pl","addr:street":"Floriańska","addr:housenumber":"15","diet:vegetarian":"yes"}],
+["w444349594",51.028802,15.414001,{"name":"Żubr","amenity":"biergarten"}],
+["w444349595",51.028826,15.413981,{"name":"Żubr","amenity":"bar"}]
+]

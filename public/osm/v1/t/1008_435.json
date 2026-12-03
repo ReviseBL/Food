@@ -1,0 +1,20 @@
+[
+["a3050007538",50.427022,21.751482,{"name":"Żabka","shop":"convenience"}],
+["a3095136706",50.429461,21.751008,{"name":"u Wolaka","amenity":"fast_food","cuisine":"kebab","website":"https://www.facebook.com/people/U-Wolaka-zjesz-wi%C4%99cej-ni%C5%BC-kebab/61571519656208/"}],
+["n10861874007",50.4149,21.75076,{"name":"Kawy?","amenity":"cafe","cuisine":"coffee_shop"}],
+["n10861984869",50.415557,21.752938,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 10:00-21:00"}],
+["n10862026033",50.419133,21.750684,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 08:00-22:00"}],
+["n10862110618",50.41511,21.750117,{"name":"Dobry Trunek","shop":"alcohol","opening_hours":"Mo-Su 07:30-22:00"}],
+["n10862147705",50.41376,21.753479,{"name":"Bistro Hubert","amenity":"fast_food"}],
+["n10862687516",50.412628,21.75357,{"name":"Tripoli Kebab & Grill","amenity":"fast_food","cuisine":"kebab"}],
+["n11807317388",50.42843,21.751234,{"name":"Kebab u Szwagra","amenity":"fast_food","cuisine":"kebab"}],
+["n1469956938",50.415566,21.753005,{"name":"Nova","amenity":"fast_food","opening_hours":"Tu-Sa 12:00-22:00; Su 15:00-22:00"}],
+["n1469956961",50.415712,21.752179,{"name":"Pizzeria Giufeppe","amenity":"fast_food","cuisine":"pizza","website":"https://giufeppe.pl/"}],
+["n1802276842",50.407384,21.754285,{"name":"Karczma Jorgula","amenity":"restaurant","cuisine":"regional"}],
+["n1842142321",50.415977,21.752096,{"name":"Gallery Pub 79","amenity":"pub"}],
+["n1842142354",50.434973,21.751155,{"name":"Restauracja \"Dębianka\"","amenity":"restaurant","addr:street":"Henryka Łagockiego","addr:housenumber":"64"}],
+["n2526019852",50.412041,21.756387,{"name":"Dom Weselny Magnolia","amenity":"restaurant","phone":"+48 60 543 08 89","website":"https://magnoliawesela.pl/","addr:street":"Sportowa","addr:housenumber":"7"}],
+["n371627688",50.414176,21.754532,{"name":"Szypowski","amenity":"pub","phone":"+48158465880","addr:street":"Jasna","addr:housenumber":"7"}],
+["w1525003769",50.427022,21.751482,{"name":"Żabka","shop":"convenience"}],
+["w1547568353",50.429461,21.751008,{"name":"u Wolaka","amenity":"fast_food","cuisine":"kebab","website":"https://www.facebook.com/people/U-Wolaka-zjesz-wi%C4%99cej-ni%C5%BC-kebab/61571519656208/"}]
+]

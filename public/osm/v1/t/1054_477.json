@@ -1,0 +1,12 @@
+[
+["n1400458525",52.700041,23.873814,{"name":"Żabka","shop":"convenience"}],
+["n1400458621",52.702954,23.852277,{"name":"BD KING","amenity":"fast_food","cuisine":"kebab"}],
+["n14316400832",52.702066,23.852879,{"name":"Fanaberia Białowieża","amenity":"restaurant","cuisine":"polish;regional","opening_hours":"Mo-Th 12:00-20:30; Fr-Sa 12:00-21:00; Su 10:00-20:30","mobile":"+48 537 283 162","contact:mobile":"+48 537 283 162","website":"https://fanaberia-bialowieza.pl/","contact:website":"https://fanaberia-bialowieza.pl/","addr:street":"Stoczek","addr:housenumber":"16","outdoor_seating":"yes"}],
+["n2991362801",52.701174,23.859388,{"name":"Stoczek","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 12:00-22:00","phone":"+48 85 7303209","website":"https://www.stoczek1929.pl/"}],
+["n2991362802",52.70054,23.867107,{"name":"Walizka","amenity":"cafe","opening_hours":"Mo 15:00-20:00; Tu-Su 12:00-20:00"}],
+["n469203646",52.701862,23.85639,{"name":"Unikat","amenity":"restaurant"}],
+["n5031828122",52.702625,23.852466,{"name":"Bar Biesiada","amenity":"restaurant","cuisine":"polish;regional","opening_hours":"Mo-Su 09:00-18:00"}],
+["n5323294411",52.70166,23.854777,{"name":"Kartoszka","amenity":"restaurant","cuisine":"regional"}],
+["n5323441087",52.702324,23.853126,{"name":"Bar Leśna Dziupla","amenity":"restaurant","cuisine":"regional"}],
+["n811604779",52.702056,23.853483,{"name":"Pizzeria Siciliana","amenity":"restaurant","cuisine":"italian_pizza;pizza","opening_hours":"Mo-Su 12:00-21:00","phone":"+48 85 683 22 66","contact:phone":"+48 85 683 22 66","website":"https://www.siciliana.pl/","contact:website":"https://www.siciliana.pl/"}]
+]

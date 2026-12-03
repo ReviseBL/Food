@@ -1,0 +1,6 @@
+[
+["a2749677934",51.959254,21.568665,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 08:00-23:00","addr:street":"Główna","addr:housenumber":"87"}],
+["a624142176",51.956319,21.573859,{"name":"Hotel Ostoja","amenity":"restaurant","phone":"+48 535 956 962","website":"www.hotelostoja.pl","addr:street":"Leśna","addr:housenumber":"1"}],
+["w1374838967",51.959254,21.568665,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 08:00-23:00","addr:street":"Główna","addr:housenumber":"87"}],
+["w312071088",51.956319,21.573859,{"name":"Hotel Ostoja","amenity":"restaurant","phone":"+48 535 956 962","website":"www.hotelostoja.pl","addr:street":"Leśna","addr:housenumber":"1"}]
+]

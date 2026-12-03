@@ -1,0 +1,11 @@
+[
+["a1046987880",51.311961,21.994763,{"name":"Kazimierskie wzgórza","shop":"wine","craft":"winery","website":"https://kazimierskiewzgorza.pl/","addr:housenumber":"35","addr:place":"Wylągi"}],
+["a2425270480",51.331635,21.959885,{"name":"Król Kazimierz","amenity":"restaurant","phone":"+48 81 880 99 99; +48 885 590 025","website":"https://www.krolkazimierz.pl/","addr:street":"Puławska","addr:housenumber":"86"}],
+["n2468310987",51.318731,21.972444,{"name":"Cafe Wąwóz","amenity":"cafe"}],
+["n2468322905",51.324907,21.950254,{"name":"Obiady Domowe","amenity":"restaurant","addr:street":"Doktora Tadeusza Tyszkiewicza","addr:housenumber":"22/24"}],
+["n2590253419",51.34083,21.99287,{"name":"Grota Bochotnicka","amenity":"restaurant","addr:street":"Puławska","addr:housenumber":"6"}],
+["n6742651198",51.341492,21.992052,{"name":"Grill Bar","amenity":"fast_food"}],
+["n6796484418",51.318798,21.972871,{"name":"Siedlisko Lubicz","amenity":"cafe"}],
+["w1212635240",51.331635,21.959885,{"name":"Król Kazimierz","amenity":"restaurant","phone":"+48 81 880 99 99; +48 885 590 025","website":"https://www.krolkazimierz.pl/","addr:street":"Puławska","addr:housenumber":"86"}],
+["w523493940",51.311961,21.994763,{"name":"Kazimierskie wzgórza","shop":"wine","craft":"winery","website":"https://kazimierskiewzgorza.pl/","addr:housenumber":"35","addr:place":"Wylągi"}]
+]

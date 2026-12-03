@@ -1,0 +1,6 @@
+[
+["n7041011885",50.943011,20.945036,{"name":"Mała Czarna","amenity":"bar","opening_hours":"Mo-Su 08:00-22:00","addr:street":"Suchedniowska","addr:housenumber":"16"}],
+["n8093607216",50.93586,20.937813,{"name":"Baba Jaga","amenity":"restaurant"}],
+["n8482994525",50.942664,20.94435,{"name":"Tkalnia Smaku Świętokrzyskiego","amenity":"restaurant","cuisine":"regional;pizza","opening_hours":"Mo-Th 08:00-22:00; Fr, Sa 08:00-23:00; Su 09:00-23:00","phone":"+48 601 060 456","website":"https://www.facebook.com/Tkalnia-Smaku-Świętokrzyskiego-1779735375637285/","addr:street":"Suchedniowska","addr:housenumber":"19B"}],
+["n9926719673",50.948456,20.930938,{"name":"Stop Cafe","brand":"Stop Cafe","amenity":"cafe","cuisine":"coffee_shop","opening_hours":"24/7","addr:street":"Suchedniowska","addr:housenumber":"73"}]
+]

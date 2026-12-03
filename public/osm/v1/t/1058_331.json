@@ -1,0 +1,22 @@
+[
+["a1072853164",52.9053,16.567706,{"name":"Pizzeria Palline","amenity":"restaurant","cuisine":"pizza","opening_hours":"Su-Th 12:00-21:00; Fr-Sa 12:00-22:00","phone":"+48672558365","website":"http://palline.pl","addr:street":"Generała Władysława Sikorskiego","addr:housenumber":"14"}],
+["a1412183676",52.902878,16.563542,{"name":"Kuul Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Su-Th 12:00-22:00; Fr-Sa 12:00-23:00","phone":"+48509789567","addr:street":"Tadeusza Kościuszki","addr:housenumber":"26"}],
+["n13061419606",52.905098,16.563433,{"name":"Mocca","amenity":"restaurant","addr:street":"Plac Wolności","addr:housenumber":"4"}],
+["n3094404812",52.905235,16.565399,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 12:00-21:00","website":"https://www.zabka.pl/znajdz-sklep/ID00344-czarnkow-putza-5/"}],
+["n3241813790",52.90512,16.56861,{"name":"Pizzeria Lustra","amenity":"restaurant","cuisine":"pizza","addr:street":"Generała Władysława Sikorskiego","addr:housenumber":"22"}],
+["n6634593475",52.900945,16.561445,{"name":"Maczek","shop":"alcohol"}],
+["n6634593532",52.902825,16.563385,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID06309-czarnkow-ul-kosciuszki-28/"}],
+["n6634593540",52.904361,16.564332,{"name":"Melanż cafe","amenity":"cafe","opening_hours":"Su-Th 10:00-21:00; Fr-Sa 10:00-22:00","phone":"+48795483048","addr:street":"Tadeusza Kościuszki","addr:housenumber":"6"}],
+["n6634593546",52.904916,16.563332,{"name":"Garnek","amenity":"restaurant","opening_hours":"Mo-Th 12:00-17:00; Fr 12:00-16:00","phone":"+48531650518"}],
+["n6634593563",52.904764,16.566076,{"name":"Maczek","shop":"alcohol"}],
+["n6634593611",52.901548,16.575495,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Osiedle Słoneczne","addr:housenumber":"9a"}],
+["n7998089004",52.905106,16.564642,{"name":"Kofeina","amenity":"cafe"}],
+["n7998118022",52.902279,16.562617,{"name":"Big Boss Kebab","amenity":"fast_food","cuisine":"kebab","phone":"+48796022313"}],
+["n8990037474",52.905697,16.558084,{"name":"Sklep Firmowy Browar Czarnków","shop":"alcohol","opening_hours":"Mo-Fr 09:00-21:00; Sa 08:00-18:00; Su 10:00-15:00"}],
+["n9548473143",52.900811,16.558595,{"name":"Berlin bahar kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 12:00-22:00; Su 13:00-22:00","phone":"+48531677637"}],
+["n9548473148",52.901363,16.562966,{"name":"Lila Bar","amenity":"restaurant","cuisine":"turkish;pizza;kebab","phone":"+48672555440;+48672530079","website":"https://www.lila-bar.pl/","addr:street":"Strumykowa","addr:housenumber":"4"}],
+["n9548473152",52.901605,16.562356,{"name":"Czar Sushi","amenity":"restaurant","cuisine":"sushi","opening_hours":"Th-Su 12:00-22:00"}],
+["n9548473172",52.905165,16.565982,{"name":"Kamrat","shop":"alcohol"}],
+["w536426582",52.9053,16.567706,{"name":"Pizzeria Palline","amenity":"restaurant","cuisine":"pizza","opening_hours":"Su-Th 12:00-21:00; Fr-Sa 12:00-22:00","phone":"+48672558365","website":"http://palline.pl","addr:street":"Generała Władysława Sikorskiego","addr:housenumber":"14"}],
+["w706091838",52.902878,16.563542,{"name":"Kuul Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Su-Th 12:00-22:00; Fr-Sa 12:00-23:00","phone":"+48509789567","addr:street":"Tadeusza Kościuszki","addr:housenumber":"26"}]
+]

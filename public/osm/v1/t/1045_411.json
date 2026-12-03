@@ -1,0 +1,19 @@
+[
+["a1663953898",52.260501,20.59234,{"name":"Pub 579","amenity":"pub","outdoor_seating":"yes"}],
+["a1664449210",52.25777,20.588949,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID04506-leszno-sochaczewska-13/","addr:street":"Sochaczewska","addr:housenumber":"13"}],
+["a2623003262",52.276458,20.58895,{"name":"Bella Italia","amenity":"restaurant","cuisine":"pizza","access":"customers"}],
+["a2623003268",52.276331,20.591003,{"name":"Koko","amenity":"fast_food","access":"customers"}],
+["a2623003272",52.276392,20.590274,{"name":"Tiki Bar","amenity":"fast_food","access":"customers"}],
+["n12139842398",52.275262,20.591954,{"name":"Bella Italia / Koko","amenity":"fast_food","cuisine":"italian;chicken"}],
+["n14004665501",52.259012,20.593237,{"name":"Z nami najesz się do syta","amenity":"restaurant","cuisine":"polish","addr:street":"Partyzantów","addr:housenumber":"2A"}],
+["n3075692382",52.257399,20.587137,{"name":"Przystań","operator":"Małgorzata Kwietniewska","amenity":"restaurant","cuisine":"regional","phone":"+48 508 954 164","website":"http://www.klubprzystan.com"}],
+["n420257120",52.269188,20.581357,{"name":"Gościniec Julinek","amenity":"restaurant","cuisine":"regional"}],
+["n569330695",52.258877,20.591543,{"name":"Bar 579","amenity":"bar"}],
+["n569441937",52.267339,20.573575,{"name":"Kurczak z rożna","amenity":"fast_food"}],
+["n569442466",52.260123,20.575695,{"name":"Eddie's Pizza","amenity":"restaurant","cuisine":"pizza"}],
+["w1311501631",52.276458,20.58895,{"name":"Bella Italia","amenity":"restaurant","cuisine":"pizza","access":"customers"}],
+["w1311501634",52.276331,20.591003,{"name":"Koko","amenity":"fast_food","access":"customers"}],
+["w1311501636",52.276392,20.590274,{"name":"Tiki Bar","amenity":"fast_food","access":"customers"}],
+["w831976949",52.260501,20.59234,{"name":"Pub 579","amenity":"pub","outdoor_seating":"yes"}],
+["w832224605",52.25777,20.588949,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID04506-leszno-sochaczewska-13/","addr:street":"Sochaczewska","addr:housenumber":"13"}]
+]

@@ -1,0 +1,14 @@
+[
+["a365010386",52.05792,19.203715,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Belwederska","addr:housenumber":"9"}],
+["n12399914776",52.059942,19.201622,{"name":"MAST KEBAB Łęczyca","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Th 09:00-23:00; Fr-Sa 09:00-01:00; Su 09:00-23:00","phone":"+48453254412","addr:street":"Plac Tadeusza Kościuszki","addr:housenumber":"23"}],
+["n1907528776",52.056665,19.232859,{"name":"Gościniec Tumski","amenity":"restaurant","cuisine":"regional"}],
+["n2641878873",52.061444,19.229823,{"name":"Oberża na progu Tumu","amenity":"restaurant","cuisine":"regional"}],
+["n3039923209",52.060037,19.201247,{"name":"Niebieskie Migdały","amenity":"cafe"}],
+["n4197182207",52.056969,19.202061,{"name":"Kargul","amenity":"restaurant","addr:street":"Ozorkowska","addr:housenumber":"10"}],
+["n7352691765",52.056483,19.203052,{"name":"Meta i Seta","shop":"alcohol","addr:street":"Ozorkowska","addr:housenumber":"14/3"}],
+["n7352691766",52.056344,19.20343,{"name":"La Stalla","amenity":"restaurant","cuisine":"pizza","phone":"+48 668 479 751","addr:street":"Ozorkowska","addr:housenumber":"21"}],
+["n7352691770",52.058493,19.202458,{"name":"Wasiakowie","amenity":"cafe","addr:street":"Plac Tadeusza Kościuszki","addr:housenumber":"32","outdoor_seating":"yes"}],
+["n7352691771",52.058608,19.202777,{"name":"U Boruty","amenity":"restaurant","phone":"+48 24 363 41 27","addr:street":"Plac Tadeusza Kościuszki","addr:housenumber":"31"}],
+["n7803627176",52.059328,19.200953,{"name":"Nasz Naleśnik","amenity":"restaurant"}],
+["w182505193",52.05792,19.203715,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Belwederska","addr:housenumber":"9"}]
+]

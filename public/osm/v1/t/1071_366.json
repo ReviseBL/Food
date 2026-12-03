@@ -1,0 +1,9 @@
+[
+["a580269966",53.598536,18.343717,{"name":"BD star KEBAB","amenity":"fast_food","cuisine":"kebab","addr:street":"Szkolna","addr:housenumber":"2"}],
+["a581060452",53.599763,18.346667,{"name":"Pod Orłem","amenity":"restaurant","cuisine":"regional","website":"https://www.facebook.com/Restauracja-Pod-Or%C5%82em-141098499297973/","addr:street":"Młyńska","addr:housenumber":"23b"}],
+["n12071373970",53.598168,18.346698,{"name":"Bistro Osie - Domowe Obiady","amenity":"restaurant"}],
+["n8382088449",53.598668,18.347085,{"name":"Sami-Swoi. Doner Kebab","amenity":"fast_food","cuisine":"kebab;pizza","phone":"+48575 782 262","addr:street":"Rynek","addr:housenumber":"8"}],
+["n8382088450",53.598674,18.347261,{"name":"Monopolowy 24h","shop":"alcohol","addr:street":"Rynek","addr:housenumber":"8"}],
+["w290134983",53.598536,18.343717,{"name":"BD star KEBAB","amenity":"fast_food","cuisine":"kebab","addr:street":"Szkolna","addr:housenumber":"2"}],
+["w290530226",53.599763,18.346667,{"name":"Pod Orłem","amenity":"restaurant","cuisine":"regional","website":"https://www.facebook.com/Restauracja-Pod-Or%C5%82em-141098499297973/","addr:street":"Młyńska","addr:housenumber":"23b"}]
+]

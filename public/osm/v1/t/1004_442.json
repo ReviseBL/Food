@@ -1,0 +1,20 @@
+[
+["a2469169442",50.228849,22.137404,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-00:00","phone":"+48 882 391 904","addr:street":"Tysiąclecia","addr:housenumber":"118"}],
+["a3155271374",50.228977,22.135114,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","addr:street":"Tysiąclecia","addr:housenumber":"112"}],
+["a492469942",50.236624,22.121697,{"name":"Pizza Grande","amenity":"fast_food","cuisine":"pizza","opening_hours":"Mo-Fr 08:30-20:00"}],
+["a549377208",50.209988,22.104802,{"name":"Pizzeria Italiana","amenity":"restaurant","opening_hours":"Mo-Th 11:00-22:00; Fr 11:00-23:00; Sa 13:00-23:00; Su 13:00-23:00","addr:housenumber":"444A","addr:place":"Trzebuska"}],
+["a597534414",50.230327,22.117305,{"name":"Pierogarnia","amenity":"fast_food","addr:street":"Sokoła","addr:housenumber":"6"}],
+["n10853396148",50.237209,22.118732,{"name":"Kebabowe Love","amenity":"fast_food"}],
+["n10853396149",50.23718,22.118837,{"name":"Żabka","shop":"convenience"}],
+["n10853396204",50.231174,22.113107,{"name":"Black Berry","amenity":"fast_food"}],
+["n11066731773",50.230009,22.120173,{"name":"Otwarte Alkohole","shop":"alcohol"}],
+["n11301971701",50.236468,22.120787,{"name":"O! Kurka wodna","amenity":"fast_food","opening_hours":"Mo-Fr 12:00-21:00; Sa,Su 10:30-21:00","outdoor_seating":"yes"}],
+["n12840099627",50.229641,22.137822,{"name":"Grill Szaszłyk","amenity":"restaurant","cuisine":"grill"}],
+["n2494496547",50.209246,22.104136,{"name":"Bar U Janusza","amenity":"bar"}],
+["n2494520209",50.202423,22.10346,{"name":"Sokół","amenity":"restaurant","phone":"+48 17 7713 151","website":"http://www.zajazd-sokol.eu","addr:housenumber":"875","addr:place":"Nienadówka"}],
+["w1234584721",50.228849,22.137404,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-00:00","phone":"+48 882 391 904","addr:street":"Tysiąclecia","addr:housenumber":"118"}],
+["w1577635687",50.228977,22.135114,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","addr:street":"Tysiąclecia","addr:housenumber":"112"}],
+["w246234971",50.236624,22.121697,{"name":"Pizza Grande","amenity":"fast_food","cuisine":"pizza","opening_hours":"Mo-Fr 08:30-20:00"}],
+["w274688604",50.209988,22.104802,{"name":"Pizzeria Italiana","amenity":"restaurant","opening_hours":"Mo-Th 11:00-22:00; Fr 11:00-23:00; Sa 13:00-23:00; Su 13:00-23:00","addr:housenumber":"444A","addr:place":"Trzebuska"}],
+["w298767207",50.230327,22.117305,{"name":"Pierogarnia","amenity":"fast_food","addr:street":"Sokoła","addr:housenumber":"6"}]
+]

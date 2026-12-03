@@ -1,0 +1,13 @@
+[
+["a1097058096",50.316581,18.590207,{"name":"Chata Polaka","amenity":"restaurant","addr:street":"Kozielska","addr:housenumber":"297"}],
+["a1702790494",50.306831,18.559574,{"name":"Bar \"u Betiny\"","amenity":"restaurant","opening_hours":"Mo-Su 11:00-16:00","phone":"+48 32 724 85 47","website":"fb.com/barubetiny/","addr:street":"Łabędzka","addr:housenumber":"14"}],
+["a1704639884",50.318361,18.587643,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["a2871455446",50.306831,18.559835,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","addr:street":"Łabędzka","addr:housenumber":"14"}],
+["n1758773334",50.318483,18.56414,{"name":"Dworek Pod Platanem","amenity":"restaurant","opening_hours":"Mo-Fr 15:00-22:00; Sa 12:00-22:00; Su 12:00-20:00","phone":"+48 537 116 336","website":"https://podplatanem.com/","addr:street":"Marcina","addr:housenumber":"35"}],
+["n6612347793",50.310859,18.552438,{"name":"Subway","brand":"Subway","amenity":"fast_food","cuisine":"sandwich","opening_hours":"PH,Mo-Su 03:30-02:00","phone":"+48 519 075 847","website":"http://subway.pl/"}],
+["n942375458",50.311671,18.552232,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-24:00","website":"https://mcdonalds.pl/restauracje/slaskie/kozlow/kozlow-ul-stawowa-5a","diet:vegan":"yes","diet:vegetarian":"yes","outdoor_seating":"yes"}],
+["w1435727723",50.306831,18.559835,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","addr:street":"Łabędzka","addr:housenumber":"14"}],
+["w548529048",50.316581,18.590207,{"name":"Chata Polaka","amenity":"restaurant","addr:street":"Kozielska","addr:housenumber":"297"}],
+["w851395247",50.306831,18.559574,{"name":"Bar \"u Betiny\"","amenity":"restaurant","opening_hours":"Mo-Su 11:00-16:00","phone":"+48 32 724 85 47","website":"fb.com/barubetiny/","addr:street":"Łabędzka","addr:housenumber":"14"}],
+["w852319942",50.318361,18.587643,{"name":"Żabka","brand":"Żabka","shop":"convenience"}]
+]

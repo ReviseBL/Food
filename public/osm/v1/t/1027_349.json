@@ -1,0 +1,11 @@
+[
+["n11082701885",51.363394,17.468767,{"name":"Pizza u Leona","amenity":"restaurant","cuisine":"pizza","addr:street":"Ignacego Jana Paderewskiego"}],
+["n11676093842",51.363867,17.471969,{"name":"Bafra Kebab","amenity":"fast_food","cuisine":"kebab","website":"https://bafrakebab.pl/"}],
+["n12345740381",51.364122,17.46767,{"name":"Hot Kebab","amenity":"fast_food","cuisine":"kebab","addr:street":"Plac Piastów","addr:housenumber":"7"}],
+["n12345740382",51.364232,17.467527,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 08:00-21:00","addr:street":"Plac Piastów","addr:housenumber":"8"}],
+["n2526340812",51.366279,17.466646,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","addr:street":"Ratuszowa","addr:housenumber":"13"}],
+["n3323304119",51.366812,17.464775,{"name":"Intro Restaurant & Pub","amenity":"restaurant","opening_hours":"Tu-Th 13:00-18:00; Fr-Su 13:00-21:00","mobile":"+48530575595","website":"https://intro-twardogora.eatbu.com","addr:street":"Ogrodowa","addr:housenumber":"1"}],
+["n3414011870",51.397581,17.48039,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n5961077642",51.365541,17.469486,{"name":"Donia Food - Pizza & Kebab","amenity":"fast_food","cuisine":"kebab;pizza","phone":"+48 536 049 367","addr:street":"Krótka","addr:housenumber":"2","outdoor_seating":"yes"}],
+["n9956377461",51.36815,17.465909,{"name":"Kebab Orient","amenity":"restaurant","cuisine":"lebanese","opening_hours":"Mo-Su 10:00-24:00","mobile":"+48728515876","website":"https://kebaborient.pl/","addr:street":"Wielkopolska","addr:housenumber":"5"}]
+]

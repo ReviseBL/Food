@@ -1,0 +1,18 @@
+[
+["a605804474",53.185257,18.612919,{"name":"Mistral","amenity":"restaurant","addr:street":"Łazienna","addr:housenumber":"2"}],
+["a753390772",53.185436,18.610962,{"name":"Finezja","amenity":"restaurant","cuisine":"regional","addr:street":"Mikołaja Kopernika","addr:housenumber":"1"}],
+["a753397494",53.183994,18.605063,{"name":"Bulwar Pizza","amenity":"restaurant","cuisine":"pizza","addr:street":"Toruńska","addr:housenumber":"1c"}],
+["n10303246831",53.154894,18.611543,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 11:00-20:00"}],
+["n11757470519",53.185802,18.611647,{"name":"Filiżanka","amenity":"cafe","opening_hours":"Tu-Su 10:00-20:00; Mo 15:00-20:00"}],
+["n12455485998",53.18389,18.603062,{"name":"Pinta","shop":"alcohol"}],
+["n12572270294",53.185141,18.608095,{"name":"Cortez","brand":"Cortez","shop":"alcohol"}],
+["n2973020884",53.185555,18.613543,{"name":"Tumska Przystań","amenity":"restaurant","cuisine":"polish;regional","opening_hours":"24/7 12:00-17:00","phone":"+48512569538","website":"www.tumskaprzystan.pl","addr:street":"Tumska","addr:housenumber":"12a"}],
+["n3837400347",53.186168,18.610446,{"name":"Bar Anna","amenity":"fast_food","cuisine":"burger","addr:street":"Generała Józefa Hallera","outdoor_seating":"yes"}],
+["n4270007629",53.185961,18.610436,{"name":"Żabka","brand":"Żabka","operator":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00"}],
+["n5205790520",53.185847,18.611795,{"name":"Sultan Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n5221567325",53.155046,18.609382,{"name":"Dom weselny \" U Boryny\"","amenity":"restaurant","phone":"+48 505 078 379","addr:street":"Grzywna"}],
+["n7128116214",53.18399,18.603327,{"name":"Zaman Kebab","amenity":"restaurant","phone":"+48 729 616 795"}],
+["w302902237",53.185257,18.612919,{"name":"Mistral","amenity":"restaurant","addr:street":"Łazienna","addr:housenumber":"2"}],
+["w376695386",53.185436,18.610962,{"name":"Finezja","amenity":"restaurant","cuisine":"regional","addr:street":"Mikołaja Kopernika","addr:housenumber":"1"}],
+["w376698747",53.183994,18.605063,{"name":"Bulwar Pizza","amenity":"restaurant","cuisine":"pizza","addr:street":"Toruńska","addr:housenumber":"1c"}]
+]

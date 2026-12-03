@@ -1,0 +1,12 @@
+[
+["a2603413552",49.47805,19.661115,{"name":"Piknik w Zowadzie","amenity":"restaurant","cuisine":"fish","opening_hours":"Mo-Tu off; We-Fr 11:00-20:00; Sa-Su 11:00-21:00","phone":"+48 609 310 242","outdoor_seating":"yes"}],
+["a656114590",49.464853,19.685513,{"name":"Przystań Kabanos - Jabłonka","amenity":"restaurant"}],
+["n12067892453",49.475745,19.692734,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n12067892454",49.473517,19.693119,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n13296561272",49.475029,19.653434,{"name":"Zajazd Casablanca","amenity":"restaurant","cuisine":"pizza;chicken;kebab;fish","opening_hours":"Mo-Su 12:00-23:00","phone":"+48 576 166 918","addr:street":"Kozubek","addr:housenumber":"1"}],
+["n2169673471",49.478599,19.694993,{"name":"Pasieka","amenity":"restaurant","cuisine":"polish","phone":"+48 18 26 42 800","website":"https://restauracjapasieka.pl/","addr:street":"Jana III Sobieskiego","addr:housenumber":"7B"}],
+["n2271430030",49.478183,19.69412,{"name":"Orawianka","amenity":"restaurant"}],
+["n2271430081",49.48035,19.69342,{"name":"Róża Orawy","amenity":"restaurant","phone":"+48 791 288 355","website":"http://rozaorawy.pl"}],
+["w1301706776",49.47805,19.661115,{"name":"Piknik w Zowadzie","amenity":"restaurant","cuisine":"fish","opening_hours":"Mo-Tu off; We-Fr 11:00-20:00; Sa-Su 11:00-21:00","phone":"+48 609 310 242","outdoor_seating":"yes"}],
+["w328057295",49.464853,19.685513,{"name":"Przystań Kabanos - Jabłonka","amenity":"restaurant"}]
+]

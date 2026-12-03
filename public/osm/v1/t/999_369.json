@@ -1,0 +1,18 @@
+[
+["a1401900344",49.97621,18.463157,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Mszańska","addr:housenumber":"15g"}],
+["a743909086",49.99915,18.453979,{"name":"Restauracja Raj Boskie Smaki","amenity":"restaurant","opening_hours":"Mo-Su 12:00-19:00","addr:street":"Czyżowicka","addr:housenumber":"22"}],
+["n11073956779",49.998324,18.460418,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n11304365963",49.998364,18.453882,{"name":"Od Dobrej Heksy","amenity":"restaurant","website":"https://www.oddobrejheksy.pl/menu.html"}],
+["n14081925762",49.950763,18.491452,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 08:00-20:00","phone":"+48618563700","website":"https://www.zabka.pl/"}],
+["n14097013333",49.952285,18.492385,{"name":"Wodopój Alkohole Świata","shop":"alcohol","opening_hours":"Mo-Th 09:30-18:00; Fr 09:00-18:00; Sa 09:00-16:00","phone":"+48 505 431 568"}],
+["n2125326159",49.985081,18.453188,{"name":"Gościniec Wodzisławski","amenity":"food_court","phone":"+48 32 455 67 45","website":"https://www.gosciniec-wodzislawski.pl/","addr:street":"Bogumińska","addr:housenumber":"46"}],
+["n2125350897",49.998446,18.453751,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00"}],
+["n3268924307",49.995691,18.485133,{"name":"Żabka","shop":"convenience","addr:street":"Bracka","addr:housenumber":"2"}],
+["n3268925986",49.995586,18.478224,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Su 05:45-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID03162-wodzislaw-slaski-ul-kopernika-134/"}],
+["n3268929781",49.994938,18.485291,{"name":"Złota Rybka","shop":"alcohol"}],
+["n6405143005",49.993758,18.475115,{"name":"Stara Stodoła","amenity":"restaurant","addr:street":"Władysława Syrokomli","addr:housenumber":"17"}],
+["n9391670411",49.951783,18.482823,{"name":"Dzika Kaczka","amenity":"restaurant","opening_hours":"Tu-Th 09:00-21:00; Fr-Sa 09:00-23:00; Su 12:00-21:00","phone":"+48 32 722 88 88","website":"https://dzikakaczka.net/"}],
+["n9779548140",49.994802,18.485738,{"name":"Cyganek","amenity":"restaurant"}],
+["w371954543",49.99915,18.453979,{"name":"Restauracja Raj Boskie Smaki","amenity":"restaurant","opening_hours":"Mo-Su 12:00-19:00","addr:street":"Czyżowicka","addr:housenumber":"22"}],
+["w700950172",49.97621,18.463157,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Mszańska","addr:housenumber":"15g"}]
+]

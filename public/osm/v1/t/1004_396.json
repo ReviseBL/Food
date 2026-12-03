@@ -1,0 +1,12 @@
+[
+["a713368902",50.203685,19.827654,{"name":"Pod Bocianem","amenity":"restaurant","website":"https://restauracjapodbocianem.pl/","addr:housenumber":"33","addr:place":"Ojców"}],
+["n10973731460",50.208445,19.829221,{"name":"Bazar Warszawski","amenity":"cafe"}],
+["n12089511844",50.206365,19.827939,{"name":"Kawiarnia","amenity":"cafe","cuisine":"cake;coffee_shop","opening_hours":"Th-Mo 10:00-19:00","addr:housenumber":"27","addr:place":"Ojców"}],
+["n2795560754",50.202652,19.828142,{"name":"Pstrąg Ojcowski","amenity":"restaurant","cuisine":"fish_and_chips","addr:housenumber":"48","addr:place":"Ojców"}],
+["n3572269296",50.204059,19.827056,{"name":"Hercówka","amenity":"restaurant","website":"https://www.facebook.com/profile.php?id=100064874536379"}],
+["n3572269300",50.208517,19.829304,{"name":"Piwnica pod Nietoperzem","amenity":"restaurant","opening_hours":"Mo-Su 09:00-23:00","contact:phone":"+48 12 389 20 89","website":"https://podnietoperzem.pl/","addr:housenumber":"15","addr:place":"Ojców"}],
+["n3572269370",50.208558,19.829823,{"name":"Bar \"Kamienny Ogród\"","amenity":"fast_food"}],
+["n4460668107",50.216795,19.835209,{"name":"Zajazd Zazamcze","amenity":"restaurant","cuisine":"international","opening_hours":"Mo-Su 09:00-21:00","addr:housenumber":"1b","addr:place":"Ojców"}],
+["n5731295920",50.203507,19.82755,{"name":"Bar Sąspówka","amenity":"fast_food","cuisine":"regional;ice_cream;fish_and_chips"}],
+["w356684451",50.203685,19.827654,{"name":"Pod Bocianem","amenity":"restaurant","website":"https://restauracjapodbocianem.pl/","addr:housenumber":"33","addr:place":"Ojców"}]
+]

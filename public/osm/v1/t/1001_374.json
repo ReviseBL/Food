@@ -1,0 +1,9 @@
+[
+["a431119138",50.052169,18.707616,{"name":"miyu sushi","amenity":"restaurant","cuisine":"asian"}],
+["a431119522",50.057633,18.715189,{"name":"Wrzos Restauracja","amenity":"restaurant","addr:street":"Mikołowska","addr:housenumber":"39A"}],
+["n2523850745",50.06007,18.72313,{"name":"Zajazd Szałas","amenity":"restaurant","phone":"+48 32 43 59 599","website":"http://www.zajazdszalas.pl/","addr:street":"Katowicka","addr:housenumber":"10"}],
+["n3787018852",50.06275,18.723571,{"name":"Zajazd Szaszłyk","amenity":"restaurant","opening_hours":"06:00-22:00","phone":"+48 32 435 95 77","addr:street":"Mikołowska","addr:housenumber":"47"}],
+["n5290064943",50.055394,18.712928,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/"}],
+["w215559569",50.052169,18.707616,{"name":"miyu sushi","amenity":"restaurant","cuisine":"asian"}],
+["w215559761",50.057633,18.715189,{"name":"Wrzos Restauracja","amenity":"restaurant","addr:street":"Mikołowska","addr:housenumber":"39A"}]
+]

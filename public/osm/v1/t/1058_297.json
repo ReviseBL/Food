@@ -1,0 +1,14 @@
+[
+["a1571310714",52.927818,14.869913,{"name":"Central Park Pizza","amenity":"restaurant","cuisine":"pizza"}],
+["a2517592226",52.925284,14.858169,{"name":"Szara Przystań","amenity":"cafe"}],
+["a2635223600",52.924906,14.880654,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-00:00","phone":"+48 532 442 625","website":"https://mcdonalds.pl/restauracje/zachodniopomorskie/mysliborz/mysliborz-ul-osiedle-slowianskie-65","addr:street":"Osiedle Słowiańskie","addr:housenumber":"65"}],
+["n12293808666",52.927188,14.875523,{"name":"Comilla Kebab and Grill","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Th 09:00-24:00; Fr-Sa 9:00-2:00; Su 11:00-24:00","website":"https://www.facebook.com/profile.php?id=100083070715539","addr:street":"Osiedle Słowiańskie","addr:housenumber":"35"}],
+["n13291478630",52.924061,14.866916,{"name":"Smażalnia u Andrzeja","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Fr 09:00-17:00; Sa 09:00-15:00; Su off","mobile":"+48 503 915 643","website":"https://www.kebabmysliborz.pl/","addr:street":"Rynek im. Jana Pawła II","addr:housenumber":"5a","outdoor_seating":"no"}],
+["n13291497961",52.923913,14.867298,{"name":"Bar \"Frytka\"","amenity":"fast_food","cuisine":"barbecue;burger;chicken;hot_dog;kebab","opening_hours":"Mo-Fr 09:00-17:00; Sa 09:00-14:00; Su off","mobile":"+48 605 249 691","website":"https://www.barfrytkamysliborz.pl/","addr:street":"Armii Polskiej","addr:housenumber":"1a"}],
+["n4309990851",52.925179,14.866774,{"name":"Restauracja Myśliborzanka","amenity":"restaurant","cuisine":"barbecue","phone":"+48 95 747 21 91; +48 504 145 596","website":"http://www.mysliborzanka.za.pl/","addr:street":"Rynek im. Jana Pawła II"}],
+["n7344157357",52.924188,14.869801,{"name":"Alibaba","amenity":"fast_food","cuisine":"kebab"}],
+["n8903969571",52.92752,14.867541,{"name":"Gontex","amenity":"restaurant"}],
+["w1258796113",52.925284,14.858169,{"name":"Szara Przystań","amenity":"cafe"}],
+["w1317611800",52.924906,14.880654,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-00:00","phone":"+48 532 442 625","website":"https://mcdonalds.pl/restauracje/zachodniopomorskie/mysliborz/mysliborz-ul-osiedle-slowianskie-65","addr:street":"Osiedle Słowiańskie","addr:housenumber":"65"}],
+["w785655357",52.927818,14.869913,{"name":"Central Park Pizza","amenity":"restaurant","cuisine":"pizza"}]
+]

@@ -1,0 +1,8 @@
+[
+["a362655950",52.789083,14.250332,{"name":"Gasthaus Zollbrücke","amenity":"restaurant","cuisine":"regional","opening_hours":"Th-Su 11:00-19:00","website":"https://gasthaus-zollbruecke.eatbu.com","addr:street":"Zollbrücke","addr:housenumber":"7"}],
+["a362655982",52.788971,14.250522,{"name":"Pension & Eiswerkstatt Zollbrücke","amenity":"restaurant","phone":"+49 1523 6764621","website":"https://www.pension-zollbruecke.de","addr:street":"Zollbrücke","addr:housenumber":"9","outdoor_seating":"no"}],
+["a362655990",52.788338,14.251336,{"name":"Dammmeisterei","amenity":"restaurant","cuisine":"fish;german;pasta","opening_hours":"Fr-Mo 11:30-21:00","phone":"+49 33457 469099","website":"https://www.dammmeisterei.de","addr:street":"Zollbrücke","addr:housenumber":"10","diet:vegetarian":"yes","outdoor_seating":"yes"}],
+["w181327975",52.789083,14.250332,{"name":"Gasthaus Zollbrücke","amenity":"restaurant","cuisine":"regional","opening_hours":"Th-Su 11:00-19:00","website":"https://gasthaus-zollbruecke.eatbu.com","addr:street":"Zollbrücke","addr:housenumber":"7"}],
+["w181327991",52.788971,14.250522,{"name":"Pension & Eiswerkstatt Zollbrücke","amenity":"restaurant","phone":"+49 1523 6764621","website":"https://www.pension-zollbruecke.de","addr:street":"Zollbrücke","addr:housenumber":"9","outdoor_seating":"no"}],
+["w181327995",52.788338,14.251336,{"name":"Dammmeisterei","amenity":"restaurant","cuisine":"fish;german;pasta","opening_hours":"Fr-Mo 11:30-21:00","phone":"+49 33457 469099","website":"https://www.dammmeisterei.de","addr:street":"Zollbrücke","addr:housenumber":"10","diet:vegetarian":"yes","outdoor_seating":"yes"}]
+]

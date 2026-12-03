@@ -1,0 +1,9 @@
+[
+["a2033104844",53.118367,18.214198,{"name":"Karczek u Janka","amenity":"fast_food","cuisine":"barbecue","opening_hours":"Mo-Su 08:00-18:00","phone":"+48 604 173 665","outdoor_seating":"yes"}],
+["a282398094",53.146557,18.211093,{"name":"Restauracja Ostromecka","amenity":"restaurant","cuisine":"regional","phone":"+48 52 381 76 18","website":"https://www.ostromecka.com.pl/","addr:street":"Bydgoska","addr:housenumber":"8"}],
+["n11502622271",53.103979,18.231752,{"name":"Restauracja Przystań","amenity":"restaurant","cuisine":"fish;grill;salad;chicken","opening_hours":"Mo closed;Tu-Th 12:00 - 20:00; Fr-Su 12:00 - 20:00","website":"https://przystanczarnowo.pl/","addr:place":"Czarnowo 41A"}],
+["n12007785876",53.103741,18.233923,{"name":"La Vitre","amenity":"restaurant"}],
+["n5658071738",53.14699,18.210827,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Bydgoska","addr:housenumber":"17"}],
+["w1016552422",53.118367,18.214198,{"name":"Karczek u Janka","amenity":"fast_food","cuisine":"barbecue","opening_hours":"Mo-Su 08:00-18:00","phone":"+48 604 173 665","outdoor_seating":"yes"}],
+["w141199047",53.146557,18.211093,{"name":"Restauracja Ostromecka","amenity":"restaurant","cuisine":"regional","phone":"+48 52 381 76 18","website":"https://www.ostromecka.com.pl/","addr:street":"Bydgoska","addr:housenumber":"8"}]
+]

@@ -1,0 +1,13 @@
+[
+["a1585943508",53.253817,20.897831,{"name":"Yaka Misa","amenity":"restaurant","cuisine":"asian","addr:street":"Grunwaldzka","addr:housenumber":"24","outdoor_seating":"yes"}],
+["n11368342945",53.262353,20.896777,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su,PH 09:00-21:00","website":"https://www.zabka.pl/znajdz-sklep/ID0C500-chorzele-ul-grunwaldzka-47/","addr:street":"Grunwaldzka","addr:housenumber":"47"}],
+["n11370678088",53.261161,20.897759,{"name":"Bar pod Topolami","amenity":"fast_food","cuisine":"pizza;kebab;regional","opening_hours":"Mo-Su 12:00-22:00","outdoor_seating":"yes"}],
+["n11370678114",53.260341,20.898735,{"name":"Bar u Maksyma","amenity":"fast_food","cuisine":"regional","phone":"+48 692 281 237"}],
+["n11385441369",53.259993,20.898529,{"name":"Alkohole Świata","shop":"alcohol","opening_hours":"Mo-Su 08:00-24:00; PH off","phone":"+48 662 049 580"}],
+["n11385767154",53.259063,20.896566,{"name":"Triada","amenity":"restaurant","opening_hours":"Mo-Th 11:00-22:00; Fr-Sa 11:00-23:00; Su,PH 11:00-22:00","phone":"+48 500 577 264","website":"https://www.facebook.com/profile.php?id=100063672605256","outdoor_seating":"yes"}],
+["n11387215808",53.258174,20.896699,{"name":"BD Special Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Th 10:00-22:00; Fr-Sa 11:00-24:00; Su,PH 10:00-22:00","phone":"+48 790 256 952"}],
+["n11387562509",53.25734,20.897706,{"name":"Alkohole Świata - Malibu","shop":"alcohol","opening_hours":"Mo-Sa 08:00-24:00; Su,PH 10:00-23:00"}],
+["n11387589484",53.257342,20.896212,{"name":"Żarełko","amenity":"fast_food","phone":"+48 517 318 094"}],
+["n11434630354",53.258773,20.8979,{"name":"Kaktus","shop":"alcohol"}],
+["w792971754",53.253817,20.897831,{"name":"Yaka Misa","amenity":"restaurant","cuisine":"asian","addr:street":"Grunwaldzka","addr:housenumber":"24","outdoor_seating":"yes"}]
+]

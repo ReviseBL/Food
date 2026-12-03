@@ -1,0 +1,11 @@
+[
+["a3093442084",50.131636,19.198781,{"name":"Restauracja Rybka u Jagody","amenity":"restaurant","cuisine":"fish","opening_hours":"Mo off; Tu-Th 12:00-20:00; Fr-Su 12:00-21:00","phone":"+48 513 684 120","addr:street":"Imielińska","addr:housenumber":"189A"}],
+["n2728371005",50.11014,19.198013,{"name":"Jan Klimek","amenity":"cafe"}],
+["n2729943974",50.106388,19.196637,{"name":"Martyna","amenity":"bar"}],
+["n3622665512",50.14486,19.164911,{"name":"Caro","amenity":"restaurant"}],
+["n3622665522",50.136871,19.195317,{"name":"SY&TA","amenity":"restaurant","cuisine":"pizza"}],
+["n3622668552",50.145071,19.186166,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"Imielińska","addr:housenumber":"104"}],
+["n5873849985",50.10852,19.195496,{"name":"Alkohole","shop":"wine","opening_hours":"24/7"}],
+["n9769357699",50.14435,19.183184,{"name":"\"Łabędź\" Przyjęcia okolicznościowe","amenity":"restaurant"}],
+["w1546721042",50.131636,19.198781,{"name":"Restauracja Rybka u Jagody","amenity":"restaurant","cuisine":"fish","opening_hours":"Mo off; Tu-Th 12:00-20:00; Fr-Su 12:00-21:00","phone":"+48 513 684 120","addr:street":"Imielińska","addr:housenumber":"189A"}]
+]

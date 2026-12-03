@@ -1,0 +1,13 @@
+[
+["a342458524",54.432765,18.414282,{"name":"Pan Tadeusz - Szałas Myśliwski","amenity":"restaurant","website":"https://www.pan-tadeusz.com.pl/","addr:street":"Wąska","addr:housenumber":"41"}],
+["n11016294897",54.442177,18.434244,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0C603-chwaszczyno-ul-oliwska-77/"}],
+["n11123455580",54.443312,18.418413,{"name":"Bafra Kebab","brand":"Bafra Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n12886877400",54.442321,18.417898,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0C559-chwaszczyno-ul-gdynska-50/"}],
+["n14312513589",54.412223,18.444099,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n3678013740",54.44102,18.416113,{"name":"Pizzeria Mirena","amenity":"restaurant","cuisine":"pizza;polish","phone":"+48 518738768","website":"https://www.pizzeria-mirena.pl/","addr:street":"Księdza doktora Bernarda Sychty","addr:housenumber":"6"}],
+["n5324510232",54.443623,18.421217,{"name":"Kuchnia i Kawa","amenity":"restaurant","cuisine":"pizza;regional","phone":"+48 536 555 535","addr:street":"Oliwska","addr:housenumber":"86"}],
+["n5451989353",54.442335,18.41792,{"name":"Napoleon alkohole","shop":"alcohol","opening_hours":"Mo-Sa 10:00-22:00","addr:street":"Gdyńska","addr:housenumber":"50"}],
+["n7627032085",54.446711,18.424113,{"name":"Gorący piec","amenity":"restaurant"}],
+["n9335207898",54.446829,18.424395,{"name":"Osaka Sushi","amenity":"restaurant","cuisine":"sushi","opening_hours":"Tu-Sa 12:00-21:00; Su 12:00-20:00","contact:phone":"+48518223332","contact:website":"http://www.osakasushi.pl/","addr:street":"Gdyńska","addr:housenumber":"103","outdoor_seating":"no"}],
+["w171229262",54.432765,18.414282,{"name":"Pan Tadeusz - Szałas Myśliwski","amenity":"restaurant","website":"https://www.pan-tadeusz.com.pl/","addr:street":"Wąska","addr:housenumber":"41"}]
+]

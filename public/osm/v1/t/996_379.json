@@ -1,0 +1,20 @@
+[
+["a258045748",49.801206,18.999301,{"name":"White House","amenity":"restaurant","opening_hours":"Mo-Fr 12:00-22:00; Sa 11:00-22:00; Su 11:00-21:00","phone":"+48 517 469 967","website":"https://restauracjawhitehouse.pl","addr:street":"Zwardońska","addr:housenumber":"141a"}],
+["a3052437468",49.833951,18.983542,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken"}],
+["a542366344",49.849886,18.977164,{"name":"Gospoda Sekwana","amenity":"restaurant","craft":"caterer","phone":"+48 604 112 253","addr:housenumber":"130","addr:place":"Międzyrzecze Dolne"}],
+["n11274453984",49.816239,18.974785,{"name":"Pizzeria Niki","amenity":"restaurant","contact:phone":"+48 33 307 02 02","website":"https://www.pizzerianiki.pl/"}],
+["n11342081602",49.811544,18.999313,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n12052946095",49.801651,18.998551,{"name":"Lodołamacz","operator":"Restauracja Wirtuozeria","amenity":"fast_food","opening_hours":"Mo-Fr 12:00-20:00; Sa-Su 10:00-20:00","outdoor_seating":"yes"}],
+["n12052974752",49.805302,18.996536,{"name":"Blue Sky Cafe","amenity":"cafe","opening_hours":"Th-Fr 13:00-20:00; Sa-Su 10:00-20:00","outdoor_seating":"yes"}],
+["n13337797089",49.806686,18.96954,{"name":"Żabka","shop":"convenience"}],
+["n13575195327",49.833936,18.983516,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken"}],
+["n14066174188",49.808248,18.98378,{"name":"Pączkarnia WOW Cafe Wapienica","amenity":"cafe","cuisine":"ice_cream","phone":"+48 608 270 653"}],
+["n2012397002",49.807492,18.988644,{"name":"Kaczorek","amenity":"pub"}],
+["n2076873869",49.80833,18.984812,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 08:00-22:00","website":"https://www.zabka.pl/znajdz-sklep/ID09694-bielsko-biala-ul-regera-2/"}],
+["n4353273631",49.818383,18.976053,{"name":"Obiady Radosna","amenity":"restaurant","phone":"+48 512 132 222","website":"http://obiadyradosna.pl/"}],
+["n8572257725",49.805988,18.954258,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n8572257811",49.806762,18.969521,{"name":"Perfect","amenity":"pub"}],
+["w129022874",49.801206,18.999301,{"name":"White House","amenity":"restaurant","opening_hours":"Mo-Fr 12:00-22:00; Sa 11:00-22:00; Su 11:00-21:00","phone":"+48 517 469 967","website":"https://restauracjawhitehouse.pl","addr:street":"Zwardońska","addr:housenumber":"141a"}],
+["w1526218734",49.833951,18.983542,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken"}],
+["w271183172",49.849886,18.977164,{"name":"Gospoda Sekwana","amenity":"restaurant","craft":"caterer","phone":"+48 604 112 253","addr:housenumber":"130","addr:place":"Międzyrzecze Dolne"}]
+]

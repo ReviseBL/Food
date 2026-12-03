@@ -1,0 +1,19 @@
+[
+["n12076053884",54.244611,15.958469,{"name":"MagiJa Smaku","amenity":"restaurant","outdoor_seating":"no"}],
+["n12076065307",54.248506,15.958052,{"name":"Hej! Rybka","amenity":"restaurant","opening_hours":"Mo-Su 12:00-19:00","diet:vegetarian":"no","outdoor_seating":"yes"}],
+["n12076065597",54.248591,15.955834,{"name":"Stary Młyn","amenity":"restaurant","cuisine":"burger;tapas","contact:phone":"+48 730 177 107","outdoor_seating":"yes"}],
+["n12133921401",54.24953,15.958113,{"name":"Albatros","amenity":"restaurant","cuisine":"pizza","addr:street":"Nadmorska","addr:housenumber":"60"}],
+["n13088555052",54.249053,15.95634,{"name":"Lody","amenity":"restaurant","cuisine":"ice_cream"}],
+["n1794959768",54.249062,15.955871,{"name":"Czarna Perła","amenity":"pub"}],
+["n1794960362",54.248571,15.950864,{"name":"Po Schodkach","amenity":"restaurant"}],
+["n1794961570",54.248918,15.95743,{"name":"Morski Zakątek","amenity":"restaurant","addr:street":"Nadmorska","addr:housenumber":"21","outdoor_seating":"yes"}],
+["n1800249561",54.249066,15.955085,{"name":"Świat Lodów","amenity":"restaurant","addr:street":"Nadmorska","addr:housenumber":"74a"}],
+["n2340474557",54.249025,15.952663,{"name":"Bar Bryza","amenity":"restaurant"}],
+["n3700073433",54.248861,15.955795,{"name":"KARCZMA od świtu do zmierzchu","amenity":"restaurant","cuisine":"polish"}],
+["n4042083708",54.248573,15.951103,{"name":"Smażalnia Ryb JASKROŃ","amenity":"restaurant"}],
+["n4352844795",54.249491,15.958436,{"name":"Pizza CALORE FREDDO","amenity":"restaurant","cuisine":"ice_cream;kebab;pizza","addr:street":"Nadmorska","addr:housenumber":"58a"}],
+["n4364238090",54.248825,15.953037,{"name":"Kurczak z rożna","amenity":"restaurant","cuisine":"chicken"}],
+["n4364257762",54.249544,15.957417,{"name":"KARAOKE Bar OAZA","amenity":"bar","outdoor_seating":"yes"}],
+["n5713780523",54.248491,15.95019,{"name":"Neptun","amenity":"bar","phone":"+48 515 08 26 23","addr:street":"Nadmorska","addr:housenumber":"51"}],
+["n9049049558",54.248869,15.955191,{"name":"Świat Zapiekanek","amenity":"restaurant","outdoor_seating":"yes"}]
+]

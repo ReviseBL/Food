@@ -1,0 +1,20 @@
+[
+["a1098310942",54.267696,18.566063,{"name":"Miód Malina","amenity":"restaurant","opening_hours":"Mo-Sa 12:00-21:00","phone":"+48 799 099 802","addr:street":"Młodej Polski","addr:housenumber":"1"}],
+["a1319994642",54.267807,18.566597,{"name":"Marilyn Bar","amenity":"restaurant"}],
+["a561918036",54.277236,18.552199,{"name":"Chata nad Radunią","amenity":"restaurant"}],
+["a583552412",54.256873,18.598565,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0C744-juszkowo-ul-radunska-62a/","addr:street":"Raduńska","addr:housenumber":"62A"}],
+["a858919954",54.270781,18.589506,{"name":"Restauracja U Kaszuba","amenity":"restaurant","opening_hours":"Mo-Fr 11:00-21:00; Sa 13:00-21:00; Su 12:00-20:00","phone":"+48602574951;+48586820260","website":"https://www.ukaszuba.pl/","addr:street":"Spokojna","addr:housenumber":"33"}],
+["n10196809468",54.268149,18.570405,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID06887-straszyn-ul-starogardzka-117-lok-u4/"}],
+["n10944271383",54.297835,18.59365,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID06987-borkowo-ul-kasztanowa-15/"}],
+["n12471929806",54.267993,18.570404,{"name":"Kebab Orient","amenity":"fast_food","cuisine":"kebab","mobile":"+48 735 244 326","website":"https://www.kebaborientstraszyn.pl/"}],
+["n12539165591",54.268312,18.571848,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n12539485248",54.277515,18.588689,{"name":"Bafra Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n13155795973",54.267488,18.56615,{"name":"Malinóffka","amenity":"fast_food"}],
+["n13155795974",54.267738,18.566345,{"name":"Monroe Club","amenity":"nightclub"}],
+["n13188493528",54.279453,18.597604,{"name":"Myśliwska Chata","amenity":"bar"}],
+["w280959018",54.277236,18.552199,{"name":"Chata nad Radunią","amenity":"restaurant"}],
+["w291776206",54.256873,18.598565,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0C744-juszkowo-ul-radunska-62a/","addr:street":"Raduńska","addr:housenumber":"62A"}],
+["w429459977",54.270781,18.589506,{"name":"Restauracja U Kaszuba","amenity":"restaurant","opening_hours":"Mo-Fr 11:00-21:00; Sa 13:00-21:00; Su 12:00-20:00","phone":"+48602574951;+48586820260","website":"https://www.ukaszuba.pl/","addr:street":"Spokojna","addr:housenumber":"33"}],
+["w549155471",54.267696,18.566063,{"name":"Miód Malina","amenity":"restaurant","opening_hours":"Mo-Sa 12:00-21:00","phone":"+48 799 099 802","addr:street":"Młodej Polski","addr:housenumber":"1"}],
+["w659997321",54.267807,18.566597,{"name":"Marilyn Bar","amenity":"restaurant"}]
+]

@@ -1,0 +1,9 @@
+[
+["n11037526530",49.909475,18.358034,{"name":"Radkovna Grill & Beer Restaurant","amenity":"restaurant","addr:street":"Šunychelská","addr:housenumber":"1159","outdoor_seating":"yes"}],
+["n12139128671",49.918718,18.35755,{"name":"Hasičská zahrada s občerstvením;SDH Šunychl","operator":"SDH Šunychl","amenity":"fast_food","opening_hours":"Mo-Su 16:00-21:00","phone":"+420 72 597 0677","addr:street":"Šunychelská","access":"permit","outdoor_seating":"yes"}],
+["n13970695549",49.944681,18.382625,{"name":"Mexico","amenity":"restaurant","cuisine":"regional","phone":"+4832 4511 706","website":"http://www.kateringuchylsko.republika.pl/"}],
+["n2923805700",49.940205,18.398244,{"name":"Kawiarnia - Pokoje Gościnne","amenity":"cafe"}],
+["n2923808101",49.940257,18.39834,{"name":"Klub \"Piwnica\"","amenity":"fast_food","cuisine":"regional","phone":"+48604207218"}],
+["n3467937779",49.918229,18.357364,{"name":"Zlatý Jelen","amenity":"restaurant","cuisine":"regional","website":"https://www.zlatyjelen.net/","outdoor_seating":"yes"}],
+["n6598619941",49.909365,18.358029,{"name":"Belfast Pub","amenity":"pub","opening_hours":"Mo-Th 11:00-22:00, Fr 11:00-24:00, Sa 12:00-24:00, Su 12:00-22:00","outdoor_seating":"yes"}]
+]

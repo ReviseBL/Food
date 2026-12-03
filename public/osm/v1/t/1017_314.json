@@ -1,0 +1,14 @@
+[
+["a1366237504",50.866063,15.733318,{"name":"Staniszówka","amenity":"restaurant","phone":"+48 600 157 310","website":"https://www.facebook.com/restauracjastaniszowka/","addr:street":"Witosza","addr:housenumber":"7A"}],
+["a3020664206",50.897085,15.738824,{"name":"Piatto Romano","amenity":"restaurant","cuisine":"italian;pizza","phone":"+48 789 047 587","website":"https://www.piattoromano.pl/","addr:street":"Muzealna","addr:housenumber":"3"}],
+["a404637094",50.889628,15.73183,{"name":"Skradli Widelce","amenity":"restaurant","cuisine":"breakfast","opening_hours":"Mo-Fr 07:00-15:00","phone":"+48725527995","website":"https://www.skradliwidelcejeleniagora.pl/","addr:street":"Gustawa Morcinka","addr:housenumber":"32A"}],
+["a511770234",50.893872,15.727233,{"name":"Dalmacja","amenity":"restaurant","cuisine":"pizza","addr:street":"Gustawa Morcinka"}],
+["n13205756373",50.896632,15.72129,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n13956057646",50.852006,15.732726,{"name":"Bar Szarotka","amenity":"bar"}],
+["n8772183161",50.879002,15.714993,{"name":"Love Ryby","amenity":"restaurant","contact:phone":"+48 604 358 155","website":"http://www.loveryby.pl/"}],
+["n8862928251",50.894981,15.728153,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"Wolności","addr:housenumber":"47"}],
+["w1510332103",50.897085,15.738824,{"name":"Piatto Romano","amenity":"restaurant","cuisine":"italian;pizza","phone":"+48 789 047 587","website":"https://www.piattoromano.pl/","addr:street":"Muzealna","addr:housenumber":"3"}],
+["w202318547",50.889628,15.73183,{"name":"Skradli Widelce","amenity":"restaurant","cuisine":"breakfast","opening_hours":"Mo-Fr 07:00-15:00","phone":"+48725527995","website":"https://www.skradliwidelcejeleniagora.pl/","addr:street":"Gustawa Morcinka","addr:housenumber":"32A"}],
+["w255885117",50.893872,15.727233,{"name":"Dalmacja","amenity":"restaurant","cuisine":"pizza","addr:street":"Gustawa Morcinka"}],
+["w683118752",50.866063,15.733318,{"name":"Staniszówka","amenity":"restaurant","phone":"+48 600 157 310","website":"https://www.facebook.com/restauracjastaniszowka/","addr:street":"Witosza","addr:housenumber":"7A"}]
+]

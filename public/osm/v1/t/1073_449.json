@@ -1,0 +1,15 @@
+[
+["a499376208",53.687091,22.452382,{"name":"PUB Przystań","amenity":"pub","addr:housenumber":"21","addr:place":"Bogusze"}],
+["n14133731809",53.651052,22.461946,{"name":"SPÓŁDZIELCZA°1","amenity":"restaurant"}],
+["n1743323020",53.650692,22.454842,{"name":"Pizza Club","amenity":"restaurant","cuisine":"italian"}],
+["n2235134044",53.650242,22.470012,{"name":"Rocolatte","amenity":"restaurant"}],
+["n2235134062",53.650152,22.46965,{"name":"Folkowa","amenity":"restaurant"}],
+["n2647049951",53.6505,22.453311,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 10:00-18:00","website":"https://www.zabka.pl/znajdz-sklep/ID06238-grajewo-ul-mickiewicza-6a/","addr:street":"Adama Mickiewicza","addr:housenumber":"6A"}],
+["n2647049994",53.650892,22.454452,{"name":"Monster","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Th 11:00-22:00; Fr-Sa 11:00-24:00; Su 12:00-21:00","addr:street":"Adama Mickiewicza","addr:housenumber":"4"}],
+["n7161336011",53.650594,22.455617,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 10:00-18:00","website":"https://www.zabka.pl/znajdz-sklep/ID0B554-grajewo-os-centrum-27-lok-p14/","addr:street":"Osiedle Centrum","addr:housenumber":"27A"}],
+["n7161336012",53.651585,22.455412,{"name":"Snack Cafe Perfetto \"Stop\"","amenity":"fast_food","cuisine":"sandwich","opening_hours":"Mo-Fr 08:00-20:00; Sa 08:00-15:00","website":"https://e-grajewo.pl/wiadomosc,Snack_Cafe_Perfetto_smacznego,18845.html","addr:street":"Osiedle Centrum","addr:housenumber":"23"}],
+["n7620444577",53.651254,22.455355,{"name":"Alkohole świata","shop":"alcohol","addr:street":"Osiedle Centrum","addr:housenumber":"23"}],
+["n9451549530",53.650119,22.458256,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","phone":"+48618563700","website":"https://www.zabka.pl/znajdz-sklep/ID0A067-grajewo-ul-dworna-27e/","addr:street":"Dworna","addr:housenumber":"27E"}],
+["n9451549531",53.651055,22.455367,{"name":"Kebab u Maniusia","operator":"Mariusz Olchowik","amenity":"fast_food","cuisine":"kebab","opening_hours":"24/7","phone":"+48513704367","website":"https://www.facebook.com/Kebab-u-Maniusia-100349028875440/","addr:street":"Ełcka","addr:housenumber":"23"}],
+["w249688104",53.687091,22.452382,{"name":"PUB Przystań","amenity":"pub","addr:housenumber":"21","addr:place":"Bogusze"}]
+]

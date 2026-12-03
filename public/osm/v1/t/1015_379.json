@@ -1,0 +1,10 @@
+[
+["a728681126",50.779614,18.955585,{"name":"Ośrodek Sportu i Rekreacji","amenity":"bar","addr:street":"Sportowa","addr:housenumber":"1"}],
+["a869803894",50.785371,18.961665,{"name":"COFFEE ZONE","amenity":"cafe","cuisine":"coffee_shop","website":"https://www.instagram.com/coffee_zone_23_/","addr:street":"Henryka Sienkiewicza","addr:housenumber":"23","outdoor_seating":"yes"}],
+["a869803940",50.785336,18.961284,{"name":"Totutaj","amenity":"restaurant","cuisine":"burger;pizza","website":"https://www.to-tutaj.pl/","addr:street":"Henryka Sienkiewicza","addr:housenumber":"31"}],
+["n11127273209",50.781849,18.95925,{"name":"PIzzolinka","amenity":"fast_food","cuisine":"pizza","phone":"+48 698 603 543","addr:street":"Księdza Mariana Kubowicza","addr:housenumber":"13"}],
+["n12759985599",50.772925,18.967791,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["w364340563",50.779614,18.955585,{"name":"Ośrodek Sportu i Rekreacji","amenity":"bar","addr:street":"Sportowa","addr:housenumber":"1"}],
+["w434901947",50.785371,18.961665,{"name":"COFFEE ZONE","amenity":"cafe","cuisine":"coffee_shop","website":"https://www.instagram.com/coffee_zone_23_/","addr:street":"Henryka Sienkiewicza","addr:housenumber":"23","outdoor_seating":"yes"}],
+["w434901970",50.785336,18.961284,{"name":"Totutaj","amenity":"restaurant","cuisine":"burger;pizza","website":"https://www.to-tutaj.pl/","addr:street":"Henryka Sienkiewicza","addr:housenumber":"31"}]
+]

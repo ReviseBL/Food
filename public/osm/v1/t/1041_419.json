@@ -1,0 +1,22 @@
+[
+["a2479238862",52.090452,20.996135,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID0D216-nowa-iwiczna-ul-krasickiego-76/","addr:street":"Ignacego Krasickiego","addr:housenumber":"76"}],
+["a776723402",52.082344,20.992399,{"name":"Dhaka Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"24/7","phone":"+48 786 852 857","addr:street":"Słoneczna","addr:housenumber":"76"}],
+["a871844368",52.050607,20.995744,{"name":"Aromat","amenity":"restaurant","website":"https://restauracjaaromat.pl/","addr:street":"Gołkowska","addr:housenumber":"4C"}],
+["n10555271688",52.093041,20.988773,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0C015-nowa-iwiczna-ul-kielecka-94/"}],
+["n11627763823",52.050484,20.987898,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"06:00-23:00","addr:street":"Główna","addr:housenumber":"5A"}],
+["n11930164676",52.081505,20.969653,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0D665-kolonia-lesznowola-ul-sloneczna-130/"}],
+["n11978647321",52.050609,20.987815,{"name":"Stacja Gołków","amenity":"cafe","opening_hours":"10:00-22:00","addr:street":"Główna","addr:housenumber":"5A"}],
+["n11978647323",52.050859,20.988347,{"name":"Loża Dżentelmenów","shop":"alcohol"}],
+["n12396591417",52.093647,20.987586,{"name":"Pierogarnia Z wody","amenity":"restaurant","cuisine":"polish","addr:street":"Mieczyków","addr:housenumber":"2"}],
+["n12396591436",52.093642,20.98779,{"name":"Tomi Sushi","amenity":"restaurant","cuisine":"sushi","addr:street":"Mieczyków","addr:housenumber":"2"}],
+["n13457023644",52.057502,20.970257,{"name":"Excellent Burgers","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 12:00-16:00"}],
+["n13457023648",52.057316,20.969708,{"name":"Star","amenity":"fast_food","cuisine":"kebab"}],
+["n13457023650",52.057256,20.969513,{"name":"Ookina Sushi","amenity":"restaurant","cuisine":"sushi","opening_hours":"Su-Th 12:00-21:00; Fr,Sa 12:00-22:00"}],
+["n4581644116",52.087229,20.994418,{"name":"Cafe Muffin","amenity":"cafe","phone":"+48 504 180 800","addr:street":"Pokrętna","addr:housenumber":"35"}],
+["n7967359275",52.090701,20.999265,{"name":"Grand Bazaar Kebab","amenity":"restaurant","cuisine":"turkish;kebab","opening_hours":"Mo-Sa 11:00-22:00","phone":"+48 662 000 106","website":"https://www.grandbazaar.pl/","disused:amenity":"cafe"}],
+["n8007346717",52.089174,20.99406,{"name":"Zakręcona Pizza","amenity":"restaurant","cuisine":"pizza","addr:street":"Ignacego Krasickiego","addr:housenumber":"79A"}],
+["n8011397657",52.090451,20.999418,{"name":"Klinika Alkoholowa","shop":"alcohol"}],
+["w1239619431",52.090452,20.996135,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID0D216-nowa-iwiczna-ul-krasickiego-76/","addr:street":"Ignacego Krasickiego","addr:housenumber":"76"}],
+["w388361701",52.082344,20.992399,{"name":"Dhaka Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"24/7","phone":"+48 786 852 857","addr:street":"Słoneczna","addr:housenumber":"76"}],
+["w435922184",52.050607,20.995744,{"name":"Aromat","amenity":"restaurant","website":"https://restauracjaaromat.pl/","addr:street":"Gołkowska","addr:housenumber":"4C"}]
+]

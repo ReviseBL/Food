@@ -1,0 +1,14 @@
+[
+["n11143644463",53.151906,18.123037,{"name":"Thai - Asia kitchen","amenity":"restaurant","cuisine":"thai"}],
+["n12921629388",53.153349,18.115067,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID09866-bydgoszcz-ul-frydrychowicza-9-lok-33/"}],
+["n13935743616",53.153755,18.13048,{"name":"Pizzeria Twoje Smaki Fordon","amenity":"restaurant","cuisine":"pizza"}],
+["n13936327800",53.154031,18.123397,{"name":"Pizzeria Bartello","amenity":"restaurant","cuisine":"pizza"}],
+["n13938596135",53.156148,18.149853,{"name":"Colorado","amenity":"fast_food","cuisine":"pizza","phone":"+48 52 343 09 28","website":"https://www.coloradopizzaexpress.pl"}],
+["n2287109797",53.154947,18.102422,{"name":"Żabka","brand":"Żabka","operator":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID03894-bydgoszcz-ks-zygmunta-trybowskiego-7-u2/","addr:street":"Księdza Zygmunta Trybowskiego","addr:housenumber":"7/U2"}],
+["n2439610426",53.153925,18.124285,{"name":"Bar Horacy","amenity":"bar"}],
+["n2439610427",53.153578,18.123398,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID01203-bydgoszcz-teski-5/"}],
+["n4544488589",53.153678,18.130539,{"name":"ABC","name:en":"ABC","shop":"wine","opening_hours":"Mo-Sa 06:00-21:30; Su 10:30-20:00"}],
+["n4638131002",53.152094,18.129363,{"name":"Staropolska","amenity":"restaurant","cuisine":"regional"}],
+["n8486614982",53.154986,18.147205,{"name":"Pizza4don","amenity":"restaurant","cuisine":"pizza","opening_hours":"Su-Th,PH 12:00-20:45; Fr,Sa 12:00-21:45","phone":"+48 530 380 390","website":"https://pizza4don.pl/"}],
+["n867905577",53.154024,18.124521,{"name":"Bar Mleczny Tempo","amenity":"fast_food","cuisine":"local","addr:street":"Stanisława Brzęczkowskiego","addr:housenumber":"2"}]
+]

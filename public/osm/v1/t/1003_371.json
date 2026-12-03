@@ -1,0 +1,9 @@
+[
+["a530976814",50.195453,18.587799,{"name":"Stargany fotel","amenity":"bar","addr:street":"Grzonki","addr:housenumber":"13A"}],
+["a530976818",50.18972,18.565502,{"name":"Restauracja Hubertus","amenity":"restaurant","addr:street":"Rybnicka","addr:housenumber":"37"}],
+["n1421216029",50.15412,18.599842,{"name":"Restauracja \"Książęca\"","amenity":"restaurant","cuisine":"regional","website":"http://www.restauracja-ksiazeca.pl","addr:street":"Księdza Jana Pojdy"}],
+["n2124125065",50.197858,18.57924,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00"}],
+["n5180627539",50.188714,18.595952,{"name":"Pinokio kawiarnia","amenity":"cafe","cuisine":"regional"}],
+["w265488407",50.195453,18.587799,{"name":"Stargany fotel","amenity":"bar","addr:street":"Grzonki","addr:housenumber":"13A"}],
+["w265488409",50.18972,18.565502,{"name":"Restauracja Hubertus","amenity":"restaurant","addr:street":"Rybnicka","addr:housenumber":"37"}]
+]

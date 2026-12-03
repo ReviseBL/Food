@@ -1,0 +1,11 @@
+[
+["a476746756",50.489816,18.013614,{"name":"Casablanca","amenity":"pub","opening_hours":"Mo 00:00-01:00,16:00-23:30; Tu-Fr 16:00-23:30; Sa 10:00-24:00; Su 00:00-01:00,10:00-24:00","phone":"+48 666 268 431","addr:street":"Szkolna","addr:housenumber":"24","brewery":"various"}],
+["n12180998654",50.491627,18.021069,{"name":"Restauracja Centrum","amenity":"restaurant","cuisine":"polish","opening_hours":"Th-Sa 13:00-21:00; Su 12:00-20:00","phone":"+48 505 388 558","website":"https://restauracjacentrum.com","addr:street":"Strzelecka","addr:housenumber":"12"}],
+["n13913895106",50.491448,18.022907,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID09510-gogolin-ul-strzelecka-15/","addr:street":"Strzelecka","addr:housenumber":"15"}],
+["n1472898976",50.497949,18.031029,{"name":"Cafeteria Cappuccino","amenity":"restaurant","cuisine":"regional;greek;italian","opening_hours":"Tu-Sa 15:00-23:00; Su 12:00-23:00","phone":"+48 77 466 62 70","website":"http://zimmermann.pl/web.n4?go=58","addr:street":"Powstańców","brewery":"various"}],
+["n2903883610",50.492373,18.02035,{"name":"Nutka Cafe","amenity":"cafe","opening_hours":"Mo-Fr 12:00-20:30; Sa 14:00-21:00","contact:phone":"+48788208952"}],
+["n5756662521",50.489991,18.02258,{"name":"Piekarnia Capuccino","amenity":"cafe"}],
+["n6827455185",50.4918,18.024171,{"name":"Zapiekanka","amenity":"fast_food"}],
+["n9659069556",50.49725,18.009626,{"name":"Karolinka","amenity":"restaurant","cuisine":"polish;regional","opening_hours":"Mo 17:00-21:30; Tu-Th 16:00-21:30; Fr 16:00-20:00; Sa 13:00-20:00; Su 12:00-20:00","website":"https://karolinkahotel.pl/oferta/restauracja-opole/","addr:street":"Kasztanowa","addr:housenumber":"30"}],
+["w238373378",50.489816,18.013614,{"name":"Casablanca","amenity":"pub","opening_hours":"Mo 00:00-01:00,16:00-23:30; Tu-Fr 16:00-23:30; Sa 10:00-24:00; Su 00:00-01:00,10:00-24:00","phone":"+48 666 268 431","addr:street":"Szkolna","addr:housenumber":"24","brewery":"various"}]
+]

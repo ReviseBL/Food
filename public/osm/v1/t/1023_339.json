@@ -1,0 +1,8 @@
+[
+["n10724416478",51.170083,16.997581,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 08:00-22:00","addr:street":"Kominiarska","addr:housenumber":"2"}],
+["n10905793761",51.176116,16.997635,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"Cynamonowa","addr:housenumber":"13"}],
+["n12819896236",51.158972,16.95014,{"name":"Przystań Maślice Food & Drink","amenity":"biergarten","opening_hours":"Mo-Th 14:00-21:00; Fr 14:00-23:00; Sa 10:00-23:00; Su 10:00-22:00","website":"https://pierk.pl/przystan-maslice-food-and-drink/"}],
+["n5810293599",51.177537,16.999815,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-22:00; Su 09:00-22:00","website":"https://www.zabka.pl","addr:street":"Waniliowa","addr:housenumber":"28"}],
+["n7683895156",51.180291,16.99988,{"name":"Focca Czyja","amenity":"fast_food","cuisine":"pizza","opening_hours":"Mo-Th 12:00-21:00; Fr-Sa 12:00-22:00","phone":"+48 717 150 155","website":"https://www.foccaczyja.pl","addr:street":"Waniliowa","addr:housenumber":"46a"}],
+["n8081888405",51.17439,16.99417,{"name":"Zachcianka","amenity":"fast_food","cuisine":"polish","opening_hours":"Mo-Fr 11:00-18:00","phone":"+48 534 756 768","addr:street":"Pełczyńska","addr:housenumber":"113","outdoor_seating":"yes"}]
+]

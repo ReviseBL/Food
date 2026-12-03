@@ -1,0 +1,6 @@
+[
+["n12307865544",51.190604,16.734009,{"name":"Pierogarnia Krokiecik","amenity":"fast_food","cuisine":"polish","opening_hours":"Mo-Fr 08:00-17:00, Sa 08:00-13:00","addr:street":"Tadeusza Kościuszki","addr:housenumber":"20"}],
+["n12551217112",51.189928,16.736365,{"name":"Sąsiady","amenity":"restaurant"}],
+["n12613304279",51.189563,16.735626,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Tadeusza Kościuszki","addr:housenumber":"4A"}],
+["n6176301875",51.19611,16.7371,{"name":"Winnice Jaworek","shop":"wine","craft":"winery","website":"https://www.winnicejaworek.pl/","addr:street":"Tadeusza Kościuszki","addr:housenumber":"48A"}]
+]

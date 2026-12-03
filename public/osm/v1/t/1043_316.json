@@ -1,0 +1,14 @@
+[
+["a139171490",52.164304,15.827476,{"name":"Pizzeria Parcova","amenity":"restaurant","cuisine":"burger;italian","url":"https://fotopolska.eu/36268,obiekt.html?map_z=19","addr:street":"Marszałka Józefa Piłsudskiego","addr:housenumber":"18"}],
+["a394987116",52.162939,15.826881,{"name":"Na Mostku Bar","amenity":"fast_food","addr:street":"Marszałka Józefa Piłsudskiego"}],
+["a922684468",52.165626,15.836706,{"name":"Saray Kebab 2","amenity":"restaurant","cuisine":"kebab","url":"http://fotopolska.eu/266974,obiekt.html","addr:street":"Jagienki","addr:housenumber":"2"}],
+["n12625115633",52.164471,15.828736,{"name":"Century Kebab Babimost","amenity":"restaurant","cuisine":"kebab","addr:street":"Kargowska","addr:housenumber":"1"}],
+["n12629232004",52.168582,15.829777,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0C265-babimost-ul-gagarina-7-lok-33/"}],
+["n1328499165",52.167947,15.834818,{"name":"Pizzeria Bravo","amenity":"fast_food"}],
+["n7528308333",52.162358,15.827103,{"name":"Monopolowy","shop":"alcohol","addr:street":"Rynek","addr:housenumber":"21"}],
+["n9994143056",52.164144,15.8284,{"name":"Gospodarczy Gościniec","amenity":"restaurant"}],
+["n9994155823",52.164699,15.83272,{"name":"Czardasz","amenity":"restaurant","phone":"+48 510 253 654","addr:street":"Wolsztyńska","addr:housenumber":"28"}],
+["w197493558",52.162939,15.826881,{"name":"Na Mostku Bar","amenity":"fast_food","addr:street":"Marszałka Józefa Piłsudskiego"}],
+["w461342234",52.165626,15.836706,{"name":"Saray Kebab 2","amenity":"restaurant","cuisine":"kebab","url":"http://fotopolska.eu/266974,obiekt.html","addr:street":"Jagienki","addr:housenumber":"2"}],
+["w69585745",52.164304,15.827476,{"name":"Pizzeria Parcova","amenity":"restaurant","cuisine":"burger;italian","url":"https://fotopolska.eu/36268,obiekt.html?map_z=19","addr:street":"Marszałka Józefa Piłsudskiego","addr:housenumber":"18"}]
+]

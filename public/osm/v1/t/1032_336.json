@@ -1,0 +1,10 @@
+[
+["a2924360174",51.627615,16.848615,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-00:00","phone":"+48 504 946 822","website":"https://mcdonalds.pl/restauracje/wielkopolskie/sierakowo/sierakowo-sierakowo","addr:street":"Poznańska","addr:housenumber":"31"}],
+["a470858546",51.60466,16.846894,{"name":"Leśna","amenity":"restaurant","cuisine":"regional"}],
+["n2403539135",51.604778,16.84659,{"name":"Restauracja \"Leśna\"","amenity":"restaurant","cuisine":"regional"}],
+["n4646048293",51.609574,16.849521,{"name":"Kumsal Kebab Pizza","amenity":"restaurant","cuisine":"turkish","phone":"+48 571 533 528","addr:street":"Marszałka Józefa Piłsudskiego","addr:housenumber":"22"}],
+["n9289923500",51.608579,16.845667,{"name":"Kropla Oliwy","amenity":"restaurant","cuisine":"pizza"}],
+["n9347232242",51.600736,16.818007,{"name":"Restauracja Ha-Noi","amenity":"restaurant","cuisine":"vietnamese","addr:street":"Śląska","addr:housenumber":"47a"}],
+["w1462180087",51.627615,16.848615,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-00:00","phone":"+48 504 946 822","website":"https://mcdonalds.pl/restauracje/wielkopolskie/sierakowo/sierakowo-sierakowo","addr:street":"Poznańska","addr:housenumber":"31"}],
+["w235429273",51.60466,16.846894,{"name":"Leśna","amenity":"restaurant","cuisine":"regional"}]
+]

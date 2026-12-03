@@ -1,0 +1,20 @@
+[
+["a818498840",51.311165,17.725849,{"name":"Pizzeria Roberto","amenity":"restaurant","addr:street":"Kępińska","addr:housenumber":"2a"}],
+["a818498892",51.307139,17.720718,{"name":"Vesuvio","amenity":"restaurant","website":"https://www.restauracjavesuvio.pl/"}],
+["a818499268",51.30446,17.71525,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Oleśnicka","addr:housenumber":"1B"}],
+["a948493188",51.312365,17.723624,{"name":"Pizzeria Vesuvio","amenity":"restaurant"}],
+["n11063029670",51.307194,17.718819,{"name":"Bar Expres","amenity":"restaurant","cuisine":"polish;regional;diner","opening_hours":"Mo-Fr 10:00-17:00; Sa 10:00-16:00; Su 11:00-16:00","phone":"+48 62 333 52 28","outdoor_seating":"yes","microbrewery":"no","brewery":"no"}],
+["n13145090325",51.304439,17.715401,{"name":"Kurcze Pieczone","amenity":"restaurant","cuisine":"chicken"}],
+["n14004525026",51.30562,17.706313,{"name":"Made in Napoli by Siervo","amenity":"restaurant","cuisine":"italian"}],
+["n14007225597",51.307947,17.720186,{"name":"Franczeska","amenity":"cafe","cuisine":"coffee_shop;ice_cream;cake;tea;juice;dessert;pastry","opening_hours":"11:00-19:00","outdoor_seating":"yes"}],
+["n14011352295",51.302847,17.701004,{"name":"Sycowska Palarnia Kawy","amenity":"cafe","cuisine":"coffee_shop"}],
+["n14086477096",51.31286,17.726679,{"name":"Figello","amenity":"fast_food","phone":"+48 690 973 619","website":"https://www.figello.pl/"}],
+["n14086477097",51.312906,17.726443,{"name":"Rollo Kebab","amenity":"fast_food","phone":"+48 576 790 935","website":"https://www.rollokebab.com/kontakt#/r=rollo-kebab-sycow"}],
+["n14089569156",51.30785,17.720368,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-22:00"}],
+["n14089612763",51.309963,17.724132,{"name":"Bar Orientalny Khoi","amenity":"fast_food"}],
+["n14089629710",51.308607,17.721648,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Su 10:00-21:00"}],
+["w409249420",51.311165,17.725849,{"name":"Pizzeria Roberto","amenity":"restaurant","addr:street":"Kępińska","addr:housenumber":"2a"}],
+["w409249446",51.307139,17.720718,{"name":"Vesuvio","amenity":"restaurant","website":"https://www.restauracjavesuvio.pl/"}],
+["w409249634",51.30446,17.71525,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Oleśnicka","addr:housenumber":"1B"}],
+["w474246594",51.312365,17.723624,{"name":"Pizzeria Vesuvio","amenity":"restaurant"}]
+]

@@ -1,0 +1,18 @@
+[
+["a1586637856",54.345335,18.829142,{"name":"Flavore","amenity":"cafe","shop":"pastry"}],
+["a2223057546",54.337425,18.823495,{"name":"Biesiada Bałtycka","amenity":"food_court","addr:street":"Wiślana","addr:housenumber":"17"}],
+["a231005512",54.33409,18.841471,{"name":"Stołówka","amenity":"restaurant","addr:street":"Przegalińska","addr:housenumber":"29"}],
+["n10166375880",54.346155,18.831273,{"name":"Pizzeria Wyspa Wspomnień","amenity":"restaurant","contact:phone":"+48 58 308 07 28","website":"https://www.owrelaks.com.pl/pizzeria"}],
+["n12102831587",54.344951,18.835002,{"name":"Lody Gałkowe Gofry","amenity":"cafe"}],
+["n12682256027",54.343821,18.826943,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0C327-gdansk-ul-turystyczna-6/"}],
+["n12682615343",54.345185,18.828919,{"name":"Tawerna pod Żaglami","amenity":"restaurant","opening_hours":"Mo-Su 12:00-20:00","outdoor_seating":"yes"}],
+["n12682615344",54.345213,18.828748,{"name":"Zatoka","amenity":"restaurant"}],
+["n13183566430",54.343942,18.82767,{"name":"Duo","amenity":"restaurant"}],
+["n13183566435",54.343824,18.827081,{"name":"Bistro Prosto z Mostu","amenity":"restaurant"}],
+["n4309146637",54.348705,18.834578,{"name":"Keja smażalnia ryb","amenity":"restaurant","opening_hours":"Mo-Su 12:00-20:00"}],
+["n7179310024",54.344186,18.827349,{"name":"Tawerna Delfin","amenity":"restaurant","cuisine":"regional;fish_and_chips"}],
+["n9754843676",54.344126,18.830345,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID06350-gdansk-ul-teczowa-2/"}],
+["w1111528773",54.337425,18.823495,{"name":"Biesiada Bałtycka","amenity":"food_court","addr:street":"Wiślana","addr:housenumber":"17"}],
+["w115502756",54.33409,18.841471,{"name":"Stołówka","amenity":"restaurant","addr:street":"Przegalińska","addr:housenumber":"29"}],
+["w793318928",54.345335,18.829142,{"name":"Flavore","amenity":"cafe","shop":"pastry"}]
+]

@@ -1,0 +1,10 @@
+[
+["a397164586",49.992223,22.01779,{"name":"Karczma Biała","amenity":"restaurant","addr:street":"Aleja Generała Władysława Sikorskiego","addr:housenumber":"182"}],
+["n10980392808",49.96573,22.03452,{"name":"Georgia","amenity":"restaurant","cuisine":"georgian"}],
+["n14195562420",49.971635,22.027215,{"name":"Al. Capone","shop":"alcohol"}],
+["n3150276015",49.966761,22.028828,{"name":"Pizzeria Pub London","amenity":"bar","addr:street":"Orkana"}],
+["n3633283693",49.962756,22.033173,{"name":"Cukiernia Hanusia","amenity":"cafe"}],
+["n6103391798",49.999343,22.018401,{"name":"Trzy Strefy u Antka","amenity":"restaurant","cuisine":"pizza;regional;salad;drinks","opening_hours":"Mo-Su 10:00-22:00","addr:street":"Aleja Generała Władysława Sikorskiego","addr:housenumber":"47d","outdoor_seating":"yes"}],
+["n6883631743",49.984307,22.029941,{"name":"Winnica Łany","craft":"winery","website":"https://www.karpackiszlakwina.pl/pl/winnica-lany"}],
+["w198582293",49.992223,22.01779,{"name":"Karczma Biała","amenity":"restaurant","addr:street":"Aleja Generała Władysława Sikorskiego","addr:housenumber":"182"}]
+]

@@ -1,0 +1,6 @@
+[
+["a1366215728",53.772878,19.817357,{"name":"Bistro Kanka","amenity":"restaurant","cuisine":"meat;fish;regional","addr:street":"Pasłęcka","addr:housenumber":"33F","diet:vegetarian":"yes"}],
+["n12918678836",53.764341,19.833126,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 10:00-20:00","addr:street":"Pasłęcka","addr:housenumber":"4"}],
+["n7523805242",53.764356,19.833254,{"name":"Borys","shop":"alcohol","opening_hours":"Mo-Sa 08:00-22:00; Su 10:00-21:00","addr:street":"Pasłęcka","addr:housenumber":"6"}],
+["w683107864",53.772878,19.817357,{"name":"Bistro Kanka","amenity":"restaurant","cuisine":"meat;fish;regional","addr:street":"Pasłęcka","addr:housenumber":"33F","diet:vegetarian":"yes"}]
+]

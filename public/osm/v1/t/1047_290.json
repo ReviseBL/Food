@@ -1,0 +1,9 @@
+[
+["a27136817",52.364926,14.530738,{"name":"Frankfurter Brauhaus","operator":"Frankfurter Brauhaus GmbH","craft":"brewery","phone":"+49 335 661300","website":"https://www.frankfurter-brauhaus.de/","addr:street":"Lebuser Chaussee"}],
+["a320192532",52.351495,14.542619,{"name":"Frankfurter Hütte","amenity":"restaurant","opening_hours":"Tu-Su 17:00-24:00","phone":"+49 335 6800770","website":"https://www.frankfurter-huette.de/","addr:street":"Bergstraße","addr:housenumber":"166","outdoor_seating":"yes"}],
+["n11012186158",52.352443,14.549872,{"name":"Havana Café & Bar","amenity":"pub","addr:street":"Ziegelstraße","addr:housenumber":"36"}],
+["n1408403230",52.353957,14.547592,{"name":"Die Bierbar","amenity":"pub"}],
+["n3106039334",52.352269,14.536629,{"name":"Dünya Döner","amenity":"fast_food","addr:street":"Hansaplatz","addr:housenumber":"5"}],
+["n4829515859",52.352439,14.549783,{"name":"Frosch. Der Club.","amenity":"nightclub","addr:street":"Ziegelstraße","addr:housenumber":"36"}],
+["w160096266",52.351495,14.542619,{"name":"Frankfurter Hütte","amenity":"restaurant","opening_hours":"Tu-Su 17:00-24:00","phone":"+49 335 6800770","website":"https://www.frankfurter-huette.de/","addr:street":"Bergstraße","addr:housenumber":"166","outdoor_seating":"yes"}]
+]

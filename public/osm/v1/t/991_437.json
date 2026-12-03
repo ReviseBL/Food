@@ -1,0 +1,22 @@
+[
+["a474293084",49.55025,21.85226,{"name":"Piccolo","amenity":"restaurant","addr:street":"Zdrojowa","addr:housenumber":"45"}],
+["a603241548",49.579068,21.860253,{"name":"Jaś Wędrowniczek","amenity":"restaurant","addr:street":"Doktora Bieleckiego","addr:housenumber":"8","outdoor_seating":"yes"}],
+["a653251204",49.55428,21.850217,{"name":"Zacisze","amenity":"restaurant","addr:street":"Ogrodowa","addr:housenumber":"28a"}],
+["a653481444",49.557342,21.854826,{"name":"Pizzeria Wenecja","amenity":"restaurant","cuisine":"pizza","addr:street":"3 Maja","addr:housenumber":"304"}],
+["a670158706",49.575454,21.873608,{"name":"Winnice Rymanów","shop":"wine","addr:street":"Sanocka","addr:housenumber":"23"}],
+["a805220044",49.553967,21.853273,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Zdrojowa","addr:housenumber":"4A"}],
+["n11483020882",49.574129,21.866945,{"name":"Petra Kebab","amenity":"fast_food","cuisine":"kebab","diet:vegan":"yes","diet:vegetarian":"yes","outdoor_seating":"yes"}],
+["n11918424543",49.551601,21.852301,{"name":"Szalony Koń","amenity":"fast_food","cuisine":"kebab;burger","opening_hours":"Mo off; Tu-Th 10:00-21:00; Fr-Sa 10:00-22:30; Su 13:00-22:00","phone":"+48576125600"}],
+["n1829236802",49.576654,21.873626,{"name":"Piwnica","amenity":"restaurant"}],
+["n1829243862",49.551291,21.851685,{"name":"Rogaty Gościniec","amenity":"restaurant"}],
+["n6700912303",49.577447,21.873943,{"name":"Stara Gorzelnia","amenity":"restaurant","cuisine":"pizza"}],
+["n7801775932",49.551586,21.85177,{"name":"Nasza Chata","amenity":"restaurant"}],
+["n8415896909",49.574594,21.877265,{"name":"ZAZ Smak","amenity":"restaurant","phone":"+48 669920425","website":"http://zazsmak.pl","addr:street":"Sanocka","addr:housenumber":"29","outdoor_seating":"yes"}],
+["n8627352924",49.576228,21.868173,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["w237146542",49.55025,21.85226,{"name":"Piccolo","amenity":"restaurant","addr:street":"Zdrojowa","addr:housenumber":"45"}],
+["w301620774",49.579068,21.860253,{"name":"Jaś Wędrowniczek","amenity":"restaurant","addr:street":"Doktora Bieleckiego","addr:housenumber":"8","outdoor_seating":"yes"}],
+["w326625602",49.55428,21.850217,{"name":"Zacisze","amenity":"restaurant","addr:street":"Ogrodowa","addr:housenumber":"28a"}],
+["w326740722",49.557342,21.854826,{"name":"Pizzeria Wenecja","amenity":"restaurant","cuisine":"pizza","addr:street":"3 Maja","addr:housenumber":"304"}],
+["w335079353",49.575454,21.873608,{"name":"Winnice Rymanów","shop":"wine","addr:street":"Sanocka","addr:housenumber":"23"}],
+["w402610022",49.553967,21.853273,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Zdrojowa","addr:housenumber":"4A"}]
+]

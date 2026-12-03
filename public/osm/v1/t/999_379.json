@@ -1,0 +1,20 @@
+[
+["a358682352",49.988047,18.95511,{"name":"McDonald's","brand":"McDonald's","operator":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su,PH 06:00-24:00 open \"Restauracja\" || 00:00-24:00 open \"McDrive\"","website":"https://mcdonalds.pl/restauracje/slaskie/pszczyna/pszczyna-al-gornoslaska-44","addr:street":"Górnośląska","addr:housenumber":"44","outdoor_seating":"yes"}],
+["a508825310",49.959869,18.958809,{"name":"Warownia Pszczyńskich Rycerzy","amenity":"restaurant","phone":"+48 609 820 939","website":"https://warownia.com.pl/","addr:street":"Bielska","addr:housenumber":"50"}],
+["a750222166",49.956707,18.966737,{"name":"Karczma Kuban","amenity":"restaurant","addr:street":"Spokojna","addr:housenumber":"72"}],
+["a753655378",49.971297,18.984779,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Aleksandra Zawadzkiego","addr:housenumber":"3"}],
+["a975817544",49.991976,18.964103,{"name":"La Petite Coffee & Bar","amenity":"cafe","opening_hours":"Mo-Su 09:00-21:00","phone":"+48 663 016 683","addr:street":"Bieruńska","addr:housenumber":"78A","outdoor_seating":"yes"}],
+["n10219874422",49.977528,18.951047,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00"}],
+["n12708342877",49.98974,18.954297,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n13455835014",49.975034,18.953119,{"name":"Cug Cafe","amenity":"cafe","opening_hours":"Mo-Fr 07:00-19:00; Sa 10:00-17:00; Su 10:00-19:00","addr:street":"Plac Dworcowy","addr:housenumber":"1"}],
+["n2566148323",49.976544,18.952314,{"name":"Bar Orientalny Thang Long","amenity":"restaurant","cuisine":"asian","phone":"+48 32 447 30 32","addr:street":"Sokoła","addr:housenumber":"1"}],
+["n2572753385",49.975815,18.964937,{"name":"Pijalnia piwa U Andrzeja","amenity":"bar","addr:street":"Chochółka","addr:housenumber":"4a"}],
+["n2664998669",49.983937,18.953055,{"name":"Hawana","amenity":"restaurant","opening_hours":"Mo-Su 15:00-23:00"}],
+["n4798163124",49.991783,18.964638,{"name":"Restauracja La Grande","amenity":"restaurant","cuisine":"polish;silesian;italian;french","opening_hours":"Mo-Su 09:00-21:00","phone":"+48 663 016 683"}],
+["n9798259454",49.965385,18.957799,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","addr:street":"Bielska","addr:housenumber":"46"}],
+["w179341176",49.988047,18.95511,{"name":"McDonald's","brand":"McDonald's","operator":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su,PH 06:00-24:00 open \"Restauracja\" || 00:00-24:00 open \"McDrive\"","website":"https://mcdonalds.pl/restauracje/slaskie/pszczyna/pszczyna-al-gornoslaska-44","addr:street":"Górnośląska","addr:housenumber":"44","outdoor_seating":"yes"}],
+["w254412655",49.959869,18.958809,{"name":"Warownia Pszczyńskich Rycerzy","amenity":"restaurant","phone":"+48 609 820 939","website":"https://warownia.com.pl/","addr:street":"Bielska","addr:housenumber":"50"}],
+["w375111083",49.956707,18.966737,{"name":"Karczma Kuban","amenity":"restaurant","addr:street":"Spokojna","addr:housenumber":"72"}],
+["w376827689",49.971297,18.984779,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Aleksandra Zawadzkiego","addr:housenumber":"3"}],
+["w487908772",49.991976,18.964103,{"name":"La Petite Coffee & Bar","amenity":"cafe","opening_hours":"Mo-Su 09:00-21:00","phone":"+48 663 016 683","addr:street":"Bieruńska","addr:housenumber":"78A","outdoor_seating":"yes"}]
+]

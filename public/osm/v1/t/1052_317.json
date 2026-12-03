@@ -1,0 +1,23 @@
+[
+["a491433118",52.6315,15.856383,{"name":"Kuźniak Młyn","amenity":"restaurant","website":"https://www.kuzniakmlyn.com.pl/","addr:housenumber":"52","addr:place":"Mierzyn"}],
+["a792956696",52.627371,15.860676,{"name":"Chmielowa Buda","amenity":"fast_food"}],
+["a826186614",52.603349,15.891124,{"name":"Gastrostrefa Express","amenity":"restaurant","cuisine":"burger;pizza;noodle","phone":"+48791160062","addr:street":"17 Stycznia","addr:housenumber":"22A"}],
+["n10107265520",52.603442,15.890192,{"name":"Medium Coeli pizzeria","amenity":"restaurant","cuisine":"pizza","opening_hours":"Ma-Su 11:00-23:00","phone":"+48957483500"}],
+["n10107265530",52.604167,15.894358,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID09890-miedzychod-ul-czynu-600-lecia-11/"}],
+["n11184437902",52.605472,15.899213,{"name":"Swojskie Jadło - stołówka","amenity":"restaurant","opening_hours":"Mo-Fr 11:30-17:30","phone":"+48503520503"}],
+["n11184437920",52.604498,15.898622,{"name":"Kawa&ArtCafe","operator":"Rafał Kaczmarek","amenity":"cafe"}],
+["n12062715216",52.603069,15.891596,{"name":"Prohibicja","shop":"alcohol"}],
+["n13074936116",52.605768,15.898022,{"name":"Sushibar","amenity":"restaurant","cuisine":"sushi"}],
+["n4144465545",52.604666,15.892959,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID00982-miedzychod-17-stycznia-49-l-u/"}],
+["n5083851021",52.604591,15.894582,{"name":"Bistro u Złotnika","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Su 10:00-21:00"}],
+["n5646154744",52.604491,15.894264,{"name":"Royal Kebap","amenity":"fast_food","cuisine":"kebab"}],
+["n5646154747",52.604981,15.893867,{"name":"Kamrat","shop":"alcohol"}],
+["n5646154748",52.604839,15.893937,{"name":"Zachir Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 11:00-23:00; Su 12:00-23:00","phone":"+48881 978 901"}],
+["n5646154751",52.605205,15.895785,{"name":"Bar Piccolo","amenity":"restaurant"}],
+["n6140166587",52.603137,15.892066,{"name":"Kebab Stambuł","amenity":"fast_food","cuisine":"turkish","opening_hours":"Mo-Th 11:00-22:00; Fr-Sa 11:00-23:00; Su 12:00-22:00","phone":"+48788861164"}],
+["n6140166588",52.600359,15.890223,{"name":"Carmen","amenity":"restaurant"}],
+["n6140185287",52.601962,15.889169,{"name":"Pizzeria Oregano","amenity":"restaurant"}],
+["w245716559",52.6315,15.856383,{"name":"Kuźniak Młyn","amenity":"restaurant","website":"https://www.kuzniakmlyn.com.pl/","addr:housenumber":"52","addr:place":"Mierzyn"}],
+["w396478348",52.627371,15.860676,{"name":"Chmielowa Buda","amenity":"fast_food"}],
+["w413093307",52.603349,15.891124,{"name":"Gastrostrefa Express","amenity":"restaurant","cuisine":"burger;pizza;noodle","phone":"+48791160062","addr:street":"17 Stycznia","addr:housenumber":"22A"}]
+]

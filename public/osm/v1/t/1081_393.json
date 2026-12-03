@@ -1,0 +1,12 @@
+[
+["a1626968630",54.070927,19.659619,{"name":"Last Bell - Pasłęcki Browar Rzemieślniczy","operator":"Last Bell","craft":"brewery","opening_hours":"Mo-Fr 09:00-17:00","phone":"+48 501 777 128","website":"https://www.lastbell.pl/","addr:street":"Sprzymierzonych","addr:housenumber":"2"}],
+["a727584054",54.065787,19.658907,{"name":"Boston","amenity":"restaurant","cuisine":"regional","phone":"+48 55 248 31 33","website":"https://www.restauracjaboston.pl/","addr:street":"Bolesława Chrobrego","addr:housenumber":"9","outdoor_seating":"yes"}],
+["n12174428973",54.064361,19.654824,{"name":"Kebab u Rashed'a","amenity":"fast_food","cuisine":"kebab","contact:phone":"+48 579 332 281"}],
+["n12309376525",54.058543,19.671549,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","phone":"+48 61 856 37 00","website":"https://www.zabka.pl/","addr:street":"11 Listopada","addr:housenumber":"3"}],
+["n13611221912",54.056966,19.667935,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 08:00-21:00"}],
+["n13645959007",54.058846,19.660382,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 08:00-21:00"}],
+["n8018729986",54.06589,19.65707,{"name":"Restauracja Jedynka","amenity":"restaurant","cuisine":"pizza"}],
+["n8018744885",54.065513,19.658793,{"name":"Lodziarnia Jankowscy","name:en":"Jankowscy ice-cream","amenity":"restaurant","cuisine":"ice_cream"}],
+["w363792027",54.065787,19.658907,{"name":"Boston","amenity":"restaurant","cuisine":"regional","phone":"+48 55 248 31 33","website":"https://www.restauracjaboston.pl/","addr:street":"Bolesława Chrobrego","addr:housenumber":"9","outdoor_seating":"yes"}],
+["w813484315",54.070927,19.659619,{"name":"Last Bell - Pasłęcki Browar Rzemieślniczy","operator":"Last Bell","craft":"brewery","opening_hours":"Mo-Fr 09:00-17:00","phone":"+48 501 777 128","website":"https://www.lastbell.pl/","addr:street":"Sprzymierzonych","addr:housenumber":"2"}]
+]

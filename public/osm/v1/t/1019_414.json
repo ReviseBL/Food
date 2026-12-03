@@ -1,0 +1,6 @@
+[
+["a2174722278",50.972715,20.741168,{"name":"McDonald's","brand":"McDonald's","operator":"McDonald's Polska","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/swietokrzyskie/laczna/laczna-wystepa-63a","addr:housenumber":"63A","addr:place":"Występa"}],
+["a600043648",50.973041,20.741957,{"name":"Gospoda \"Echa Leśne\"","amenity":"restaurant","cuisine":"regional","phone":"+48 41 395 90 64","website":"https://echalesne.pl/","addr:street":"Występa","addr:housenumber":"63","outdoor_seating":"yes"}],
+["w1087361139",50.972715,20.741168,{"name":"McDonald's","brand":"McDonald's","operator":"McDonald's Polska","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/swietokrzyskie/laczna/laczna-wystepa-63a","addr:housenumber":"63A","addr:place":"Występa"}],
+["w300021824",50.973041,20.741957,{"name":"Gospoda \"Echa Leśne\"","amenity":"restaurant","cuisine":"regional","phone":"+48 41 395 90 64","website":"https://echalesne.pl/","addr:street":"Występa","addr:housenumber":"63","outdoor_seating":"yes"}]
+]

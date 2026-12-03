@@ -1,0 +1,15 @@
+[
+["a1024573972",52.247737,15.812158,{"name":"Blaszak","shop":"alcohol","opening_hours":"Mo-Sa 07:00-22:30"}],
+["a466764254",52.245926,15.815403,{"name":"Saray Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Th 11:00-21:45; Fr-Sa 11:00-23:00; Su 12:00-22:00","phone":"+48 881 744 288","addr:street":"Wojska Polskiego","addr:housenumber":"31C","outdoor_seating":"yes"}],
+["a467089626",52.248238,15.815339,{"name":"Sagan","shop":"alcohol","addr:street":"Wojska Polskiego","addr:housenumber":"46A"}],
+["a468409044",52.24661,15.837053,{"name":"BP","amenity":"food_court","shop":"convenience","addr:housenumber":"36","addr:place":"Chlastawa"}],
+["n11550049904",52.244403,15.815175,{"name":"Pizza Party Bus","amenity":"fast_food","cuisine":"pizza"}],
+["n14255156350",52.242496,15.818116,{"name":"White Cloud","amenity":"fast_food","shop":"e-cigarette"}],
+["n4318311691",52.244652,15.834862,{"name":"Gość w dom","amenity":"restaurant"}],
+["n5575914181",52.248627,15.814507,{"name":"Pizzeria Colloseum","amenity":"restaurant","cuisine":"pizza;italian;kebab;chicken","opening_hours":"Mo-Su 16:00-22:00","addr:street":"Sportowa","addr:housenumber":"6","outdoor_seating":"yes"}],
+["n6335905586",52.244078,15.814531,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00"}],
+["w233382127",52.245926,15.815403,{"name":"Saray Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Th 11:00-21:45; Fr-Sa 11:00-23:00; Su 12:00-22:00","phone":"+48 881 744 288","addr:street":"Wojska Polskiego","addr:housenumber":"31C","outdoor_seating":"yes"}],
+["w233544813",52.248238,15.815339,{"name":"Sagan","shop":"alcohol","addr:street":"Wojska Polskiego","addr:housenumber":"46A"}],
+["w234204522",52.24661,15.837053,{"name":"BP","amenity":"food_court","shop":"convenience","addr:housenumber":"36","addr:place":"Chlastawa"}],
+["w512286986",52.247737,15.812158,{"name":"Blaszak","shop":"alcohol","opening_hours":"Mo-Sa 07:00-22:30"}]
+]

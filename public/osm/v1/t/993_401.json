@@ -1,0 +1,15 @@
+[
+["n11036042459",49.684695,20.052895,{"name":"tops!","shop":"alcohol","opening_hours":"Mo-Sa 08:00-22:00; Su 10:00-22:00"}],
+["n14336365206",49.675454,20.062821,{"name":"Sting","amenity":"fast_food","opening_hours":"Mo-Fr 10:00-20:00; Sa,Su 10:00-21:00; PH 10:00-21:00","mobile":"+48 510 231 546","website":"https://sting-com.pl/"}],
+["n2782914706",49.67461,20.079096,{"name":"Route 66","amenity":"restaurant","website":"https://route-mszanadolna.pl/","addr:street":"Starowiejska","addr:housenumber":"2/5","outdoor_seating":"yes"}],
+["n2782918913",49.684577,20.053025,{"name":"Orlen","brand":"Orlen","amenity":"fast_food","shop":"convenience","cuisine":"hot_dog","opening_hours":"24/7"}],
+["n3996011368",49.674847,20.076461,{"name":"Perła Galerii","amenity":"restaurant","phone":"+48 512 193 955","website":"https://restauracjaperla.pl/"}],
+["n4718481828",49.657542,20.054674,{"name":"Zajazd Jeździec","amenity":"restaurant","addr:housenumber":"226","addr:place":"Raba Niżna"}],
+["n4718481910",49.674889,20.081082,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; PH,Su 10:00-21:00"}],
+["n4718481912",49.675123,20.082053,{"name":"Alfa Lubogoszcz","amenity":"restaurant"}],
+["n5452336121",49.666381,20.082059,{"name":"Omasta","amenity":"restaurant","phone":"+48 791921535","website":"https://www.facebook.com/restauracjaomasta/","addr:street":"Władysława Orkana","addr:housenumber":"25f"}],
+["n5810086218",49.67328,20.076592,{"name":"Pizzeria u Tediego","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 11:00-23:00","phone":"+48 18 331 10 08","website":"https://utediego.com.pl/","addr:street":"Maksymiliana Marii Kolbego","addr:housenumber":"15b"}],
+["n6139222588",49.677537,20.081925,{"name":"Cukiernia","amenity":"cafe","opening_hours":"Mo-Sa 07:30-17:00; Su 09:00-19:00","outdoor_seating":"no"}],
+["n7072642640",49.673942,20.080168,{"name":"Ajrun","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 10:00-24:00; Su 11:00-24:00"}],
+["n7077165579",49.675731,20.063359,{"name":"Bar bistro Krakowska","amenity":"cafe"}]
+]

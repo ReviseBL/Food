@@ -1,0 +1,11 @@
+[
+["n3025345259",49.892073,20.819775,{"name":"Victoria","amenity":"restaurant"}],
+["n5381575521",49.859009,20.813209,{"name":"Perła Dunajca","amenity":"restaurant"}],
+["n5381575622",49.855714,20.808551,{"name":"AGROTECH","shop":"alcohol"}],
+["n5421193627",49.856143,20.807029,{"name":"Pizza Mars","amenity":"fast_food"}],
+["n6789135590",49.855333,20.809312,{"name":"Ogródek piwny","amenity":"biergarten","outdoor_seating":"yes"}],
+["n6789143389",49.850394,20.840026,{"name":"Bar Anetka","amenity":"bar"}],
+["n8789994540",49.855717,20.808672,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n8790036055",49.85671,20.807882,{"name":"Al. Capone","shop":"alcohol"}],
+["n8790036061",49.856568,20.809187,{"name":"Misterium","amenity":"restaurant","cuisine":"regional;pizza","outdoor_seating":"yes"}]
+]

@@ -1,0 +1,21 @@
+[
+["a1168027108",49.56765,20.657936,{"name":"Personal Kraft","amenity":"restaurant","craft":"brewery","cuisine":"regional","opening_hours":"12:00-22:00","contact:phone":"+48 690 623 101","website":"https://personallkraft.pl/","addr:street":"Jana Pawła II","addr:housenumber":"58"}],
+["a2717349842",49.586201,20.672631,{"name":"Tigon","amenity":"fast_food","phone":"+48579 141 712"}],
+["a2717349844",49.58623,20.672538,{"name":"Red Hot Chicken","amenity":"fast_food","phone":"+48730 903 664"}],
+["a2717349846",49.586263,20.672458,{"name":"fresh N fast","amenity":"fast_food","phone":"+48578 909 802"}],
+["a2717349848",49.586291,20.67239,{"name":"Döner Kebab","amenity":"fast_food","cuisine":"kebab","phone":"+48690 245 312"}],
+["a661802974",49.592307,20.677718,{"name":"Zajazd Węgierski","amenity":"restaurant","opening_hours":"Mo-Sa 09:00-17:00","phone":"+48 18 442 91 09","addr:street":"Węgierska","addr:housenumber":"146"}],
+["a851868728",49.568462,20.657033,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","addr:street":"Jana Pawła II","addr:housenumber":"77A"}],
+["n10968064805",49.599001,20.688679,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Grunwaldzka","addr:housenumber":"28"}],
+["n11947306167",49.569598,20.656183,{"name":"Kebab al Hasir","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 10:00-22:00; Su 12:00-22:00"}],
+["n3245123165",49.574082,20.663262,{"name":"Subway","brand":"Subway","amenity":"fast_food","cuisine":"sandwich"}],
+["n9310202755",49.59367,20.680266,{"name":"Al.Capone","shop":"alcohol","phone":"+48 690 648 387","website":"https://alejacapone.pl/","addr:street":"Węgierska","addr:housenumber":"137"}],
+["n9310202756",49.593555,20.680243,{"name":"Starkebab","amenity":"fast_food","cuisine":"kebab","addr:street":"Węgierska","addr:housenumber":"137"}],
+["w1358674921",49.586201,20.672631,{"name":"Tigon","amenity":"fast_food","phone":"+48579 141 712"}],
+["w1358674922",49.58623,20.672538,{"name":"Red Hot Chicken","amenity":"fast_food","phone":"+48730 903 664"}],
+["w1358674923",49.586263,20.672458,{"name":"fresh N fast","amenity":"fast_food","phone":"+48578 909 802"}],
+["w1358674924",49.586291,20.67239,{"name":"Döner Kebab","amenity":"fast_food","cuisine":"kebab","phone":"+48690 245 312"}],
+["w330901487",49.592307,20.677718,{"name":"Zajazd Węgierski","amenity":"restaurant","opening_hours":"Mo-Sa 09:00-17:00","phone":"+48 18 442 91 09","addr:street":"Węgierska","addr:housenumber":"146"}],
+["w425934364",49.568462,20.657033,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","addr:street":"Jana Pawła II","addr:housenumber":"77A"}],
+["w584013554",49.56765,20.657936,{"name":"Personal Kraft","amenity":"restaurant","craft":"brewery","cuisine":"regional","opening_hours":"12:00-22:00","contact:phone":"+48 690 623 101","website":"https://personallkraft.pl/","addr:street":"Jana Pawła II","addr:housenumber":"58"}]
+]

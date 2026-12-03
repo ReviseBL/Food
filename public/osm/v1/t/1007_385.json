@@ -1,0 +1,12 @@
+[
+["a231266186",50.37572,19.268023,{"name":"Senator","amenity":"restaurant","addr:street":"Chemiczna","addr:housenumber":"4"}],
+["a376709834",50.377385,19.257506,{"name":"Estadio","amenity":"pub"}],
+["a380526602",50.375869,19.260268,{"name":"Palermo","amenity":"bar","addr:street":"Aleja Zwycięstwa","addr:housenumber":"27a"}],
+["n10078323599",50.376009,19.260625,{"name":"Żabka","shop":"convenience"}],
+["n3161571357",50.35477,19.264025,{"name":"Restauracja Biznesowa","amenity":"restaurant","cuisine":"regional","phone":"+48 789 366 256"}],
+["n3161901155",50.350079,19.257845,{"name":"Bar u Szejka","amenity":"bar","phone":"+48 501 479 588"}],
+["n4996335252",50.366982,19.26159,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00"}],
+["w115633093",50.37572,19.268023,{"name":"Senator","amenity":"restaurant","addr:street":"Chemiczna","addr:housenumber":"4"}],
+["w188354917",50.377385,19.257506,{"name":"Estadio","amenity":"pub"}],
+["w190263301",50.375869,19.260268,{"name":"Palermo","amenity":"bar","addr:street":"Aleja Zwycięstwa","addr:housenumber":"27a"}]
+]

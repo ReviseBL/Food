@@ -1,0 +1,9 @@
+[
+["a1265983808",53.132034,16.756808,{"name":"Stajnia","amenity":"restaurant"}],
+["a740763472",53.131964,16.755242,{"name":"Zajazd Stawisko","amenity":"restaurant","addr:street":"Motylewska","addr:housenumber":"3"}],
+["n4653910563",53.122177,16.774626,{"name":"Bar Mobilek","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Fr 09:00-17:00; Sa-Su off","phone":"+48 667 757 580","website":"https://barmobilek.pila.pl/","addr:street":"Przemysłowa","addr:housenumber":"23"}],
+["n771759669",53.13192,16.75507,{"name":"Zajazd Stawisko","amenity":"pub","opening_hours":"Mo-Sa 12:00-22:00; Su 13:00-22:00","phone":"+48 67 3519556","website":"http://www.stawisko.pila.pl/","addr:street":"Motylewska","addr:housenumber":"3"}],
+["n9062029738",53.132078,16.756831,{"name":"Restauracja STAJNIA","amenity":"restaurant","cuisine":"polish","opening_hours":"Tu-Th 13:00-21:00; Fr-Sa 12:00-22:00; Su 12:00-20:00","mobile":"+48 882071611","website":"https://restauracjastajnia.pl","addr:street":"Gliniana","addr:housenumber":"1","outdoor_seating":"yes"}],
+["w370381736",53.131964,16.755242,{"name":"Zajazd Stawisko","amenity":"restaurant","addr:street":"Motylewska","addr:housenumber":"3"}],
+["w632991904",53.132034,16.756808,{"name":"Stajnia","amenity":"restaurant"}]
+]

@@ -1,0 +1,7 @@
+[
+["a777355214",53.155514,17.26171,{"name":"Restauracja ORION","amenity":"restaurant","opening_hours":"10:00-22:00"}],
+["n11994604447",53.15245,17.267785,{"name":"Pizzeria Italiana","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th 11:00-21:00; Fr-Sa 11:00-22:00; Su 11:00-21:00","phone":"+48672862363","website":"https://italianawyrzysk.com.pl/","addr:street":"22 Stycznia","addr:housenumber":"12"}],
+["n12323560202",53.155901,17.263931,{"name":"Centrum","amenity":"fast_food","opening_hours":"Mo-Th 11:00-22:00; Fr-Sa 11:00-24:00; Su 11:00-22:00","phone":"+48786454084","addr:street":"Stanisława Staszica","addr:housenumber":"18"}],
+["n2915697558",53.153344,17.26751,{"name":"Sklep monopolowy","shop":"alcohol","opening_hours":"09:00-21:00"}],
+["w388677607",53.155514,17.26171,{"name":"Restauracja ORION","amenity":"restaurant","opening_hours":"10:00-22:00"}]
+]

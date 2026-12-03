@@ -1,0 +1,22 @@
+[
+["a350134184",51.95542,19.727411,{"name":"Warsztat smaku","amenity":"restaurant","cuisine":"burger","opening_hours":"Mo-Th 11:00-22:00;Fr-Sa 11:00-23:00;Su 11:00-22:00","contact:phone":"+48 795 770 277"}],
+["n1600145684",51.965607,19.720452,{"name":"Polmosik","shop":"alcohol"}],
+["n3029832521",51.964366,19.715293,{"name":"Pizzeria Impresso","amenity":"restaurant","cuisine":"pizza","opening_hours":"11:00-22:00","phone":"+48 501 420 202","website":"https://www.facebook.com/Pizzeria.Impresso","addr:street":"Swoboda","addr:housenumber":"1"}],
+["n3076306657",51.962995,19.713716,{"name":"Patelnia","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Fr 11:00-22:00; Sa-Su 12:00-22:00"}],
+["n3255771042",51.955585,19.728335,{"name":"Bar u Janusza","amenity":"bar"}],
+["n3255771047",51.957347,19.729257,{"name":"Kanapkovo","amenity":"fast_food"}],
+["n4215886099",51.966019,19.717989,{"name":"Pizzeria K-2","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th 12:00-22:00; Fr-Sa 12:00-23:00; Su 13:00-22:00","phone":"+48 507507762","website":"https://www.pizzeria-k2.pl/","addr:street":"Zgierska","addr:housenumber":"17"}],
+["n4448381106",51.958484,19.712289,{"name":"Galeria Alkoholi","shop":"alcohol"}],
+["n4880377292",51.965521,19.720205,{"name":"Royal Kebab","amenity":"restaurant","cuisine":"kebab"}],
+["n4880377293",51.965607,19.720147,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Strażacka","addr:housenumber":"2/18"}],
+["n4922364923",51.964919,19.721098,{"name":"Lody Bonano","amenity":"cafe"}],
+["n4922364924",51.964802,19.720628,{"name":"Sami Swoi","amenity":"restaurant","cuisine":"regional"}],
+["n5266317833",51.965967,19.719414,{"name":"Herbaciarnia Zakątek","amenity":"restaurant","cuisine":"naleśniki;gofry;herbaty;kawy","opening_hours":"Mo-Th 13:00-21:00, Fr-Sa 13:00-22:00, Su 13:00-21:00","phone":"+48 504 677 897","website":"https://facebook.pl/herbaciarniazakatek","addr:street":"Zgierska","addr:housenumber":"5"}],
+["n5630491837",51.961095,19.712744,{"name":"Europa","amenity":"restaurant","cuisine":"regional"}],
+["n5630506389",51.960825,19.712563,{"name":"Koshi Sushi","amenity":"restaurant","cuisine":"sushi"}],
+["n5630637284",51.96073,19.712798,{"name":"Rozdzielnia Cafe","amenity":"cafe"}],
+["n7707284304",51.963935,19.714806,{"name":"Bar Thang Long","amenity":"restaurant","cuisine":"asian"}],
+["n9925039234",51.962561,19.715507,{"name":"San Escobar","amenity":"restaurant","cuisine":"regional"}],
+["n9925150146",51.963099,19.714815,{"name":"Lake Avenue","amenity":"cafe"}],
+["w175067092",51.95542,19.727411,{"name":"Warsztat smaku","amenity":"restaurant","cuisine":"burger","opening_hours":"Mo-Th 11:00-22:00;Fr-Sa 11:00-23:00;Su 11:00-22:00","contact:phone":"+48 795 770 277"}]
+]

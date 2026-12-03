@@ -1,0 +1,6 @@
+[
+["n10031132874",54.34029,18.028869,{"name":"Kuźnia Smaku","amenity":"fast_food"}],
+["n14201565935",54.339625,18.023741,{"name":"Kebab Club","amenity":"fast_food","cuisine":"kebab"}],
+["n7710765368",54.340752,18.01815,{"name":"Soprano","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 12:00-21:00; Fr,Sa 12:00-22:00","phone":"+48 883 660 260","website":"https://www.pizzeria-soprano.net/","addr:street":"Kartuska","addr:housenumber":"44"}],
+["n7710801898",54.339787,18.023874,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-22:00; Su 09:00-21:00","website":"https://www.zabka.pl/znajdz-sklep/ID0D661-miechucino-ul-kartuska-19/","addr:street":"Kartuska","addr:housenumber":"19"}]
+]

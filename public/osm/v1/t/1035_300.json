@@ -1,0 +1,13 @@
+[
+["a752991532",51.752054,15.012317,{"name":"Restauracja Eden","amenity":"restaurant","addr:street":"Jana Pawła II","addr:housenumber":"22"}],
+["a752996082",51.754192,15.011469,{"name":"Olin","shop":"alcohol","addr:street":"Obrońców","addr:housenumber":"8"}],
+["a752999170",51.751878,15.009428,{"name":"Kebab i Pizza Stey","amenity":"fast_food","cuisine":"kebab;pizza;knysza;tortilla;fries","phone":"+48 782 793 413","addr:street":"Wąska","addr:housenumber":"3"}],
+["n13432349773",51.752322,15.012025,{"name":"Century Kebab & Grill Jasień","amenity":"fast_food","cuisine":"kebab","phone":"+48 729 633 607","addr:street":"Jana Pawła II","addr:housenumber":"28"}],
+["n13954013170",51.751618,15.011083,{"name":"Fiamp","shop":"alcohol","addr:street":"Plac Wolności","addr:housenumber":"12"}],
+["n13968345253",51.753214,15.011514,{"name":"Karczma Jagielonka","amenity":"restaurant","addr:street":"XX-lecia","addr:housenumber":"16"}],
+["n13980095800",51.751423,15.013525,{"name":"Smaczny Zakątek","amenity":"restaurant","addr:street":"Jana Pawła II","addr:housenumber":"5B"}],
+["n4467112598",51.751494,15.013938,{"name":"Olin","shop":"alcohol"}],
+["w376495766",51.752054,15.012317,{"name":"Restauracja Eden","amenity":"restaurant","addr:street":"Jana Pawła II","addr:housenumber":"22"}],
+["w376498041",51.754192,15.011469,{"name":"Olin","shop":"alcohol","addr:street":"Obrońców","addr:housenumber":"8"}],
+["w376499585",51.751878,15.009428,{"name":"Kebab i Pizza Stey","amenity":"fast_food","cuisine":"kebab;pizza;knysza;tortilla;fries","phone":"+48 782 793 413","addr:street":"Wąska","addr:housenumber":"3"}]
+]

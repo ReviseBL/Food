@@ -1,0 +1,12 @@
+[
+["a2624200878",50.204471,19.879314,{"name":"Yura","amenity":"restaurant","opening_hours":"Su-Th 12:00-21:00; Fr,Sa 12:00-22:00","phone":"+48 577 119 998","website":"https://restauracjayura.pl","addr:street":"Krakowska","addr:housenumber":"96"}],
+["a863370164",50.228877,19.854996,{"name":"Kebab Ke-Bari-Bab","amenity":"restaurant","cuisine":"kebab","addr:street":"Krakowska","addr:housenumber":"20"}],
+["n11099795505",50.230391,19.851816,{"name":"Zapiecek Ojcowski","amenity":"restaurant","phone":"+48 12 445 93 93"}],
+["n12147762150",50.201708,19.882053,{"name":"Farma Food","amenity":"fast_food","cuisine":"burger;kebab","phone":"+48 519 458 458","website":"https://www.facebook.com/profile.php?id=100085119537823","addr:street":"Krakowska","addr:housenumber":"126"}],
+["n1345233621",50.2304,19.852841,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00, Sa 11:00-18:00","addr:street":"Rynek","addr:housenumber":"27"}],
+["n3581687899",50.231116,19.854902,{"name":"Kasper","amenity":"cafe","addr:street":"Francesco Nullo","addr:housenumber":"4"}],
+["n3764145835",50.230322,19.854371,{"name":"Monopolka","shop":"alcohol","opening_hours":"Mo-Sa 07:00-23:00; Su 12:00-21:00"}],
+["n4183436290",50.213933,19.867143,{"name":"Vitalia","amenity":"restaurant","website":"https://vitalia.net.pl/","addr:street":"Do Cegielni","addr:housenumber":"4"}],
+["w1312100439",50.204471,19.879314,{"name":"Yura","amenity":"restaurant","opening_hours":"Su-Th 12:00-21:00; Fr,Sa 12:00-22:00","phone":"+48 577 119 998","website":"https://restauracjayura.pl","addr:street":"Krakowska","addr:housenumber":"96"}],
+["w431685082",50.228877,19.854996,{"name":"Kebab Ke-Bari-Bab","amenity":"restaurant","cuisine":"kebab","addr:street":"Krakowska","addr:housenumber":"20"}]
+]

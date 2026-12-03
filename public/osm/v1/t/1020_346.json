@@ -1,0 +1,15 @@
+[
+["a1840517200",51.023857,17.324273,{"name":"Sarel","amenity":"restaurant","opening_hours":"Mo-Su 08:00-19:00","addr:street":"Oławska","addr:housenumber":"194"}],
+["a528106194",51.031345,17.315898,{"name":"Uśmiech","amenity":"restaurant","addr:street":"Techników","addr:housenumber":"9","outdoor_seating":"yes"}],
+["n11247827240",51.022539,17.326093,{"name":"Restauracja Trzy Stawy","amenity":"restaurant","opening_hours":"Mo-Su 10:00-22:00"}],
+["n12460568405",51.035073,17.340187,{"name":"Kurcze Pieczone","amenity":"restaurant","cuisine":"barbecue","opening_hours":"Mo-Sa 10:00-20:00","website":"https://kurczepieczone.pl/","addr:street":"Oławska","addr:housenumber":"27"}],
+["n12666738897",51.03108,17.308913,{"name":"Bar Jelczanin","amenity":"fast_food","cuisine":"polish","opening_hours":"Mo-Fr 09:00-16:00","phone":"+48 511 158 457","website":"https://bar-jelczanin.pl/","outdoor_seating":"yes"}],
+["n13231660032",51.033758,17.338373,{"name":"Duży Ben","brand":"Duży Ben","shop":"alcohol"}],
+["n2902714590",51.038848,17.349583,{"name":"Sorrento Gold","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Fr 11:00-22:00; Sa 11:00-23:00; Su 12:00-22:00","phone":"+48 71 318 27 18","addr:street":"Polna","addr:housenumber":"39"}],
+["n2902715096",51.034959,17.339434,{"name":"Bar Mleczny","amenity":"restaurant","cuisine":"buschenschank","opening_hours":"Mo-Fr 06:00-17:00; Sa 08:00-15:00; Su off","phone":"+48 71 726 27 57","addr:street":"Franciszka Żwirki","addr:housenumber":"3"}],
+["n3659142841",51.034347,17.344049,{"name":"Sorrento","amenity":"fast_food","cuisine":"pizza"}],
+["n5453266321",51.03481,17.342924,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 09:00-23:00; Su 08:00-22:00"}],
+["n9240942902",51.032767,17.336317,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Józefa Bożka","addr:housenumber":"15"}],
+["w264053097",51.031345,17.315898,{"name":"Uśmiech","amenity":"restaurant","addr:street":"Techników","addr:housenumber":"9","outdoor_seating":"yes"}],
+["w920258600",51.023857,17.324273,{"name":"Sarel","amenity":"restaurant","opening_hours":"Mo-Su 08:00-19:00","addr:street":"Oławska","addr:housenumber":"194"}]
+]

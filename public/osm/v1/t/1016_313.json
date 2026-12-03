@@ -1,0 +1,14 @@
+[
+["a649175844",50.803166,15.656488,{"name":"Gościniec Chybotek","amenity":"restaurant","phone":"+48665295486","website":"https://chybotekprzesieka.pl/","addr:street":"Karkonoska","addr:housenumber":"44","outdoor_seating":"yes"}],
+["a649194946",50.806551,15.66854,{"name":"Bar pod Wesołym Misiem","amenity":"fast_food","cuisine":"regional;burger","opening_hours":"Mo-Su 11:00-20:00","addr:street":"Droga Turystyczna","addr:housenumber":"8","alcohol":"yes"}],
+["a810957452",50.836294,15.662974,{"name":"Smazialna ryb","amenity":"fast_food"}],
+["a810971810",50.837405,15.679675,{"name":"Restauracja Nad Stawami","amenity":"restaurant"}],
+["n11378463942",50.833213,15.690227,{"name":"Folko","amenity":"restaurant"}],
+["n2956095366",50.812252,15.674525,{"name":"Olympia","amenity":"restaurant"}],
+["n3982633854",50.805511,15.664872,{"name":"Pizzeria Liczyrzepa","amenity":"fast_food","phone":"+48 75 76 21 570","addr:street":"Droga Liczyrzepy","addr:place":"Przesieka","outdoor_seating":"yes"}],
+["n8988584509",50.832665,15.68586,{"name":"Restauracja do pełna","amenity":"restaurant"}],
+["w324587922",50.803166,15.656488,{"name":"Gościniec Chybotek","amenity":"restaurant","phone":"+48665295486","website":"https://chybotekprzesieka.pl/","addr:street":"Karkonoska","addr:housenumber":"44","outdoor_seating":"yes"}],
+["w324597473",50.806551,15.66854,{"name":"Bar pod Wesołym Misiem","amenity":"fast_food","cuisine":"regional;burger","opening_hours":"Mo-Su 11:00-20:00","addr:street":"Droga Turystyczna","addr:housenumber":"8","alcohol":"yes"}],
+["w405478726",50.836294,15.662974,{"name":"Smazialna ryb","amenity":"fast_food"}],
+["w405485905",50.837405,15.679675,{"name":"Restauracja Nad Stawami","amenity":"restaurant"}]
+]

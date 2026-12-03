@@ -1,0 +1,23 @@
+[
+["a1349787814",50.41752,18.801845,{"name":"Lando","amenity":"restaurant","website":"https://lando.org.pl","outdoor_seating":"yes"}],
+["a92538390",50.441512,18.845793,{"name":"Muszla","amenity":"cafe"}],
+["n10186715164",50.435617,18.848439,{"name":"Ocean Club","amenity":"nightclub","website":"https://www.oceanclub.pl/","addr:street":"Skośna","addr:housenumber":"15"}],
+["n10680294352",50.425386,18.84954,{"name":"Szynk na Grubie","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su,PH 09:00-16:00","outdoor_seating":"yes"}],
+["n10788625066",50.449709,18.812464,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n13430836552",50.445743,18.828036,{"name":"Plotka","amenity":"fast_food","cuisine":"italian","opening_hours":"Tu-Fr 14:00-22:00; Sa 12:00-22:00; Su 12:00-21:00","mobile":"+48 732 781 786","website":"https://www.instagram.com/plotkapizza","addr:street":"Szwedzka","addr:housenumber":"2"}],
+["n1835534373",50.447149,18.821123,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Francuska"}],
+["n2035313690",50.403789,18.809584,{"name":"LaMa Bawialnia Kawiarnia","amenity":"cafe","phone":"+48690473147","addr:street":"Żołnierska","addr:housenumber":"121"}],
+["n2397535718",50.447963,18.826586,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n2495899467",50.449094,18.839517,{"name":"Pizzeria u Batmana","amenity":"fast_food","cuisine":"pizza","addr:street":"Opatowicka","addr:housenumber":"58"}],
+["n2495899468",50.44912,18.839304,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Opatowicka","addr:housenumber":"58"}],
+["n2775851757",50.441901,18.846471,{"name":"Chatka Baby Jagi","amenity":"cafe"}],
+["n367042531",50.435782,18.8085,{"name":"Leśniczówka","amenity":"restaurant"}],
+["n367047641",50.440501,18.811,{"name":"Gospoda u Wrochema","amenity":"restaurant"}],
+["n3894685645",50.420278,18.829439,{"name":"Hala Alkoholi WIELBŁĄD","operator":"Sławomir Kubik Beata Kubik S.C.","shop":"alcohol","opening_hours":"24/7","addr:street":"Gliwicka","addr:housenumber":"198"}],
+["n5617074453",50.41601,18.837981,{"name":"Oberża szara","amenity":"restaurant","opening_hours":"Mo-Th 13:00-22:00; Fr 13:00-23:00; Sa 12:00+-23:00; Su 12:00+-22:00; ","phone":"+48 515 101 313","addr:street":"Stanisława Staszica","addr:housenumber":"110"}],
+["n9195950767",50.418776,18.827177,{"name":"Piorun Bistro","amenity":"restaurant"}],
+["n9195956123",50.414996,18.823414,{"name":"Restauracja Modra","amenity":"restaurant"}],
+["n9482821469",50.444567,18.835319,{"name":"Niebieskie Oczko","amenity":"cafe","phone":"+48 606 255 647","website":"https://www.facebook.com/Kawiarenka.Niebieskie.Oczko","addr:street":"Przepiórek","addr:housenumber":"13"}],
+["w46269195",50.441512,18.845793,{"name":"Muszla","amenity":"cafe"}],
+["w674893907",50.41752,18.801845,{"name":"Lando","amenity":"restaurant","website":"https://lando.org.pl","outdoor_seating":"yes"}]
+]

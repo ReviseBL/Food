@@ -1,0 +1,6 @@
+[
+["n3471193218",50.671954,18.903752,{"name":"Nad Liswartą","amenity":"restaurant","cuisine":"regional","addr:street":"Wojska Polskiego"}],
+["n5615733377",50.673427,18.908529,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-20:00","addr:street":"Wolności","addr:housenumber":"2A"}],
+["n7746712973",50.670049,18.901644,{"name":"Kuchnia Smaków","amenity":"restaurant","cuisine":"regional;pizza","phone":"+48 793 955 055","website":"https://kuchniasmakow-boronow.pl/","addr:street":"3 Maja","addr:housenumber":"1","outdoor_seating":"yes"}],
+["n7817577085",50.674006,18.907613,{"name":"Syty Byk","amenity":"fast_food","cuisine":"burger;coffee_shop;ice_cream;kebab","opening_hours":"Mo off; Tu-Fr 14:00-20:00; Sa-Su 15:00-21:00","phone":"+48 889 499 364","addr:street":"Poznańska","outdoor_seating":"yes"}]
+]

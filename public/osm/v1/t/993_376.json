@@ -1,0 +1,14 @@
+[
+["a641606706",49.654784,18.82357,{"name":"Restauracja Lusia","amenity":"restaurant","cuisine":"regional;pizza","phone":"+48 722 360 510","addr:street":"Jawornik","addr:housenumber":"74 B7"}],
+["n11911822750",49.665624,18.806834,{"name":"Żarcie z przymrużeniem oka","amenity":"fast_food","opening_hours":"Mo-Fr off; Sa-Su 09:30-18:00"}],
+["n13615192651",49.660179,18.824879,{"name":"PizzoWóz","amenity":"fast_food","cuisine":"pizza","opening_hours":"Mo-Fr 15:00-21:00; Sa-Su 08:00-21:00","phone":"+48 733 542 685","website":"https://pizzowoz.netlify.app/","addr:street":"Wańkowska","addr:housenumber":"8","outdoor_seating":"yes"}],
+["n1439322089",49.673333,18.8473,{"name":"Carmen","amenity":"restaurant"}],
+["n1439322092",49.695962,18.829339,{"name":"Czantoria","amenity":"restaurant"}],
+["n1439322093",49.696496,18.828644,{"name":"Bistro","amenity":"restaurant"}],
+["n1439322095",49.698056,18.826587,{"name":"Adriano SPA","amenity":"restaurant"}],
+["n1879803273",49.699507,18.839798,{"name":"Karczma","amenity":"restaurant","cuisine":"regional"}],
+["n4349737490",49.678652,18.804376,{"name":"Občerstvení Čantoryja","amenity":"fast_food"}],
+["n4973744821",49.653544,18.822115,{"name":"Restauracja u Fojta","name:en":"\"U Fojta\" Restaurant","amenity":"restaurant","cuisine":"chicken;polish","phone":"+48 33 855 21 71","website":"https://www.ufojta.pl/","addr:street":"Branców","addr:housenumber":"2"}],
+["n771384592",49.683184,18.819537,{"name":"Bufet","amenity":"restaurant","opening_hours":"Mo-Fr 08:45-16:00; Sa,Su 08:45-17:00","outdoor_seating":"yes"}],
+["w320803353",49.654784,18.82357,{"name":"Restauracja Lusia","amenity":"restaurant","cuisine":"regional;pizza","phone":"+48 722 360 510","addr:street":"Jawornik","addr:housenumber":"74 B7"}]
+]

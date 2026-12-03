@@ -1,0 +1,17 @@
+[
+["a436819910",54.039959,22.506672,{"name":"Astra","amenity":"restaurant","addr:street":"Partyzantów","addr:housenumber":"7"}],
+["n2276516814",54.041001,22.504597,{"name":"Wenus&Mars","amenity":"restaurant"}],
+["n2367692641",54.035706,22.503141,{"name":"Doner Kebab Istambuł","amenity":"fast_food","cuisine":"kebab"}],
+["n3220598407",54.03856,22.50224,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID04625-olecko-skladowa-2-1/","addr:street":"Składowa","addr:housenumber":"2"}],
+["n3220598428",54.03748,22.50635,{"name":"Pub Piwnica","amenity":"pub","cuisine":"pizza","addr:street":"Plac Wolności","addr:housenumber":"24","outdoor_seating":"yes"}],
+["n3220598443",54.03649,22.50514,{"name":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID09397-olecko-pl-wolnosci-27/","addr:street":"Plac Wolności","addr:housenumber":"27"}],
+["n4831103922",54.039023,22.506318,{"name":"Kebab Central","amenity":"fast_food"}],
+["n4851284774",54.039527,22.507497,{"name":"Cooltura","amenity":"nightclub"}],
+["n5664696356",54.038874,22.507033,{"name":"Pub Arts","amenity":"bar","addr:street":"Plac Wolności","addr:housenumber":"22","outdoor_seating":"yes"}],
+["n5680012238",54.040118,22.503752,{"name":"Pizzeria Prive","amenity":"fast_food","cuisine":"pizza","addr:street":"Armii Krajowej","addr:housenumber":"6","outdoor_seating":"yes"}],
+["n5680078814",54.039496,22.504932,{"name":"Koala","amenity":"restaurant","cuisine":"regional","addr:street":"Plac Wolności","addr:housenumber":"14"}],
+["n5680084998",54.037891,22.502798,{"name":"Centrum Obiadowe u Danusi","amenity":"restaurant","cuisine":"regional","addr:street":"Plac Wolności","addr:housenumber":"8c"}],
+["n5680092252",54.040929,22.501738,{"name":"Kebab Faranaa","amenity":"fast_food","cuisine":"kebab","addr:street":"Armii Krajowej","addr:housenumber":"24b"}],
+["n6547748577",54.039,22.503858,{"name":"U Ludwiki","amenity":"cafe"}],
+["w218409955",54.039959,22.506672,{"name":"Astra","amenity":"restaurant","addr:street":"Partyzantów","addr:housenumber":"7"}]
+]

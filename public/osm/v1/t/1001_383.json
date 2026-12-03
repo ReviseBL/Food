@@ -1,0 +1,12 @@
+[
+["a1218646768",50.07455,19.179812,{"name":"Rossa","amenity":"cafe","addr:street":"Piastowska","addr:housenumber":"1a"}],
+["n2727143990",50.076305,19.187621,{"name":"Meed","amenity":"restaurant"}],
+["n2948537414",50.071163,19.184136,{"name":"Twoja Pizza","amenity":"fast_food"}],
+["n2948543580",50.07104,19.18427,{"name":"Żabka","shop":"convenience"}],
+["n3452565969",50.075928,19.177449,{"name":"Antalya","amenity":"fast_food","cuisine":"kebab"}],
+["n491513772",50.065044,19.191198,{"name":"Degolówka","amenity":"restaurant","opening_hours":"Mo-Sa 11:00-20:00; Su 11:00-20:00","phone":"+48 668 901 367","addr:street":"Warszawska","addr:housenumber":"396"}],
+["n5836945577",50.078877,19.163376,{"name":"Bistro Karlik","amenity":"fast_food","outdoor_seating":"yes"}],
+["n5840477089",50.082272,19.161662,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n8406189055",50.076322,19.176367,{"name":"Bieruński Pub","amenity":"pub"}],
+["w609323384",50.07455,19.179812,{"name":"Rossa","amenity":"cafe","addr:street":"Piastowska","addr:housenumber":"1a"}]
+]

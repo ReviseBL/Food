@@ -1,0 +1,17 @@
+[
+["a514668462",51.038388,20.82708,{"name":"Malibu","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Sa 11:00-20:00; Su 12:00-20:00","phone":"+48 535 666 396","addr:street":"Kielecka","addr:housenumber":"55a","outdoor_seating":"yes"}],
+["a716875978",51.043575,20.82926,{"name":"Jadłodajnia U Braci","amenity":"restaurant","opening_hours":"Mo-Sa 10:00-18:00; Su 12:00-17:00","phone":"+48 888 669 430","addr:street":"Modrzewiowa","addr:housenumber":"20","outdoor_seating":"yes"}],
+["a850101466",51.030675,20.816694,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"06:00-24:00","phone":"+48 795 509 855","website":"https://mcdonalds.pl/restauracje/swietokrzyskie/suchedniow/suchedniow-ul-swierkowa-18b/","addr:street":"Świerkowa","addr:housenumber":"18B","outdoor_seating":"yes"}],
+["n11072823238",51.048388,20.842929,{"name":"Kafejaaga","amenity":"restaurant"}],
+["n11072823283",51.048733,20.845837,{"name":"Shot Market","shop":"alcohol"}],
+["n11072823289",51.049256,20.844197,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su,PH 11:00-20:00","website":"https://www.zabka.pl/znajdz-sklep/ID0A741-suchedniow-ul-bugaj-13/"}],
+["n11072823290",51.049184,20.844761,{"name":"Alkohole Świata","shop":"alcohol"}],
+["n12971480929",51.048395,20.834963,{"name":"Kebab Farsi","amenity":"fast_food","cuisine":"kebab"}],
+["n2628990466",51.038284,20.834807,{"name":"Stary Młyn","amenity":"restaurant","opening_hours":"Mo-Fr 11:00-22:00; Sa, Su 11:00-23:00","website":"http://www.hotelstarymlyn.pl/restauracja/"}],
+["n2629004026",51.044515,20.836792,{"name":"Restauracja Staropolska","amenity":"restaurant"}],
+["n4381858607",51.037175,20.839481,{"name":"Pizza na hali","amenity":"restaurant"}],
+["n6612783037",51.031354,20.816986,{"name":"Subway","brand":"Subway","amenity":"fast_food","cuisine":"sandwich","phone":"+48 519 075 855","website":"http://subway.pl/"}],
+["w257334231",51.038388,20.82708,{"name":"Malibu","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Sa 11:00-20:00; Su 12:00-20:00","phone":"+48 535 666 396","addr:street":"Kielecka","addr:housenumber":"55a","outdoor_seating":"yes"}],
+["w358437989",51.043575,20.82926,{"name":"Jadłodajnia U Braci","amenity":"restaurant","opening_hours":"Mo-Sa 10:00-18:00; Su 12:00-17:00","phone":"+48 888 669 430","addr:street":"Modrzewiowa","addr:housenumber":"20","outdoor_seating":"yes"}],
+["w425050733",51.030675,20.816694,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"06:00-24:00","phone":"+48 795 509 855","website":"https://mcdonalds.pl/restauracje/swietokrzyskie/suchedniow/suchedniow-ul-swierkowa-18b/","addr:street":"Świerkowa","addr:housenumber":"18B","outdoor_seating":"yes"}]
+]

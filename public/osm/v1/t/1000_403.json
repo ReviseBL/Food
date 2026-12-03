@@ -1,0 +1,11 @@
+[
+["a1529329752",50.015315,20.15002,{"name":"Browar Kazimierz","craft":"brewery","addr:housenumber":"413","addr:place":"Zakrzów"}],
+["a2191097166",50.011442,20.188273,{"name":"Lula Slow Grill","amenity":"restaurant","cuisine":"barbecue"}],
+["a2779489384",50.036508,20.165556,{"name":"MITO PIZZA","amenity":"restaurant","cuisine":"pizza","opening_hours":"Tu-Su 12:00-21:00","phone":"+48 886 020 500","website":"https://mitopizza.pl/","addr:street":"Chwalców","addr:housenumber":"5A"}],
+["n13145087590",50.020434,20.194086,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Wielicka","addr:housenumber":"70"}],
+["n14253385075",50.011128,20.19404,{"name":"Primavera","amenity":"restaurant","cuisine":"pizza"}],
+["n7684581222",50.046274,20.182599,{"name":"Zwał jak zwał","amenity":"cafe","cuisine":"ice_cream;coffee_shop","website":"https://www.facebook.com/zjakz/","addr:street":"Wałowa","addr:housenumber":"9","outdoor_seating":"no"}],
+["w1095548583",50.011442,20.188273,{"name":"Lula Slow Grill","amenity":"restaurant","cuisine":"barbecue"}],
+["w1389744692",50.036508,20.165556,{"name":"MITO PIZZA","amenity":"restaurant","cuisine":"pizza","opening_hours":"Tu-Su 12:00-21:00","phone":"+48 886 020 500","website":"https://mitopizza.pl/","addr:street":"Chwalców","addr:housenumber":"5A"}],
+["w764664876",50.015315,20.15002,{"name":"Browar Kazimierz","craft":"brewery","addr:housenumber":"413","addr:place":"Zakrzów"}]
+]

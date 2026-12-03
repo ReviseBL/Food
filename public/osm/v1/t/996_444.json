@@ -1,0 +1,7 @@
+[
+["a642955282",49.815187,22.232835,{"name":"Pizzeria Torino","amenity":"restaurant","opening_hours":"Mo-Su 12:00-22:00","phone":"+48603654080","addr:street":"Rynek","addr:housenumber":"1"}],
+["n4830480651",49.833694,22.236981,{"name":"Zajazd Piramida","amenity":"restaurant","cuisine":"polish;coffee_shop","opening_hours":"Mo-Sa 07:00-23:00; Su 13:00-22:00","outdoor_seating":"yes"}],
+["n562820426",49.835038,22.243665,{"name":"Karczma Pod Semaforem","amenity":"restaurant","phone":"+48 16 675 57 70","website":"http://www.podsemaforem.pl/index.html","addr:housenumber":"16A","outdoor_seating":"yes"}],
+["n7829325786",49.814869,22.234127,{"name":"Bistro Oliwka","amenity":"restaurant"}],
+["w321477641",49.815187,22.232835,{"name":"Pizzeria Torino","amenity":"restaurant","opening_hours":"Mo-Su 12:00-22:00","phone":"+48603654080","addr:street":"Rynek","addr:housenumber":"1"}]
+]

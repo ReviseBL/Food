@@ -1,0 +1,11 @@
+[
+["a1078892802",49.877579,21.305388,{"name":"W Starym Ogrodzie","amenity":"restaurant","opening_hours":"Tu-Fr 11:00-19:00; Sa-Su 12:00-20:00","contact:phone":"+48 506 800 555","contact:website":"https://www.wstarymogrodzie.com.pl","addr:housenumber":"16","addr:place":"Jodłowa"}],
+["a1387244770",49.876811,21.303201,{"name":"Jodłowy Dwór","amenity":"restaurant","opening_hours":"We-Su 12:00-19:00; May-Oct Sa off","contact:phone":"+48 14 620 11 12","contact:website":"http://www.jodlowydwor.com/","addr:housenumber":"28a","addr:place":"Jodłowa"}],
+["a3089955062",49.875256,21.300965,{"name":"Trzy Papryczki Kebab","amenity":"fast_food"}],
+["n7030427891",49.876767,21.305507,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 08:00-21:00","addr:housenumber":"22","addr:place":"Jodłowa"}],
+["n7041122907",49.876418,21.304196,{"name":"Bar na Zakręcie","amenity":"bar"}],
+["n7254681176",49.877405,21.306761,{"name":"Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Fr 11:30-21:00; Sa-Su 15:00-21:00; PH off","contact:phone":"+48 883 442 027"}],
+["w1544977531",49.875256,21.300965,{"name":"Trzy Papryczki Kebab","amenity":"fast_food"}],
+["w539446401",49.877579,21.305388,{"name":"W Starym Ogrodzie","amenity":"restaurant","opening_hours":"Tu-Fr 11:00-19:00; Sa-Su 12:00-20:00","contact:phone":"+48 506 800 555","contact:website":"https://www.wstarymogrodzie.com.pl","addr:housenumber":"16","addr:place":"Jodłowa"}],
+["w693622385",49.876811,21.303201,{"name":"Jodłowy Dwór","amenity":"restaurant","opening_hours":"We-Su 12:00-19:00; May-Oct Sa off","contact:phone":"+48 14 620 11 12","contact:website":"http://www.jodlowydwor.com/","addr:housenumber":"28a","addr:place":"Jodłowa"}]
+]

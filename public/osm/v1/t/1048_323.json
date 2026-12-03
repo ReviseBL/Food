@@ -1,0 +1,10 @@
+[
+["a532610386",52.447952,16.181652,{"name":"Restauracja Beata","amenity":"restaurant","addr:street":"Długa","addr:housenumber":"14"}],
+["a532937378",52.448893,16.17925,{"name":"Czillerka","amenity":"restaurant","cuisine":"pizza;kebab;fries","phone":"+48 537 992 533","website":"https://www.facebook.com/profile.php?id=61561050142651","addr:street":"Rynek","addr:housenumber":"27","diet:vegetarian":"yes"}],
+["n11709339713",52.449349,16.18044,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID0C996-lwowek-ul-rynek-35/"}],
+["n13650114429",52.448901,16.179268,{"name":"Czillerka","amenity":"restaurant","cuisine":"pizza;kebab;fries","opening_hours":"Mo-Th 15:00-23:00, Fr-Su 14:00-24:00","phone":"+48 537 992 533","website":"https://www.facebook.com/profile.php?id=61561050142651","addr:street":"Rynek","addr:housenumber":"27","diet:vegetarian":"yes"}],
+["n6740465911",52.444877,16.177798,{"name":"3 Światy","amenity":"pub","addr:street":"Młyńska","addr:housenumber":"18"}],
+["n9645358112",52.449049,16.180866,{"name":"Kawiarnia Pod Zegarem","amenity":"cafe"}],
+["w266305193",52.447952,16.181652,{"name":"Restauracja Beata","amenity":"restaurant","addr:street":"Długa","addr:housenumber":"14"}],
+["w266468689",52.448893,16.17925,{"name":"Czillerka","amenity":"restaurant","cuisine":"pizza;kebab;fries","phone":"+48 537 992 533","website":"https://www.facebook.com/profile.php?id=61561050142651","addr:street":"Rynek","addr:housenumber":"27","diet:vegetarian":"yes"}]
+]

@@ -1,0 +1,11 @@
+[
+["a601739434",54.341928,17.864156,{"name":"Kameleon","amenity":"restaurant","opening_hours":"Mo-Su 11:00-20:00; Oct-Mar: Mo-We 11:00-19:00","mobile":"+48 512 139 706","website":"https://restauracja-kameleon.pl/","addr:housenumber":"15C","addr:place":"Puzdrowo"}],
+["n11495546739",54.346115,17.891699,{"name":"cafe bistro","amenity":"fast_food"}],
+["n11495546741",54.345824,17.892684,{"name":"Indie Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n12049242779",54.341144,17.898327,{"name":"Vero Amore 21","amenity":"restaurant","cuisine":"pizza","opening_hours":"Tu-Sa 13:00-21:00; Su 12:00-21:00","phone":"+48 601 646 921","website":"https://amore21.pl/","addr:street":"Kościerska","addr:housenumber":"21"}],
+["n5796783672",54.346375,17.892752,{"name":"Club Pralnia88","amenity":"nightclub","addr:street":"Lęborska","addr:housenumber":"4a"}],
+["n6918947826",54.345432,17.890549,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID02669-sierakowice-ul-przedszkolna-4/"}],
+["n7710893233",54.346056,17.890261,{"name":"Stary Spichlerz","amenity":"restaurant","cuisine":"polish;regional","opening_hours":"Mo-Fr 09:00-21:00; Sa 09:00-22:00; Su 09:00-20:00","phone":"+48 58 687 84 92","website":"https://stary-spichlerz.pl/","diet:vegetarian":"no"}],
+["n7710893234",54.346072,17.891453,{"name":"Italiana","amenity":"restaurant","cuisine":"pizza","phone":"+48 58 684 70 85","website":"https://www.pizzeriaitaliana.pl/"}],
+["w300869717",54.341928,17.864156,{"name":"Kameleon","amenity":"restaurant","opening_hours":"Mo-Su 11:00-20:00; Oct-Mar: Mo-We 11:00-19:00","mobile":"+48 512 139 706","website":"https://restauracja-kameleon.pl/","addr:housenumber":"15C","addr:place":"Puzdrowo"}]
+]

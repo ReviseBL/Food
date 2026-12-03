@@ -1,0 +1,16 @@
+[
+["a331155946",52.409147,17.024502,{"name":"Restauracja Graczyk","amenity":"restaurant","cuisine":"regional","opening_hours":"11:00+","website":"https://restauracjagraczyk.pl/"}],
+["a429468398",52.401292,17.018943,{"name":"Browarna Przystań","amenity":"restaurant","opening_hours":"We-Sa 13:00-22:00; Su 12:00-20:00","website":"https://browarnaprzystan.com/","addr:street":"Browarna","addr:housenumber":"37"}],
+["a623496176",52.446674,17.002035,{"name":"Poleczka","amenity":"restaurant","cuisine":"polish;regional","opening_hours":"Mo-Su 12:00-20:00","phone":"+48 61 812 81 60; +48 573 112 689","website":"https://www.poleczkarestauracja.pl/","addr:street":"Generała Stanisława Taczaka","addr:housenumber":"7"}],
+["n12195505315",52.402866,17.019446,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID0B761-poznan-ul-ziemowita-75/"}],
+["n2331205981",52.408801,17.02499,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID06421-poznan-ul-swiatopelka-15/"}],
+["n2346785568",52.408181,17.024525,{"name":"Danusia","shop":"alcohol"}],
+["n3695944505",52.406093,17.014491,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID02293-poznan-ul-mscibora-67/","addr:street":"Mścibora","addr:housenumber":"67"}],
+["n5134480325",52.420322,17.022031,{"name":"Lizawka HRPC","amenity":"restaurant","opening_hours":"Mo-Su 12:00-20:00"}],
+["n7063914650",52.409106,17.02451,{"name":"Restauracja Graczyk","amenity":"restaurant","cuisine":"regional","outdoor_seating":"no"}],
+["n7063914657",52.410124,17.024212,{"name":"Quattro Kebab","amenity":"fast_food","cuisine":"kebab","addr:street":"Mścibora","addr:housenumber":"1"}],
+["n9455994130",52.442582,17.032306,{"name":"Żabka","shop":"convenience","opening_hours":"06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID09372-janikowo-ul-asfaltowa-5/"}],
+["w165577973",52.409147,17.024502,{"name":"Restauracja Graczyk","amenity":"restaurant","cuisine":"regional","opening_hours":"11:00+","website":"https://restauracjagraczyk.pl/"}],
+["w214734199",52.401292,17.018943,{"name":"Browarna Przystań","amenity":"restaurant","opening_hours":"We-Sa 13:00-22:00; Su 12:00-20:00","website":"https://browarnaprzystan.com/","addr:street":"Browarna","addr:housenumber":"37"}],
+["w311748088",52.446674,17.002035,{"name":"Poleczka","amenity":"restaurant","cuisine":"polish;regional","opening_hours":"Mo-Su 12:00-20:00","phone":"+48 61 812 81 60; +48 573 112 689","website":"https://www.poleczkarestauracja.pl/","addr:street":"Generała Stanisława Taczaka","addr:housenumber":"7"}]
+]

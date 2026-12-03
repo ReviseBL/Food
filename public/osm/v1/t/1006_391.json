@@ -1,0 +1,12 @@
+[
+["a912481868",50.335933,19.561863,{"name":"Bistro u Mocnych","amenity":"restaurant","opening_hours":"Mo-Th 12:00-22:00; Fr-Sa 12:00-24:00; Su 14:00-22:00","addr:street":"Zawierciańska","addr:housenumber":"1","outdoor_seating":"yes"}],
+["n11676786735",50.335457,19.562924,{"name":"Żabka","shop":"supermarket","opening_hours":"Mo-Sa 06:00-23:00; Su 10:00-20:00","addr:street":"Rabsztyńska","addr:housenumber":"2"}],
+["n11676786736",50.341233,19.561877,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00","website":"https://www.zabka.pl/znajdz-sklep/ID0B422-klucze-ul-sosnowa-16/","addr:street":"Sosnowa","addr:housenumber":"16"}],
+["n4490693889",50.336512,19.562565,{"name":"Pizzeria Corleone","amenity":"fast_food","cuisine":"pizza;burger","opening_hours":"Fr,Sa 12:00-22:00; Mo-Th 12:00-21:00; Su 13:00-21:00","contact:phone":"+48 32 647 87 57","website":"https://pizzeria-corleone.pl/"}],
+["n4525186030",50.335698,19.561888,{"name":"Pizza od Mocnych","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th,Su 12:00-21:00; Fr-Sa 12:00-22:00","addr:street":"Zawierciańska","addr:housenumber":"1a"}],
+["n6333389987",50.338982,19.561206,{"name":"Opoka","amenity":"restaurant"}],
+["n6333389988",50.341536,19.561848,{"name":"Świat Alkoholi","shop":"alcohol"}],
+["n6333392944",50.337744,19.561863,{"name":"Galeria Alkoholi","shop":"alcohol"}],
+["n7389482549",50.336781,19.562521,{"name":"Golden Kebab","amenity":"restaurant","cuisine":"kebab","addr:street":"Zawierciańska","addr:housenumber":"4"}],
+["w456240934",50.335933,19.561863,{"name":"Bistro u Mocnych","amenity":"restaurant","opening_hours":"Mo-Th 12:00-22:00; Fr-Sa 12:00-24:00; Su 14:00-22:00","addr:street":"Zawierciańska","addr:housenumber":"1","outdoor_seating":"yes"}]
+]

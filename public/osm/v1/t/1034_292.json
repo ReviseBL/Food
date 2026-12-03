@@ -1,0 +1,9 @@
+[
+["a109700044",51.741723,14.648319,{"name":"Getränke Hoffmann","brand":"Getränke Hoffmann","shop":"beverages","phone":"+49 3562 984550","addr:street":"Am Haag","addr:housenumber":"5"}],
+["n1769484671",51.744199,14.646535,{"name":"Fumfahr","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Fr 08:30-14:30","phone":"+49 3562 664231","addr:street":"Cottbuser Straße","addr:housenumber":"8"}],
+["n2665217671",51.746833,14.645725,{"name":"Pizza Flizzer","amenity":"fast_food","cuisine":"italian","opening_hours":"Mo 17:00-22:00, Tu-Th 11:00-14:00, 17:00-22:00, Fr 11:00-14:00, 17:00-22:30, Sa, PH 16:00-22:30, Su 16:00-22:00","phone":"+4935627212","addr:street":"Frankfurter Straße","addr:housenumber":"30"}],
+["n2665217672",51.746874,14.645736,{"name":"Pizza Flizzer","amenity":"biergarten"}],
+["n4343149264",51.744049,14.647309,{"name":"Zentrum Döner","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 10:00-21:00"}],
+["n5263769808",51.744212,14.647366,{"name":"Hanoi Quan Forst","amenity":"restaurant","cuisine":"asian","opening_hours":"Tu-Fr 10:30-21:00; Sa,Su,PH 11:30-22:00","phone":"+49 3562 6779327","addr:street":"Cottbuser Straße","addr:housenumber":"1","outdoor_seating":"yes"}],
+["w54850022",51.741723,14.648319,{"name":"Getränke Hoffmann","brand":"Getränke Hoffmann","shop":"beverages","phone":"+49 3562 984550","addr:street":"Am Haag","addr:housenumber":"5"}]
+]

@@ -1,0 +1,13 @@
+[
+["a360883186",50.766239,16.167619,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["a367745086",50.76413,16.168382,{"name":"Elsa","amenity":"restaurant","addr:street":"Romualda Traugutta","addr:housenumber":"13A"}],
+["a569925324",50.763956,16.171356,{"name":"Restauracja Magdalenka","amenity":"restaurant","cuisine":"regional;european","opening_hours":"Mo-Su 12:00-22:00","phone":"+48 74 886 74 30","website":"https://www.hotelpiotr.pl/restauracja/restauracja-magdalenka","addr:street":"Tadeusza Kościuszki"}],
+["a793917804",50.763539,16.169748,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Romualda Traugutta","addr:housenumber":"5"}],
+["a793921700",50.76462,16.16577,{"name":"Restauracja  Lawenda","amenity":"restaurant","addr:street":"Romualda Traugutta","addr:housenumber":"21"}],
+["n6252212605",50.764615,16.165754,{"name":"Restauracja Lawenda","amenity":"restaurant","opening_hours":"Mo-Su 10:00-20:00","addr:street":"Romualda Traugutta","addr:housenumber":"21","outdoor_seating":"yes"}],
+["w180441593",50.766239,16.167619,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["w183872543",50.76413,16.168382,{"name":"Elsa","amenity":"restaurant","addr:street":"Romualda Traugutta","addr:housenumber":"13A"}],
+["w284962662",50.763956,16.171356,{"name":"Restauracja Magdalenka","amenity":"restaurant","cuisine":"regional;european","opening_hours":"Mo-Su 12:00-22:00","phone":"+48 74 886 74 30","website":"https://www.hotelpiotr.pl/restauracja/restauracja-magdalenka","addr:street":"Tadeusza Kościuszki"}],
+["w396958902",50.763539,16.169748,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Romualda Traugutta","addr:housenumber":"5"}],
+["w396960850",50.76462,16.16577,{"name":"Restauracja  Lawenda","amenity":"restaurant","addr:street":"Romualda Traugutta","addr:housenumber":"21"}]
+]

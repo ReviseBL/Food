@@ -1,0 +1,8 @@
+[
+["a715770336",50.161045,19.979325,{"name":"Pizza Libero","amenity":"restaurant","cuisine":"pizza;salad;polish","addr:street":"Krakowska","addr:housenumber":"213A","outdoor_seating":"yes"}],
+["n12150111125",50.167401,19.977708,{"name":"Formuła Wino","shop":"wine","website":"https://formulawino.pl/"}],
+["n1350809633",50.172578,19.978279,{"name":"Pod Smokiem","amenity":"restaurant"}],
+["n1808145975",50.180208,19.980587,{"name":"Osada Jurajska","amenity":"restaurant","cuisine":"fish","opening_hours":"Tu-Su 12:00-21:00","diet:vegan":"no","diet:vegetarian":"yes","outdoor_seating":"yes"}],
+["n2680693850",50.157602,19.981048,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://zabka.pl/"}],
+["w357885168",50.161045,19.979325,{"name":"Pizza Libero","amenity":"restaurant","cuisine":"pizza;salad;polish","addr:street":"Krakowska","addr:housenumber":"213A","outdoor_seating":"yes"}]
+]

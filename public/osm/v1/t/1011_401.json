@@ -1,0 +1,8 @@
+[
+["n12256260693",50.562108,20.054499,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"Osiedle Na Skarpie","addr:housenumber":"9"}],
+["n12775755958",50.559062,20.050869,{"name":"Kebab u Pajdy","amenity":"fast_food","cuisine":"kebab"}],
+["n12775771613",50.562419,20.051433,{"name":"Bafra Kebab","brand":"Bafra Kebab","amenity":"fast_food","cuisine":"kebab","website":"https://www.facebook.com/profile.php?id=61573144635794","outdoor_seating":"yes"}],
+["n1628395964",50.562313,20.051005,{"name":"Zacisze","amenity":"bar"}],
+["n3460004410",50.560768,20.057496,{"name":"Amigo","amenity":"restaurant","cuisine":"pizza;kebab","opening_hours":"Mo-Sa 10:00-22:00;Su 15:00-22:00","phone":"+48 662 731 228","website":"https://pizza-amigo.pl/","addr:street":"1000-lecia","addr:housenumber":"25"}],
+["n8228929630",50.562777,20.051038,{"name":"Guisantes","amenity":"restaurant","cuisine":"pizza","addr:street":"Dworcowa","addr:housenumber":"33/3"}]
+]

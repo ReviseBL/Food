@@ -1,0 +1,9 @@
+[
+["a462246164",53.528193,17.525209,{"name":"Bar Dakisa","amenity":"bar","opening_hours":"Mo-Su 19:00-00:00"}],
+["a473742272",53.53372,17.51818,{"name":"Roberto","operator":"Robert Stasierowski","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 11:00-22:00","phone":"+48 600 610 332","addr:street":"Ogrodowa","addr:housenumber":"24"}],
+["a473753820",53.533271,17.518748,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 07:00-22:00; Su 08:00-21:00","website":"https://www.zabka.pl/znajdz-sklep/ID09345-kamien-krajenski-ul-glowna-17/","addr:street":"Główna","addr:housenumber":"17"}],
+["n8725954967",53.533387,17.520489,{"name":"Pizzeria","amenity":"restaurant"}],
+["w231123082",53.528193,17.525209,{"name":"Bar Dakisa","amenity":"bar","opening_hours":"Mo-Su 19:00-00:00"}],
+["w236871136",53.53372,17.51818,{"name":"Roberto","operator":"Robert Stasierowski","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 11:00-22:00","phone":"+48 600 610 332","addr:street":"Ogrodowa","addr:housenumber":"24"}],
+["w236876910",53.533271,17.518748,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 07:00-22:00; Su 08:00-21:00","website":"https://www.zabka.pl/znajdz-sklep/ID09345-kamien-krajenski-ul-glowna-17/","addr:street":"Główna","addr:housenumber":"17"}]
+]

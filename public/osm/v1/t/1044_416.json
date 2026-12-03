@@ -1,0 +1,21 @@
+[
+["a1816798576",52.24748,20.846806,{"name":"Max","brand":"Max","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 09:00-23:00; We 10:30-23:00","phone":"+48 22 203 68 01","website":"https://www.maxpremiumburgers.pl/","addr:street":"Ogrodnicza","addr:housenumber":"2"}],
+["a440977264",52.20178,20.835359,{"name":"Karczma Na Piwnej","amenity":"restaurant","opening_hours":"Mo 12:00-20:00; Tu-Fr 08:00-23:00","phone":"+48 501 203 303","website":"https://pl-pl.facebook.com/Baccara.KarczmaNaPiwnej/","addr:street":"Piwna","addr:housenumber":"3"}],
+["a470450190",52.210228,20.810214,{"name":"Kesar Indian","amenity":"restaurant","cuisine":"indian","addr:street":"Poznańska","addr:housenumber":"226","outdoor_seating":"yes"}],
+["n11323158842",52.247996,20.848647,{"name":"Kokoroll","amenity":"restaurant","cuisine":"sushi","opening_hours":"Mo-Sa 12:00-22:00; Su,PH 12:00-21:00"}],
+["n11345160460",52.247164,20.846869,{"name":"Whiskey wine & beer story","shop":"alcohol"}],
+["n11505660963",52.249954,20.842035,{"name":"Kraft","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Fr 10:00-21:00; Sa 11:00-21:00; Su 12:00-20:00"}],
+["n1175150282",52.201853,20.83417,{"name":"MKW Joker","amenity":"bar","addr:street":"Piwna","addr:housenumber":"1"}],
+["n11770894163",52.247091,20.846478,{"name":"Miło","amenity":"cafe","cuisine":"coffee_shop","opening_hours":"09:00-20:00"}],
+["n11883799809",52.24987,20.84207,{"name":"Pierogarnia u krokodyla","amenity":"restaurant","opening_hours":"Mo-Th 09:00-20:00; Fr 09:00-21:00; Sa 11:00-20:00; Su 12:00-20:00"}],
+["n12206954201",52.210591,20.800839,{"name":"Pietro Pizza","amenity":"restaurant","cuisine":"italian_pizza;pizza","opening_hours":"Su-Th 12:00-21:00; Fr-Sa 12:00-22:00","phone":"+48 571 283 220","website":"https://www.pietropizza.com.pl/"}],
+["n1768974195",52.210537,20.800287,{"name":"Hai Nam","amenity":"fast_food","cuisine":"vietnamese"}],
+["n4027487337",52.249784,20.842997,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00"}],
+["n4027491426",52.247968,20.845955,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/","addr:street":"Kresowa","addr:housenumber":"1"}],
+["n7294337068",52.247297,20.84386,{"name":"Kebab King","brand":"Kebab King","amenity":"fast_food","cuisine":"kebab","opening_hours":"09:00-24:00"}],
+["n8024399652",52.21037,20.803244,{"name":"Malik Kebab","amenity":"restaurant","phone":"+48 500 260 663","website":"https://www.facebook.com/Malik-kebab-ozarow-mazowiecki-101174248321577/?ref=page_internal"}],
+["n8434831911",52.247211,20.846869,{"name":"LaWanda","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th 11:00-19:00; Fr-Sa 11:00-20:30; Su 11:00-19:00","mobile":"+48 508 960 734","website":"https://www.lawanda.pl/"}],
+["w220488632",52.20178,20.835359,{"name":"Karczma Na Piwnej","amenity":"restaurant","opening_hours":"Mo 12:00-20:00; Tu-Fr 08:00-23:00","phone":"+48 501 203 303","website":"https://pl-pl.facebook.com/Baccara.KarczmaNaPiwnej/","addr:street":"Piwna","addr:housenumber":"3"}],
+["w235225095",52.210228,20.810214,{"name":"Kesar Indian","amenity":"restaurant","cuisine":"indian","addr:street":"Poznańska","addr:housenumber":"226","outdoor_seating":"yes"}],
+["w908399288",52.24748,20.846806,{"name":"Max","brand":"Max","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 09:00-23:00; We 10:30-23:00","phone":"+48 22 203 68 01","website":"https://www.maxpremiumburgers.pl/","addr:street":"Ogrodnicza","addr:housenumber":"2"}]
+]

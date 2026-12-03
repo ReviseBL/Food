@@ -1,0 +1,11 @@
+[
+["a579757722",53.987285,22.02008,{"name":"Gościniec Wydminy","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 10:00-21:00","phone":"+48 881 577 094","addr:street":"Grunwaldzka","addr:housenumber":"1C","diet:vegan":"yes","diet:vegetarian":"yes"}],
+["a579782564",53.981797,22.03147,{"name":"Zagłoba","amenity":"restaurant","cuisine":"local","opening_hours":"Su-Fr 10:00-20:00; Sa 10:00-00:00","phone":"+48 87 421 02 39","addr:street":"Grunwaldzka","addr:housenumber":"72"}],
+["n2289619770",53.981197,22.032586,{"name":"Cafe Vanilia","amenity":"cafe","cuisine":"ice_cream"}],
+["n2934241327",53.981659,22.031979,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n2934320192",53.980499,22.03201,{"name":"Kuba","amenity":"restaurant","opening_hours":"Mo-Fr 09:00-21:00; Sa-Su 10:00-21:00","phone":"+48 87 421 01 02","website":"https://www.facebook.com/BarKUBAWydminy","addr:street":"Składowa","addr:housenumber":"3","outdoor_seating":"yes"}],
+["n4478839844",53.98195,22.03146,{"name":"Barbarosa","amenity":"restaurant","cuisine":"pizza","opening_hours":"Tu-Su 09:00-21:00","phone":"+48 601 663 677","addr:street":"Grunwaldzka","addr:housenumber":"70"}],
+["n4568730492",53.981206,22.034402,{"name":"Alkohole Świata","shop":"alcohol","opening_hours":"Su-Th 09:00-22:00, Fr-Sa 09:00-23:00","addr:street":"Grunwaldzka","addr:housenumber":"51"}],
+["w289878861",53.987285,22.02008,{"name":"Gościniec Wydminy","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 10:00-21:00","phone":"+48 881 577 094","addr:street":"Grunwaldzka","addr:housenumber":"1C","diet:vegan":"yes","diet:vegetarian":"yes"}],
+["w289891282",53.981797,22.03147,{"name":"Zagłoba","amenity":"restaurant","cuisine":"local","opening_hours":"Su-Fr 10:00-20:00; Sa 10:00-00:00","phone":"+48 87 421 02 39","addr:street":"Grunwaldzka","addr:housenumber":"72"}]
+]

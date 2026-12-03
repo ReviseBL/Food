@@ -1,0 +1,9 @@
+[
+["a438505010",50.444722,19.183522,{"name":"Bistro Smaku","amenity":"restaurant","addr:street":"Biała","addr:housenumber":"8"}],
+["a438648166",50.43915,19.193313,{"name":"Monami","amenity":"restaurant","addr:street":"Spacerowa","addr:housenumber":"76"}],
+["a455520526",50.441897,19.182796,{"name":"Laguna","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 10:00-22:00","phone":"+48502620904","addr:street":"Biała","addr:housenumber":"127"}],
+["n9710581689",50.442121,19.171843,{"name":"Marina Surf","amenity":"restaurant","phone":"+48539994004","website":"https://marinasurf.pl/"}],
+["w219252505",50.444722,19.183522,{"name":"Bistro Smaku","amenity":"restaurant","addr:street":"Biała","addr:housenumber":"8"}],
+["w219324083",50.43915,19.193313,{"name":"Monami","amenity":"restaurant","addr:street":"Spacerowa","addr:housenumber":"76"}],
+["w227760263",50.441897,19.182796,{"name":"Laguna","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 10:00-22:00","phone":"+48502620904","addr:street":"Biała","addr:housenumber":"127"}]
+]

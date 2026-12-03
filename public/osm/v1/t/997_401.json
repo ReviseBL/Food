@@ -1,0 +1,17 @@
+[
+["a2962653590",49.88126,20.097757,{"name":"Pranzo","amenity":"fast_food","cuisine":"pizza"}],
+["a789024614",49.877833,20.096707,{"name":"Kawiarnia Lawenda","amenity":"cafe","phone":"+48537696000","website":"https://www.lawendakawiarnia.pl/","addr:street":"Jana Kilińskiego","addr:housenumber":"47"}],
+["n12609603801",49.879788,20.097286,{"name":"Nienażarty Bistro","amenity":"restaurant","cuisine":"american;italian;polish","phone":"+48513500369"}],
+["n13586591483",49.881102,20.09711,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 10:00-21:00","website":"https://www.zabka.pl/znajdz-sklep/ID05962-dobczyce-os-jagiellonskie-1a-lok-lu1/"}],
+["n2767248870",49.881079,20.089662,{"name":"Mozaika","amenity":"restaurant","addr:street":"Rynek","addr:housenumber":"4"}],
+["n2767261281",49.88059,20.090269,{"name":"Złoty Kłos","amenity":"cafe","addr:street":"Rynek","addr:housenumber":"14"}],
+["n2767273466",49.880467,20.090525,{"name":"Camaro","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Sa 10:00-22:00; Su 12:00-22:00","phone":"+48 12 271 38 00","website":"http://pizzeriacamaro.pl/","addr:street":"Rynek","addr:housenumber":"16"}],
+["n2813687414",49.882474,20.087216,{"name":"Smrek","amenity":"restaurant"}],
+["n2823659990",49.879759,20.090428,{"name":"Słodka Rozpusta","amenity":"cafe","phone":"+48 507 666 500","addr:street":"Rynek","addr:housenumber":"21"}],
+["n3039442379",49.88057,20.088566,{"name":"Podzamcze","amenity":"restaurant","cuisine":"polish","phone":"+48 12 271 05 85","website":"http://podzamcze-dobczyce.pl/","addr:street":"Wąska","addr:housenumber":"1"}],
+["n5057785821",49.877406,20.068502,{"name":"Hotel Dobczyce","amenity":"restaurant","opening_hours":"Mo-Su 07:00-20:00"}],
+["n7822033881",49.885094,20.082749,{"name":"Carmen","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Su 09:00-20:00","phone":"+48 532 000 135","addr:street":"Mostowa","addr:housenumber":"7"}],
+["n9101547749",49.886725,20.079815,{"name":"Pizzeria Salve","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 10:00-22:00","phone":"+48 883 776 414","addr:street":"Mostowa","addr:housenumber":"17A"}],
+["w1481326795",49.88126,20.097757,{"name":"Pranzo","amenity":"fast_food","cuisine":"pizza"}],
+["w394512307",49.877833,20.096707,{"name":"Kawiarnia Lawenda","amenity":"cafe","phone":"+48537696000","website":"https://www.lawendakawiarnia.pl/","addr:street":"Jana Kilińskiego","addr:housenumber":"47"}]
+]

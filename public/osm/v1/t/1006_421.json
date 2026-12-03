@@ -1,0 +1,13 @@
+[
+["a1030072218",50.307536,21.076291,{"name":"Sovrana","amenity":"restaurant","cuisine":"italian;regional","addr:street":"Radomyślska","addr:housenumber":"3","outdoor_seating":"yes"}],
+["a1031649156",50.303082,21.072546,{"name":"Staropolska","amenity":"pub","phone":"+48146435316","addr:street":"1 Maja","addr:housenumber":"33"}],
+["n11553783125",50.334984,21.069482,{"name":"Strefa Smaków","amenity":"restaurant","addr:housenumber":"19A","addr:place":"Rataje Krskie"}],
+["n12088695526",50.304128,21.072624,{"name":"Pizzeria Da Antonio.V","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo off; Tu-Sa 12:00-21:00; Su 15:00-21:00","phone":"+48721075374","addr:street":"1 Maja","addr:housenumber":"29"}],
+["n12773100440",50.303972,21.071864,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/","addr:street":"3 Maja","addr:housenumber":"2"}],
+["n12854262032",50.310455,21.076514,{"name":"PIZZERIA FINEZJA","amenity":"restaurant","cuisine":"pizza"}],
+["n2840921544",50.309655,21.076433,{"name":"Pizza Havana","amenity":"fast_food"}],
+["n3581476495",50.308436,21.075405,{"name":"Al Capone","shop":"alcohol"}],
+["n3581503012",50.308282,21.062085,{"name":"Coolturka","amenity":"restaurant","opening_hours":"Mo-Su 17:00-24:00"}],
+["w515036109",50.307536,21.076291,{"name":"Sovrana","amenity":"restaurant","cuisine":"italian;regional","addr:street":"Radomyślska","addr:housenumber":"3","outdoor_seating":"yes"}],
+["w515824578",50.303082,21.072546,{"name":"Staropolska","amenity":"pub","phone":"+48146435316","addr:street":"1 Maja","addr:housenumber":"33"}]
+]

@@ -1,0 +1,5 @@
+[
+["n5567998169",50.660477,18.709913,{"name":"Bluemoon","amenity":"restaurant","opening_hours":"Mo-Su 09:00-20:00","phone":"+48 511 667 616","website":"https://bluemoon.eatbu.com","addr:street":"Droniowiczki","addr:housenumber":"12a"}],
+["n6587927140",50.670538,18.704852,{"name":"Antares","amenity":"restaurant","addr:street":"Powstańców Śląskich","addr:housenumber":"79"}],
+["n6587927150",50.669697,18.701666,{"name":"Mamma Mia","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th 12:00-21:00; Fr-Sa 12:00-22:00; Su 15:00-21:00","phone":"+48 512 498 856","website":"http://pizzeria-lubliniec.pl/","addr:street":"Powstańców Śląskich","addr:housenumber":"54"}]
+]

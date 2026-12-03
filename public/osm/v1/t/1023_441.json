@@ -1,0 +1,16 @@
+[
+["a1133644954",51.169668,22.068839,{"name":"Browar Zakładowy","craft":"brewery","addr:street":"Przemysłowa","addr:housenumber":"43"}],
+["a1763539718",51.191273,22.062671,{"name":"Real Kebab","amenity":"fast_food","cuisine":"kebab","phone":"+48 577 875 815","website":"https://opolskibiznes.pl/katalog-firm/kebab/real-kebab-poniatowa/","addr:street":"Przechodnia","addr:housenumber":"39"}],
+["a1763539728",51.191462,22.062477,{"name":"Pizzeria Prosto","amenity":"fast_food","cuisine":"pizza","phone":"+48 660 361 400","website":"https://www.facebook.com/Pizzeria-Prosto-1903975406573859/","addr:street":"Przechodnia","addr:housenumber":"49"}],
+["a336853380",51.179366,22.06527,{"name":"Stacja Kultura","amenity":"restaurant","phone":"+48 81 475 52 20","website":"https://www.facebook.com/stacjaponiatowa/","addr:street":"Kolejowa","addr:housenumber":"2"}],
+["a611131916",51.189256,22.066163,{"name":"Restauracja Pod Kogutem","amenity":"restaurant","addr:street":"Brzozowa","addr:housenumber":"4","outdoor_seating":"yes"}],
+["a755350900",51.186805,22.071535,{"name":"Kawiarnia Klubowa","amenity":"cafe","addr:street":"Fabryczna","addr:housenumber":"1","outdoor_seating":"no"}],
+["n3102110760",51.190244,22.070986,{"name":"Słowik","amenity":"restaurant","phone":"+48 81 820 41 61","website":"https://hotel-slowik.business.site","addr:street":"Aleja Spacerowa","addr:housenumber":"3"}],
+["n3113278257",51.191665,22.06228,{"name":"Arkadia","shop":"alcohol","addr:street":"Przechodnia","addr:housenumber":"55"}],
+["w168426690",51.179366,22.06527,{"name":"Stacja Kultura","amenity":"restaurant","phone":"+48 81 475 52 20","website":"https://www.facebook.com/stacjaponiatowa/","addr:street":"Kolejowa","addr:housenumber":"2"}],
+["w305565958",51.189256,22.066163,{"name":"Restauracja Pod Kogutem","amenity":"restaurant","addr:street":"Brzozowa","addr:housenumber":"4","outdoor_seating":"yes"}],
+["w377675450",51.186805,22.071535,{"name":"Kawiarnia Klubowa","amenity":"cafe","addr:street":"Fabryczna","addr:housenumber":"1","outdoor_seating":"no"}],
+["w566822477",51.169668,22.068839,{"name":"Browar Zakładowy","craft":"brewery","addr:street":"Przemysłowa","addr:housenumber":"43"}],
+["w881769859",51.191273,22.062671,{"name":"Real Kebab","amenity":"fast_food","cuisine":"kebab","phone":"+48 577 875 815","website":"https://opolskibiznes.pl/katalog-firm/kebab/real-kebab-poniatowa/","addr:street":"Przechodnia","addr:housenumber":"39"}],
+["w881769864",51.191462,22.062477,{"name":"Pizzeria Prosto","amenity":"fast_food","cuisine":"pizza","phone":"+48 660 361 400","website":"https://www.facebook.com/Pizzeria-Prosto-1903975406573859/","addr:street":"Przechodnia","addr:housenumber":"49"}]
+]

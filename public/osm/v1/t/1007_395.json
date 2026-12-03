@@ -1,0 +1,13 @@
+[
+["n11901064629",50.385962,19.759457,{"name":"Jerry's Jungle","amenity":"restaurant","opening_hours":"Mo-Sa 10:00-22:00; Su 15:00-22:00","phone":"+48 606 925 739","addr:street":"Rynek","addr:housenumber":"11"}],
+["n12251249326",50.378292,19.761116,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00"}],
+["n12382251788",50.379236,19.758069,{"name":"Kebab","amenity":"fast_food"}],
+["n12707438501",50.379229,19.765639,{"name":"Gospoda pod lasem","amenity":"restaurant","opening_hours":"Mo-Su 09:00-19:00","phone":"+48 509 552 992","addr:street":"Garbarska","addr:housenumber":"37"}],
+["n12741000023",50.38028,19.758479,{"name":"Restauracja Vietnamska","amenity":"restaurant","cuisine":"asian"}],
+["n14092802575",50.391102,19.75437,{"name":"Przystanek PRL","amenity":"fast_food"}],
+["n2290308603",50.382589,19.762646,{"name":"Karczma Klimtówka","amenity":"restaurant"}],
+["n2290308604",50.382827,19.761564,{"name":"Galaktyka","shop":"alcohol"}],
+["n4787582024",50.378853,19.75826,{"name":"Źródełko","shop":"alcohol","opening_hours":"24/7"}],
+["n6635263617",50.383678,19.773874,{"name":"Włoska Wioska","amenity":"restaurant","cuisine":"pizza"}],
+["n6641900373",50.384444,19.767064,{"name":"Graffitti","amenity":"restaurant","cuisine":"pizza"}]
+]

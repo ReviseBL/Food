@@ -1,0 +1,17 @@
+[
+["a1449565206",52.43278,22.891012,{"name":"Leśny Zakątek","amenity":"restaurant","addr:street":"Górna","addr:housenumber":"60"}],
+["a488296700",52.422052,22.874558,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0F376-siemiatycze-ul-tadeusza-kosciuszki-45/","addr:street":"Tadeusza Kościuszki","addr:housenumber":"45"}],
+["a514201728",52.42805,22.882335,{"name":"GIA BAO","amenity":"fast_food","cuisine":"chinese","opening_hours":"Mo-Su 11:00-21:00","phone":"+48 579 137 322","addr:street":"Generała Władysława Andersa","addr:housenumber":"4"}],
+["n11121934737",52.427918,22.863719,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n11327748746",52.417431,22.875383,{"name":"Lepirożek","amenity":"restaurant","cuisine":"regional","phone":"+48 502 671 796","addr:street":"Tadeusza Kościuszki","addr:housenumber":"86"}],
+["n11377796972",52.427304,22.871875,{"name":"Doner Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n13427264073",52.422446,22.867407,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0E511-siemiatycze-ul-11-listopada-45/","addr:street":"11 Listopada","addr:housenumber":"45"}],
+["n14400068166",52.43516,22.855738,{"name":"W Starym POM-ie","amenity":"restaurant"}],
+["n14403637709",52.43623,22.871951,{"name":"Sportowa","amenity":"restaurant"}],
+["n3079894245",52.42877,22.86308,{"name":"Bistro Kresowiak","amenity":"restaurant","cuisine":"regional"}],
+["n3079894250",52.428215,22.863595,{"name":"Lody Kosińscy","amenity":"cafe","cuisine":"ice_cream"}],
+["n3277994761",52.424073,22.862931,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0E182-siemiatycze-ul-palacowa-20/","addr:street":"Pałacowa","addr:housenumber":"20"}],
+["w244148350",52.422052,22.874558,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0F376-siemiatycze-ul-tadeusza-kosciuszki-45/","addr:street":"Tadeusza Kościuszki","addr:housenumber":"45"}],
+["w257100864",52.42805,22.882335,{"name":"GIA BAO","amenity":"fast_food","cuisine":"chinese","opening_hours":"Mo-Su 11:00-21:00","phone":"+48 579 137 322","addr:street":"Generała Władysława Andersa","addr:housenumber":"4"}],
+["w724782603",52.43278,22.891012,{"name":"Leśny Zakątek","amenity":"restaurant","addr:street":"Górna","addr:housenumber":"60"}]
+]

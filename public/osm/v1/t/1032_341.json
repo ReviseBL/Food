@@ -1,0 +1,11 @@
+[
+["a551126246",51.617786,17.059469,{"name":"Pałac w Pakosławiu","amenity":"pub","website":"http://www.pakoslaw.com.pl/","addr:street":"Parkowa","addr:housenumber":"14"}],
+["a777916476",51.617126,17.057557,{"name":"Pizzeria-Pub \"Euforia\"","amenity":"pub","opening_hours":"13:00-23:00","addr:street":"22 Stycznia","addr:housenumber":"31"}],
+["a777918832",51.615994,17.05718,{"name":"Restauracja MARIO","amenity":"restaurant","addr:street":"22 Stycznia","addr:housenumber":"27"}],
+["n3921303471",51.617658,17.059509,{"name":"Restauracja pałacowa","amenity":"restaurant"}],
+["n3921303472",51.617793,17.059362,{"name":"Klub Sous-Sol","amenity":"pub","addr:street":"Parkowa","addr:housenumber":"14"}],
+["n3921320712",51.617127,17.057647,{"name":"Pizzeria-Pub \"Euforia\"","amenity":"pub","addr:street":"22 Stycznia"}],
+["w275563123",51.617786,17.059469,{"name":"Pałac w Pakosławiu","amenity":"pub","website":"http://www.pakoslaw.com.pl/","addr:street":"Parkowa","addr:housenumber":"14"}],
+["w388958238",51.617126,17.057557,{"name":"Pizzeria-Pub \"Euforia\"","amenity":"pub","opening_hours":"13:00-23:00","addr:street":"22 Stycznia","addr:housenumber":"31"}],
+["w388959416",51.615994,17.05718,{"name":"Restauracja MARIO","amenity":"restaurant","addr:street":"22 Stycznia","addr:housenumber":"27"}]
+]

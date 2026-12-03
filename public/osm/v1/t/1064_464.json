@@ -1,0 +1,10 @@
+[
+["a1113051964",53.205522,23.207153,{"name":"U Rafalskiego","amenity":"restaurant","cuisine":"pizza","addr:street":"Kościelna","addr:housenumber":"58C"}],
+["a613156754",53.213948,23.213028,{"name":"Rafalski","amenity":"pub","addr:street":"Świerkowa","addr:housenumber":"1/4"}],
+["n12290233055",53.205434,23.204939,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0C685-wasilkow-ul-polna-10/","addr:street":"Polna","addr:housenumber":"10"}],
+["n12290233056",53.207351,23.203421,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID07163-wasilkow-ul-krucza-21/","addr:street":"Krucza","addr:housenumber":"21"}],
+["n12290233058",53.207255,23.206889,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0C475-wasilkow-ul-koscielna-67/","addr:street":"Kościelna","addr:housenumber":"67"}],
+["n12290233065",53.208177,23.209587,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Grodzieńska","addr:housenumber":"95"}],
+["w306578377",53.213948,23.213028,{"name":"Rafalski","amenity":"pub","addr:street":"Świerkowa","addr:housenumber":"1/4"}],
+["w556525982",53.205522,23.207153,{"name":"U Rafalskiego","amenity":"restaurant","cuisine":"pizza","addr:street":"Kościelna","addr:housenumber":"58C"}]
+]

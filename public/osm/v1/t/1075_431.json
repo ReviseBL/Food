@@ -1,0 +1,20 @@
+[
+["a713830394",53.79922,21.573211,{"name":"Lady Mary","amenity":"restaurant","cuisine":"international","opening_hours":"11:00+","phone":"+48 517 980 989","website":"https://www.facebook.com/restauracjaladymary","addr:street":"Kowalska","addr:housenumber":"3"}],
+["a751096054",53.799309,21.573467,{"name":"Tawerna Żagiel","amenity":"restaurant","cuisine":"international","addr:street":"Kowalska","addr:housenumber":"3","outdoor_seating":"yes"}],
+["a751099776",53.798421,21.575584,{"name":"Oaza","amenity":"restaurant","cuisine":"regional","outdoor_seating":"yes"}],
+["n10799137539",53.798164,21.576052,{"name":"Buda z Kartoflami","amenity":"fast_food","outdoor_seating":"no"}],
+["n11053489021",53.799442,21.573552,{"name":"Kebaboss","amenity":"fast_food","cuisine":"kebab"}],
+["n2019591146",53.799456,21.571865,{"name":"Alaska","amenity":"cafe","outdoor_seating":"yes"}],
+["n2019591147",53.799452,21.572616,{"name":"Bar U Hamera","amenity":"restaurant"}],
+["n2557706739",53.799434,21.573098,{"name":"Bar Bart","amenity":"restaurant","cuisine":"regional"}],
+["n3007574034",53.79906,21.573929,{"name":"Tawerna pod Złamanym Pagajem","operator":"Grpa AMAX","amenity":"restaurant","opening_hours":"08:00-22:00"}],
+["n3789078419",53.799845,21.571161,{"name":"Tawerna Przystań","amenity":"restaurant"}],
+["n3789078515",53.799933,21.571074,{"name":"Sandra's Cafe","amenity":"cafe"}],
+["n4306106447",53.799605,21.571548,{"name":"Tawerna Portowa","amenity":"restaurant","cuisine":"regional"}],
+["n8983945199",53.798204,21.575987,{"name":"Sopra","amenity":"restaurant","outdoor_seating":"yes"}],
+["n8983945200",53.798309,21.575701,{"name":"Smażalnia Yogi","amenity":"fast_food","cuisine":"fish_and_chips"}],
+["n8983945201",53.79683,21.578762,{"name":"Nóż w wodzie","amenity":"restaurant","outdoor_seating":"yes"}],
+["w356915197",53.79922,21.573211,{"name":"Lady Mary","amenity":"restaurant","cuisine":"international","opening_hours":"11:00+","phone":"+48 517 980 989","website":"https://www.facebook.com/restauracjaladymary","addr:street":"Kowalska","addr:housenumber":"3"}],
+["w375548027",53.799309,21.573467,{"name":"Tawerna Żagiel","amenity":"restaurant","cuisine":"international","addr:street":"Kowalska","addr:housenumber":"3","outdoor_seating":"yes"}],
+["w375549888",53.798421,21.575584,{"name":"Oaza","amenity":"restaurant","cuisine":"regional","outdoor_seating":"yes"}]
+]

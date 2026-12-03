@@ -1,0 +1,22 @@
+[
+["n10263296647",52.255424,21.160266,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-24:00","addr:street":"Franciszka Ilskiego","addr:housenumber":"11"}],
+["n11019858504",52.264309,21.168926,{"name":"The Taste of Curry","amenity":"restaurant","cuisine":"indian","addr:street":"Aleja Generała Antoniego Chruściela „Montera”","addr:housenumber":"81","outdoor_seating":"yes"}],
+["n11028291410",52.256401,21.156862,{"name":"Phi Long","amenity":"bar"}],
+["n11047945489",52.251833,21.16973,{"name":"Tymczasem","amenity":"cafe"}],
+["n11084409793",52.258681,21.161271,{"name":"Planet","shop":"alcohol"}],
+["n11109606195",52.255454,21.160053,{"name":"Il Tartufo","amenity":"restaurant"}],
+["n12036270658",52.263044,21.167443,{"name":"Anh Anh","amenity":"fast_food","cuisine":"asian","addr:street":"Aleja Generała Antoniego Chruściela „Montera”","addr:housenumber":"86"}],
+["n12309263287",52.261214,21.163942,{"name":"Dama Sushi","amenity":"restaurant","cuisine":"sushi","opening_hours":"Mo-Th,Su 12:00-21:00; Fr-Sa 12:00-22:00","addr:street":"Bombardierów","addr:housenumber":"1"}],
+["n12309270888",52.259224,21.161125,{"name":"Myśliwska","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Fr 11:00-18:00; Sa 12:00-17:00","addr:street":"Aleja Generała Antoniego Chruściela „Montera”","addr:housenumber":"25A"}],
+["n12309270890",52.259324,21.161313,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00","addr:street":"Aleja Generała Antoniego Chruściela „Montera”","addr:housenumber":"29"}],
+["n14063745516",52.296775,21.158741,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su,PH 09:00-21:00"}],
+["n2025129864",52.254702,21.156099,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"Płatnerska","addr:housenumber":"1"}],
+["n465226428",52.259669,21.162699,{"name":"Da Grasso","brand":"Da Grasso","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 11:00-21:00","phone":"+48 22 673 45 05","website":"https://www.dagrasso.pl/warszawa-rembertow","addr:street":"Aleja Generała Antoniego Chruściela „Montera”","addr:housenumber":"38","diet:vegetarian":"yes"}],
+["n465233123",52.258455,21.159899,{"name":"Pizzeria Centro","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th,Su 12:00-23:00; Fr-Sa 12:00-24:00","addr:street":"Aleja Generała Antoniego Chruściela „Montera”","addr:housenumber":"11B","outdoor_seating":"yes"}],
+["n5259740758",52.26223,21.178174,{"name":"Kreatorzy smaku","amenity":"restaurant"}],
+["n5648351638",52.261447,21.165074,{"name":"Posiaduffka","operator":"Katarzyna Czarska","amenity":"cafe","opening_hours":"Mo-Th 11:00-21:00; Fr-Sa 11:00-23:00; Su 10:00-21:00","contact:phone":"+48 696887776","outdoor_seating":"yes"}],
+["n7145369156",52.266145,21.179014,{"name":"Kasyno Akademii Sztuki Wojennej","amenity":"restaurant"}],
+["n7921267973",52.2584,21.160883,{"name":"Kebab Doner","amenity":"fast_food"}],
+["n8648311923",52.264413,21.170091,{"name":"Itran Kebab","amenity":"fast_food","cuisine":"kebab","phone":"+48729641900","addr:street":"Aleja Generała Antoniego Chruściela „Montera”","addr:housenumber":"102A","outdoor_seating":"yes"}],
+["n9620746718",52.259471,21.157014,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID08923-warszawa-ul-strazacka-135/"}]
+]

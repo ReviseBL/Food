@@ -1,0 +1,13 @@
+[
+["a732617842",49.683478,21.465458,{"name":"Kawiarnia u Saletynów","amenity":"cafe"}],
+["a976886680",49.678348,21.472362,{"name":"Dom na Stawie","amenity":"fast_food","cuisine":"fish_and_chips","addr:housenumber":"769","addr:place":"Dębowiec"}],
+["a976887436",49.685898,21.461012,{"name":"Pizzeria Antica","amenity":"restaurant","cuisine":"pizza;coffee_shop;chicken;kebab;polish","opening_hours":"Mo-Su 12:00-22:00","phone":"+48 13 441 37 36","website":"https://pizzeriaantica.com.pl/","addr:housenumber":"228","outdoor_seating":"yes","brewery":"yes"}],
+["a976887532",49.683829,21.463392,{"name":"Restauracja Dębowiecka","amenity":"restaurant","opening_hours":"closed","addr:housenumber":"803","addr:place":"Dębowiec"}],
+["a976887698",49.681103,21.460175,{"name":"Chata Trafunek","operator":"Trafunek Bis. Sp. z o.o.","amenity":"fast_food","cuisine":"polish","opening_hours":"Mo-Su 08:00-19:00, Sa 10:00-16:00"}],
+["n11204497259",49.682831,21.463751,{"name":"Bar 7","amenity":"fast_food","cuisine":"pizza;coffee_shop;burger;kebab;polish","opening_hours":"closed","phone":"+48 13 440 61 77","website":"https://bar7.pl/","addr:housenumber":"82","outdoor_seating":"yes"}],
+["w366308921",49.683478,21.465458,{"name":"Kawiarnia u Saletynów","amenity":"cafe"}],
+["w488443340",49.678348,21.472362,{"name":"Dom na Stawie","amenity":"fast_food","cuisine":"fish_and_chips","addr:housenumber":"769","addr:place":"Dębowiec"}],
+["w488443718",49.685898,21.461012,{"name":"Pizzeria Antica","amenity":"restaurant","cuisine":"pizza;coffee_shop;chicken;kebab;polish","opening_hours":"Mo-Su 12:00-22:00","phone":"+48 13 441 37 36","website":"https://pizzeriaantica.com.pl/","addr:housenumber":"228","outdoor_seating":"yes","brewery":"yes"}],
+["w488443766",49.683829,21.463392,{"name":"Restauracja Dębowiecka","amenity":"restaurant","opening_hours":"closed","addr:housenumber":"803","addr:place":"Dębowiec"}],
+["w488443849",49.681103,21.460175,{"name":"Chata Trafunek","operator":"Trafunek Bis. Sp. z o.o.","amenity":"fast_food","cuisine":"polish","opening_hours":"Mo-Su 08:00-19:00, Sa 10:00-16:00"}]
+]

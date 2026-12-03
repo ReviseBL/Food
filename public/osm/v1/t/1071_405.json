@@ -1,0 +1,14 @@
+[
+["n11127091589",53.58251,20.282976,{"name":"Delta Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n11127091592",53.582806,20.283533,{"name":"Karczma","amenity":"restaurant"}],
+["n11127376102",53.583201,20.284482,{"name":"Karczma Pod Zamkiem","amenity":"restaurant"}],
+["n11268267752",53.595735,20.285151,{"name":"Pijalnia Ziół","operator":"Muzeum Budownictwa Ludowego - Park Etnograficzny w Olsztynku","amenity":"cafe"}],
+["n12106855126",53.583061,20.281998,{"name":"Pracownia Cukiernicza Marcepan","amenity":"cafe","cuisine":"coffee_shop"}],
+["n13246095298",53.590964,20.290409,{"name":"Trattoria Mamma Mia","amenity":"restaurant","cuisine":"italian;italian_pizza","opening_hours":"Mo-Sa 12:00-22:00; Su 12:00-19:00","phone":"+48 791 926 909","website":"https://www.facebook.com/MammaMia.Olsztynek/","addr:street":"Wiśniowa","addr:housenumber":"1A","diet:vegetarian":"yes"}],
+["n13426595941",53.580585,20.285045,{"name":"Zygzak","shop":"alcohol"}],
+["n1504314179",53.584642,20.286029,{"name":"Zielony Piec","amenity":"restaurant","cuisine":"regional","opening_hours":"Tu-Su 12:00"}],
+["n3461283870",53.582044,20.292174,{"name":"Acanto","amenity":"restaurant","cuisine":"pizza"}],
+["n3587415836",53.590422,20.288433,{"name":"Karczma","amenity":"restaurant","cuisine":"regional","opening_hours":"09:00-17:00","phone":"+48 89 519 05 34; +48 604 605 860","website":"http://muzeumolsztynek.com.pl/pl/uslugi/karczma.html","addr:street":"Leśna","addr:housenumber":"23"}],
+["n6822762614",53.582644,20.282045,{"name":"Restauracja Ratuszowa","amenity":"restaurant","opening_hours":"Mo-Su 11:00-21:00","phone":"+48 730 668 661","website":"https://www.ratuszowaolsztynek.pl/","addr:street":"Ostródzka","addr:housenumber":"1"}],
+["n8946550576",53.582554,20.283033,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-22:00; Su,PH 09:00-21:00","website":"https://www.zabka.pl/znajdz-sklep/ID02025-olsztynek-warszawska-8/"}]
+]

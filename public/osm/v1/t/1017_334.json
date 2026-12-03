@@ -1,0 +1,17 @@
+[
+["a441519646",50.850309,16.744055,{"name":"Bistro bar","amenity":"restaurant","outdoor_seating":"yes"}],
+["a441853006",50.897905,16.744842,{"name":"Cafe pod Ślężą","amenity":"cafe","cuisine":"pizza","addr:street":"Rynek","addr:housenumber":"2"}],
+["n13306233388",50.89825,16.746184,{"name":"Kimo","amenity":"fast_food","cuisine":"kebab"}],
+["n13306281018",50.898434,16.745841,{"name":"Bistro u Łucji","amenity":"fast_food"}],
+["n13306299198",50.899991,16.743887,{"name":"Falò","amenity":"restaurant"}],
+["n14094404377",50.896273,16.714161,{"name":"Żabka","shop":"convenience"}],
+["n14380633620",50.899019,16.741644,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n2349814854",50.898652,16.745361,{"name":"Pod Jeleniem","amenity":"restaurant","cuisine":"regional","opening_hours":"12:00-21:00","contact:phone":"+48 71 390 32 37","contact:website":"http://www.pod-jeleniem.pl"}],
+["n2442375070",50.892114,16.74087,{"name":"Szczere Pole","amenity":"restaurant","phone":"+48 601 376 074","website":"https://www.szczerepole.com.pl/"}],
+["n2442375082",50.898275,16.745011,{"name":"Cillox","amenity":"fast_food","cuisine":"kebab"}],
+["n4743850322",50.894192,16.742564,{"name":"Sprężynka","amenity":"fast_food"}],
+["n6905025596",50.892797,16.727117,{"name":"Browar Wieżyca","craft":"brewery","opening_hours":"09:00-16:00","phone":"+48 519 797 367","website":"http://browarwiezyca.pl","addr:street":"Armii Krajowej"}],
+["n705337743",50.890651,16.708514,{"name":"Tawerna","amenity":"pub"}],
+["w220759823",50.850309,16.744055,{"name":"Bistro bar","amenity":"restaurant","outdoor_seating":"yes"}],
+["w220926503",50.897905,16.744842,{"name":"Cafe pod Ślężą","amenity":"cafe","cuisine":"pizza","addr:street":"Rynek","addr:housenumber":"2"}]
+]

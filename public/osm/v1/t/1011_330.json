@@ -1,0 +1,16 @@
+[
+["a580323872",50.592042,16.51057,{"name":"Marii-Bar","amenity":"fast_food","addr:street":"Świdnicka","addr:housenumber":"5b"}],
+["a603418318",50.580272,16.501463,{"name":"Biała Lokomotywa","amenity":"cafe","addr:street":"Podjazdowa","addr:housenumber":"6"}],
+["n11145871927",50.576557,16.503885,{"name":"Restauracja Rycerska","amenity":"restaurant"}],
+["n11176823604",50.579324,16.500965,{"name":"Rynek 24","amenity":"restaurant","cuisine":"pizza;burger;chicken;kebab;tea;diner;fries","opening_hours":"Tu-Th,Su 13:00-21:00; Fr,Sa 13:00-22:00","addr:street":"Rynek","addr:housenumber":"24","outdoor_seating":"yes","microbrewery":"no"}],
+["n3055919861",50.578703,16.501585,{"name":"Bar Mleczny Kolorowa","amenity":"restaurant","cuisine":"regional","phone":"+48 74 872 24 57","addr:street":"Rynek","addr:housenumber":"16"}],
+["n3058027570",50.580282,16.50147,{"name":"Biała Lokomotywa","operator":"Leszek Kopcio","amenity":"cafe","cuisine":"coffee_shop;ice_cream","opening_hours":"Mo 11:00-20:00; Tu-Su 10:00-20:00","phone":"+48 74 8724790","website":"https://pl-pl.facebook.com/Bia%C5%82a-Lokomotywa-199461273429121/","addr:street":"Podjazdowa","addr:housenumber":"8","outdoor_seating":"yes"}],
+["n3964306957",50.583223,16.502915,{"name":"Remiza Pub","amenity":"pub"}],
+["n3977008735",50.581882,16.501187,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00"}],
+["n4377296995",50.57936,16.502152,{"name":"Dobra Nowina","amenity":"cafe"}],
+["n5841705667",50.588248,16.507247,{"name":"Pizzeria NOWAR","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th 14:00-22:00; Fr-Sa 14:00-23:00; Su 13:00-22:00","phone":"+48 736672808","website":"https://pizzerianowar.pl/","addr:street":"Marszałka Józefa Piłsudskiego","addr:housenumber":"27"}],
+["n6177277006",50.57956,16.501419,{"name":"Kameralna","amenity":"restaurant"}],
+["n6177277007",50.578735,16.501258,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Fr 06:00-23:00; Su 09:00-20:00"}],
+["w290161936",50.592042,16.51057,{"name":"Marii-Bar","amenity":"fast_food","addr:street":"Świdnicka","addr:housenumber":"5b"}],
+["w301709159",50.580272,16.501463,{"name":"Biała Lokomotywa","amenity":"cafe","addr:street":"Podjazdowa","addr:housenumber":"6"}]
+]

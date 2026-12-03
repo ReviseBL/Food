@@ -1,0 +1,9 @@
+[
+["n12368432323",52.798469,16.73625,{"name":"Ale Dobre","amenity":"fast_food","cuisine":"burger;hot_dog;coffee_shop;kebab;chicken;pizza","opening_hours":"Mo-Th,Su 12:00-20:00; Fr-Sa 12:00-21:00; PH closed"}],
+["n12368466127",52.79885,16.735465,{"name":"Strefa Chillout","amenity":"fast_food","cuisine":"hot_dog;chicken","outdoor_seating":"yes"}],
+["n2421709892",52.799051,16.731229,{"name":"Bar","amenity":"bar"}],
+["n2421709906",52.799056,16.731129,{"name":"Kawiarnia","amenity":"cafe"}],
+["n2421709913",52.798564,16.734485,{"name":"Karczma Gę gę gę","amenity":"restaurant","cuisine":"burger;hot_dog;coffee_shop;kebab;chicken;pasta;crepe;pizza;polish;regional;fish_and_chips;fish","opening_hours":"Tu-Th,Su 12:00-20:00; Fr-Sa 12:00-21:00","addr:street":"Rynek","addr:housenumber":"18","outdoor_seating":"yes"}],
+["n2425452282",52.798603,16.741296,{"name":"Gorzelnia 505","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Tu Off; We-Th 13:00-20:00; Fr 13:00-21:00; Sa 13:00-20:00; Su 13:00-19:00","phone":"+48600926747","website":"http://www.gorzelnia505.com/","addr:street":"Parkowa","addr:housenumber":"5"}],
+["n2425452294",52.797106,16.737164,{"name":"Sala balowa","amenity":"restaurant"}]
+]

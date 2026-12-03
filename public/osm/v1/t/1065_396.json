@@ -1,0 +1,9 @@
+[
+["n1820332019",53.262701,19.825322,{"name":"Chata","amenity":"pub","cuisine":"pizza;kebab"}],
+["n1820332056",53.260742,19.822991,{"name":"Kejbar","amenity":"restaurant"}],
+["n1820367630",53.265069,19.822398,{"name":"Sekret","amenity":"pub"}],
+["n283255132",53.261081,19.819532,{"name":"Przystań","amenity":"pub"}],
+["n3092920473",53.255139,19.822103,{"name":"Biesiadowo","amenity":"restaurant","cuisine":"pizza","phone":"+48 23 697 33 13","addr:street":"Zieluńska","addr:housenumber":"23"}],
+["n469483791",53.26302,19.821248,{"name":"Diablo","amenity":"fast_food","cuisine":"kebab"}],
+["n8946369855",53.262672,19.82248,{"name":"Żabka","brand":"Żabka","operator":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID09393-lidzbark-pl-hallera-2-lok-2/"}]
+]

@@ -1,0 +1,9 @@
+[
+["a867087400",54.576374,16.847483,{"name":"Al Dente","amenity":"restaurant","cuisine":"pizza;italian;pasta","opening_hours":"We-Su","phone":"+48 59 846 55 55","website":"http://www.aldente.ustka.pl/menu.php","addr:street":"Wilcza","addr:housenumber":"16","diet:vegan":"no","diet:vegetarian":"yes"}],
+["a867087442",54.575867,16.847227,{"name":"Stara Pierogarnia","amenity":"restaurant","cuisine":"pierogi;polish;fish","website":"https://starapierogarnia.pl/menu-ustka/","addr:street":"Wilcza","addr:housenumber":"15"}],
+["a867088744",54.582607,16.835555,{"name":"Bar Trzecie Molo","amenity":"fast_food"}],
+["n9893171218",54.575212,16.847745,{"name":"Selfie u Gospodarza","amenity":"restaurant","opening_hours":"Mo-Su 09:00-22:00","addr:street":"Żeglarzy","addr:housenumber":"12a"}],
+["w433543700",54.576374,16.847483,{"name":"Al Dente","amenity":"restaurant","cuisine":"pizza;italian;pasta","opening_hours":"We-Su","phone":"+48 59 846 55 55","website":"http://www.aldente.ustka.pl/menu.php","addr:street":"Wilcza","addr:housenumber":"16","diet:vegan":"no","diet:vegetarian":"yes"}],
+["w433543721",54.575867,16.847227,{"name":"Stara Pierogarnia","amenity":"restaurant","cuisine":"pierogi;polish;fish","website":"https://starapierogarnia.pl/menu-ustka/","addr:street":"Wilcza","addr:housenumber":"15"}],
+["w433544372",54.582607,16.835555,{"name":"Bar Trzecie Molo","amenity":"fast_food"}]
+]

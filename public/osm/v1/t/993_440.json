@@ -1,0 +1,12 @@
+[
+["a798493416",49.69423,22.017866,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Armii Krajowej","addr:housenumber":"6"}],
+["n11985667715",49.692662,22.011941,{"name":"Bistro Bar","amenity":"fast_food","cuisine":"pasta;italian","website":"https://www.facebook.com/profile.php?id=61559934792133"}],
+["n12402851792",49.69447,22.01953,{"name":"Cafe Stara Piekarnia","amenity":"cafe","cuisine":"coffee_shop;regional","opening_hours":"Mo-Fr 06:30-19:00, Sa 07:00-12:00","phone":"+48881333017","website":"https://www.facebook.com/p/Caffe-Stara-Piekarnia-61555822396825/","addr:street":"Adama Mickiewicza","addr:housenumber":"33","outdoor_seating":"yes"}],
+["n12405487471",49.69532,22.020787,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","addr:street":"Józefa Bielawskiego","addr:housenumber":"4"}],
+["n12405496011",49.697111,22.020425,{"name":"Francesca","amenity":"restaurant","cuisine":"pizza","phone":"+48576465000","website":"https://www.facebook.com/p/Francesca-100031055842754/","addr:street":"Ignacego Kraszewskiego","addr:housenumber":"1"}],
+["n12405496012",49.697256,22.020262,{"name":"Mevlana","amenity":"fast_food","cuisine":"kebab","phone":"+48537366324","website":"https://mevlana.pl/","addr:street":"Ignacego Kraszewskiego","addr:housenumber":"2"}],
+["n12422645852",49.69345,22.029746,{"name":"Bafra Kebab","brand":"Bafra Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n13232692365",49.687367,22.026792,{"name":"Restauracja Alta","amenity":"restaurant","addr:street":"3 Maja","addr:housenumber":"72"}],
+["n3709678569",49.69544,22.018473,{"name":"Myla","amenity":"restaurant","cuisine":"pizza"}],
+["w399246708",49.69423,22.017866,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Armii Krajowej","addr:housenumber":"6"}]
+]

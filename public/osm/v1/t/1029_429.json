@@ -1,0 +1,9 @@
+[
+["a2696959424",51.481064,21.46582,{"name":"Kebab Koh-i-Noor","amenity":"fast_food"}],
+["a340009614",51.487209,21.46679,{"name":"Dom weselny \"Wesoły Dwór\"","operator":"R.Koralewska, A.Kobylas","amenity":"restaurant","website":"http://www.wesolydwor.pl/","addr:street":"Wesoła","addr:housenumber":"11"}],
+["n10119734501",51.461683,21.455792,{"name":"WOLF Pub&Restaurant","amenity":"restaurant"}],
+["n11987292600",51.462102,21.455521,{"name":"Bar Nad Stawem","amenity":"restaurant","cuisine":"barbecue","opening_hours":"Su-Tu 13:00-22:00; Th 13:00-22:00; Fr-Sa 13:00-23:00","addr:street":"Polna","addr:housenumber":"116"}],
+["n1815387438",51.479895,21.469963,{"name":"BAR PLASTEK","amenity":"bar","opening_hours":"Mo-Su 09:00-22:00","phone":"+48664009724","website":"https://www.facebook.com/BarPlastek","addr:street":"Zwycięstwa","addr:housenumber":"29","outdoor_seating":"yes","microbrewery":"yes"}],
+["w1348479712",51.481064,21.46582,{"name":"Kebab Koh-i-Noor","amenity":"fast_food"}],
+["w170004807",51.487209,21.46679,{"name":"Dom weselny \"Wesoły Dwór\"","operator":"R.Koralewska, A.Kobylas","amenity":"restaurant","website":"http://www.wesolydwor.pl/","addr:street":"Wesoła","addr:housenumber":"11"}]
+]

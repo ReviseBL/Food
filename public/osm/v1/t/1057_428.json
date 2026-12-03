@@ -1,0 +1,7 @@
+[
+["a1106113528",52.886905,21.42307,{"name":"Florian","amenity":"restaurant","addr:housenumber":"1","addr:place":"Kaszewiec"}],
+["n8929354092",52.883008,21.401037,{"name":"Fort No. 4","operator":"Hotel Avangarda","amenity":"restaurant","opening_hours":"Fr 16:00-22:00; Sa,Su 14:00-22:00"}],
+["n8929384020",52.882167,21.402841,{"name":"Klub Coola","operator":"Hotel Avangarda","amenity":"bar","opening_hours":"Mo-Fr 16:00-22:00; Sa,Su 10:00-22:00","addr:street":"Królowej Bony","addr:housenumber":"3","outdoor_seating":"no","brewery":"yes"}],
+["n8929384169",52.88232,21.402858,{"name":"Dzika Róża","operator":"Hotel Avangarda","amenity":"restaurant","opening_hours":"Mo-Su 12:00-22:00","addr:street":"Królowej Bony","addr:housenumber":"3","outdoor_seating":"yes"}],
+["w553056764",52.886905,21.42307,{"name":"Florian","amenity":"restaurant","addr:housenumber":"1","addr:place":"Kaszewiec"}]
+]

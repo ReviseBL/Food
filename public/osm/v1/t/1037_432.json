@@ -1,0 +1,12 @@
+[
+["a1573156892",51.895481,21.617235,{"name":"Zapiekanki Domarecki","amenity":"fast_food","cuisine":"kebab;burger;american;coffee_shop"}],
+["a500158548",51.896861,21.617253,{"name":"Smakosz PSS","amenity":"restaurant","addr:street":"Nadwodna","addr:housenumber":"8"}],
+["n10044548243",51.895082,21.609192,{"name":"Impresja","amenity":"fast_food","opening_hours":"Mo-Th 10:00-22:00; Fr 10:00-23:00; Sa 12:00-23:00; Su 12:00-22:00","mobile":"+48 500 621 721","website":"https://www.impresja-pizza.pl/","addr:street":"Senatorska","addr:housenumber":"71"}],
+["n12896889505",51.899854,21.609394,{"name":"Ogniem i Piecem","amenity":"restaurant","cuisine":"italian;polish","addr:street":"Mazowiecka","addr:housenumber":"19"}],
+["n12995594115",51.891346,21.614199,{"name":"Integracja by Ręce które pieką","amenity":"cafe","opening_hours":"Mo-Fr 09:00-20:00; Sa-Su 10:00-20:00"}],
+["n4920750062",51.867709,21.644595,{"name":"Sulbin","amenity":"restaurant"}],
+["n5270585557",51.893569,21.617144,{"name":"Alkohole na Kwadracie","shop":"alcohol","opening_hours":"24/7","addr:street":"Aleja Legionów","addr:housenumber":"2"}],
+["n5313637082",51.896557,21.615208,{"name":"Noor Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["w250079274",51.896861,21.617253,{"name":"Smakosz PSS","amenity":"restaurant","addr:street":"Nadwodna","addr:housenumber":"8"}],
+["w786578446",51.895481,21.617235,{"name":"Zapiekanki Domarecki","amenity":"fast_food","cuisine":"kebab;burger;american;coffee_shop"}]
+]

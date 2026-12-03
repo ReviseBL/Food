@@ -1,0 +1,5 @@
+[
+["n11958066000",50.013094,19.586038,{"name":"Boźybar","amenity":"restaurant","opening_hours":"Mo off; Tu-Th 12:00-20:00; Fr-Sa 12:00-21:00; Su 12:00-20:00","phone":"+48 600 676 529","addr:street":"Piaski","addr:housenumber":"19"}],
+["n2328543132",50.049808,19.56897,{"name":"Restauracja \"Flamingo\"","amenity":"restaurant","addr:street":"Świętego Marcina","addr:housenumber":"533"}],
+["n7711226762",50.013368,19.585604,{"name":"Śnieżka","amenity":"cafe","opening_hours":"Mo-Su 09:00-21:00","addr:street":"Piaski","addr:housenumber":"10"}]
+]

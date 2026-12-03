@@ -1,0 +1,11 @@
+[
+["n11149515642",52.51511,16.584939,{"name":"Bafra","amenity":"fast_food","cuisine":"kebab"}],
+["n12451607974",52.515516,16.583781,{"name":"Jagódka","amenity":"cafe","shop":"pastry"}],
+["n13049473538",52.513679,16.582725,{"name":"MŁYN Pizza & Pasta Kaźmierz","amenity":"restaurant","cuisine":"pizza;italian;noodle","opening_hours":"Tu-Th 12:00-21:00; Fr,Sa 12:00-22:00; Su 12:00-20:00","phone":"+48 570 015 030","website":"https://www.facebook.com/mlynpizza","addr:street":"Rynek","addr:housenumber":"8"}],
+["n13049473589",52.53213,16.581168,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0F220-radzyny-ul-kolorowa-1/"}],
+["n5299506724",52.513279,16.584017,{"name":"Bistro Sól i pieprz","amenity":"fast_food"}],
+["n7768127509",52.513107,16.582674,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID05385-kazmierz-rynek-9/","addr:street":"Rynek","addr:housenumber":"9"}],
+["n7776482808",52.513193,16.583636,{"name":"Sewan","amenity":"restaurant","opening_hours":"Mo off; Tu-Th 11:30-22:00; Fr-Sa 11:30-24:00; Su 11:30-22:00","addr:street":"Rynek","addr:housenumber":"4"}],
+["n7894848128",52.511147,16.574269,{"name":"Szklane Tarasy","amenity":"restaurant"}],
+["n850633950",52.512561,16.583593,{"name":"Dobry Adres","amenity":"restaurant","phone":"+48612956237","website":"http://www.dobryadres.com.pl","addr:street":"Rynek","addr:housenumber":"16"}]
+]

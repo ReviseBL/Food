@@ -1,0 +1,11 @@
+[
+["n13834313019",50.81654,15.609828,{"name":"Kawa i Lody nad Wodospadem","operator":"Rezydencja Nad Wodospadem","amenity":"cafe","cuisine":"ice_cream;coffee_shop","opening_hours":"Sa 08:00-17:00; Su 08:00-15:00","addr:street":"Myśliwska","diet:vegan":"yes","diet:vegetarian":"yes","outdoor_seating":"yes"}],
+["n3324791781",50.833922,15.644496,{"name":"Karczma Chojnik","amenity":"restaurant","opening_hours":"Jan-Mar: Mo off, Tu-Su 10:30-16:00; Apr-Jun: Mo-Su 10:30-17:00; Jul-Aug: Mo-Su 10:00-18:00; Sep-Oct: Mo-Su 10:30-17:00; Nov-Dec: Mo off, Tu-Su 10:30-16:00"}],
+["n5275618759",50.846491,15.642126,{"name":"Colosseum","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 12:00-22:00","phone":"+48 757554848","website":"https://www.pizzeriacolosseum.pl/"}],
+["n5732607958",50.827569,15.622933,{"name":"Willa Agnieszki","amenity":"restaurant"}],
+["n6964531018",50.847163,15.644095,{"name":"Lodziarnia Cukiernia Lokalna","amenity":"cafe","opening_hours":"Mo-Su 10:00-19:00","website":"https://www.facebook.com/Lokalna-Cafe-470298860212974/"}],
+["n6964531019",50.843721,15.64202,{"name":"Zabka","shop":"convenience","opening_hours":"Mo-Fr 08:00-18:00; Sa 09:00-18:00; Su 10:00-17:00"}],
+["n6965074279",50.847485,15.606623,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00; PH closed"}],
+["n7980859907",50.841592,15.640533,{"name":"Zajazd pod Chojnikiem","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo off; Tu-Fr 10:00-16:00; Sa-Su 10:00-16:30","phone":"+48 537 175 400","outdoor_seating":"yes"}],
+["n8989913017",50.842646,15.640257,{"name":"Tito Pizza","amenity":"restaurant"}]
+]

@@ -1,0 +1,10 @@
+[
+["a262201964",52.700755,14.408831,{"name":"Landfrauen Café & Pension","operator":"Brigitte Melchert & Karin Leonhardt","amenity":"restaurant","cuisine":"regional","phone":"+49 33478 4902","website":"http://www.gross-neuendorf-landfrauen.de","addr:street":"Straße der Freundschaft","addr:housenumber":"12"}],
+["a296221144",52.700345,14.410844,{"name":"Maschinenhaus - Restaurant, Hotel, Galerie","operator":"Maschinenhaus GbR Julia und Anna Tille","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 18:00-20:00","phone":"+49 33478 387710","website":"https://www.maschinenhaus-online.de","addr:street":"Hafenstraße","addr:housenumber":"2","outdoor_seating":"yes"}],
+["a296221166",52.700414,14.410659,{"name":"Zum blauen Anker","operator":"Kirsten Voß","amenity":"cafe"}],
+["a296221852",52.701007,14.411243,{"name":"Verladeturm","amenity":"cafe","cuisine":"regional","opening_hours":"Mo-Su,PH 14:00-17:00","website":"https://www.verladeturm.de","addr:street":"Hafenstraße","addr:housenumber":"1"}],
+["w131100982",52.700755,14.408831,{"name":"Landfrauen Café & Pension","operator":"Brigitte Melchert & Karin Leonhardt","amenity":"restaurant","cuisine":"regional","phone":"+49 33478 4902","website":"http://www.gross-neuendorf-landfrauen.de","addr:street":"Straße der Freundschaft","addr:housenumber":"12"}],
+["w148110572",52.700345,14.410844,{"name":"Maschinenhaus - Restaurant, Hotel, Galerie","operator":"Maschinenhaus GbR Julia und Anna Tille","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 18:00-20:00","phone":"+49 33478 387710","website":"https://www.maschinenhaus-online.de","addr:street":"Hafenstraße","addr:housenumber":"2","outdoor_seating":"yes"}],
+["w148110583",52.700414,14.410659,{"name":"Zum blauen Anker","operator":"Kirsten Voß","amenity":"cafe"}],
+["w148110926",52.701007,14.411243,{"name":"Verladeturm","amenity":"cafe","cuisine":"regional","opening_hours":"Mo-Su,PH 14:00-17:00","website":"https://www.verladeturm.de","addr:street":"Hafenstraße","addr:housenumber":"1"}]
+]

@@ -1,0 +1,22 @@
+[
+["a1767872684",52.47905,17.281449,{"name":"Trzy Smaki","amenity":"restaurant","opening_hours":"Sa-Su 12:00-19:00","phone":"+48 605 372 877","website":"https://restauracjatrzysmaki.pl/","addr:street":"Kazimierza Odnowiciela","addr:housenumber":"23"}],
+["a2327272268",52.474959,17.281559,{"name":"Gastronomia u Moni","amenity":"fast_food","cuisine":"chicken"}],
+["a2851270906",52.484783,17.283029,{"name":"Cukiernia Lodziarnia Rosa","amenity":"cafe","opening_hours":"10:00-20:00+"}],
+["a2851270908",52.484735,17.283047,{"name":"Fryta Kicha Buła i Spóła","amenity":"fast_food"}],
+["a2851270910",52.484955,17.283339,{"name":"Nad Jeziorem","amenity":"cafe","cuisine":"ice_cream","opening_hours":"11:00-20:00+"}],
+["a577219672",52.477031,17.276557,{"name":"Alexandra","amenity":"restaurant","phone":"+48 61 81 52 280; +48 604 28 48 96","website":"http://www.hotelalexandra.pl/","addr:street":"Radosna","addr:housenumber":"6"}],
+["n10796928269",52.477687,17.28741,{"name":"Bachus","amenity":"restaurant"}],
+["n10801565775",52.477111,17.286456,{"name":"Mojito","shop":"alcohol","addr:street":"Rynek","addr:housenumber":"18"}],
+["n10801565778",52.476806,17.287831,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Kostrzyńska","addr:housenumber":"1"}],
+["n10801565779",52.47699,17.287799,{"name":"Rynek 10","amenity":"cafe","cuisine":"cake;ice_cream;coffee_shop","opening_hours":"Mo-Su 10:00-20:00","addr:street":"Rynek","addr:housenumber":"10","outdoor_seating":"yes"}],
+["n10803991041",52.479135,17.280463,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID02776-pobiedziska-ul-dworcowa-2/"}],
+["n10803991044",52.479292,17.27964,{"name":"Star Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n10811603708",52.479144,17.28157,{"name":"Burgerowania Trzy Smaki","amenity":"fast_food","cuisine":"burger","opening_hours":"Th-Sa 12:00-20:30","phone":"+48 793 861 822","website":"https://www.burgerowniatrzysmaki.com.pl/","addr:street":"Kazimierza Odnowiciela","addr:housenumber":"23"}],
+["n8072038433",52.477895,17.286555,{"name":"Berlin-kebap Pobiedziska","amenity":"fast_food","cuisine":"kebab","website":"http://www.berlin-kebap.pl/pl/","addr:street":"Kazimierza Odnowiciela","addr:housenumber":"4"}],
+["w1163636134",52.474959,17.281559,{"name":"Gastronomia u Moni","amenity":"fast_food","cuisine":"chicken"}],
+["w1425635453",52.484783,17.283029,{"name":"Cukiernia Lodziarnia Rosa","amenity":"cafe","opening_hours":"10:00-20:00+"}],
+["w1425635454",52.484735,17.283047,{"name":"Fryta Kicha Buła i Spóła","amenity":"fast_food"}],
+["w1425635455",52.484955,17.283339,{"name":"Nad Jeziorem","amenity":"cafe","cuisine":"ice_cream","opening_hours":"11:00-20:00+"}],
+["w288609836",52.477031,17.276557,{"name":"Alexandra","amenity":"restaurant","phone":"+48 61 81 52 280; +48 604 28 48 96","website":"http://www.hotelalexandra.pl/","addr:street":"Radosna","addr:housenumber":"6"}],
+["w883936342",52.47905,17.281449,{"name":"Trzy Smaki","amenity":"restaurant","opening_hours":"Sa-Su 12:00-19:00","phone":"+48 605 372 877","website":"https://restauracjatrzysmaki.pl/","addr:street":"Kazimierza Odnowiciela","addr:housenumber":"23"}]
+]

@@ -1,0 +1,11 @@
+[
+["n12107625932",52.514213,15.247353,{"name":"Xenia","amenity":"restaurant"}],
+["n12270536802",52.511744,15.240106,{"name":"Bar Przy Plaży","amenity":"fast_food"}],
+["n13285982407",52.511145,15.24332,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 10:00-22:00","phone":"+48 61 856 37 00","website":"https://www.zabka.pl/znajdz-sklep/ID0A509-lubniewice-ul-jana-pawla-ii-59-lok-2/","addr:street":"Jana Pawła II","addr:housenumber":"59"}],
+["n14099768536",52.51862,15.246671,{"name":"Zamkowa","amenity":"cafe"}],
+["n2405238235",52.509924,15.241051,{"name":"Bryza","amenity":"restaurant","url":"https://fotopolska.eu/Bar_Bryza_Lubniewice?map_z=18"}],
+["n2405265530",52.513864,15.247112,{"name":"Centrum","amenity":"bar"}],
+["n2405265533",52.514507,15.246962,{"name":"Rusałka","amenity":"restaurant","url":"https://fotopolska.eu/Restauracja_Rusalka_Lubniewice?map_z=19"}],
+["n5296174323",52.514738,15.248202,{"name":"Brat","amenity":"pub"}],
+["n5296174824",52.510268,15.24129,{"name":"Złota Rybka","amenity":"restaurant","url":"https://fotopolska.eu/379205,obiekt.html?map_z=18"}]
+]

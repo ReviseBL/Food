@@ -1,0 +1,6 @@
+[
+["n12377052937",53.336942,14.424895,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","opening_hours":"Su,Mo 11:00-20:00; Tu-Sa 09:00-22:00","diet:vegan":"no","diet:vegetarian":"yes","outdoor_seating":"yes"}],
+["n4478843836",53.338787,14.424651,{"name":"KFC Kołbaskowo","operator":"AmRest Holdings SE","amenity":"fast_food","cuisine":"fried_chicken","opening_hours":"Mo-Sa 07:00-22:00, Su 07:00-24:00","phone":"+48 71 386 19 04","website":"https://kfc.pl/","diet:vegan":"yes","diet:vegetarian":"yes","outdoor_seating":"yes"}],
+["n5403751661",53.340551,14.447268,{"name":"Café Bar","amenity":"fast_food"}],
+["n5403752249",53.336689,14.423332,{"name":"Restauracja","amenity":"restaurant"}]
+]

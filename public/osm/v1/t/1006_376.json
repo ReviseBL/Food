@@ -1,0 +1,11 @@
+[
+["a1872977888",50.313345,18.844827,{"name":"U Gaduły","amenity":"fast_food","addr:street":"Wiktora Bujoczka","addr:housenumber":"32"}],
+["n11576332668",50.318574,18.849261,{"name":"Duży Ben","shop":"alcohol","website":"https://duzyben.pl/","addr:street":"Jana Gierałtowskiego","addr:housenumber":"16"}],
+["n13603128491",50.301015,18.804851,{"name":"Bistro Bajs","amenity":"restaurant","craft":"caterer","cuisine":"breakfast","opening_hours":"Mo-Fr 07:00-15:00","phone":"+48 882 350 238","website":"https://bistrobajs.pl/","addr:street":"Alojzego Pawliczka","addr:housenumber":"25"}],
+["n1911791108",50.303701,18.845048,{"name":"Wrzos","amenity":"pub"}],
+["n1912904374",50.30076,18.84668,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00"}],
+["n3024501979",50.320215,18.822353,{"name":"Beskid Zabrze","amenity":"restaurant","addr:street":"Bytomska","addr:housenumber":"44"}],
+["n6042617189",50.31357,18.845175,{"name":"Piwnica \"U Czarta\"","amenity":"bar","addr:street":"Wiktora Bujoczka"}],
+["n9575014452",50.300272,18.828424,{"name":"Kawiarnia Fenix","amenity":"cafe"}],
+["w936488944",50.313345,18.844827,{"name":"U Gaduły","amenity":"fast_food","addr:street":"Wiktora Bujoczka","addr:housenumber":"32"}]
+]

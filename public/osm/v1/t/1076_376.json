@@ -1,0 +1,11 @@
+[
+["a3016487240",53.834134,18.828396,{"name":"Fyrtel Jubel","amenity":"fast_food","outdoor_seating":"yes"}],
+["n11662771871",53.836568,18.824784,{"name":"Pizzą&Bistro Raffaello","amenity":"restaurant","website":"https://www.facebook.com/p/Raffaello-PizzaBistro-61550826336500/?locale=pl_PL","addr:street":"27 Stycznia","addr:housenumber":"7"}],
+["n13785478964",53.837641,18.829269,{"name":"Borys","shop":"alcohol","opening_hours":"Mo-Sa 06:00-23:00; Su 10:00-22:00","addr:street":"Osiedle Wincentego Witosa","addr:housenumber":"14"}],
+["n3696616927",53.836638,18.823583,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 11:00-20:00"}],
+["n4407055873",53.834227,18.829507,{"name":"Restauracja Kolumnowa","amenity":"restaurant"}],
+["n6170425502",53.836391,18.82528,{"name":"Restauracja Raffaello","amenity":"restaurant","cuisine":"pizza;ice_cream;pastry;coffee_shop;juice","opening_hours":"Mo-Su 12:00-21:00","phone":"+48 536 228 519","website":"https://www.facebook.com/p/Raffaello-PizzaBistro-61550826336500/?locale=pl_PL","addr:street":"27 Stycznia","addr:housenumber":"7"}],
+["n8755516612",53.835626,18.823634,{"name":"CK pizza & restauracja","operator":"Smaki CK","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 10:00-23:00","phone":"+48 58 535 25 74; +48 796 633 885","website":"https://smakick.com.pl/","addr:street":"27 Stycznia","addr:housenumber":"2a","outdoor_seating":"yes"}],
+["n8945381438",53.835106,18.823484,{"name":"Ali Kebab","amenity":"fast_food","cuisine":"kebab;pizza","phone":"+48 601 747 239"}],
+["w1508243620",53.834134,18.828396,{"name":"Fyrtel Jubel","amenity":"fast_food","outdoor_seating":"yes"}]
+]

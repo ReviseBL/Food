@@ -1,0 +1,7 @@
+[
+["a647064476",53.483358,21.359118,{"name":"Bistro Calzone","amenity":"fast_food","cuisine":"pizza;ice_cream;polish","phone":"+48 29 643 81 11","addr:street":"Rynek","addr:housenumber":"1a"}],
+["n11159020264",53.482335,21.359349,{"name":"Luxus Doner Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n3625236886",53.471788,21.36762,{"name":"Zajazd Tusinek","amenity":"pub","phone":"+48897226039"}],
+["n4132723908",53.471342,21.365001,{"name":"Zajazd Tusinek","amenity":"restaurant","cuisine":"regional","website":"https://www.tusinek.com.pl/"}],
+["w323532238",53.483358,21.359118,{"name":"Bistro Calzone","amenity":"fast_food","cuisine":"pizza;ice_cream;polish","phone":"+48 29 643 81 11","addr:street":"Rynek","addr:housenumber":"1a"}]
+]

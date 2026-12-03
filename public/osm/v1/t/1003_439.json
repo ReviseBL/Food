@@ -1,0 +1,16 @@
+[
+["a513397896",50.153507,21.955966,{"name":"Hubertówka","amenity":"bar"}],
+["a516043354",50.150563,21.961198,{"name":"Kebab Point","amenity":"restaurant","cuisine":"kebab","opening_hours":"Mo-Th 10:00-24:00; Fr-Sa 10:00-01:00; Su 11:00-24:00","phone":"+48 577 170 190","addr:street":"Rynek","addr:housenumber":"2","outdoor_seating":"yes"}],
+["a524837478",50.15054,21.963,{"name":"Świat Alkoholi","shop":"alcohol","opening_hours":"Mo-Th 08:00-22:30; Fr,Sa 08:00-23:00; Su 15:00-20:00","addr:street":"Rynek","addr:housenumber":"48"}],
+["a529574130",50.158157,21.963799,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"Długa","addr:housenumber":"23"}],
+["n10621404501",50.151511,21.961352,{"name":"New Kebab Spot","amenity":"fast_food","cuisine":"kebab","outdoor_seating":"no"}],
+["n10691602096",50.151998,21.962413,{"name":"SunShine Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Th 10:00-24:00; Fr-Sa 10:00-01:00, Su 11:00-24:00","phone":"+48538529599","diet:vegetarian":"yes","outdoor_seating":"no"}],
+["n10695231831",50.150491,21.964015,{"name":"Daktyl","amenity":"cafe"}],
+["n11115235100",50.153174,21.954781,{"name":"Przystań nad Stawem","amenity":"fast_food"}],
+["n3715769129",50.150669,21.963621,{"name":"Golden Rose","amenity":"restaurant","opening_hours":"Mo-Th 11:00-23:00; Fr-Sa 11:00-00:00; Su 12:00-23:00","phone":"+48789840805","addr:street":"Rynek","addr:housenumber":"42"}],
+["n4107873791",50.15862,21.964278,{"name":"Magnat","amenity":"restaurant","addr:street":"Długa","addr:housenumber":"21"}],
+["w256698948",50.153507,21.955966,{"name":"Hubertówka","amenity":"bar"}],
+["w258021677",50.150563,21.961198,{"name":"Kebab Point","amenity":"restaurant","cuisine":"kebab","opening_hours":"Mo-Th 10:00-24:00; Fr-Sa 10:00-01:00; Su 11:00-24:00","phone":"+48 577 170 190","addr:street":"Rynek","addr:housenumber":"2","outdoor_seating":"yes"}],
+["w262418739",50.15054,21.963,{"name":"Świat Alkoholi","shop":"alcohol","opening_hours":"Mo-Th 08:00-22:30; Fr,Sa 08:00-23:00; Su 15:00-20:00","addr:street":"Rynek","addr:housenumber":"48"}],
+["w264787065",50.158157,21.963799,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"Długa","addr:housenumber":"23"}]
+]

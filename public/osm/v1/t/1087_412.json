@@ -1,0 +1,10 @@
+[
+["a1982648076",54.382136,20.637605,{"name":"Ной","name:en":"Noy","amenity":"restaurant","phone":"+74015634074","addr:street":"улица Фатыха Карима"}],
+["a2171186802",54.386367,20.641439,{"name":"Тунец","amenity":"cafe","opening_hours":"Mo-Fr 11:00-22:00; Sa-Su 11:00-23:00","addr:street":"улица Иркутско-Пинской Дивизии","addr:housenumber":"2"}],
+["a262668506",54.386262,20.638611,{"name":"Нива","brand":"Нива","amenity":"cafe","shop":"convenience","opening_hours":"09:00-19:00","addr:street":"Центральная улица","addr:housenumber":"14","outdoor_seating":"yes"}],
+["a262668524",54.386541,20.636748,{"name":"Серый гусь","name:en":"Grey Goose","amenity":"cafe","opening_hours":"Mo-Th 11:00-23:00; Fr 12:00-02:00; Sa 12:00-02:00; Su 12:00-23:00","website":"https://graugans.ru/","addr:street":"Красноармейская улица","addr:housenumber":"27"}],
+["w1085593401",54.386367,20.641439,{"name":"Тунец","amenity":"cafe","opening_hours":"Mo-Fr 11:00-22:00; Sa-Su 11:00-23:00","addr:street":"улица Иркутско-Пинской Дивизии","addr:housenumber":"2"}],
+["w131334253",54.386262,20.638611,{"name":"Нива","brand":"Нива","amenity":"cafe","shop":"convenience","opening_hours":"09:00-19:00","addr:street":"Центральная улица","addr:housenumber":"14","outdoor_seating":"yes"}],
+["w131334262",54.386541,20.636748,{"name":"Серый гусь","name:en":"Grey Goose","amenity":"cafe","opening_hours":"Mo-Th 11:00-23:00; Fr 12:00-02:00; Sa 12:00-02:00; Su 12:00-23:00","website":"https://graugans.ru/","addr:street":"Красноармейская улица","addr:housenumber":"27"}],
+["w991324038",54.382136,20.637605,{"name":"Ной","name:en":"Noy","amenity":"restaurant","phone":"+74015634074","addr:street":"улица Фатыха Карима"}]
+]

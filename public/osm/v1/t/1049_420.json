@@ -1,0 +1,8 @@
+[
+["a1826639926",52.458434,21.032547,{"name":"Zapiekane Niebo w Gębie","amenity":"fast_food","cuisine":"sandwich","addr:street":"Pułku \"Radio\"","addr:housenumber":"11"}],
+["a731161974",52.451082,21.009634,{"name":"Helios","amenity":"restaurant","addr:street":"Warszawska","addr:housenumber":"31"}],
+["n4747329209",52.452674,21.011215,{"name":"Pepperoni Pizza","amenity":"fast_food","cuisine":"pizza","opening_hours":"Su-Th 12:00-22:00; Fr-Sa 11:00-23:00","phone":"+48 793 250 734","website":"https://facebook.com/pepperonizegrze"}],
+["n5688596174",52.453101,21.013073,{"name":"Mesa","amenity":"restaurant","opening_hours":"Mo-Su 11:00-20:00","outdoor_seating":"yes"}],
+["w365580987",52.451082,21.009634,{"name":"Helios","amenity":"restaurant","addr:street":"Warszawska","addr:housenumber":"31"}],
+["w913319963",52.458434,21.032547,{"name":"Zapiekane Niebo w Gębie","amenity":"fast_food","cuisine":"sandwich","addr:street":"Pułku \"Radio\"","addr:housenumber":"11"}]
+]

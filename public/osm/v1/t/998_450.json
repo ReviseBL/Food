@@ -1,0 +1,8 @@
+[
+["a23534893",49.906267,22.516567,{"name":"Swojska Pajda","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Fr 10:00-22:00; Sa-Su 12:00-22:00","phone":"+48 530 304 904","addr:street":"Rynek","addr:housenumber":"6"}],
+["a725218174",49.905512,22.516699,{"name":"Rynek 12","amenity":"fast_food","cuisine":"burger;kebab","addr:street":"Rynek","addr:housenumber":"12"}],
+["n13742558275",49.905697,22.515758,{"name":"SK Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n3964452034",49.904295,22.517656,{"name":"Bar \"Szarek\"","amenity":"restaurant"}],
+["n6919077198",49.904012,22.517401,{"name":"Ramzes Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["w362609087",49.905512,22.516699,{"name":"Rynek 12","amenity":"fast_food","cuisine":"burger;kebab","addr:street":"Rynek","addr:housenumber":"12"}]
+]

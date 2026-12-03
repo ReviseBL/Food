@@ -1,0 +1,12 @@
+[
+["a2655056340",52.218432,20.787922,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00, Su 10:00 - 21:00","addr:street":"Nadbrzeżna","addr:housenumber":"46"}],
+["a3133699078",52.211496,20.768485,{"name":"Bar Komfort","amenity":"restaurant","addr:street":"Poznańska","addr:housenumber":"386B"}],
+["n11032032125",52.210803,20.797528,{"name":"Am Am Kebab","amenity":"fast_food","cuisine":"kebab","outdoor_seating":"yes"}],
+["n11260660969",52.208415,20.7956,{"name":"Pizzeria TORINO","amenity":"restaurant","opening_hours":"Mo-Th 11:00-21:00; Fr 11:00-22:00; Sa 12:00-22:00; Su 12:00-21:00","outdoor_seating":"no"}],
+["n12530251366",52.218488,20.787423,{"name":"Włoski Brzeg","amenity":"restaurant","cuisine":"italian"}],
+["n13628270482",52.217705,20.791691,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n1768963524",52.210149,20.795963,{"name":"Gorzała","shop":"alcohol"}],
+["n4447097459",52.210268,20.791669,{"name":"Żabka","name:en":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID08489-ozarow-mazowiecki-poznanska-205/","addr:street":"Poznańska","addr:housenumber":"205"}],
+["w1327528170",52.218432,20.787922,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00, Su 10:00 - 21:00","addr:street":"Nadbrzeżna","addr:housenumber":"46"}],
+["w1566849539",52.211496,20.768485,{"name":"Bar Komfort","amenity":"restaurant","addr:street":"Poznańska","addr:housenumber":"386B"}]
+]

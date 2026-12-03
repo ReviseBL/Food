@@ -1,0 +1,9 @@
+[
+["a635319566",53.534073,16.850816,{"name":"Pizzeria Victoria","amenity":"fast_food","cuisine":"pizza","addr:street":"Niepodległości","addr:housenumber":"29"}],
+["a635319912",53.534246,16.850574,{"name":"Pizzeria Dubai","amenity":"fast_food","cuisine":"pizza","addr:street":"Niepodległości","addr:housenumber":"29a"}],
+["a722099350",53.535675,16.850833,{"name":"TIGER KEBAB&PIZZA","amenity":"restaurant","cuisine":"pizza;kebab","opening_hours":"Su-Th 10:00-24:00; Fr,Sa 10:00-01:00","phone":"+48 579 237 368","website":"https://www.tigerkebabpizza.pl/","addr:street":"Niepodległości","addr:housenumber":"44"}],
+["n13159554159",53.536868,16.855288,{"name":"Strefa","amenity":"fast_food","cuisine":"polish"}],
+["w317659783",53.534073,16.850816,{"name":"Pizzeria Victoria","amenity":"fast_food","cuisine":"pizza","addr:street":"Niepodległości","addr:housenumber":"29"}],
+["w317659956",53.534246,16.850574,{"name":"Pizzeria Dubai","amenity":"fast_food","cuisine":"pizza","addr:street":"Niepodległości","addr:housenumber":"29a"}],
+["w361049675",53.535675,16.850833,{"name":"TIGER KEBAB&PIZZA","amenity":"restaurant","cuisine":"pizza;kebab","opening_hours":"Su-Th 10:00-24:00; Fr,Sa 10:00-01:00","phone":"+48 579 237 368","website":"https://www.tigerkebabpizza.pl/","addr:street":"Niepodległości","addr:housenumber":"44"}]
+]

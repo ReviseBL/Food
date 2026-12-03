@@ -1,0 +1,12 @@
+[
+["a392333692",51.804965,19.358979,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Uprawna","addr:housenumber":"1"}],
+["n1889791143",51.805076,19.355706,{"name":"Mini Bar Adaś","amenity":"fast_food","shop":"convenience","cuisine":"bar","opening_hours":"Mo-Fr 06:30-17:00","phone":"+48 605 452 043","addr:street":"Aleksandrowska","addr:housenumber":"174"}],
+["n1919057798",51.800456,19.375236,{"name":"Otto","amenity":"restaurant","cuisine":"pizza","phone":"+48 42 611 04 11","website":"https://pizzeriaotto.pl/","addr:street":"Aleksandrowska","addr:housenumber":"76"}],
+["n3451098094",51.809445,19.378643,{"name":"Windą do Nieba","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Fr 11:00-16:00","phone":"+48 505 476 508","addr:street":"Wersalska 47/75","diet:vegetarian":"yes"}],
+["n4043813003",51.847453,19.399425,{"name":"Restauracja San Remo","amenity":"restaurant","cuisine":"kuchnia_europejska,_kuchnia_polska","opening_hours":"14:00-22:00","phone":"+48 714 04 77 wew. 444","website":"https://www.sanremo.com.pl/","addr:street":"Chemików","addr:housenumber":"6"}],
+["n4355447065",51.811475,19.376914,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/","addr:street":"Szczecińska","addr:housenumber":"77"}],
+["n649754699",51.805868,19.395458,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID0A341-lodz-ul-traktorowa-170/"}],
+["n7608700835",51.800006,19.374938,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n7608700836",51.800221,19.375035,{"name":"Cafe przy Ulicy TEO","amenity":"cafe","opening_hours":"Mo-Fr 07:30-20:00; Sa 08:00-20:00; Su 09:00-20:00"}],
+["w196166846",51.804965,19.358979,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Uprawna","addr:housenumber":"1"}]
+]

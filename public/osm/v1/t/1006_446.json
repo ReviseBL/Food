@@ -1,0 +1,15 @@
+[
+["n11862275902",50.320399,22.342539,{"name":"Bangladesz Brothers KEBAB","amenity":"fast_food","cuisine":"kebab"}],
+["n13101261125",50.318058,22.345306,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 07:00-23:00","addr:street":"Azalii Pontyjskiej","addr:housenumber":"1B"}],
+["n1789130409",50.318284,22.340615,{"name":"Pizzeria \"Aniela\" - MOSiR","amenity":"restaurant","cuisine":"pizza;kebab;fries","opening_hours":"Mo-Su 13:00-22:00","phone":"+48 733 452 317","website":"https://aniela.com.pl/nowasarzyna","addr:street":"Marii Konopnickiej","addr:housenumber":"2"}],
+["n2014742724",50.330157,22.334182,{"name":"Pizzeria Aniela","amenity":"restaurant","cuisine":"pizza;kebab","opening_hours":"Mo-Su 13:00-22:00","phone":"+48 17 241 14 64","website":"https://aniela.com.pl/nowasarzyna/","addr:street":"Braci Śniadeckich","addr:housenumber":"2"}],
+["n2014742726",50.317097,22.343291,{"name":"Pizzeria Raviola","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 13:00-24:00","phone":"+48 17 241 15 05","website":"https://www.pizzeriaraviola.pl/kontakt/","addr:street":"Profesora Stanisława Tołpy","addr:housenumber":"22"}],
+["n2014742727",50.345226,22.347216,{"name":"Pizzeria Verosso","amenity":"restaurant","cuisine":"pizza"}],
+["n2014757467",50.318631,22.34592,{"name":"Restauracja \"Pod  Żurawiem\"","amenity":"restaurant"}],
+["n2014758274",50.327847,22.334968,{"name":"Restauracja \"Azalia\"","amenity":"restaurant"}],
+["n2014792293",50.32219,22.343744,{"name":"Kawiarnia Romero","amenity":"pub"}],
+["n3840759475",50.33563,22.337611,{"name":"Pizza Szczepan","amenity":"fast_food","addr:housenumber":"46","addr:place":"Sarzyna"}],
+["n496540501",50.31886,22.34559,{"name":"Alchemia","amenity":"fast_food"}],
+["n496540580",50.317371,22.342036,{"name":"Pizza","amenity":"restaurant","cuisine":"pizza"}],
+["n496540682",50.317405,22.341994,{"name":"Hetmańska","amenity":"fast_food"}]
+]

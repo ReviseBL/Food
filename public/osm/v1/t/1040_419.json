@@ -1,0 +1,9 @@
+[
+["a1560430024",52.011348,20.963825,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0B390-bogatki-ul-krolewska-100/","addr:street":"Królewska","addr:housenumber":"100"}],
+["a872119764",52.047839,20.98158,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID07223-piaseczno-ul-golkowska-56/","addr:street":"Gołkowska","addr:housenumber":"56"}],
+["n13920860288",52.031671,20.954121,{"name":"Stacja Kawiarenka","amenity":"cafe","addr:street":"Millenium","addr:housenumber":"20"}],
+["n7710986298",52.048837,20.98925,{"name":"Bar China Food","amenity":"fast_food","cuisine":"asian","opening_hours":"Mo-Su 10:00-20:00","addr:street":"Pułku IV Ułanów","addr:housenumber":"1A"}],
+["n7734011920",52.049497,20.997542,{"name":"Pałacyk Pod Jodłami","amenity":"restaurant","opening_hours":"Mo-Su 09:00-20:00","phone":"+48 512 739 998","website":"https://palacykpodjodlami.net/","outdoor_seating":"yes"}],
+["w436059882",52.047839,20.98158,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID07223-piaseczno-ul-golkowska-56/","addr:street":"Gołkowska","addr:housenumber":"56"}],
+["w780215012",52.011348,20.963825,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0B390-bogatki-ul-krolewska-100/","addr:street":"Królewska","addr:housenumber":"100"}]
+]

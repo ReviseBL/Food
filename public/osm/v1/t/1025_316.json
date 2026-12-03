@@ -1,0 +1,7 @@
+[
+["a1970419372",51.267191,15.811657,{"name":"Bar 7","amenity":"fast_food","opening_hours":"Mo-Su,PH 07:00-20:00","website":"http://bar7.eu/","addr:place":"Krzywa","outdoor_seating":"yes"}],
+["a760582144",51.251817,15.847979,{"name":"Ha-Noi","amenity":"restaurant","cuisine":"chinese;asian","opening_hours":"Mo-Su 10:00-22:00","phone":"+48 734 734 678","addr:housenumber":"24","addr:place":"Jadwisin"}],
+["n13411064801",51.275433,15.80798,{"name":"Krzyva Chata Restauracja","amenity":"restaurant","cuisine":"local"}],
+["w380291072",51.251817,15.847979,{"name":"Ha-Noi","amenity":"restaurant","cuisine":"chinese;asian","opening_hours":"Mo-Su 10:00-22:00","phone":"+48 734 734 678","addr:housenumber":"24","addr:place":"Jadwisin"}],
+["w985209686",51.267191,15.811657,{"name":"Bar 7","amenity":"fast_food","opening_hours":"Mo-Su,PH 07:00-20:00","website":"http://bar7.eu/","addr:place":"Krzywa","outdoor_seating":"yes"}]
+]

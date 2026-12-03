@@ -1,0 +1,13 @@
+[
+["a554272358",50.104353,18.570621,{"name":"Restauracja Croatia","amenity":"restaurant","cuisine":"fish_and_chips;seafood","opening_hours":"Tu-Su 12:00-20:00","addr:street":"Cicha","addr:housenumber":"1","outdoor_seating":"no"}],
+["a832877384",50.13165,18.588562,{"name":"Bar Stodoła","amenity":"pub","contact:phone":"+48 505 009 059"}],
+["n12291526509",50.13123,18.595093,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Robotnicza","addr:housenumber":"63"}],
+["n12778565174",50.123412,18.550123,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n2378756195",50.143846,18.552888,{"name":"u Żoka","amenity":"bar"}],
+["n3617476972",50.134136,18.593352,{"name":"Restauracja Olimpia","amenity":"restaurant","cuisine":"regional"}],
+["n5841867674",50.106304,18.568185,{"name":"Basztowa","amenity":"restaurant","opening_hours":"Tu-Fr 14:00-20:00; Sa-Su 13:00-20:00","phone":"+48324227080","website":"http://www.basztowa.pl/"}],
+["n7251521361",50.100325,18.558286,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n8809902533",50.102523,18.56688,{"name":"Żabka","brand":"Żabka","operator":"Żabka Polska sp. z o.o.","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00","website":"http://zabka.pl/","contact:website":"http://zabka.pl/","addr:street":"Mikołowska","addr:housenumber":"73"}],
+["w277136179",50.104353,18.570621,{"name":"Restauracja Croatia","amenity":"restaurant","cuisine":"fish_and_chips;seafood","opening_hours":"Tu-Su 12:00-20:00","addr:street":"Cicha","addr:housenumber":"1","outdoor_seating":"no"}],
+["w416438692",50.13165,18.588562,{"name":"Bar Stodoła","amenity":"pub","contact:phone":"+48 505 009 059"}]
+]

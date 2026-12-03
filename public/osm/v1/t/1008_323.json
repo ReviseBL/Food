@@ -1,0 +1,9 @@
+[
+["n12141402909",50.431299,16.197861,{"name":"isTanbul","amenity":"restaurant","cuisine":"turkish"}],
+["n13615681053",50.423376,16.191814,{"name":"Kolonáda Café","amenity":"cafe"}],
+["n13970693844",50.429368,16.197783,{"name":"Bavorka","amenity":"pub"}],
+["n13970696619",50.421605,16.185129,{"name":"Motorest U Pavla","amenity":"restaurant"}],
+["n2090016824",50.420189,16.188754,{"name":"Lázeňská cukrárna","amenity":"cafe","cuisine":"ice_cream","opening_hours":"Mo-Su 10:00-18:00"}],
+["n5245287521",50.424087,16.191981,{"name":"Vinofol","shop":"wine"}],
+["n9049898676",50.427344,16.195585,{"name":"Pizza Klumpar","amenity":"fast_food","cuisine":"pizza","opening_hours":"Mo-Su 10:00-19:30","phone":"+420 774 229 276","website":"https://pizza-klumpar-nachod.metro.biz/?lang=cs","addr:street":"Polská","addr:housenumber":"105"}]
+]

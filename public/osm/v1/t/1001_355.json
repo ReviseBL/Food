@@ -1,0 +1,6 @@
+[
+["a855163176",50.050629,17.770499,{"name":"Zamek - browar","craft":"brewery","addr:street":"Młyńska"}],
+["n3492823943",50.050673,17.791092,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00","website":"https://www.zabka.pl/","addr:street":"Główna","addr:housenumber":"64D"}],
+["n4948251072",50.050709,17.794331,{"name":"Pizzeria Macello","amenity":"restaurant","cuisine":"pizza","addr:street":"Główna","addr:housenumber":"54","outdoor_seating":"no"}],
+["w427581588",50.050629,17.770499,{"name":"Zamek - browar","craft":"brewery","addr:street":"Młyńska"}]
+]

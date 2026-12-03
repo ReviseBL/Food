@@ -1,0 +1,13 @@
+[
+["a2055414300",51.562769,21.570695,{"name":"Zajazd Rycerski","amenity":"restaurant","website":"https://rycerski.com.pl/","addr:street":"Kozienicka","addr:housenumber":"58","outdoor_seating":"yes"}],
+["a336090678",51.569765,21.576651,{"name":"Pod Orzechem","shop":"alcohol"}],
+["a400413626",51.57939,21.551477,{"name":"Bar azjatycki","amenity":"fast_food","addr:street":"Tadeusza Kościuszki","addr:housenumber":"8"}],
+["n14078502929",51.586051,21.550141,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n14228697982",51.576597,21.550161,{"name":"U Zbyszka","amenity":"pub"}],
+["n1831891042",51.579094,21.552364,{"name":"Bar u Suchej","amenity":"bar"}],
+["n1831891069",51.580993,21.553062,{"name":"Bar 9","amenity":"bar"}],
+["n1831891657",51.581986,21.554725,{"name":"Bar u Zielonego","amenity":"bar"}],
+["w1027707150",51.562769,21.570695,{"name":"Zajazd Rycerski","amenity":"restaurant","website":"https://rycerski.com.pl/","addr:street":"Kozienicka","addr:housenumber":"58","outdoor_seating":"yes"}],
+["w168045339",51.569765,21.576651,{"name":"Pod Orzechem","shop":"alcohol"}],
+["w200206813",51.57939,21.551477,{"name":"Bar azjatycki","amenity":"fast_food","addr:street":"Tadeusza Kościuszki","addr:housenumber":"8"}]
+]

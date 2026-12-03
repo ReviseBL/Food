@@ -1,0 +1,6 @@
+[
+["n11197441052",51.983339,22.782079,{"name":"Falcon Burger","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Th 10:00-22:00; Fr-Sa 10:00-23:00; Su 12:00-22:00","phone":"+48518152495","addr:street":"Targowa","addr:housenumber":"2","outdoor_seating":"yes"}],
+["n4547843034",51.983684,22.78469,{"name":"Kawiarenka","amenity":"cafe","opening_hours":"Tu-Fr 11:00-20:00; Sa 10:00-22:00; Su 13:00-22:00","contact:phone":"+48 500 167 489","website":"http://kawiarenka-miedzyrzec.pl/glowna.html","addr:street":"Plac Jana Pawła II"}],
+["n5912383193",51.985177,22.780739,{"name":"Panorama Podlaska","amenity":"restaurant","cuisine":"pizza"}],
+["n6589200886",51.965538,22.796306,{"name":"Zacisze","amenity":"restaurant"}]
+]

@@ -1,0 +1,11 @@
+[
+["a1817588626",52.817933,20.286111,{"name":"Bursa","amenity":"fast_food","cuisine":"kebab;burger","opening_hours":"Mo-Su 10:00-22:00","phone":"+48731742608","addr:street":"Generała Józefa Bema","addr:housenumber":"1"}],
+["a600651826",52.816624,20.288871,{"name":"Bar na dołku","amenity":"bar","addr:street":"Polna","addr:housenumber":"19"}],
+["a901713690",52.819023,20.289067,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Płocka","addr:housenumber":"13A"}],
+["n2385767559",52.819389,20.262005,{"name":"Złota Rybka","amenity":"restaurant"}],
+["n3033117717",52.819017,20.287862,{"name":"Restauracja Kaktus Glinojeck","amenity":"restaurant","addr:street":"Ciechanowska","addr:housenumber":"10"}],
+["n3039557323",52.8178,20.285743,{"name":"Market Centrum Świat alkoholi","shop":"alcohol","addr:street":"Generała Józefa Bema","addr:housenumber":"4"}],
+["w300325913",52.816624,20.288871,{"name":"Bar na dołku","amenity":"bar","addr:street":"Polna","addr:housenumber":"19"}],
+["w450856845",52.819023,20.289067,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Płocka","addr:housenumber":"13A"}],
+["w908794313",52.817933,20.286111,{"name":"Bursa","amenity":"fast_food","cuisine":"kebab;burger","opening_hours":"Mo-Su 10:00-22:00","phone":"+48731742608","addr:street":"Generała Józefa Bema","addr:housenumber":"1"}]
+]

@@ -1,0 +1,9 @@
+[
+["a1612133786",49.782785,20.189253,{"name":"Skrzynka","shop":"alcohol"}],
+["a1903147052",49.782217,20.189941,{"name":"Wow! Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n13987772198",49.782724,20.18777,{"name":"Naturalne od pokoleń","amenity":"fast_food","cuisine":"regional;local","contact:phone":"+48 608 158 232; +48 600 644 532"}],
+["n14000165807",49.791149,20.170136,{"name":"RestoBar Ogień","amenity":"restaurant","phone":"+48 693759910","website":"https://www.facebook.com/RestoBarOgien#","addr:housenumber":"221","addr:place":"Pogorzany"}],
+["n5729798322",49.783529,20.188548,{"name":"Restauracja regionalna Marysia","amenity":"restaurant","craft":"brewery","opening_hours":"Mo-Fr 09:00-21:00; Sa 09:00-22:00; Su 10:00-22:00","phone":"+48183320600","addr:place":"Szczyrzyc","diet:vegetarian":"yes"}],
+["w806066893",49.782785,20.189253,{"name":"Skrzynka","shop":"alcohol"}],
+["w951573526",49.782217,20.189941,{"name":"Wow! Kebab","amenity":"fast_food","cuisine":"kebab"}]
+]

@@ -1,0 +1,8 @@
+[
+["a1507461040",51.927661,21.218849,{"name":"Smażalnia Ryb - Jak za PRL","amenity":"fast_food","cuisine":"fish;fish_and_chips","addr:housenumber":"28","addr:place":"Coniew"}],
+["a1553698654",51.926223,21.224552,{"name":"Czterdziesty Piąty Kilometr","amenity":"cafe","cuisine":"pizza;coffee_shop","opening_hours":"Sa-Su 10:00-19:00","website":"https://www.facebook.com/profile.php?id=100082279022787","addr:housenumber":"35","addr:place":"Coniew"}],
+["a767062218",51.939892,21.213093,{"name":"Grill Bar Szpruch","amenity":"restaurant","cuisine":"regional;barbecue","opening_hours":"Mo-Su 08:00-22:00","addr:housenumber":"1","addr:place":"Pęcław","outdoor_seating":"yes"}],
+["w383531109",51.939892,21.213093,{"name":"Grill Bar Szpruch","amenity":"restaurant","cuisine":"regional;barbecue","opening_hours":"Mo-Su 08:00-22:00","addr:housenumber":"1","addr:place":"Pęcław","outdoor_seating":"yes"}],
+["w753730520",51.927661,21.218849,{"name":"Smażalnia Ryb - Jak za PRL","amenity":"fast_food","cuisine":"fish;fish_and_chips","addr:housenumber":"28","addr:place":"Coniew"}],
+["w776849327",51.926223,21.224552,{"name":"Czterdziesty Piąty Kilometr","amenity":"cafe","cuisine":"pizza;coffee_shop","opening_hours":"Sa-Su 10:00-19:00","website":"https://www.facebook.com/profile.php?id=100082279022787","addr:housenumber":"35","addr:place":"Coniew"}]
+]

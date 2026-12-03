@@ -1,0 +1,12 @@
+[
+["a511390502",52.200365,20.411723,{"name":"Pizzeria Pierrot","amenity":"restaurant","cuisine":"pizza","addr:street":"Lipowa","addr:housenumber":"24"}],
+["a628404182",52.200382,20.413128,{"name":"Pizzeria Wiejska","amenity":"restaurant","cuisine":"pizza","addr:street":"Lipowa","addr:housenumber":"17"}],
+["n13078629237",52.201585,20.417939,{"name":"Am Am Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n2892155823",52.20149,20.41593,{"name":"Kebs","amenity":"fast_food","cuisine":"kebab","addr:street":"Lipowa","addr:housenumber":"1","outdoor_seating":"yes"}],
+["n2991179945",52.201577,20.418671,{"name":"Bar Orientalny Hanoi","amenity":"restaurant","cuisine":"Wietnamska","addr:street":"Torowa","addr:housenumber":"2A"}],
+["n9367161273",52.20267,20.421041,{"name":"Caffe Bar","amenity":"restaurant"}],
+["n9367161285",52.205435,20.4239,{"name":"Jubilatka","amenity":"restaurant"}],
+["n9724574525",52.20082,20.419027,{"name":"Good Chicken","amenity":"fast_food","cuisine":"chicken"}],
+["w255695251",52.200365,20.411723,{"name":"Pizzeria Pierrot","amenity":"restaurant","cuisine":"pizza","addr:street":"Lipowa","addr:housenumber":"24"}],
+["w314202091",52.200382,20.413128,{"name":"Pizzeria Wiejska","amenity":"restaurant","cuisine":"pizza","addr:street":"Lipowa","addr:housenumber":"17"}]
+]

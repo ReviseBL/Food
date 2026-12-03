@@ -1,0 +1,9 @@
+[
+["a561279122",53.173793,22.038225,{"name":"Kebab u Matteo","amenity":"fast_food","cuisine":"kebab","phone":"+48 734 145 690","website":"https://www.facebook.com/profile.php?id=100067985478763","addr:street":"Studencka","addr:housenumber":"6"}],
+["a561750830",53.174872,22.038704,{"name":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0B075-lomza-ul-studencka-1/","addr:street":"Studencka","addr:housenumber":"1"}],
+["n2849193082",53.172329,22.021188,{"name":"Fadom","amenity":"restaurant"}],
+["n2907870302",53.186377,22.043489,{"name":"Retro","amenity":"restaurant","website":"https://www.retro.lomza.pl/"}],
+["n6913614629",53.177646,22.041411,{"name":"Pizzeria Sawana","amenity":"restaurant","cuisine":"pizza","addr:street":"Browarna","addr:housenumber":"4"}],
+["w280639561",53.173793,22.038225,{"name":"Kebab u Matteo","amenity":"fast_food","cuisine":"kebab","phone":"+48 734 145 690","website":"https://www.facebook.com/profile.php?id=100067985478763","addr:street":"Studencka","addr:housenumber":"6"}],
+["w280875415",53.174872,22.038704,{"name":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0B075-lomza-ul-studencka-1/","addr:street":"Studencka","addr:housenumber":"1"}]
+]

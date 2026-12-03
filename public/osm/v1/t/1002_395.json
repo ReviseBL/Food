@@ -1,0 +1,9 @@
+[
+["a265248574",50.114952,19.788612,{"name":"Grube Ryby","amenity":"restaurant","opening_hours":"Tu-Su 12:00-22:00","addr:street":"Śląska","addr:housenumber":"57a"}],
+["a443061562",50.115192,19.75571,{"name":"Restauracja \"Kochanów\"","amenity":"restaurant","cuisine":"regional;polish","opening_hours":"Mo,Su 12:00-22:00; Tu-Sa 11:00-22:00","phone":"+48 505 003 468;+48 12 285 37 97","website":"http://www.kochanow.pl/pl/restauracja","addr:street":"Lubomirskich","addr:housenumber":"61"}],
+["a645142662",50.115089,19.795212,{"name":"Pizza Paolo","amenity":"restaurant","cuisine":"pizza","phone":"+48 888 34 35 35","mobile":"+48 536 987 654","website":"https://www.pizzapaolo.pl/","addr:street":"Śląska","addr:housenumber":"45"}],
+["n4003074608",50.115161,19.795001,{"name":"Life Resto&Pub","amenity":"restaurant","cuisine":"pizza","phone":"+48 796 988 829","addr:street":"Śląska","addr:housenumber":"47"}],
+["w132624287",50.114952,19.788612,{"name":"Grube Ryby","amenity":"restaurant","opening_hours":"Tu-Su 12:00-22:00","addr:street":"Śląska","addr:housenumber":"57a"}],
+["w221530781",50.115192,19.75571,{"name":"Restauracja \"Kochanów\"","amenity":"restaurant","cuisine":"regional;polish","opening_hours":"Mo,Su 12:00-22:00; Tu-Sa 11:00-22:00","phone":"+48 505 003 468;+48 12 285 37 97","website":"http://www.kochanow.pl/pl/restauracja","addr:street":"Lubomirskich","addr:housenumber":"61"}],
+["w322571331",50.115089,19.795212,{"name":"Pizza Paolo","amenity":"restaurant","cuisine":"pizza","phone":"+48 888 34 35 35","mobile":"+48 536 987 654","website":"https://www.pizzapaolo.pl/","addr:street":"Śląska","addr:housenumber":"45"}]
+]

@@ -1,0 +1,8 @@
+[
+["a1707474170",52.199078,20.583265,{"name":"Restauracja Pod Lwami","name:en":"Restaurant Pod Lions","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Su 08:00-21:00","addr:street":"Sochaczewska","addr:housenumber":"107"}],
+["a417390910",52.199406,20.562553,{"name":"Łowisko Wędkarskie Piorunów","amenity":"fast_food","cuisine":"regional","opening_hours":"Mo-Su 09:00-21:00","website":"https://lowisko.com.pl/"}],
+["n11379629789",52.182453,20.561575,{"name":"The Shark Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n5814708212",52.18213,20.558858,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0B038-bieniewice-ul-mila-2b/"}],
+["w208695455",52.199406,20.562553,{"name":"Łowisko Wędkarskie Piorunów","amenity":"fast_food","cuisine":"regional","opening_hours":"Mo-Su 09:00-21:00","website":"https://lowisko.com.pl/"}],
+["w853737085",52.199078,20.583265,{"name":"Restauracja Pod Lwami","name:en":"Restaurant Pod Lions","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Su 08:00-21:00","addr:street":"Sochaczewska","addr:housenumber":"107"}]
+]

@@ -1,0 +1,9 @@
+[
+["a2452877076",50.852663,20.81963,{"name":"Pewna Kura","amenity":"restaurant","cuisine":"burger;chicken;kebab","phone":"+48 726 019 214","website":"https://www.pewnakura.pl","addr:street":"Targowa","addr:housenumber":"181"}],
+["a703316792",50.876094,20.843517,{"name":"Pizzeria Imperio","amenity":"fast_food","cuisine":"pizza","opening_hours":"Mo-Sa 12:00-22:00; Su 13:00-22:00","mobile":"+48 728 501 192","addr:housenumber":"26D","addr:place":"Krajno-Parcele"}],
+["n11805443266",50.852431,20.824925,{"name":"Bar Danusia","amenity":"fast_food","opening_hours":"Mo-Fr 10:00-18:00","phone":"+48 41 302 30 79"}],
+["n11805533384",50.861287,20.830048,{"name":"Świeże Ryby z Mazur","amenity":"fast_food","cuisine":"fish;fish_and_chips","opening_hours":"Mo-Th 12:00-18:00; Fr-Su 11:00-18:00","mobile":"+48 575 603 800"}],
+["n12861449931",50.880049,20.803235,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID0C193-beczkow-ul-jana-pawla-ii-8/"}],
+["w1226438538",50.852663,20.81963,{"name":"Pewna Kura","amenity":"restaurant","cuisine":"burger;chicken;kebab","phone":"+48 726 019 214","website":"https://www.pewnakura.pl","addr:street":"Targowa","addr:housenumber":"181"}],
+["w351658396",50.876094,20.843517,{"name":"Pizzeria Imperio","amenity":"fast_food","cuisine":"pizza","opening_hours":"Mo-Sa 12:00-22:00; Su 13:00-22:00","mobile":"+48 728 501 192","addr:housenumber":"26D","addr:place":"Krajno-Parcele"}]
+]

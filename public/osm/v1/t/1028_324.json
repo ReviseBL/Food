@@ -1,0 +1,20 @@
+[
+["a1073493354",51.400688,16.20637,{"name":"Da Grasso","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th 11:00-22:00, Fr-Sa 11:00-24:00, Su 12:00-22:00","addr:street":"Michała Drzymały","addr:housenumber":"1a"}],
+["a1840627974",51.406545,16.206414,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Adama Mickiewicza","addr:housenumber":"11A"}],
+["a680671330",51.400902,16.204942,{"name":"Ekushe Kebab","amenity":"restaurant","cuisine":"kebab","opening_hours":"24/7","addr:street":"Władysława Broniewskiego","addr:housenumber":"3"}],
+["n10887598611",51.405336,16.218858,{"name":"Kebab Małomice","amenity":"fast_food","cuisine":"kebab"}],
+["n13295461050",51.401802,16.203934,{"name":"Bar Krupnik","amenity":"restaurant"}],
+["n13295461060",51.401112,16.200702,{"name":"Świat Pierogów","amenity":"restaurant"}],
+["n2147945883",51.403281,16.21171,{"name":"Baruś","amenity":"restaurant"}],
+["n3282717402",51.400665,16.206383,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n3659307035",51.404468,16.200662,{"name":"Hit Fit","amenity":"restaurant"}],
+["n5874440183",51.400579,16.222229,{"name":"Tequila","shop":"alcohol","addr:street":"Adama Mickiewicza","addr:housenumber":"102A"}],
+["n5874440184",51.403679,16.208633,{"name":"Pan Cogito","amenity":"restaurant","addr:street":"Armii Krajowej","addr:housenumber":"33A"}],
+["n5874440387",51.402662,16.207748,{"name":"Coolturka Pub","amenity":"pub","addr:street":"Armii Krajowej","addr:housenumber":"29"}],
+["n7552591585",51.402894,16.206795,{"name":"Cairo Kebab","amenity":"fast_food"}],
+["n8546256117",51.403865,16.2077,{"name":"Kopalnia Alkoholi","shop":"alcohol"}],
+["n8978545977",51.40226,16.200915,{"name":"Bejrut","amenity":"fast_food","cuisine":"kebab;lebanese"}],
+["w340335665",51.400902,16.204942,{"name":"Ekushe Kebab","amenity":"restaurant","cuisine":"kebab","opening_hours":"24/7","addr:street":"Władysława Broniewskiego","addr:housenumber":"3"}],
+["w536746677",51.400688,16.20637,{"name":"Da Grasso","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th 11:00-22:00, Fr-Sa 11:00-24:00, Su 12:00-22:00","addr:street":"Michała Drzymały","addr:housenumber":"1a"}],
+["w920313987",51.406545,16.206414,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Adama Mickiewicza","addr:housenumber":"11A"}]
+]

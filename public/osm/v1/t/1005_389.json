@@ -1,0 +1,11 @@
+[
+["a2251486812",50.26723,19.459455,{"name":"Miejsce","amenity":"restaurant"}],
+["a622559134",50.260731,19.466424,{"name":"Lodziarnia Karolczyk","amenity":"cafe","cuisine":"ice_cream","addr:street":"Parkowa","addr:housenumber":"18"}],
+["n12113946903",50.26503,19.460596,{"name":"Kebab Dawka Smaku","amenity":"fast_food","cuisine":"turkish"}],
+["n14246847840",50.265896,19.46194,{"name":"Uczta u Sióstr","amenity":"restaurant","mobile":"+48 789 049 772"}],
+["n2458199267",50.294027,19.475518,{"name":"Ristorante Sorrento","amenity":"restaurant","cuisine":"italian;pizza;greek;regional"}],
+["n3168606638",50.265551,19.460511,{"name":"Ambrozja","amenity":"fast_food","cuisine":"pizza","opening_hours":"Mo-Th 11:00-22:00, Fr-Sa 11:00-23:00, Su 14:00-22:00","addr:street":"Zwycięstwa","addr:housenumber":"1"}],
+["n4771398058",50.262856,19.457577,{"name":"Pizza Klub","amenity":"restaurant","cuisine":"regional;italian","opening_hours":"Tu-Su 12:00-22:00","phone":"+48 32 646 44 44","website":"https://pizzaklub.com.pl/","outdoor_seating":"yes"}],
+["w1125743406",50.26723,19.459455,{"name":"Miejsce","amenity":"restaurant"}],
+["w311279567",50.260731,19.466424,{"name":"Lodziarnia Karolczyk","amenity":"cafe","cuisine":"ice_cream","addr:street":"Parkowa","addr:housenumber":"18"}]
+]

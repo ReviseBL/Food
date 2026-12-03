@@ -1,0 +1,7 @@
+[
+["n12175151089",50.35156,18.71338,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n3148804651",50.370346,18.743475,{"name":"KFC","brand":"KFC","operator":"AmRest","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 07:00-23:00","addr:housenumber":"42-672","addr:place":"Wieszowa"}],
+["n4335349246",50.372067,18.741018,{"name":"KFC","brand":"KFC","operator":"AmRest","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 07:00-00:00","addr:housenumber":"42-672","addr:place":"Wieszowa"}],
+["n5156908022",50.395327,18.707376,{"name":"Dolium Vini","shop":"alcohol","opening_hours":"Mo,Tu,Su off; We-Fr 11:00-17:00; Sa 10:00-13:00","phone":"+48 603 617 525","website":"https://winozbeczki.pl/","alcohol":"wine"}],
+["n5268017019",50.367211,18.718695,{"name":"Bar Rozdroże","amenity":"bar","addr:street":"Mikulczycka","outdoor_seating":"yes"}]
+]

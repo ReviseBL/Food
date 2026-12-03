@@ -1,0 +1,12 @@
+[
+["a1592976230",51.576675,18.28543,{"name":"Zielony Dworek","amenity":"restaurant"}],
+["a476665114",51.598607,18.263036,{"name":"Za Dworem","amenity":"restaurant","cuisine":"polish","addr:street":"Ks. Józefa Kurzawy","addr:housenumber":"9"}],
+["a476665116",51.598205,18.259838,{"name":"Tornado","amenity":"restaurant","cuisine":"international","addr:street":"Ks. Józefa Kurzawy","addr:housenumber":"5A"}],
+["a832948770",51.597558,18.259561,{"name":"Leśny Dwór","amenity":"restaurant","cuisine":"international","addr:street":"Ks. Józefa Kurzawy","addr:housenumber":"10"}],
+["a832948822",51.597532,18.258185,{"name":"U Nesski","amenity":"cafe","addr:street":"Handlowa","addr:housenumber":"4"}],
+["w238332557",51.598607,18.263036,{"name":"Za Dworem","amenity":"restaurant","cuisine":"polish","addr:street":"Ks. Józefa Kurzawy","addr:housenumber":"9"}],
+["w238332558",51.598205,18.259838,{"name":"Tornado","amenity":"restaurant","cuisine":"international","addr:street":"Ks. Józefa Kurzawy","addr:housenumber":"5A"}],
+["w416474385",51.597558,18.259561,{"name":"Leśny Dwór","amenity":"restaurant","cuisine":"international","addr:street":"Ks. Józefa Kurzawy","addr:housenumber":"10"}],
+["w416474411",51.597532,18.258185,{"name":"U Nesski","amenity":"cafe","addr:street":"Handlowa","addr:housenumber":"4"}],
+["w796488115",51.576675,18.28543,{"name":"Zielony Dworek","amenity":"restaurant"}]
+]

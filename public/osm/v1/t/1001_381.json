@@ -1,0 +1,10 @@
+[
+["n13590763171",50.084268,19.084295,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00","website":"https://www.zabka.pl/","addr:street":"Chemików","addr:housenumber":"34"}],
+["n13645992032",50.088939,19.09119,{"name":"Istanbul Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 11:00-23:00; Su 13:00-22:00","phone":"+48 579 179 062","addr:street":"Chemików","addr:housenumber":"5"}],
+["n2219447580",50.093607,19.092348,{"name":"Maldor","amenity":"cafe"}],
+["n2219447582",50.093498,19.092541,{"name":"Pub Piwnica","amenity":"pub"}],
+["n3666527763",50.089422,19.092727,{"name":"Stylowa","amenity":"restaurant","opening_hours":"Mo-Sa 10:00-22:00; Su 12:00-22:00","phone":"+48 504 464 566","website":"https://www.stylowa.pl/","addr:street":"Plac Świętego Walentego","addr:housenumber":"2"}],
+["n6506585269",50.093011,19.091139,{"name":"Piwiarnia Warki","amenity":"pub","opening_hours":"Mo-Th 14:30-23:00; Fr 14:30-01:00, Sa 12:00-01:00, Su 12:00-00:00","outdoor_seating":"yes"}],
+["n6506591929",50.092863,19.091533,{"name":"Caffe Domino","amenity":"cafe","opening_hours":"Mo-Sa 10:00-18:00; Su 11:00-19:00"}],
+["n6746171185",50.087938,19.075881,{"name":"Browar Hajer","craft":"brewery"}]
+]

@@ -1,0 +1,23 @@
+[
+["a530168838",53.539451,14.544782,{"name":"Huong Sen","amenity":"fast_food","cuisine":"chinese;vietnamese","opening_hours":"Mo-Sa 10:00-22:00; Su 11:00-21:00","phone":"+48918875442;+48519575069"}],
+["a612885604",53.530772,14.538704,{"name":"Karczma Jana","amenity":"restaurant","cuisine":"polish","opening_hours":"12:00-19:00","addr:housenumber":"12C","addr:place":"Siedlice"}],
+["n13085553807",53.54292,14.545365,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0F238-police-ul-wspolna-16-lok-u1/"}],
+["n1773581695",53.538976,14.54695,{"name":"Tosty","amenity":"fast_food"}],
+["n1773586062",53.539132,14.547044,{"name":"M&M Sezer","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 09:00-24:00, Su 10:00-22:00"}],
+["n2707314007",53.539976,14.546352,{"name":"Pizzeria Corleone","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 11:00-23:00","phone":"+48913175988","website":"http://www.corleonepolice.pl/"}],
+["n2707358635",53.540539,14.548487,{"name":"Bistro \"Klimat\"","amenity":"fast_food","opening_hours":"Mo-Sa 09:00-18:00; Su 11:00-18:00"}],
+["n2707788643",53.540916,14.545124,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID02257-police-ul-grota-roweckiego-5-5/"}],
+["n2815508939",53.541435,14.539643,{"name":"Weranda","amenity":"restaurant","cuisine":"fish;grill;fish_and_chips;polish","addr:street":"Stefana Roweckiego","addr:housenumber":"42"}],
+["n4246753308",53.541569,14.549107,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID04920-police-wyszynskiego-1b/"}],
+["n4926220452",53.540887,14.545288,{"name":"Cafe Venezia","amenity":"cafe"}],
+["n4988787037",53.53952,14.545792,{"name":"Pasztecik","amenity":"fast_food"}],
+["n4992964962",53.540269,14.539711,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0A142-police-ul-26-kwietnia-7/"}],
+["n5160401165",53.539612,14.539283,{"name":"Hello Monopol","shop":"alcohol","opening_hours":"24/7"}],
+["n5202177074",53.539719,14.540403,{"name":"Azymut","shop":"alcohol"}],
+["n5980870288",53.53952,14.54635,{"name":"Szaszłykarnia","amenity":"fast_food","cuisine":"grill","addr:street":"Kardynała Stefana Wyszyńskiego"}],
+["n5981092801",53.539352,14.547479,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID09604-police-ul-wyszynskiego-13/"}],
+["n6117247727",53.539513,14.545992,{"name":"Kebab Sultan","amenity":"fast_food"}],
+["n6535597550",53.539604,14.53947,{"name":"Barszczyk","amenity":"fast_food"}],
+["w265084419",53.539451,14.544782,{"name":"Huong Sen","amenity":"fast_food","cuisine":"chinese;vietnamese","opening_hours":"Mo-Sa 10:00-22:00; Su 11:00-21:00","phone":"+48918875442;+48519575069"}],
+["w306442802",53.530772,14.538704,{"name":"Karczma Jana","amenity":"restaurant","cuisine":"polish","opening_hours":"12:00-19:00","addr:housenumber":"12C","addr:place":"Siedlice"}]
+]

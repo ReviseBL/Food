@@ -1,0 +1,7 @@
+[
+["a1000887190",49.668678,19.107767,{"name":"Przystanek Brzozowa","amenity":"pub","addr:street":"Rodzinna","addr:housenumber":"4","outdoor_seating":"yes"}],
+["a1403570704",49.667226,19.101966,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","addr:street":"Brzeziny","addr:housenumber":"120"}],
+["n4717734113",49.671416,19.129418,{"name":"Domowe Smaki","amenity":"restaurant","cuisine":"polish"}],
+["w500443595",49.668678,19.107767,{"name":"Przystanek Brzozowa","amenity":"pub","addr:street":"Rodzinna","addr:housenumber":"4","outdoor_seating":"yes"}],
+["w701785352",49.667226,19.101966,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","addr:street":"Brzeziny","addr:housenumber":"120"}]
+]

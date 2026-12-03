@@ -1,0 +1,7 @@
+[
+["n14295799349",52.462807,17.168736,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n4917539715",52.457596,17.180259,{"name":"Siedem Drzew","amenity":"restaurant","cuisine":"regional","phone":"+48 537 025 974","website":"https://www.siedemdrzew.pl/"}],
+["n5792110654",52.468465,17.1729,{"name":"Golonkowo Biskupice","amenity":"restaurant","cuisine":"polish","opening_hours":"10:00-20:00","phone":"+48 570 899 889","website":"http://www.golonkowo.com","addr:street":"Mieszka I","addr:housenumber":"1"}],
+["n9741304625",52.460834,17.175933,{"name":"Pod Strzechą","amenity":"cafe","opening_hours":"Mo-Fr 05:00-19:00; Sa 06:00-19:00; Su 08:00-19:00","outdoor_seating":"yes"}],
+["n9741304627",52.460875,17.175856,{"name":"Piek&Drive","amenity":"fast_food","cuisine":"burger;pizza","opening_hours":"Mo-Fr 05:00-19:00; Sa 06:00-19:00; Su 08:00-19:00"}]
+]

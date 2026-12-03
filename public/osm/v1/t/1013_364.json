@@ -1,0 +1,11 @@
+[
+["a866250228",50.679779,18.221026,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Juliusza Słowackiego","addr:housenumber":"6c"}],
+["a866250366",50.683244,18.212333,{"name":"Pizzeria Alibaba","amenity":"restaurant","cuisine":"pizza","addr:street":"8 Marca","addr:housenumber":"7","outdoor_seating":"yes"}],
+["n11132293028",50.679639,18.215839,{"name":"Pizzeria Lawendowe WOW","amenity":"restaurant","cuisine":"italian","opening_hours":"Mo-Th,Su 14:00-21:00; Fr-Sa 14:00-22:00; PH unknown","phone":"+48 799 466 279","website":"https://m.facebook.com/lawendowewow?wtsid=rdr_0nM5AYmhph7xvOdzP&_rdr","outdoor_seating":"yes"}],
+["n14094193325",50.676519,18.219789,{"name":"Promil","shop":"beverages","opening_hours":"Mo-Sa 09:00-23:00; Su 12:00-22:00"}],
+["n5688863940",50.670722,18.248723,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00"}],
+["n5690804947",50.669506,18.248165,{"name":"Bar Krasieńka","amenity":"pub","opening_hours":"Mo-Su 00:00-01:00; 10:00-00:00"}],
+["n5871159306",50.669959,18.248655,{"name":"U Lidii Schroll","amenity":"restaurant"}],
+["w433125114",50.679779,18.221026,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Juliusza Słowackiego","addr:housenumber":"6c"}],
+["w433125183",50.683244,18.212333,{"name":"Pizzeria Alibaba","amenity":"restaurant","cuisine":"pizza","addr:street":"8 Marca","addr:housenumber":"7","outdoor_seating":"yes"}]
+]

@@ -1,0 +1,7 @@
+[
+["n12090248812",54.207655,16.225333,{"name":"Cafe Chełmska","amenity":"cafe","outdoor_seating":"yes"}],
+["n13647513576",54.211651,16.203622,{"name":"Pierogarnia V&O","amenity":"fast_food","cuisine":"polish;regional;pierogi;dumplings","opening_hours":"Mo-Fr 09:00-17:00","phone":"+48 786 995 398","website":"https://pierogikoszalin.pl/","addr:street":"Księdza Bolesława Domańskiego","addr:housenumber":"1","diet:vegetarian":"yes","outdoor_seating":"no"}],
+["n5477495001",54.208988,16.203411,{"name":"Bar Familijny","amenity":"restaurant","opening_hours":"Mo-Fr 10:00-18:00"}],
+["n8189811582",54.210792,16.203474,{"name":"Tymianek","amenity":"restaurant","opening_hours":"Tu-Th 12:00-20:00; Fr 13:00-22:00; Sa 13:00-22:00; Su 13:00-22:00","phone":"+48 881 425 252","website":"https://www.facebook.com/tymianek.koszalin"}],
+["n9847478452",54.208444,16.203124,{"name":"Dim Sum Północ","amenity":"restaurant","opening_hours":"Su-Th 11:00-21:00; Fr,Sa 11:00-22:00"}]
+]

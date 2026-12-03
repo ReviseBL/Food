@@ -1,0 +1,11 @@
+[
+["a1218205434",51.344364,14.963542,{"name":"Gasthof Zur Neiße Aue","amenity":"restaurant","website":"https://www.gasthof-neisseaue.de"}],
+["a259601228",51.334743,14.9693,{"name":"Preussischer Hof","amenity":"restaurant","phone":"+49 35891 35337","addr:street":"Marktplatz","addr:housenumber":"15"}],
+["a354260086",51.336591,14.975413,{"name":"Martins Küche","operator":"St. Martin Küchen- und Servicebetriebe GmbH","amenity":"fast_food","website":"https://www.st-martin-kuechenbetriebe.de","addr:street":"Mühlgasse","addr:housenumber":"39","access":"yes"}],
+["n13260180473",51.33464,14.969435,{"name":"FAHR BAR","amenity":"cafe","opening_hours":"We-Su 13:00-18:00","addr:street":"Marktplatz","addr:housenumber":"13","outdoor_seating":"yes"}],
+["n1431338441",51.334777,14.969839,{"name":"Bella Italiana","amenity":"restaurant","cuisine":"pizza;steak_house;ice_cream","opening_hours":"Mo-Sa 11:00-22:00; Su,PH 11:30-22:00","contact:phone":"+49 35891 35145","contact:mobile":"+49 1632 390371","contact:website":"https://www.bella-italiana.de","addr:street":"Marktplatz","addr:housenumber":"1","outdoor_seating":"yes"}],
+["n1877306695",51.335158,14.969294,{"name":"Café Central","amenity":"restaurant","opening_hours":"We-Sa 17:00-22:00; Su,PH 11:00-22:00","addr:street":"Marktplatz","addr:housenumber":"21"}],
+["w129800614",51.334743,14.9693,{"name":"Preussischer Hof","amenity":"restaurant","phone":"+49 35891 35337","addr:street":"Marktplatz","addr:housenumber":"15"}],
+["w177130043",51.336591,14.975413,{"name":"Martins Küche","operator":"St. Martin Küchen- und Servicebetriebe GmbH","amenity":"fast_food","website":"https://www.st-martin-kuechenbetriebe.de","addr:street":"Mühlgasse","addr:housenumber":"39","access":"yes"}],
+["w609102717",51.344364,14.963542,{"name":"Gasthof Zur Neiße Aue","amenity":"restaurant","website":"https://www.gasthof-neisseaue.de"}]
+]

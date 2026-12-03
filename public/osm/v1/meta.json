@@ -1,0 +1,26 @@
+{
+  "source": "OpenStreetMap (Geofabrik extract: Poland)",
+  "sourceDate": "2026-12-03",
+  "generated": "2026-12-03T21:37Z",
+  "places": 64931,
+  "tiles": 5306,
+  "byType": {
+    "restaurant": 25584,
+    "fast_food": 14100,
+    "shop=convenience": 10570,
+    "cafe": 6088,
+    "shop=alcohol": 2428,
+    "pub": 2142,
+    "bar": 2082,
+    "nightclub": 672,
+    "shop=wine": 355,
+    "food_court": 257,
+    "biergarten": 245,
+    "shop=brewery": 154,
+    "shop=beverages": 106,
+    "shop=winery": 86,
+    "shop=supermarket": 59,
+    "shop=deli": 2,
+    "wine_bar": 1
+  }
+}

@@ -1,0 +1,17 @@
+[
+["n10697891396",50.142783,18.774153,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n10697891397",50.144085,18.776109,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n10699103002",50.107771,18.760377,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n10699440193",50.145453,18.777251,{"name":"Ersu Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n10699440194",50.14265,18.775335,{"name":"Red Chili Kebab Orzesze","amenity":"fast_food","cuisine":"kebab"}],
+["n10699440195",50.131887,18.785827,{"name":"Karczma przy Kominku","amenity":"fast_food","cuisine":"burger"}],
+["n10699440196",50.136483,18.76074,{"name":"Bistro na Luzie","amenity":"restaurant"}],
+["n10699440197",50.132043,18.764353,{"name":"CIMARON Restauracja I Catering","amenity":"restaurant"}],
+["n10699487105",50.107213,18.760115,{"name":"Pizzeria Bravissima","amenity":"restaurant","cuisine":"pizza"}],
+["n12211753037",50.144553,18.776013,{"name":"Pizzeria Habanero","amenity":"restaurant","cuisine":"pizza;italian","opening_hours":"Mo off; Tu-Th 13:00-21:00; Fr-Sa 13:00-22:00; Su 13:00-21:00","phone":"+48 660 220 229","addr:street":"Świętego Wawrzyńca","addr:housenumber":"1","outdoor_seating":"no"}],
+["n12714323307",50.111648,18.796073,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n2096173875",50.127015,18.799785,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"07:00-19:00","addr:street":"Mikołowska","addr:housenumber":"205"}],
+["n2096193686",50.136989,18.763661,{"name":"Gagalon","shop":"alcohol"}],
+["n5298308485",50.145034,18.776557,{"name":"Restauracja Amaro","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo off; Tu-Sa 12:00-20:00; Su 11:00-20:00","phone":"+48 32 221 38 50","mobile":"+48 510 150 807","website":"https://restauracjaamaro.pl/","addr:street":"Świętego Wawrzyńca","addr:housenumber":"11","outdoor_seating":"yes"}],
+["n8690148310",50.107537,18.797179,{"name":"Gusto Silesia","amenity":"restaurant","cuisine":"regional;pizza","phone":"+48501812456; +48501812436","website":"https://gustosilesia.pl/","addr:street":"Damrota","addr:housenumber":"25"}]
+]

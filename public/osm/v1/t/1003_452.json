@@ -1,0 +1,9 @@
+[
+["a854742392",50.171582,22.610088,{"name":"Oficyna Dworska","amenity":"restaurant","addr:street":"Tadeusza Kościuszki","addr:housenumber":"24B"}],
+["n12551326536",50.176307,22.610903,{"name":"Bianco","amenity":"restaurant","cuisine":"pizza","phone":"+48 792 734 863"}],
+["n4582020278",50.175384,22.608981,{"name":"Pizzeria Rukola","amenity":"fast_food","cuisine":"pizza"}],
+["n4582020470",50.178212,22.609039,{"name":"Avocado","amenity":"fast_food","cuisine":"pizza"}],
+["n4582020472",50.178815,22.608641,{"name":"Leśne Runo","amenity":"restaurant"}],
+["n4582020640",50.17724,22.609603,{"name":"Bar pod Kasztanem","amenity":"bar","outdoor_seating":"yes"}],
+["w427371196",50.171582,22.610088,{"name":"Oficyna Dworska","amenity":"restaurant","addr:street":"Tadeusza Kościuszki","addr:housenumber":"24B"}]
+]

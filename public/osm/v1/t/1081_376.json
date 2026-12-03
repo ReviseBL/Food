@@ -1,0 +1,13 @@
+[
+["a1398261676",54.051129,18.811701,{"name":"Gościniec nad Wisłą","amenity":"restaurant","cuisine":"regional","addr:street":"Makowa","addr:housenumber":"7","outdoor_seating":"yes"}],
+["n10716539155",54.087042,18.800513,{"name":"World Kebab 24h","amenity":"fast_food","cuisine":"kebab","addr:street":"Plac Generała Józefa Hallera","addr:housenumber":"9"}],
+["n10951307960",54.076703,18.800489,{"name":"Borys","shop":"alcohol","opening_hours":"Mo-Sa 08:00-23:00; Su 10:00-21:00","addr:street":"Czyżykowska","addr:housenumber":"67"}],
+["n10951307962",54.076739,18.800677,{"name":"Kormoran","amenity":"restaurant","opening_hours":"Mo 12:00-18:00; Tu-Th,Su 12:00-20:00; Fr-Sa 12:00-22:00","addr:street":"Czyżykowska","addr:housenumber":"67"}],
+["n11378444174",54.087482,18.800448,{"name":"Parasolka","amenity":"fast_food","cuisine":"pizza","opening_hours":"Mo-Sa 12:00-21:00; Su 13:00-20:00","phone":"+48 58 532 02 95","website":"https://pizzeriaparasolka.com/"}],
+["n11945920015",54.078001,18.804248,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0A755-tczew-ul-konarskiego-7/"}],
+["n2473469118",54.07711,18.80034,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID04169-tczew-czyzykowska-68-lok-9/","addr:street":"Czyżykowska","addr:housenumber":"68"}],
+["n5265567419",54.089117,18.802577,{"name":"Mała Czarna","amenity":"cafe","cuisine":"coffee_shop","opening_hours":"Mo off; Tu-Th,Su 12:00-19:00; Fr-Sa 12:00-20:00","addr:street":"Żeglarska","addr:housenumber":"4","outdoor_seating":"yes"}],
+["n6245574218",54.08865,18.803513,{"name":"Restauracja Vela","amenity":"restaurant","cuisine":"pizza;polish;seafood;salad;pasta;international;burger","opening_hours":"12:00-22:00","phone":"+48 575 344 355","website":"https://velatczew.pl","addr:street":"Żeglarska","addr:housenumber":"3","outdoor_seating":"yes"}],
+["n9907652781",54.088861,18.802716,{"name":"Oshi Sushi","amenity":"restaurant","cuisine":"sushi","opening_hours":"Mo-Tu off; We-Su 12:00-20:00"}],
+["w699130838",54.051129,18.811701,{"name":"Gościniec nad Wisłą","amenity":"restaurant","cuisine":"regional","addr:street":"Makowa","addr:housenumber":"7","outdoor_seating":"yes"}]
+]

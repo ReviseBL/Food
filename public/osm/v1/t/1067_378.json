@@ -1,0 +1,6 @@
+[
+["a403631262",53.389445,18.935437,{"name":"Grota","amenity":"restaurant","phone":"+48 507 524 652","addr:street":"Ludwika Waryńskiego","addr:housenumber":"23","outdoor_seating":"yes"}],
+["n10012908011",53.384949,18.937021,{"name":"Żabka","brand":"Żabka","operator":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","addr:street":"Plac Towarzystwa Jaszczurczego","addr:housenumber":"6"}],
+["n12072084314",53.393001,18.934925,{"name":"Bafra Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo off; Tu-Sa 12:00-21:00; Su 13:00-20:00","phone":"+48 576 943 07","outdoor_seating":"yes"}],
+["w201815631",53.389445,18.935437,{"name":"Grota","amenity":"restaurant","phone":"+48 507 524 652","addr:street":"Ludwika Waryńskiego","addr:housenumber":"23","outdoor_seating":"yes"}]
+]

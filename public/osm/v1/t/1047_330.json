@@ -1,0 +1,22 @@
+[
+["a352148790",52.355105,16.518722,{"name":"Parkowa","amenity":"restaurant","cuisine":"regional"}],
+["n10082749183",52.35162,16.520302,{"name":"Nova Trattoria","amenity":"restaurant"}],
+["n10082749215",52.353101,16.520196,{"name":"Bafra","amenity":"fast_food","cuisine":"kebab"}],
+["n10082751118",52.354618,16.519715,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID06870-buk-ul-dworcowa-13/"}],
+["n11822504778",52.357537,16.51604,{"name":"Dersim Kebab","amenity":"fast_food","cuisine":"kebab","addr:street":"Plac Przemysława","addr:housenumber":"11"}],
+["n12197332186",52.357087,16.518047,{"name":"Zielona Budka","amenity":"restaurant"}],
+["n12197370826",52.355505,16.523675,{"name":"Fun Food","amenity":"fast_food","cuisine":"kebab"}],
+["n1224909966",52.350292,16.511977,{"name":"Melodia","amenity":"restaurant","phone":"+48 61 8140 899; +48 508 258 138","website":"https://www.melodia-buk.pl/"}],
+["n1224909971",52.352425,16.519674,{"name":"Błogosfera","amenity":"restaurant","cuisine":"regional","website":"http://www.pokusa.eu/kontakt.html","microbrewery":"yes"}],
+["n1224918936",52.358043,16.521702,{"name":"Gielnik","shop":"beverages"}],
+["n1233601152",52.353199,16.523267,{"name":"Restauracja Czeski FLAKI","amenity":"restaurant","cuisine":"regional"}],
+["n1246288932",52.357473,16.519141,{"name":"Cafe reSzka","amenity":"cafe"}],
+["n12828327525",52.357647,16.515598,{"name":"Doris","shop":"alcohol","addr:street":"Bohaterów Bukowskich","addr:housenumber":"12"}],
+["n14317937746",52.351182,16.521493,{"name":"Beefbus","amenity":"fast_food","cuisine":"burger"}],
+["n4594950009",52.35755,16.517304,{"name":"ENJOY Doner Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n5483889245",52.352108,16.520325,{"name":"eSencja","shop":"alcohol"}],
+["n6296309890",52.357117,16.518283,{"name":"Żabka","shop":"convenience","opening_hours":"06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID00443-buk-ul-poznanska-6/"}],
+["n909431156",52.357222,16.520887,{"name":"Pizza Place Buk","amenity":"restaurant","cuisine":"pizza","opening_hours":"Su-Fr 12:00-22:00; Sa 12:00-23:00","phone":"+48577673773","website":"https://pizzaplace.pl","addr:street":"Plac Stanisława Reszki","addr:housenumber":"23"}],
+["n937001509",52.357274,16.519322,{"name":"Pijalnia Piwa FISKAZ","amenity":"bar"}],
+["w176074395",52.355105,16.518722,{"name":"Parkowa","amenity":"restaurant","cuisine":"regional"}]
+]

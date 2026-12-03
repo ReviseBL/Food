@@ -1,0 +1,15 @@
+[
+["a340955620",51.862686,16.573006,{"name":"KFC","brand":"KFC","operator":"AmRest","amenity":"fast_food","cuisine":"chicken","website":"https://kfc.pl/","addr:street":"Poznańska"}],
+["a478018392",51.865125,16.583785,{"name":"Restauracja Rozmaryn","amenity":"restaurant","phone":"+48668638211","website":"http://www.restauracjarozmaryn.pl/","addr:street":"Gronowska","addr:housenumber":"41"}],
+["a737196588",51.894805,16.568288,{"name":"Karczma u Jady","amenity":"restaurant","cuisine":"regional","website":"https://www.ujady.pl/","addr:housenumber":"2a","addr:place":"Klonówiec"}],
+["n2317404196",51.850173,16.561286,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Stefana Okrzei"}],
+["n2385650304",51.867164,16.582714,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Władysława Jagiełły","addr:housenumber":"8"}],
+["n4577265012",51.862997,16.574067,{"name":"Restauracja Trasowa","amenity":"restaurant"}],
+["n4585424379",51.866913,16.582802,{"name":"Pizzeria MAFIA","amenity":"restaurant","cuisine":"pizza"}],
+["n5073800102",51.865985,16.575018,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Barbary Jeziorkowskiej"}],
+["n5160923221",51.858005,16.576342,{"name":"Sajgon","amenity":"fast_food","cuisine":"chinese;vietnamese","opening_hours":"Mo-Sa 10:00-20:00","addr:street":"Gabriela Narutowicza","addr:housenumber":"143"}],
+["n5713729614",51.855656,16.578282,{"name":"Dzika Buda","amenity":"fast_food","cuisine":"burger"}],
+["w170477810",51.862686,16.573006,{"name":"KFC","brand":"KFC","operator":"AmRest","amenity":"fast_food","cuisine":"chicken","website":"https://kfc.pl/","addr:street":"Poznańska"}],
+["w239009196",51.865125,16.583785,{"name":"Restauracja Rozmaryn","amenity":"restaurant","phone":"+48668638211","website":"http://www.restauracjarozmaryn.pl/","addr:street":"Gronowska","addr:housenumber":"41"}],
+["w368598294",51.894805,16.568288,{"name":"Karczma u Jady","amenity":"restaurant","cuisine":"regional","website":"https://www.ujady.pl/","addr:housenumber":"2a","addr:place":"Klonówiec"}]
+]

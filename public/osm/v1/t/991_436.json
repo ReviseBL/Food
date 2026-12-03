@@ -1,0 +1,7 @@
+[
+["a633524280",49.585703,21.82422,{"name":"Paradiso","amenity":"bar","opening_hours":"Mo 12:00-23:00; Tu 12:00-23:00; We 12:00-23:00; Th 12:00-23:00; Fr 12:00-24:00; Sa 14:00-24:00; Su 10:00-23:00","addr:street":"Zdrojowa","addr:housenumber":"160"}],
+["a644893742",49.550925,21.849495,{"name":"Pensjonat \"Szajna Spa\"","amenity":"restaurant","cuisine":"regional","phone":"+48134357470","website":"https://www.szajnarymanow.pl/","addr:street":"Kasztanowa","addr:housenumber":"11"}],
+["n13620965061",49.5883,21.83577,{"name":"Pizzeria Koliber","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Sa 12:00-22:00; Su 14:00-22:00","mobile":"+48 531 200 955","website":"https://pizza-koliber.pl/klimkowka"}],
+["w316762140",49.585703,21.82422,{"name":"Paradiso","amenity":"bar","opening_hours":"Mo 12:00-23:00; Tu 12:00-23:00; We 12:00-23:00; Th 12:00-23:00; Fr 12:00-24:00; Sa 14:00-24:00; Su 10:00-23:00","addr:street":"Zdrojowa","addr:housenumber":"160"}],
+["w322446871",49.550925,21.849495,{"name":"Pensjonat \"Szajna Spa\"","amenity":"restaurant","cuisine":"regional","phone":"+48134357470","website":"https://www.szajnarymanow.pl/","addr:street":"Kasztanowa","addr:housenumber":"11"}]
+]

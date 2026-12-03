@@ -1,0 +1,8 @@
+[
+["a1292798914",54.165439,21.137437,{"name":"Objadalnia","amenity":"fast_food","opening_hours":"Mo-Fr 12:00-16:00","addr:street":"Adama Mickiewicza","addr:housenumber":"27A","outdoor_seating":"yes"}],
+["n11992026767",54.168037,21.138624,{"name":"Restauracja Pod Czerwonym Bukiem","amenity":"restaurant","opening_hours":"Mo off; Tu-Th 12:00-20:00; Fr-Sa 12:00-22:00; Su 12:00-20:00","phone":"+48731288435","website":"https://podczerwonymbukiem.pl/","addr:street":"Adama Mickiewicza","addr:housenumber":"21"}],
+["n5596535023",54.176885,21.137342,{"name":"Arena Korsze","amenity":"nightclub"}],
+["n6314431905",54.16935,21.138637,{"name":"Alkohole świata","shop":"alcohol","opening_hours":"Mo-Sa 09:00-22:00; Su 10:00-22:00"}],
+["n8853824277",54.17048,21.140051,{"name":"Kebab Lexus","amenity":"fast_food","cuisine":"kebab","addr:street":"Adama Mickiewicza","addr:housenumber":"1E"}],
+["w646399457",54.165439,21.137437,{"name":"Objadalnia","amenity":"fast_food","opening_hours":"Mo-Fr 12:00-16:00","addr:street":"Adama Mickiewicza","addr:housenumber":"27A","outdoor_seating":"yes"}]
+]

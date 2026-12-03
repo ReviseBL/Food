@@ -1,0 +1,14 @@
+[
+["a640758648",53.937592,21.544043,{"name":"Gościniec Ryński Młyn","amenity":"restaurant","opening_hours":"Mo-Su 11:00-22:00","phone":"+48 785 888 422","website":"http://www.rynskimlyn.pl","addr:street":"Szkolna","addr:housenumber":"3"}],
+["n11558214558",53.938524,21.54597,{"name":"Refektarz na Mazurach","amenity":"restaurant","phone":"+48874297018","website":"https://www.zamekryn.pl/kuchnia/restauracja-mazury"}],
+["n2516580762",53.938231,21.544573,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-22:00; Su 08:00-22:00","addr:street":"Plac Wolności","addr:housenumber":"3"}],
+["n4996260927",53.938171,21.541946,{"name":"Zajazd Pod Kasztami","amenity":"restaurant","opening_hours":"Mo-Su 12:00-20:00","phone":"+48 87 421 85 40","website":"www.zajazdryn.pl"}],
+["n4996270155",53.937989,21.544275,{"name":"Karczma U Wallenroda","amenity":"restaurant"}],
+["n4996273131",53.9367,21.542667,{"name":"Bar Marina","amenity":"restaurant"}],
+["n4996273795",53.938055,21.545021,{"name":"Pizzeria Villa Trattoria","amenity":"restaurant"}],
+["n8985096938",53.938752,21.544403,{"name":"Kebab Super King","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Su 11:00-24:00"}],
+["n8985398020",53.939917,21.548084,{"name":"U Tadka","amenity":"fast_food","outdoor_seating":"yes"}],
+["n8991114800",53.936427,21.546641,{"name":"Tawerna \"Stock\"","amenity":"restaurant","opening_hours":"09:00-22:00"}],
+["n8991114804",53.938598,21.544673,{"name":"Promil","shop":"alcohol","opening_hours":"Mo-Th 08:00-22:00; Fr-Sa 08:00-23:00; Su 10:00-22:00"}],
+["w320379324",53.937592,21.544043,{"name":"Gościniec Ryński Młyn","amenity":"restaurant","opening_hours":"Mo-Su 11:00-22:00","phone":"+48 785 888 422","website":"http://www.rynskimlyn.pl","addr:street":"Szkolna","addr:housenumber":"3"}]
+]

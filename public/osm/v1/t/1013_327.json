@@ -1,0 +1,9 @@
+[
+["a699160008",50.6844,16.361953,{"name":"Głuszec","amenity":"restaurant","cuisine":"regional;ice_cream;polish;fish;wings;soup;fries;european","opening_hours":"Tu-Th 13:00-20:00; Fr 13:00-23:00; Sa 13:00-23:59; Su 12:00-19:00","phone":"+48 730 649 024","addr:street":"Warszawska","addr:housenumber":"2A","outdoor_seating":"yes","microbrewery":"no","brewery":"yes"}],
+["a813515994",50.686863,16.363346,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Ignacego Łukasiewicza","addr:housenumber":"17A"}],
+["n14096120806",50.684565,16.372486,{"name":"Zapiekana Beata","amenity":"fast_food","cuisine":"chicken;sandwich;fries","opening_hours":"Tu-Fr 11:00-17:00; Sa 11:00-16:00","phone":"+48 695 392 833"}],
+["n1810128660",50.685232,16.372412,{"name":"Jadło","amenity":"restaurant","opening_hours":"Mo-Sa 11:00-16:00","addr:street":"Grunwaldzka","addr:housenumber":"14","outdoor_seating":"yes"}],
+["n2410874874",50.687146,16.362421,{"name":"Pizzeria Mona","amenity":"fast_food","opening_hours":"Tu-Su 13:00-22:00"}],
+["w349580004",50.6844,16.361953,{"name":"Głuszec","amenity":"restaurant","cuisine":"regional;ice_cream;polish;fish;wings;soup;fries;european","opening_hours":"Tu-Th 13:00-20:00; Fr 13:00-23:00; Sa 13:00-23:59; Su 12:00-19:00","phone":"+48 730 649 024","addr:street":"Warszawska","addr:housenumber":"2A","outdoor_seating":"yes","microbrewery":"no","brewery":"yes"}],
+["w406757997",50.686863,16.363346,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Ignacego Łukasiewicza","addr:housenumber":"17A"}]
+]

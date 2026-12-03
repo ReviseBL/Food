@@ -1,0 +1,8 @@
+[
+["n1388526415",50.574988,16.66417,{"name":"Karczma MICHA i CHMIEL","amenity":"restaurant","opening_hours":"Mo off; Tu-Th 14:00-20:00; Fr-Sa 13:00-22:00; Su 13:00-21:00","phone":"+48 608 700 961","addr:street":"Kolejowa","addr:housenumber":"6a"}],
+["n1388526519",50.575487,16.665067,{"name":"Restauracja \"Koniuszy\"","amenity":"restaurant","cuisine":"regional"}],
+["n3287073971",50.575924,16.665512,{"name":"Stodoła","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th off; Fr-Sa 16:00-24:00; Su 16:00-22:00","phone":"+48 606479550","website":"http://stodolasrebrnagora.pl","outdoor_seating":"yes"}],
+["n3761557882",50.575857,16.660799,{"name":"Pub Wacuś","amenity":"bar"}],
+["n3761578229",50.576175,16.655902,{"name":"Restauracja Sowia Spiżarnia","amenity":"restaurant","website":"http://hotelsrebrnagora.pl/sowia-spizarnia/","addr:street":"Krótka","addr:housenumber":"1"}],
+["n3761580966",50.575467,16.656818,{"name":"Restauracja Sokółka","amenity":"restaurant","phone":"+48 74 818 02 11","website":"http://sokolka-srebrnagora.pl/","addr:street":"Letnia","addr:housenumber":"26"}]
+]

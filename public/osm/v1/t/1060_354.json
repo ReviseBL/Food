@@ -1,0 +1,11 @@
+[
+["a1068638768",53.008979,17.740115,{"name":"Cortez","shop":"alcohol","addr:street":"Tadeusza Kościuszki","addr:housenumber":"5"}],
+["a716409148",53.00575,17.721332,{"name":"Mono Club","amenity":"nightclub","opening_hours":"Sa 21:00-4:00"}],
+["a717333586",53.007262,17.742209,{"name":"Bar Paradoks","amenity":"fast_food","cuisine":"pizza","addr:street":"Generała Kazimierza Grudzielskiego","addr:housenumber":"7"}],
+["n5254739694",53.00958,17.73998,{"name":"Verona","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th 11:00-22:00; Fr-Sa 11:00-23:00 ; Su 12:00-22:00","phone":"+48 52 384 81 20; +48 532 999 998"}],
+["n6606621121",53.010588,17.73727,{"name":"Pod Kredensem","amenity":"restaurant","cuisine":"pizza"}],
+["n8912174187",53.008024,17.733791,{"name":"Żabka","brand":"Żabka","operator":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su,PH 12:00-21:00"}],
+["w358204574",53.00575,17.721332,{"name":"Mono Club","amenity":"nightclub","opening_hours":"Sa 21:00-4:00"}],
+["w358666793",53.007262,17.742209,{"name":"Bar Paradoks","amenity":"fast_food","cuisine":"pizza","addr:street":"Generała Kazimierza Grudzielskiego","addr:housenumber":"7"}],
+["w534319384",53.008979,17.740115,{"name":"Cortez","shop":"alcohol","addr:street":"Tadeusza Kościuszki","addr:housenumber":"5"}]
+]

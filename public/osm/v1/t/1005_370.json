@@ -1,0 +1,6 @@
+[
+["a770788706",50.283603,18.542718,{"name":"Pizza u Rudika","amenity":"restaurant","cuisine":"pizza","opening_hours":"Su-Th 11:00-23:00; Fr-Sa 11:00-24:00","phone":"+48322387052","website":"http://pizzaurudika.pl/","addr:street":"Wiejska","addr:housenumber":"39","microbrewery":"yes"}],
+["a784293524",50.271707,18.528865,{"name":"Pizza Cafe Bar CHRIS","operator":"Krzysztof Wilk","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th 12:00-23:00, Fr-Sa 12:00-24:00;Su 12:00-22:00","phone":"+48 503 844 551","website":"https://pizza-chris-sosnicowice.pl/","addr:street":"Józefa Bema","addr:housenumber":"7","outdoor_seating":"yes","microbrewery":"no"}],
+["w385394353",50.283603,18.542718,{"name":"Pizza u Rudika","amenity":"restaurant","cuisine":"pizza","opening_hours":"Su-Th 11:00-23:00; Fr-Sa 11:00-24:00","phone":"+48322387052","website":"http://pizzaurudika.pl/","addr:street":"Wiejska","addr:housenumber":"39","microbrewery":"yes"}],
+["w392146762",50.271707,18.528865,{"name":"Pizza Cafe Bar CHRIS","operator":"Krzysztof Wilk","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th 12:00-23:00, Fr-Sa 12:00-24:00;Su 12:00-22:00","phone":"+48 503 844 551","website":"https://pizza-chris-sosnicowice.pl/","addr:street":"Józefa Bema","addr:housenumber":"7","outdoor_seating":"yes","microbrewery":"no"}]
+]

@@ -1,0 +1,21 @@
+[
+["a604710236",52.23689,17.092892,{"name":"Bar nad Dunajem","amenity":"restaurant","cuisine":"regional","phone":"+48 618171770","addr:street":"Armii Krajowej","addr:housenumber":"49c"}],
+["a604710250",52.241717,17.089341,{"name":"Prowent Bistro","amenity":"fast_food","cuisine":"pizza","opening_hours":"Mo-Th 08:00-21:00; Fr-Sa 09:00-21:00; Su 08:00-21:00","phone":"+48 667773700","website":"https://www.prowentbistro.pl/","addr:street":"Zamkowa","addr:housenumber":"22"}],
+["a724122006",52.249588,17.0788,{"name":"Tawerna Pod Żaglami","amenity":"restaurant","cuisine":"fish_and_chips","opening_hours":"10:00-21:00","phone":"+48502288468","website":"https://statekkornik.com.pl/","addr:street":"Leśna","addr:housenumber":"6"}],
+["n14143997265",52.247798,17.089179,{"name":"Oskar","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 12:00-18:00","addr:street":"Plac Niepodległości","addr:housenumber":"38"}],
+["n14143997266",52.247147,17.090265,{"name":"Việt Nam Quán","amenity":"restaurant","cuisine":"vietnamese;asian","opening_hours":"Mo-Su 11:00-21:30","addr:street":"Plac Niepodległości","addr:housenumber":"46"}],
+["n14158108908",52.224509,17.082726,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/"}],
+["n2654470599",52.249778,17.085705,{"name":"Restauracja Kornicka","amenity":"restaurant","addr:street":"Poznańska"}],
+["n2654470604",52.248064,17.088725,{"name":"Żabka","shop":"convenience","opening_hours":"06:00-23:00"}],
+["n2654470608",52.234871,17.094789,{"name":"Piekarnia - Cukiernia Sielankowa","amenity":"cafe","cuisine":"coffee_shop;cake","addr:street":"Armii Krajowej","addr:housenumber":"40a"}],
+["n4361520745",52.246693,17.087342,{"name":"Kulka","amenity":"cafe","cuisine":"ice_cream","opening_hours":"Mo-Th 10:00-20:00; Fr-Su 09:00-21:00","website":"https://facebook.com/kulkalodziarnia"}],
+["n4361539769",52.246671,17.088282,{"name":"Pastelowa","amenity":"cafe","opening_hours":"Mo-Th 10:00-19:30; Fr-Su 10:00-19:30","phone":"+48 535 385 625","website":"https://facebook.com/pastelowakawiarnia/"}],
+["n5783995948",52.247669,17.08697,{"name":"Paleta Food & Friends","amenity":"restaurant"}],
+["n823717854",52.24824,17.087447,{"name":"Biała Dama","amenity":"restaurant","opening_hours":"Mo off; Tu-We 10:00-18:00; Th-Su 11:00-18:00","phone":"+48 61 817 02 16","addr:street":"Poznańska"}],
+["n823731088",52.244568,17.09119,{"name":"Bar Podzamcze","amenity":"cafe","opening_hours":"10:00-22:00","outdoor_seating":"yes"}],
+["n8573143189",52.23171,17.095879,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n9672482029",52.24784,17.089109,{"name":"Doner Hut","amenity":"fast_food","cuisine":"kebab"}],
+["w302355118",52.23689,17.092892,{"name":"Bar nad Dunajem","amenity":"restaurant","cuisine":"regional","phone":"+48 618171770","addr:street":"Armii Krajowej","addr:housenumber":"49c"}],
+["w302355125",52.241717,17.089341,{"name":"Prowent Bistro","amenity":"fast_food","cuisine":"pizza","opening_hours":"Mo-Th 08:00-21:00; Fr-Sa 09:00-21:00; Su 08:00-21:00","phone":"+48 667773700","website":"https://www.prowentbistro.pl/","addr:street":"Zamkowa","addr:housenumber":"22"}],
+["w362061003",52.249588,17.0788,{"name":"Tawerna Pod Żaglami","amenity":"restaurant","cuisine":"fish_and_chips","opening_hours":"10:00-21:00","phone":"+48502288468","website":"https://statekkornik.com.pl/","addr:street":"Leśna","addr:housenumber":"6"}]
+]

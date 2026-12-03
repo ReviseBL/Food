@@ -1,0 +1,18 @@
+[
+["a2301056340",50.326851,18.996995,{"name":"Papa Luigi Pizza","amenity":"fast_food","cuisine":"pizza","diet:vegan":"yes"}],
+["a2301056360",50.32321,18.99723,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Witolda Budryka","addr:housenumber":"1"}],
+["a359226186",50.30734,18.950642,{"name":"McDonald's","brand":"McDonald's","operator":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/slaskie/chorzow/chorzow-ul-katowicka-118","addr:street":"Katowicka","addr:housenumber":"118","outdoor_seating":"yes"}],
+["a448719782",50.323525,18.955147,{"name":"Bartek","amenity":"restaurant","phone":"+48 698 610 662","addr:street":"Wiejska","addr:housenumber":"30"}],
+["n12118315229",50.302711,18.973461,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n12118315237",50.307544,18.974025,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n12206672732",50.307672,18.973844,{"name":"Azzuro","brand":"Azzuro","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th 13:00-21:00; Fr,Sa 12:00-22:00; Su 12:00-22:00","phone":"+48 32 664 11 11","website":"https://pizzeriaazzuro.pl","diet:vegetarian":"yes","outdoor_seating":"yes"}],
+["n12351714737",50.302685,18.97362,{"name":"Tasty King Kebab","amenity":"fast_food","cuisine":"kebab","outdoor_seating":"no"}],
+["n12813540100",50.304206,18.958226,{"name":"Laba Bistro","amenity":"restaurant","opening_hours":"Mo-Su 09:00-17:00","phone":"+48 604 680 687","website":"https://www.laba-bistro.pl/","addr:street":"Metalowców","addr:housenumber":"13/3"}],
+["n13059925929",50.302795,18.998561,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n4634113939",50.338555,18.976415,{"name":"Steak house","amenity":"bar","opening_hours":"Mo-Fr 09:00-20:00; Sa 10:00-17:00"}],
+["n5314152598",50.339619,18.964471,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su,PH 06:00-23:00"}],
+["w1150528170",50.326851,18.996995,{"name":"Papa Luigi Pizza","amenity":"fast_food","cuisine":"pizza","diet:vegan":"yes"}],
+["w1150528180",50.32321,18.99723,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Witolda Budryka","addr:housenumber":"1"}],
+["w179613093",50.30734,18.950642,{"name":"McDonald's","brand":"McDonald's","operator":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/slaskie/chorzow/chorzow-ul-katowicka-118","addr:street":"Katowicka","addr:housenumber":"118","outdoor_seating":"yes"}],
+["w224359891",50.323525,18.955147,{"name":"Bartek","amenity":"restaurant","phone":"+48 698 610 662","addr:street":"Wiejska","addr:housenumber":"30"}]
+]

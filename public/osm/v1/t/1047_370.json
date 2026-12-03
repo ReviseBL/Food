@@ -1,0 +1,10 @@
+[
+["a726880490",52.389139,18.508311,{"name":"U Michała","amenity":"bar","addr:street":"Warszawska","addr:housenumber":"31"}],
+["a732643806",52.361123,18.546329,{"name":"Old Garden","amenity":"restaurant","addr:housenumber":"17A","addr:place":"Sycewo"}],
+["n10698823373",52.388635,18.50447,{"name":"Graj w zielone","amenity":"restaurant"}],
+["n3745316768",52.388138,18.500327,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"11 Listopada","addr:housenumber":"3F"}],
+["n3747313624",52.387207,18.502718,{"name":"K-2","amenity":"fast_food","cuisine":"pizza","opening_hours":"Mo-Sa 12:00-22:00; Su 13:00-22:00","addr:street":"Błankowa","addr:housenumber":"6","outdoor_seating":"yes"}],
+["n5005127938",52.388587,18.502694,{"name":"Döner Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["w363440245",52.389139,18.508311,{"name":"U Michała","amenity":"bar","addr:street":"Warszawska","addr:housenumber":"31"}],
+["w366321903",52.361123,18.546329,{"name":"Old Garden","amenity":"restaurant","addr:housenumber":"17A","addr:place":"Sycewo"}]
+]

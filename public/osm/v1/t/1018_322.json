@@ -1,0 +1,10 @@
+[
+["n1794024654",50.922343,16.101434,{"name":"Restauracja Zacisze","amenity":"restaurant"}],
+["n1794025155",50.923806,16.101515,{"name":"Pub Arena","amenity":"pub"}],
+["n1794098582",50.919786,16.102127,{"name":"Pub Parkowa","amenity":"pub"}],
+["n3718926983",50.929045,16.107406,{"name":"MiniBar","amenity":"fast_food","opening_hours":"Mo-Fr 15:00-21:00; Sa 12:00-22:00; Su 13:00-21:00"}],
+["n5041062023",50.922326,16.102087,{"name":"Pizzeria 42","amenity":"restaurant"}],
+["n5041066421",50.922175,16.100859,{"name":"Bar na Rogu","amenity":"fast_food","cuisine":"polish;local","opening_hours":"Mo-Sa 08:00-16:00; Su 12:00-17:00"}],
+["n5849732721",50.917852,16.102576,{"name":"Hacjenda","amenity":"restaurant","website":"https://www.facebook.com/hacjenda/"}],
+["n9476263621",50.921659,16.100711,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00, Su 09:00-21:00","phone":"+48790893185","website":"https://www.zabka.pl/","addr:street":"Rynek","addr:housenumber":"33"}]
+]

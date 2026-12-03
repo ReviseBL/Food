@@ -1,0 +1,23 @@
+[
+["a2381155752",50.934494,17.336057,{"name":"Bieluga Restaurant","amenity":"restaurant"}],
+["a401631456",50.945161,17.30471,{"name":"Bar Pod Grusza","amenity":"bar"}],
+["n11030613409",50.935738,17.302742,{"name":"Familijna","amenity":"cafe","cuisine":"coffee_shop","opening_hours":"Mo-Su 06:00-20:00","website":"https://www.familijna.pl/","addr:street":"3 Maja","addr:housenumber":"51a"}],
+["n12115546883",50.942028,17.301241,{"name":"Del Mulino","amenity":"restaurant","website":"https://delmulino.pl/","addr:street":"Młyńska","addr:housenumber":"16/1"}],
+["n12115546884",50.941881,17.30286,{"name":"Maestro Pizza","amenity":"restaurant","cuisine":"pizza","website":"http://www.maestroolawa.pl/","addr:street":"Młyńska","addr:housenumber":"36"}],
+["n12115546885",50.941998,17.302721,{"name":"Kulinarna Enklawa","amenity":"restaurant","website":"http://kulinarnaenklawa.pl/","addr:street":"Młyńska","addr:housenumber":"38"}],
+["n12115570423",50.942197,17.30254,{"name":"Lody Sznajder","amenity":"cafe","cuisine":"ice_cream","addr:street":"Młyńska","addr:housenumber":"40a"}],
+["n13342611072",50.936901,17.302839,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 10:00-20:00","addr:street":"3 Maja","addr:housenumber":"20-22a"}],
+["n14247713152",50.933004,17.316947,{"name":"Motobar","amenity":"restaurant","cuisine":"polish"}],
+["n14416919443",50.935023,17.302869,{"name":"Świat Pierogów","amenity":"restaurant"}],
+["n1802619891",50.946748,17.302106,{"name":"Pizza Incanto","amenity":"restaurant","opening_hours":"Tu-Th, Su 13:00-21:00; Fr, Sa 13:00-22:00"}],
+["n5966820735",50.945193,17.300389,{"name":"Duży Ben","brand":"Duży Ben","shop":"alcohol","opening_hours":"Mo-Th 10:00-23:00; Fr 10:00-25:00; Sa 10:00-23:30; Su 10:00-22:00","addr:street":"Sportowa","addr:housenumber":"4/5"}],
+["n6070675591",50.934028,17.336208,{"name":"Tawerna Kapitańska","amenity":"restaurant","opening_hours":"Mo-Sa 13:00-23:00; Su 12:00-23:00","phone":"+48 600 500 217","website":"https://www.tawernakapitanska.pl","addr:street":"Słoneczna","addr:housenumber":"39"}],
+["n7992536074",50.942707,17.300055,{"name":"Pizzeria Hades","amenity":"restaurant","cuisine":"pizza","opening_hours":"Tu-Th 12:00-22:00; Fr 12:00-23:00; Sa 13:00-23:00; Su 12:00-22:00; Mo off"}],
+["n7992621085",50.941469,17.301502,{"name":"Piec na Młynskiej","amenity":"restaurant","cuisine":"pizza","opening_hours":"Tu-Th 14:00-21:00; Fr,Sa 14:00-22:00; Su 13:00-21:00"}],
+["n7992621092",50.941922,17.301479,{"name":"Probus","amenity":"restaurant","cuisine":"fine_dining","website":"http://probus.olawa.pl/strona/restauracja","microbrewery":"yes"}],
+["n9217521185",50.946795,17.300402,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","addr:street":"Sportowa","addr:housenumber":"6m"}],
+["n9217569785",50.942778,17.300086,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00"}],
+["n9843874247",50.946618,17.300048,{"name":"Honto Sushi","amenity":"restaurant","addr:street":"Sportowa","addr:housenumber":"6H"}],
+["w1190577876",50.934494,17.336057,{"name":"Bieluga Restaurant","amenity":"restaurant"}],
+["w200815728",50.945161,17.30471,{"name":"Bar Pod Grusza","amenity":"bar"}]
+]

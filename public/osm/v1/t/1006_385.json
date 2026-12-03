@@ -1,0 +1,11 @@
+[
+["a363601394",50.337789,19.255333,{"name":"Restauracja Malta","amenity":"restaurant","addr:street":"Marcina Kasprzaka","addr:housenumber":"84"}],
+["n10582842611",50.315018,19.288492,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","phone":"+48 61 856 37 00","website":"https://www.zabka.pl/"}],
+["n10582842612",50.314706,19.278894,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","phone":"+48 61 856 37 00","website":"https://www.zabka.pl/"}],
+["n10593961048",50.34349,19.260015,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su,PH 11:00-20:00"}],
+["n3064085327",50.34182,19.260107,{"name":"Syty Bar","amenity":"restaurant","cuisine":"regional"}],
+["n3064107926",50.344548,19.265118,{"name":"Consensus Company","name:en":"Restaurant","amenity":"food_court","phone":"+48 32 264 20 10","website":"https://consensus.pl/"}],
+["n7123467502",50.333336,19.257197,{"name":"BAR","amenity":"fast_food","outdoor_seating":"yes"}],
+["n8226808834",50.3115,19.270524,{"name":"Ale Kava","amenity":"cafe","opening_hours":"Tu-Th 12:00-19:00; Fr 12:00-21:00; Sa 13:00-22:00; Su 13:00-20:00","phone":"+48 506 004 240","website":"https://www.facebook.com/alekavadg/"}],
+["w181800697",50.337789,19.255333,{"name":"Restauracja Malta","amenity":"restaurant","addr:street":"Marcina Kasprzaka","addr:housenumber":"84"}]
+]

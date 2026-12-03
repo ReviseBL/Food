@@ -1,0 +1,15 @@
+[
+["a516169380",49.891363,19.001109,{"name":"Pod Dębem","amenity":"bar","opening_hours":"Mo-Su 09:00-20:00","addr:street":"Mikołaja Kopernika","addr:housenumber":"25"}],
+["a519419944",49.874895,19.002174,{"name":"Czarda Grill","amenity":"restaurant"}],
+["a695993892",49.871529,19.028646,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","website":"https://www.zabka.pl/","addr:street":"Legionów","addr:housenumber":"245A"}],
+["a770905570",49.871338,19.005662,{"name":"Tawerna","amenity":"restaurant","addr:street":"Kręta","addr:housenumber":"80"}],
+["n12846973745",49.853365,19.042868,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n13931157983",49.870161,19.029371,{"name":"Małgorzata restauracja samoobsługowa","amenity":"restaurant","opening_hours":"Mo-Fr 07:30-16:00; Sa 09:30-14:00; Su off","diet:vegan":"no","diet:vegetarian":"yes"}],
+["n3905391293",49.880448,19.017152,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Zamkowa","addr:housenumber":"74"}],
+["n8507405837",49.889998,19.021366,{"name":"Stara Rampa","amenity":"restaurant","phone":"+48 792 122 152","website":"https://stararampa-czechowice.pl/"}],
+["n8734429082",49.856091,19.042386,{"name":"Casa di Fulvio Maria Viola","amenity":"restaurant","cuisine":"italian","opening_hours":"Mo-Su 12:00-22:00","phone":"+48 33 810 31 50","website":"http://www.casadifulviomariaviola.pl/kontakt.html","addr:street":"Młynówka","addr:housenumber":"6"}],
+["w258084690",49.891363,19.001109,{"name":"Pod Dębem","amenity":"bar","opening_hours":"Mo-Su 09:00-20:00","addr:street":"Mikołaja Kopernika","addr:housenumber":"25"}],
+["w259709972",49.874895,19.002174,{"name":"Czarda Grill","amenity":"restaurant"}],
+["w347996946",49.871529,19.028646,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","website":"https://www.zabka.pl/","addr:street":"Legionów","addr:housenumber":"245A"}],
+["w385452785",49.871338,19.005662,{"name":"Tawerna","amenity":"restaurant","addr:street":"Kręta","addr:housenumber":"80"}]
+]

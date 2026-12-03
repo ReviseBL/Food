@@ -1,0 +1,13 @@
+[
+["n12099340985",53.965291,14.571869,{"name":"Snazalnia ryb","amenity":"restaurant","opening_hours":"Mo-Su 10:30-20:30","addr:street":"Nowowiejska","addr:housenumber":"15"}],
+["n2386824524",53.965623,14.572904,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 11:00-20:00"}],
+["n2392025576",53.966522,14.569629,{"name":"U Rybaka","amenity":"restaurant","cuisine":"fish_and_chips","opening_hours":"PH,Mo-Su 13:00-18:00+"}],
+["n2399749814",53.966765,14.570324,{"name":"Willa Madre","amenity":"restaurant","opening_hours":"12:00-21:00","addr:street":"Leśna","addr:housenumber":"7"}],
+["n2405821555",53.965629,14.566755,{"name":"Villa Park","amenity":"restaurant","website":"https://www.villa-park.eu/"}],
+["n2615846830",53.96586,14.57243,{"name":"Cafe Duo","amenity":"cafe","cuisine":"coffee_shop","addr:street":"Leśna","addr:housenumber":"1a"}],
+["n2615848139",53.96671,14.57085,{"name":"Smażalnia ryb \"U Irenki\"","amenity":"restaurant","cuisine":"fish_and_chips","opening_hours":"May-Sep: 12:00-20:00, May-Sep: Mo-Su,PH 12:00-18:00; Oct-Apr off","phone":"+48 605 074 860","addr:street":"Leśna","addr:housenumber":"5","diet:vegetarian":"no","outdoor_seating":"yes"}],
+["n477448155",53.965529,14.572366,{"name":"Perła","amenity":"restaurant","addr:street":"Nowowiejska","addr:housenumber":"15"}],
+["n5663162139",53.966758,14.569937,{"name":"Bar Mix","amenity":"fast_food"}],
+["n5663259654",53.974594,14.553986,{"name":"Karczma na Wydmach","amenity":"restaurant","cuisine":"international;fish_and_chips","opening_hours":"Mo-Fr 12:00-19:00; Sa-Su 11:00-20:00","phone":"+48 661 567 042"}],
+["n7836636986",53.966248,14.571263,{"name":"Pizzeria Gondola","amenity":"restaurant","cuisine":"pizza"}]
+]

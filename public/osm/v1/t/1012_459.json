@@ -1,0 +1,22 @@
+[
+["a1209003296",50.608803,22.998554,{"name":"Przystań na Roztoczu","amenity":"restaurant","cuisine":"burger;barbecue;fish_and_chips","opening_hours":"Mo-Fr 10:00-18:00, Sa-Su 10:00-19:00","phone":"+48 531 441 983","website":"https://www.facebook.com/pages/category/Buffet-Restaurant/Przysta%C5%84-na-Roztoczu-564420813621731/","addr:street":"Rudka","addr:housenumber":"84","outdoor_seating":"yes"}],
+["a564932974",50.610282,22.967563,{"name":"Karczma Młyn","amenity":"restaurant","cuisine":"regional","opening_hours":"Tu 13:00-20:00; We-Fr 12:00-20:00; Sa 11:00-22:00; Su 11:00-21:00","phone":"+48 84 687 25 27","website":"http://www.karczma-mlyn.pl","addr:street":"Aleksandry Wachniewskiej","addr:housenumber":"1A"}],
+["a735038516",50.609193,22.97894,{"name":"Smak Roztocza","amenity":"restaurant","opening_hours":"Mo-Fr 10:30-20:00; Sa-Su 10:30-21:00","phone":"+48 503 877 224","addr:street":"Kolejowa","addr:housenumber":"2","outdoor_seating":"yes"}],
+["a741302582",50.607437,22.967522,{"name":"Pijalnia Piwa Zwierzyniec","amenity":"pub","addr:street":"Browarna","addr:housenumber":"5","outdoor_seating":"yes"}],
+["n13711310512",50.614243,22.976171,{"name":"Pizzeria Vittore","amenity":"restaurant","cuisine":"pizza","addr:street":"2 Lutego","addr:housenumber":"1","outdoor_seating":"yes"}],
+["n13711397870",50.610025,22.969581,{"name":"Kaffka w Parku","amenity":"cafe","outdoor_seating":"yes"}],
+["n13713186710",50.613859,22.97302,{"name":"Mango","amenity":"pub"}],
+["n13715568727",50.614539,22.968099,{"name":"Piramida Smaku","amenity":"cafe","opening_hours":"Mo-Fr 09:00-17:00"}],
+["n3118720966",50.613559,22.967069,{"name":"Włoski Wół","amenity":"restaurant","cuisine":"pizza;burger","outdoor_seating":"yes"}],
+["n3159533935",50.609354,22.965073,{"name":"Zwierzogródek","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 12:00-22:00","addr:street":"Szkolna","addr:housenumber":"1A","diet:vegan":"yes","diet:vegetarian":"yes","outdoor_seating":"yes"}],
+["n4125103289",50.61645,22.981712,{"name":"Zacisze","amenity":"restaurant","craft":"caterer","website":"https://www.zacisze.zwierzyniec.com/","addr:street":"Rudka","addr:housenumber":"5C"}],
+["n6345520179",50.614299,22.967174,{"name":"Pierogarnia Zwierzyniec","amenity":"restaurant","cuisine":"regional;pierogi","addr:street":"Zamojska","addr:housenumber":"10"}],
+["n6352361911",50.609826,22.969758,{"name":"Gastruś","amenity":"fast_food","cuisine":"pierogi"}],
+["n6433831927",50.614795,22.965639,{"name":"Leśniczanka","amenity":"fast_food","cuisine":"polish","opening_hours":"Mo-Fr 08:00-16:00; PH closed","addr:street":"Jana Kochanowskiego","addr:housenumber":"1"}],
+["n8792480268",50.610516,22.965323,{"name":"Pan Tadeusz","amenity":"restaurant","opening_hours":"Mo-Su 11:00-20:00","addr:street":"Biłgorajska","addr:housenumber":"2","outdoor_seating":"yes"}],
+["n8792481168",50.610501,22.965571,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Biłgorajska","addr:housenumber":"2"}],
+["w282466487",50.610282,22.967563,{"name":"Karczma Młyn","amenity":"restaurant","cuisine":"regional","opening_hours":"Tu 13:00-20:00; We-Fr 12:00-20:00; Sa 11:00-22:00; Su 11:00-21:00","phone":"+48 84 687 25 27","website":"http://www.karczma-mlyn.pl","addr:street":"Aleksandry Wachniewskiej","addr:housenumber":"1A"}],
+["w367519258",50.609193,22.97894,{"name":"Smak Roztocza","amenity":"restaurant","opening_hours":"Mo-Fr 10:30-20:00; Sa-Su 10:30-21:00","phone":"+48 503 877 224","addr:street":"Kolejowa","addr:housenumber":"2","outdoor_seating":"yes"}],
+["w370651291",50.607437,22.967522,{"name":"Pijalnia Piwa Zwierzyniec","amenity":"pub","addr:street":"Browarna","addr:housenumber":"5","outdoor_seating":"yes"}],
+["w604501648",50.608803,22.998554,{"name":"Przystań na Roztoczu","amenity":"restaurant","cuisine":"burger;barbecue;fish_and_chips","opening_hours":"Mo-Fr 10:00-18:00, Sa-Su 10:00-19:00","phone":"+48 531 441 983","website":"https://www.facebook.com/pages/category/Buffet-Restaurant/Przysta%C5%84-na-Roztoczu-564420813621731/","addr:street":"Rudka","addr:housenumber":"84","outdoor_seating":"yes"}]
+]

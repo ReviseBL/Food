@@ -1,0 +1,9 @@
+[
+["n11148378549",54.334492,18.934468,{"name":"Bar przy Porcie","amenity":"fast_food","cuisine":"polish","addr:street":"Świbnieńska","addr:housenumber":"35A"}],
+["n11148378550",54.334623,18.933776,{"name":"Gospoda","amenity":"fast_food"}],
+["n12682616040",54.337953,18.909362,{"name":"Tawerna Pod Łososiem","amenity":"restaurant","opening_hours":"Mo-Su 09:00-21:00","phone":"+48502451645","website":"https://tawernapodlososiem.pl/"}],
+["n12682616892",54.335885,18.933671,{"name":"Dragon Bar","amenity":"restaurant","cuisine":"burger;seafood;ice_cream"}],
+["n12942304593",54.335933,18.934464,{"name":"Dragon Bar","amenity":"bar"}],
+["n14039320701",54.338513,18.9111,{"name":"Cafe Love Świbno","amenity":"cafe","cuisine":"coffee_shop;dessert"}],
+["n2335633082",54.333353,18.943964,{"name":"Keja","amenity":"fast_food"}]
+]

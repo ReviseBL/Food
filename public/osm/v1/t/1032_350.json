@@ -1,0 +1,9 @@
+[
+["a609945414",51.605686,17.542275,{"name":"Kebab i Pizza Qsadasi","amenity":"restaurant","cuisine":"kebab;pizza","opening_hours":"14:00-22:00","phone":"+48668909450","addr:street":"Odolanowska","addr:housenumber":"15"}],
+["a834765740",51.605812,17.527956,{"name":"U Wuja","amenity":"bar","addr:street":"Rynek","addr:housenumber":"5"}],
+["a834775668",51.606066,17.528769,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Rynek","addr:housenumber":"32"}],
+["n3029427185",51.60598,17.542155,{"name":"Hurtownia napojów i alkoholów","shop":"beverages"}],
+["w304972707",51.605686,17.542275,{"name":"Kebab i Pizza Qsadasi","amenity":"restaurant","cuisine":"kebab;pizza","opening_hours":"14:00-22:00","phone":"+48668909450","addr:street":"Odolanowska","addr:housenumber":"15"}],
+["w417382870",51.605812,17.527956,{"name":"U Wuja","amenity":"bar","addr:street":"Rynek","addr:housenumber":"5"}],
+["w417387834",51.606066,17.528769,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Rynek","addr:housenumber":"32"}]
+]

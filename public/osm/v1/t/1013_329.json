@@ -1,0 +1,9 @@
+[
+["a1690708586",50.680195,16.485858,{"name":"Pamiątki mini bar","amenity":"fast_food","shop":"gift"}],
+["n14052019001",50.661786,16.46424,{"name":"Gospoda Narciarnia","amenity":"restaurant","cuisine":"polish;regional","opening_hours":"Su 12:00-19:30; Tu-Th 13:00-19:00; Fr 13:00-20:00; Sa 13:00-21:00","website":"https://rzeczka-narty.pl","addr:street":"Rzeczka","addr:housenumber":"36B"}],
+["n7579765280",50.664062,16.473144,{"name":"Piwnica pod Orłem","amenity":"restaurant","cuisine":"regional;coffee_shop","opening_hours":"Mo-Fr 11:00-20:00; Sa 10:00-21:00; Su 10:00-20:00","phone":"+48 575 988 710","website":"https://schroniskoorzel.pl/piwnica/","addr:housenumber":"52","addr:place":"Sokolec","diet:vegetarian":"limited"}],
+["n7774179556",50.653404,16.472261,{"name":"Oberża PRL","amenity":"restaurant","cuisine":"polish","opening_hours":"Tu-Su 12:00-18:00","phone":"+48 516 232 373","website":"https://www.oberza-prl.pl","addr:housenumber":"5","addr:place":"Sokolec","outdoor_seating":"yes"}],
+["n7929119051",50.661851,16.465625,{"name":"Karczma Pod Sową","amenity":"restaurant","opening_hours":"Mo-Fr 10:00-20:00; Sa 09:00-20:00","phone":"+48 696 777 744","website":"https://www.karczmapodsowa.eu/","addr:housenumber":"31a","addr:place":"Sokolec"}],
+["n7929166307",50.661482,16.464918,{"name":"Bar Sówka","amenity":"fast_food","opening_hours":"Mo-Su 10:00-21:00","phone":"+48 503 910 896","website":"https://bar-sowka-bar.business.site","addr:place":"Sokolec"}],
+["w845354293",50.680195,16.485858,{"name":"Pamiątki mini bar","amenity":"fast_food","shop":"gift"}]
+]

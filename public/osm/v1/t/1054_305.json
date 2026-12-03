@@ -1,0 +1,20 @@
+[
+["a2270980786",52.74775,15.255754,{"name":"Beer & Grill Truck by Łąkomin","amenity":"fast_food"}],
+["a2893816384",52.717524,15.25402,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Sa 08:00-22:00","website":"https://www.zabka.pl/znajdz-sklep/ID0C194-gorzow-wielkopolski-ul-koniawska-11/","addr:street":"Koniawska","addr:housenumber":"11A"}],
+["a2906699866",52.743659,15.255032,{"name":"Bafra Kebab","brand":"Bafra Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["a387862444",52.73485,15.259589,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID02562-gorzow-wielkopolski-ul-warszawska-99a/","addr:street":"Warszawska","addr:housenumber":"99"}],
+["a387934604",52.733593,15.254263,{"name":"Burger King","brand":"Burger King","amenity":"fast_food","cuisine":"burger","addr:street":"Warszawska","addr:housenumber":"68"}],
+["a440575488",52.749379,15.291235,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:housenumber":"17a","addr:place":"Wawrów"}],
+["n12971708116",52.746585,15.254425,{"name":"AsiaBox Złoty tygrys","amenity":"restaurant","cuisine":"asian","phone":"+48 698 901 190","website":"https://asiabox.pl","addr:street":"Franciszka Walczaka","addr:housenumber":"23i"}],
+["n14159857580",52.738584,15.252659,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/"}],
+["n3195568578",52.748967,15.25242,{"name":"Żabka","shop":"convenience"}],
+["n5083796623",52.741754,15.254993,{"name":"Rożen Ta-ak","amenity":"restaurant","cuisine":"chicken","opening_hours":"Mo-Fr 09:00-19:00; Sa 09:00-18:00","outdoor_seating":"yes"}],
+["n6854237761",52.748062,15.256389,{"name":"Sushi Madara","amenity":"restaurant","cuisine":"sushi","addr:street":"Franciszka Walczaka","addr:housenumber":"25A"}],
+["n9180015313",52.743939,15.254064,{"name":"Świat Pierogów","amenity":"restaurant"}],
+["w1135490393",52.74775,15.255754,{"name":"Beer & Grill Truck by Łąkomin","amenity":"fast_food"}],
+["w1446908192",52.717524,15.25402,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Sa 08:00-22:00","website":"https://www.zabka.pl/znajdz-sklep/ID0C194-gorzow-wielkopolski-ul-koniawska-11/","addr:street":"Koniawska","addr:housenumber":"11A"}],
+["w1453349933",52.743659,15.255032,{"name":"Bafra Kebab","brand":"Bafra Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["w193931222",52.73485,15.259589,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID02562-gorzow-wielkopolski-ul-warszawska-99a/","addr:street":"Warszawska","addr:housenumber":"99"}],
+["w193967302",52.733593,15.254263,{"name":"Burger King","brand":"Burger King","amenity":"fast_food","cuisine":"burger","addr:street":"Warszawska","addr:housenumber":"68"}],
+["w220287744",52.749379,15.291235,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:housenumber":"17a","addr:place":"Wawrów"}]
+]

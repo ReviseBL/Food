@@ -1,0 +1,9 @@
+[
+["a854752656",50.201086,17.82549,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Jana Kochanowskiego","addr:housenumber":"10"}],
+["n11687943998",50.200616,17.828773,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"Jana Pawła II","addr:housenumber":"10A"}],
+["n11687944000",50.202961,17.827438,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","addr:street":"Koszarowa","addr:housenumber":"1"}],
+["n12959627793",50.201713,17.823775,{"name":"Żabka","shop":"convenience"}],
+["n13814204241",50.204843,17.823075,{"name":"Lecę Piecem","amenity":"restaurant","cuisine":"pizza","opening_hours":"Tu-Th,Su 12:00-22:00; Fr,Sa 12:00-24:00"}],
+["n8387428883",50.204534,17.820184,{"name":"Pub Atmosfera","amenity":"pub","opening_hours":"Mo-Th 11:00-21:00; Fr,Sa 12:00-24:00; Su 11:00-21:00"}],
+["w427376328",50.201086,17.82549,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Jana Kochanowskiego","addr:housenumber":"10"}]
+]

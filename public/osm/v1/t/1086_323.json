@@ -1,0 +1,18 @@
+[
+["a865931816",54.307237,16.196669,{"name":"Zabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","addr:street":"Morska","addr:housenumber":"1"}],
+["a866662376",54.30909,16.198587,{"name":"Smażalnia Złazisko","amenity":"restaurant","cuisine":"fish"}],
+["a868449204",54.309347,16.199805,{"name":"Pizzarella","amenity":"restaurant","cuisine":"pizza","addr:street":"Leśna","addr:housenumber":"4B"}],
+["a868449216",54.307507,16.196717,{"name":"Podkowa","amenity":"pub"}],
+["a868449240",54.309243,16.199368,{"name":"Smażalnia Kraken","amenity":"restaurant","cuisine":"fish","addr:street":"Leśna","addr:housenumber":"11"}],
+["n12036299214",54.305138,16.191414,{"name":"Bar Pizzeria „U Jacka”","amenity":"fast_food","cuisine":"pizza","opening_hours":"10:00-21:00","phone":"+48 885 361 188","addr:street":"Mieleńska","addr:housenumber":"10"}],
+["n4318909903",54.305109,16.191379,{"name":"Smażalnia Ryb u Maćka","amenity":"restaurant"}],
+["n4324438531",54.30773,16.196909,{"name":"Chatka Zagratka","amenity":"pub"}],
+["n4324438532",54.309461,16.198976,{"name":"Jantar Wędzarnia Ryb","amenity":"restaurant","cuisine":"fish"}],
+["n4324438533",54.307966,16.197381,{"name":"Kaprys","amenity":"bar"}],
+["n4324438536",54.309862,16.199161,{"name":"Muszelka Smażalnia Ryb","amenity":"restaurant","cuisine":"fish"}],
+["w432965908",54.307237,16.196669,{"name":"Zabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","addr:street":"Morska","addr:housenumber":"1"}],
+["w433331188",54.30909,16.198587,{"name":"Smażalnia Złazisko","amenity":"restaurant","cuisine":"fish"}],
+["w434224602",54.309347,16.199805,{"name":"Pizzarella","amenity":"restaurant","cuisine":"pizza","addr:street":"Leśna","addr:housenumber":"4B"}],
+["w434224608",54.307507,16.196717,{"name":"Podkowa","amenity":"pub"}],
+["w434224620",54.309243,16.199368,{"name":"Smażalnia Kraken","amenity":"restaurant","cuisine":"fish","addr:street":"Leśna","addr:housenumber":"11"}]
+]

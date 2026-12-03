@@ -1,0 +1,9 @@
+[
+["a372029314",53.345106,14.868369,{"name":"Ola Pizza","amenity":"restaurant","cuisine":"pizza","phone":"+48 793 205 494","website":"https://www.olapizza.pl/","addr:street":"Szczecińska","addr:housenumber":"14"}],
+["a372138810",53.346253,14.855008,{"name":"Bar Zakole","amenity":"bar","opening_hours":"Mo-Sa 09:00-21:00; Su 11:00-21:00","addr:street":"Szczecińska","addr:housenumber":"23"}],
+["n11309455339",53.348197,14.893275,{"name":"B&b Miedwie","amenity":"restaurant"}],
+["n12945383557",53.345934,14.877611,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0B737-kobylanka-ul-szczecinska-1h/"}],
+["n9413550168",53.346389,14.862819,{"name":"Wenus","amenity":"restaurant","phone":"+48 91 577 90 76","website":"http://hotel-wenus.pl/","addr:street":"Szczecińska","addr:housenumber":"21"}],
+["w186014657",53.345106,14.868369,{"name":"Ola Pizza","amenity":"restaurant","cuisine":"pizza","phone":"+48 793 205 494","website":"https://www.olapizza.pl/","addr:street":"Szczecińska","addr:housenumber":"14"}],
+["w186069405",53.346253,14.855008,{"name":"Bar Zakole","amenity":"bar","opening_hours":"Mo-Sa 09:00-21:00; Su 11:00-21:00","addr:street":"Szczecińska","addr:housenumber":"23"}]
+]

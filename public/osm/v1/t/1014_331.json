@@ -1,0 +1,9 @@
+[
+["a439975548",50.71391,16.585278,{"name":"Restauracja Retro","amenity":"restaurant"}],
+["a524846090",50.707083,16.57803,{"name":"Spóźniona Kawa","amenity":"cafe","website":"https://www.facebook.com/profile.php?id=100095663075449","outdoor_seating":"yes"}],
+["n11751209712",50.715002,16.589912,{"name":"Restauracja WARS","amenity":"restaurant","phone":"+48 883 735 061","addr:street":"Bielawska","addr:housenumber":"4A"}],
+["n13031997402",50.712581,16.584134,{"name":"Kawiarnio-lodziarnia \"Lawendowy zakątek\"","amenity":"cafe","cuisine":"cake;coffee_shop;donut;hotdog;ice_cream","opening_hours":"Tu-Fr 12:00-20:00; Sa-Su 14:00-20:00","addr:street":"Ogrodowa","addr:housenumber":"25"}],
+["n7028781472",50.713799,16.58519,{"name":"Retro","amenity":"restaurant","opening_hours":"We-Th 14:00-21:30; Fr 13:00-22:00; Sa 13:00-23:00; Su 13:00-21:00","phone":"+48 603 497 764","website":"https://retropieszyce.com.pl/","addr:street":"Ogrodowa","addr:housenumber":"28"}],
+["w219987774",50.71391,16.585278,{"name":"Restauracja Retro","amenity":"restaurant"}],
+["w262423045",50.707083,16.57803,{"name":"Spóźniona Kawa","amenity":"cafe","website":"https://www.facebook.com/profile.php?id=100095663075449","outdoor_seating":"yes"}]
+]

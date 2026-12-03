@@ -1,0 +1,23 @@
+[
+["a1990818474",51.154716,17.128802,{"name":"Mustafa's Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 11:00-21:00","phone":"+48 693 725 606"}],
+["a203530320",51.155757,17.129261,{"name":"Arados","amenity":"fast_food","cuisine":"kebab"}],
+["n11272488835",51.159055,17.141281,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"Zatorska"}],
+["n11673144268",51.152351,17.111598,{"name":"Ślęzanka","amenity":"cafe"}],
+["n13026631711",51.154589,17.128653,{"name":"La Nostra Famiglia Pizza","amenity":"fast_food","cuisine":"pizza","opening_hours":"24/7"}],
+["n1307876434",51.162895,17.125933,{"name":"Baparo","amenity":"fast_food","cuisine":"polish;pierogi","website":"https://obiadybaparo.pl"}],
+["n13621444681",51.172359,17.114818,{"name":"Stajnia Smaków u Przyrodników","amenity":"restaurant","cuisine":"international"}],
+["n14329870102",51.158026,17.131251,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n2340597978",51.159972,17.134426,{"name":"Pizzeria Muzyczna","amenity":"fast_food","cuisine":"pizza","website":"https://pizzeriamuzyczna.pl/lokalizacje/zakrzow-psie-pole-wroclaw/","addr:street":"Oleska","addr:housenumber":"7"}],
+["n3850103957",51.160394,17.134865,{"name":"Żytomyr Bar","amenity":"fast_food","cuisine":"polish;ukrainian","opening_hours":"Mo-Su 12:00-19:00","website":"https://www.zytomyrbar.pl","addr:street":"Zatorska","addr:housenumber":"60a"}],
+["n600411657",51.160172,17.133491,{"name":"Bar Orientalny Wietnam","amenity":"fast_food","cuisine":"asian"}],
+["n6086374486",51.158987,17.14138,{"name":"Malinkowo","amenity":"cafe","website":"https://www.malinkowo.wroclaw.pl/","addr:street":"Zatorska","addr:housenumber":"63a/1"}],
+["n7005050501",51.166679,17.12907,{"name":"Super Gyros","amenity":"fast_food","cuisine":"gyros","phone":"+48 668 648 358"}],
+["n7033978376",51.155227,17.131518,{"name":"Ha-Noi","amenity":"fast_food","cuisine":"asian"}],
+["n7918439558",51.160078,17.134228,{"name":"Amerykański Sen","amenity":"fast_food","cuisine":"breakfast;sandwich","opening_hours":"Mo-Fr 06:00-17:00"}],
+["n9138663193",51.161174,17.12424,{"name":"My Friend","amenity":"fast_food","cuisine":"kebab"}],
+["n9672799288",51.162726,17.125336,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/"}],
+["n9735921989",51.158794,17.138776,{"name":"Koi Sushi Box","amenity":"fast_food","cuisine":"sushi","website":"https://www.koisushibar.eu"}],
+["n9755743568",51.160379,17.134965,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["w101765160",51.155757,17.129261,{"name":"Arados","amenity":"fast_food","cuisine":"kebab"}],
+["w995409237",51.154716,17.128802,{"name":"Mustafa's Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 11:00-21:00","phone":"+48 693 725 606"}]
+]

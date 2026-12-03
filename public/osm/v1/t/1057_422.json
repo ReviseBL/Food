@@ -1,0 +1,8 @@
+[
+["a1370235716",52.865304,21.103792,{"name":"Kebab Ahmed","amenity":"fast_food","cuisine":"kebab","addr:street":"Grabowa","addr:housenumber":"2"}],
+["a1382892612",52.864601,21.10173,{"name":"Pizzeria Santorini","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Fr10:00-22:00, Sa 10:00-23:00, Su 12:00-22:00","phone":"+48 29 717 16 10","addr:street":"Rynek","addr:housenumber":"3"}],
+["n3935118914",52.86478,21.10345,{"name":"Sushi Maków","amenity":"restaurant","cuisine":"sushi","opening_hours":"Mo-Su 12:00-21:00","mobile":"+48 722 000 800","website":"https://sushimakow.business.site/","addr:street":"Rynek","addr:housenumber":"21"}],
+["n7090776502",52.864175,21.100711,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID07330-makow-mazowiecki-ul-1-maja-2/"}],
+["w685117858",52.865304,21.103792,{"name":"Kebab Ahmed","amenity":"fast_food","cuisine":"kebab","addr:street":"Grabowa","addr:housenumber":"2"}],
+["w691446306",52.864601,21.10173,{"name":"Pizzeria Santorini","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Fr10:00-22:00, Sa 10:00-23:00, Su 12:00-22:00","phone":"+48 29 717 16 10","addr:street":"Rynek","addr:housenumber":"3"}]
+]

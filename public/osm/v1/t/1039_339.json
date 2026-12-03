@@ -1,0 +1,8 @@
+[
+["a3094773330",51.992061,16.98016,{"name":"Cicho-Caffe","amenity":"cafe"}],
+["a535520654",51.995824,16.976747,{"name":"Chatka Wodnika","amenity":"restaurant","addr:street":"Osiedle Brzeg Ruczaju","addr:housenumber":"19"}],
+["n13141156701",51.994959,16.977697,{"name":"Eden","amenity":"restaurant","cuisine":"regional","phone":"+48 65 517 90 40","website":"http://www.restauracjaeden.pl","addr:street":"Osiedle Brzeg Ruczaju","addr:housenumber":"22"}],
+["n2594197788",51.993025,16.979512,{"name":"Karczma Cichowo","amenity":"restaurant","opening_hours":"Mo-Su 12:00-21:00","contact:phone":"+48 725 040 538","website":"http://www.karczmacichowo.pl/","addr:street":"Osiedle Soplicowo","addr:housenumber":"4"}],
+["w1547386665",51.992061,16.98016,{"name":"Cicho-Caffe","amenity":"cafe"}],
+["w267760327",51.995824,16.976747,{"name":"Chatka Wodnika","amenity":"restaurant","addr:street":"Osiedle Brzeg Ruczaju","addr:housenumber":"19"}]
+]

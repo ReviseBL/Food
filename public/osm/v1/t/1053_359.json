@@ -1,0 +1,9 @@
+[
+["n12613095797",52.658007,17.956245,{"name":"Bar Ha Noi","amenity":"restaurant","cuisine":"asian","addr:street":"Plac Wolności","addr:housenumber":"1"}],
+["n4721810563",52.653333,17.954373,{"name":"Pizzeria Abruzzo","amenity":"fast_food","cuisine":"barbecue;pizza","opening_hours":"Mo-Sa 12:00-22:00; Su 14:00-22:00","phone":"+48 666 350 692"}],
+["n5191200625",52.657798,17.955325,{"name":"jòzefina","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Su 10:00-21:00, 24/7"}],
+["n5518315158",52.66025,17.952218,{"name":"Giełda Alkoholi Pub","amenity":"bar","opening_hours":"Mo,We-Th 14:00-22:00; Fr-Sa 13:00-23:00; Su 14:00-21:00","phone":"+48 52 318 02 41","website":"https://www.pizzeriabosman.pl/","addr:street":"Marszałka Józefa Piłsudskiego","addr:housenumber":"23","outdoor_seating":"yes"}],
+["n5518315163",52.660258,17.952116,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Marszałka Józefa Piłsudskiego","addr:housenumber":"23"}],
+["n5688726474",52.657696,17.955889,{"name":"Kompan","shop":"alcohol","opening_hours":"Mo-Sa 00:00-24:00","addr:street":"Plac Wolności"}],
+["n9487004953",52.65779,17.953273,{"name":"Miasto 88","amenity":"restaurant","opening_hours":"Mo-Su 12:00-21:00","phone":"+48514318457","addr:street":"Wodna"}]
+]

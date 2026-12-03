@@ -1,0 +1,9 @@
+[
+["n11018386668",50.520418,20.524391,{"name":"Pizzeria Paolo","amenity":"fast_food","cuisine":"pizza","opening_hours":"Mo off; Tu-Th 13:00-21:00; Fr-Sa 13:00-23:00; Su 13:00-21:00","phone":"+48 727 436 806","addr:street":"Plac Wolności","addr:housenumber":"13"}],
+["n1454204690",50.519715,20.525641,{"name":"Kwadrans","amenity":"fast_food","cuisine":"polish","opening_hours":"Mo-Su 08:00-20:00","phone":"+48 413573893","website":"http://kwadrans.pinczow.com","addr:street":"Plac Wolności","addr:housenumber":"4"}],
+["n2338887451",50.520143,20.524459,{"name":"Lodziarnia","amenity":"fast_food","cuisine":"ice_cream","addr:street":"Plac Wolności","addr:housenumber":"12"}],
+["n2338901309",50.518917,20.521144,{"name":"Lokal 19","amenity":"restaurant","opening_hours":"Tu-Th 11:30-20:00; Fr 11:30-21:00; Sa 14:00-21:00; Su 13:00-21:00; Mo off","addr:street":"Pałęki","addr:housenumber":"24"}],
+["n4207921332",50.514405,20.527248,{"name":"Nad Starą Nidą","amenity":"restaurant","cuisine":"regional","opening_hours":"PH,Mo-Su 12:00-21:00"}],
+["n5795026650",50.529917,20.535578,{"name":"Express Bar","amenity":"fast_food","cuisine":"regional","addr:street":"Nowowiejska","addr:housenumber":"41"}],
+["n5819840416",50.520908,20.526257,{"name":"Namaste kebab","amenity":"fast_food","cuisine":"kebab","phone":"+48 41 370 96 41","website":"https://www.namastekebab.pl/"}]
+]

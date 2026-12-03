@@ -1,0 +1,21 @@
+[
+["a3099079174",51.039059,17.062439,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:30-00:00","phone":"+48 883 378 265","addr:street":"Zasłuczańska","addr:housenumber":"1"}],
+["n12772307749",51.043827,17.07825,{"name":"Żabka","shop":"convenience"}],
+["n13045410987",51.036626,17.058852,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00","website":"https://www.zabka.pl/znajdz-sklep/ID0E903-zerniki-wroclawskie-ul-wroclawska-62/","addr:street":"Wrocławska","addr:housenumber":"62"}],
+["n13112332632",51.00639,17.05289,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00"}],
+["n14155879651",51.039373,17.061379,{"name":"Dragon Box","amenity":"fast_food"}],
+["n14155879655",51.03987,17.061255,{"name":"Taka Pizza","amenity":"fast_food","cuisine":"pizza"}],
+["n14155879656",51.039792,17.061252,{"name":"Bafra Kebab","brand":"Bafra Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n14203838227",51.031659,17.064714,{"name":"Karczma Paśnik","amenity":"restaurant","cuisine":"polish;game","opening_hours":"Mo-Fr 12:00-18:00; Sa,Su 12:00-20:00","phone":"+48 665 800 216","website":"http://www.pasnik.com.pl"}],
+["n14252983537",51.039651,17.061372,{"name":"Mamy To!","amenity":"fast_food"}],
+["n14252986043",51.039478,17.060723,{"name":"Old Kair","amenity":"restaurant"}],
+["n4446236527",51.039694,17.061767,{"name":"Bar Micha","amenity":"fast_food","cuisine":"polish","opening_hours":"Mo-Sa 07:40-19:00; Su 10:00-19:00","phone":"+48 605 363 755","website":"https://www.barmicha.pl","addr:street":"Zasłuczańska","addr:housenumber":"2"}],
+["n6469293945",51.044275,17.061638,{"name":"Ajvar","operator":"Trio catering sp. z o.o.","amenity":"restaurant","cuisine":"balkan","opening_hours":"Su-Th 13:00-20:00; Fr-Sa 13:00-22:00","phone":"+48511796511","website":"https://ajvar.com.pl","addr:street":"Świętego Jacka","addr:housenumber":"177","outdoor_seating":"yes"}],
+["n7052557944",51.04905,17.058404,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Sarnia"}],
+["n7683740119",51.049132,17.058093,{"name":"Waha Gemuse Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n8719786584",51.046711,17.061474,{"name":"Plener","amenity":"biergarten","opening_hours":"May-Sep: open","addr:street":"Buforowa","addr:housenumber":"124b"}],
+["n9198456411",51.049561,17.058769,{"name":"Hoshi Sushi","amenity":"restaurant","cuisine":"japanese;sushi","phone":"+48 739 219 218","website":"https://hoshi-sushi.com.pl/menu/8"}],
+["n9198456412",51.049347,17.05886,{"name":"Stodoła","amenity":"restaurant","cuisine":"pizza;burger;italian","opening_hours":"Mo-Su 12:00-22:00","website":"https://www.stodolawroclaw.pl/","diet:vegetarian":"yes","outdoor_seating":"yes"}],
+["n9777575372",51.039476,17.060627,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["w1549539587",51.039059,17.062439,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:30-00:00","phone":"+48 883 378 265","addr:street":"Zasłuczańska","addr:housenumber":"1"}]
+]

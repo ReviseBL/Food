@@ -1,0 +1,22 @@
+[
+["a1740589386",51.618941,21.929965,{"name":"Pyszny Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Su 10:00-00:00","phone":"+48 889 737 438","website":"https://www.pysznykebab.com.pl/","addr:street":"Juliusza Słowackiego","addr:housenumber":"15E"}],
+["a718756332",51.616564,21.937169,{"name":"Strike27","amenity":"restaurant","phone":"+48881294174","website":"https://www.facebook.com/strike27.ryki/?ref=page_internal","addr:street":"Jana Kochanowskiego","addr:housenumber":"27"}],
+["a735771936",51.617895,21.931748,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00, Su 10:00-21:00","addr:street":"Wincentego Witosa","addr:housenumber":"19"}],
+["a765344628",51.62476,21.932895,{"name":"Park Cafe","amenity":"cafe","opening_hours":"10:00-21:00","addr:street":"Warszawska","addr:housenumber":"11/2"}],
+["a777878278",51.624858,21.929287,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID07140-ryki-ul-karola-wojtyly-27/","addr:street":"Karola Wojtyły","addr:housenumber":"27"}],
+["n12617996877",51.621589,21.938153,{"name":"Darul Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Th 09:30-01:00;Fr-Sa 09:30-03:00; Su 10:30-23:59","phone":"+48 536 916 896","website":"https://darulkebab.com/ryki/"}],
+["n12997407965",51.62578,21.931886,{"name":"Boskawa","amenity":"restaurant","cuisine":"italian"}],
+["n13383781378",51.623379,21.936405,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n13730484342",51.625475,21.932108,{"name":"U Grubego","amenity":"fast_food","cuisine":"burger;kebab;zapiekanki","opening_hours":"Mo-Fr 10:00-18:00","phone":"+48 577 228 551","addr:street":"Juliusza Słowackiego","addr:housenumber":"13c"}],
+["n3605679185",51.62221,21.931673,{"name":"Jadłodajnia \"Mila\"","amenity":"restaurant","cuisine":"regional","website":"https://www.milaryki.pl/"}],
+["n4294925718",51.622572,21.932271,{"name":"Pizzeria Vega","amenity":"restaurant","opening_hours":"Mo-Fr 12:00-23:00, Sa 12:00-02:00, Su 12:00-24:00"}],
+["n7810850460",51.625235,21.934623,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID01893-ryki-poniatowskiego-1/","addr:street":"Stanisława Poniatowskiego","addr:housenumber":"1"}],
+["n8618810580",51.624239,21.930228,{"name":"Gastro Pizzeria","amenity":"restaurant","cuisine":"pizza","contact:phone":"+48 666 622 555","website":"http://pizzeriagastro.pl","addr:street":"Karola Wojtyły","addr:housenumber":"23"}],
+["n8636243446",51.62758,21.933673,{"name":"Kawiarnia Twój Głos","amenity":"cafe","addr:street":"Szkolna","addr:housenumber":"1"}],
+["n8648629354",51.626223,21.934401,{"name":"Lider Kebab","amenity":"fast_food","cuisine":"kebab","addr:street":"Stanisława Poniatowskiego","addr:housenumber":"19"}],
+["w359378166",51.616564,21.937169,{"name":"Strike27","amenity":"restaurant","phone":"+48881294174","website":"https://www.facebook.com/strike27.ryki/?ref=page_internal","addr:street":"Jana Kochanowskiego","addr:housenumber":"27"}],
+["w367885968",51.617895,21.931748,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00, Su 10:00-21:00","addr:street":"Wincentego Witosa","addr:housenumber":"19"}],
+["w382672314",51.62476,21.932895,{"name":"Park Cafe","amenity":"cafe","opening_hours":"10:00-21:00","addr:street":"Warszawska","addr:housenumber":"11/2"}],
+["w388939139",51.624858,21.929287,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID07140-ryki-ul-karola-wojtyly-27/","addr:street":"Karola Wojtyły","addr:housenumber":"27"}],
+["w870294693",51.618941,21.929965,{"name":"Pyszny Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Su 10:00-00:00","phone":"+48 889 737 438","website":"https://www.pysznykebab.com.pl/","addr:street":"Juliusza Słowackiego","addr:housenumber":"15E"}]
+]

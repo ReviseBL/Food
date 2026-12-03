@@ -1,0 +1,9 @@
+[
+["n2637743824",53.77244,15.40562,{"name":"Pizzeria MALINA","amenity":"restaurant","addr:street":"Rynek","addr:housenumber":"16a"}],
+["n2637743958",53.77294,15.40448,{"name":"NAPOLEON","shop":"alcohol","addr:street":"Jedności Narodowej","addr:housenumber":"2"}],
+["n2637744191",53.77337,15.40608,{"name":"KAMRAT","shop":"alcohol","addr:street":"Bohaterów Warszawy","addr:housenumber":"27"}],
+["n2637744833",53.77274,15.40785,{"name":"BARTEK","amenity":"restaurant","addr:street":"Wojska Polskiego","addr:housenumber":"67"}],
+["n2637744837",53.772447,15.408537,{"name":"TANIE FAJE","shop":"alcohol","addr:street":"Wojska Polskiego","addr:housenumber":"68"}],
+["n2637744941",53.77151,15.40373,{"name":"Restauracja i Noclegi REGA","amenity":"restaurant","addr:street":"Jedności Narodowej","addr:housenumber":"8"}],
+["n3895780304",53.772296,15.408104,{"name":"Mozaika","amenity":"restaurant","cuisine":"regional","outdoor_seating":"yes"}]
+]

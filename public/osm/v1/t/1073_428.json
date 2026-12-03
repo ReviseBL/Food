@@ -1,0 +1,10 @@
+[
+["n12399937505",53.685072,21.430442,{"name":"Restauracja Krutyńska","amenity":"restaurant","phone":"+48692409267","addr:housenumber":"79"}],
+["n1844565446",53.686477,21.429772,{"name":"Mazurska","amenity":"restaurant","cuisine":"regional","opening_hours":"11:00-21:00"}],
+["n1844575146",53.660217,21.443277,{"name":"Bar i Grill Portu Rosocha","amenity":"restaurant","cuisine":"polish;regional","opening_hours":"10:00-19:00","website":"https://portrosocha.pl/gastronomia"}],
+["n2397382208",53.686775,21.429375,{"name":"Mazurskie Smaki","amenity":"restaurant","cuisine":"polish;regional","opening_hours":"10:00-21:00","contact:phone":"+48 502 617 847","website":"http://mazurskiesmaki.com.pl","addr:housenumber":"29","addr:place":"Krutyń","outdoor_seating":"yes"}],
+["n3681278622",53.686025,21.428867,{"name":"Karczma","amenity":"restaurant","outdoor_seating":"yes"}],
+["n7973683373",53.690654,21.428023,{"name":"Bar Szopa Rybaka","amenity":"restaurant","cuisine":"polish;pizza"}],
+["n7973683380",53.690768,21.428486,{"name":"Karczma Krutyń","amenity":"restaurant","cuisine":"polish;regional","contact:phone":"+48604512213"}],
+["n8993724202",53.688373,21.428865,{"name":"Syrenka","amenity":"restaurant","cuisine":"polish;regional"}]
+]

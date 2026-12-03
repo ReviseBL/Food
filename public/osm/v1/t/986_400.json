@@ -1,0 +1,15 @@
+[
+["a2264985632",49.332625,20.040888,{"name":"Zgórburger","amenity":"restaurant","cuisine":"burger","opening_hours":"Tu-Sa 12:00-22:00; Su 12:00-18:00","phone":"+48 535 346 303","website":"http://www.zgorburger.pl/"}],
+["n11973938204",49.346156,20.00249,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","opening_hours":"Su-Th 08:00-23:00; Fr-Sa 08:00-23:59","phone":"+48 512 423 649","website":"https://kfc.pl/restauracje/kfc-poronin-1105"}],
+["n13032092731",49.343888,20.00447,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 10:00-21:00"}],
+["n14067699542",49.331717,20.034073,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"06:00-23:00"}],
+["n14099097813",49.312682,20.04355,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"06:00-23:00"}],
+["n14099320350",49.316721,20.043183,{"name":"Smak wakacji","amenity":"fast_food"}],
+["n14107282614",49.331222,20.031588,{"name":"Pizza & Kebab","amenity":"fast_food","cuisine":"pizza; kebab","opening_hours":"14:00-22:00","phone":"+48 451 232 377"}],
+["n2503371031",49.313803,20.037109,{"name":"Dujawica 2","amenity":"restaurant"}],
+["n3302499642",49.337749,20.005988,{"name":"Karczma Teremulka","amenity":"restaurant"}],
+["n3524394959",49.31426,20.043093,{"name":"Karczma Pizzeria U Wiktora","amenity":"restaurant","addr:street":"Sądelska","addr:housenumber":"41"}],
+["n3690357715",49.334452,20.010118,{"name":"Karczma 'U Bacy\"","amenity":"restaurant","addr:street":"Tatrzańska","addr:housenumber":"5F"}],
+["n5822678053",49.33122,20.025501,{"name":"Narelski Góralskie Producent","shop":"alcohol"}],
+["w1132492816",49.332625,20.040888,{"name":"Zgórburger","amenity":"restaurant","cuisine":"burger","opening_hours":"Tu-Sa 12:00-22:00; Su 12:00-18:00","phone":"+48 535 346 303","website":"http://www.zgorburger.pl/"}]
+]

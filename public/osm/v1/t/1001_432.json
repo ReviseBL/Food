@@ -1,0 +1,16 @@
+[
+["a611945532",50.053907,21.618543,{"name":"Real Kebab","amenity":"fast_food","cuisine":"kebab","addr:street":"Adama Mickiewicza","addr:housenumber":"18B"}],
+["n12007324801",50.05336,21.607932,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"Króla Kazimierza Wielkiego","addr:housenumber":"12"}],
+["n12007325580",50.053724,21.607205,{"name":"Seventh Heaven","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th 11:00-23:00; Fr 11:00-00:00; Sa 14:00-00:00; Su 12:00-23:00","phone":"+48 785 410 338","addr:street":"Króla Kazimierza Wielkiego","addr:housenumber":"16"}],
+["n12007328000",50.053252,21.61291,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"Jana Kochanowskiego","addr:housenumber":"1"}],
+["n12007496029",50.052046,21.611321,{"name":"Omatsu Sushi","amenity":"restaurant","cuisine":"sushi","opening_hours":"Tu-Th 13:00-22:00; Su 13:00-22:00; Fr-Sa 13:00-23:00","phone":"+48 505 488 986","website":"https://omatsu.pl/","addr:street":"Rynek","addr:housenumber":"8"}],
+["n12007571817",50.055956,21.612527,{"name":"Piccolo Pizzeria","amenity":"restaurant","cuisine":"pizza","opening_hours":"Tu-Th 14:00-23:00; Fr 14:00-24:00; Sa 15:00-24:00; Su 15:00-23:00","phone":"+48 537 127 100","website":"https://piccolo.eatbu.com","addr:street":"Księdza kardynała Stefana Wyszyńskiego","addr:housenumber":"24"}],
+["n12050141694",50.055808,21.605166,{"name":"Gondola","amenity":"restaurant"}],
+["n12050245033",50.052528,21.611773,{"name":"Malaga","amenity":"cafe","cuisine":"bistro","opening_hours":"Mo-Su 09:00-18:00","phone":"+48 881 324 455","website":"http://malagacafe.pl/"}],
+["n13198872693",50.052709,21.607428,{"name":"Real Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 10:00-23:00; Su 12:00-23:00"}],
+["n14071033582",50.054312,21.600543,{"name":"SMASH BURGERY u Wilusza","amenity":"fast_food","cuisine":"burger;fries","opening_hours":"Mo-Th 10:00-20:00; Fr-Sa 10:00-23:00; Su 12:00-22:00","contact:phone":"+48 663 464 618"}],
+["n2775922493",50.053974,21.615952,{"name":"Pizzeria Pietro","amenity":"fast_food","cuisine":"pizza","opening_hours":"Mo-Fr 10:00-21:00; We off; Sa-Su 14:00-21:00","addr:street":"Adama Mickiewicza","addr:housenumber":"19"}],
+["n8901358036",50.052842,21.610522,{"name":"Metro Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 10:00-24:00; Su 13:00-23:00","phone":"+48 513 164 661","website":"https://www.rozatkebabropczyce.pl/","addr:street":"Rynek","addr:housenumber":"10"}],
+["n9909087603",50.052855,21.610557,{"name":"Al.Capone","shop":"alcohol","opening_hours":"Mo-Su 06:00-24:00","phone":"+48 14 656 48 00","website":"https://alejacapone.pl/","addr:street":"Rynek","addr:housenumber":"10"}],
+["w305972766",50.053907,21.618543,{"name":"Real Kebab","amenity":"fast_food","cuisine":"kebab","addr:street":"Adama Mickiewicza","addr:housenumber":"18B"}]
+]

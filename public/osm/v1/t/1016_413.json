@@ -1,0 +1,9 @@
+[
+["a1926013170",50.816158,20.651677,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Waniliowa","addr:housenumber":"48A"}],
+["a706511210",50.838499,20.658755,{"name":"Na wypasie SmashBurger & Pizza","amenity":"fast_food","cuisine":"burger;pizza","opening_hours":"Mo-Th 13:00-21:00; Fr-Sa 13:00-22:00; Su 13:00-20:00","phone":"+48 881 666 833","website":"https://nawypasiekielce.eatbu.com/?lang=pl","addr:street":"Wojska Polskiego","addr:housenumber":"255A"}],
+["n11141996278",50.844932,20.651961,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-22:00; Su 09:00-20:00","addr:street":"Generała Władysława Andersa","addr:housenumber":"5"}],
+["n12430888664",50.838819,20.658545,{"name":"Kebab Zaitun","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Su 09:00-22:00","phone":"+48 791 132 202"}],
+["n12881212626",50.84474,20.651998,{"name":"Shot","shop":"alcohol","opening_hours":"Mo-Th 10:00-20:00; Fr-Sa 10:00-21:00"}],
+["w353255605",50.838499,20.658755,{"name":"Na wypasie SmashBurger & Pizza","amenity":"fast_food","cuisine":"burger;pizza","opening_hours":"Mo-Th 13:00-21:00; Fr-Sa 13:00-22:00; Su 13:00-20:00","phone":"+48 881 666 833","website":"https://nawypasiekielce.eatbu.com/?lang=pl","addr:street":"Wojska Polskiego","addr:housenumber":"255A"}],
+["w963006585",50.816158,20.651677,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Waniliowa","addr:housenumber":"48A"}]
+]

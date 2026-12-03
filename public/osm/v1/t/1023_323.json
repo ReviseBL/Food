@@ -1,0 +1,15 @@
+[
+["a2167599052",51.158825,16.174034,{"name":"KFC","brand":"KFC","operator":"AmRest","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 07:00-24:00","addr:housenumber":"44","addr:place":"Nowa Wieś Legnicka","outdoor_seating":"yes"}],
+["a2218248578",51.18844,16.187397,{"name":"Pizza Drive","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-We 11:00-20:00 Th-Sa 11:00-22:00 Su 13:00-20:00","phone":"+48 516 366 272","website":"https://pizzadrive.legnica.pl/","addr:street":"Hangarowa","addr:housenumber":"13D"}],
+["a2924599574",51.18873,16.174916,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-00:00","phone":"+48 606 541 285","addr:street":"Zamiejska","addr:housenumber":"1"}],
+["n10760920930",51.184773,16.151843,{"name":"Gościniec","amenity":"nightclub"}],
+["n2450257916",51.195538,16.177747,{"name":"Żabka","brand":"Żabka","operator":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"Aleja Rzeczypospolitej","addr:housenumber":"108"}],
+["n6480526495",51.173588,16.166543,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n678810787",51.198582,16.155297,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00"}],
+["n678842862",51.198507,16.155404,{"name":"Pierogeria","amenity":"restaurant","contact:phone":"+48768548544"}],
+["n7144900624",51.191747,16.177144,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"Aleja Rzeczypospolitej"}],
+["n768441711",51.189538,16.154354,{"name":"Karczma na skarpie","amenity":"restaurant"}],
+["w1083799526",51.158825,16.174034,{"name":"KFC","brand":"KFC","operator":"AmRest","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 07:00-24:00","addr:housenumber":"44","addr:place":"Nowa Wieś Legnicka","outdoor_seating":"yes"}],
+["w1109124289",51.18844,16.187397,{"name":"Pizza Drive","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-We 11:00-20:00 Th-Sa 11:00-22:00 Su 13:00-20:00","phone":"+48 516 366 272","website":"https://pizzadrive.legnica.pl/","addr:street":"Hangarowa","addr:housenumber":"13D"}],
+["w1462299787",51.18873,16.174916,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-00:00","phone":"+48 606 541 285","addr:street":"Zamiejska","addr:housenumber":"1"}]
+]

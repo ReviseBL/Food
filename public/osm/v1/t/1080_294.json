@@ -1,0 +1,15 @@
+[
+["n11901407933",54.022406,14.745751,{"name":"Wczasowisko","amenity":"restaurant","outdoor_seating":"yes"}],
+["n12346455900",54.022866,14.747385,{"name":"Cafe Rosa","amenity":"cafe","phone":"+48506733385","addr:street":"Adama Mickiewicza","addr:housenumber":"28B"}],
+["n12657626797",54.02238,14.745331,{"name":"Smuggler","shop":"alcohol"}],
+["n12657659056",54.022518,14.746718,{"name":"Miodzio Caffe","amenity":"cafe"}],
+["n13048770486",54.022347,14.745098,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Adama Mickiewicza","addr:housenumber":"21e"}],
+["n13949644112",54.022163,14.744122,{"name":"Rondo 8888","amenity":"restaurant","cuisine":"pizza","opening_hours":"10:00-22:00","phone":"+48 785 368 877","outdoor_seating":"yes"}],
+["n4942962749",54.021161,14.738518,{"name":"Marina Cafe","amenity":"restaurant","opening_hours":"Mo-Su 12:00-22:00","phone":"+48 507 155 911","addr:street":"Stefana Żeromskiego","addr:housenumber":"30"}],
+["n5169850532",54.02256,14.745257,{"name":"Doner Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n7237051863",54.022366,14.738592,{"name":"Rybacka Cafe","amenity":"cafe","outdoor_seating":"yes"}],
+["n7237051865",54.023013,14.740925,{"name":"Faj-Wita","amenity":"fast_food","cuisine":"fish_and_chips","outdoor_seating":"yes"}],
+["n7237051866",54.022559,14.741083,{"name":"Bar Euro","amenity":"fast_food","cuisine":"fish_and_chips;pancake","outdoor_seating":"yes"}],
+["n8944864740",54.022599,14.745463,{"name":"Fabryka Pizzy","amenity":"restaurant","cuisine":"pizza"}],
+["n8972411349",54.020931,14.742555,{"name":"Tawerna Gruba Ryba","amenity":"restaurant","cuisine":"fish"}]
+]

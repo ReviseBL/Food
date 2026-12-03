@@ -1,0 +1,7 @@
+[
+["a2397310738",50.317675,19.461146,{"name":"Pizzeria Vesuvio","amenity":"fast_food","cuisine":"italian;pizza","phone":"+48 570 404 088","website":"https://www.pizzeriavesuviolaski.com/","addr:street":"Główna","addr:housenumber":"15/2"}],
+["a490163248",50.305076,19.480019,{"name":"Karczma BIDA","amenity":"restaurant","cuisine":"regional","phone":"+48 32 6459079","website":"https://www.karczmabida.com/","addr:street":"Wyzwolenia"}],
+["n11901017303",50.317426,19.45898,{"name":"Dworek w Laskach","amenity":"restaurant","phone":"+48 784 424 304","addr:street":"Sławkowska","addr:housenumber":"3","outdoor_seating":"yes"}],
+["w1198655369",50.317675,19.461146,{"name":"Pizzeria Vesuvio","amenity":"fast_food","cuisine":"italian;pizza","phone":"+48 570 404 088","website":"https://www.pizzeriavesuviolaski.com/","addr:street":"Główna","addr:housenumber":"15/2"}],
+["w245081624",50.305076,19.480019,{"name":"Karczma BIDA","amenity":"restaurant","cuisine":"regional","phone":"+48 32 6459079","website":"https://www.karczmabida.com/","addr:street":"Wyzwolenia"}]
+]

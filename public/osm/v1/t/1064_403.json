@@ -1,0 +1,22 @@
+[
+["a2466850570",53.2382,20.175393,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-00:00","phone":"+48 880 683 736","website":"https://mcdonalds.pl/restauracje/warminsko-mazurskie/dzialdowo/dzialdowo-olsztynska-2b","addr:street":"Olsztyńska","addr:housenumber":"2B"}],
+["a259454908",53.243063,20.188457,{"name":"Mir kebab","amenity":"restaurant","cuisine":"kebab","opening_hours":"Mo-Sa 10:00-24:00","phone":"+48697781822","addr:street":"Nidzicka","addr:housenumber":"28"}],
+["a259454916",53.243169,20.188494,{"name":"Bar Sabat","amenity":"restaurant","addr:street":"Nidzicka","addr:housenumber":"32"}],
+["a703403284",53.236669,20.182046,{"name":"Pub Aga","amenity":"restaurant","opening_hours":"Mo-Sa 14:00-22:00; Su 13:00-22:00","addr:street":"Stefana Wyszyńskiego","addr:housenumber":"17"}],
+["a709162350",53.234674,20.175857,{"name":"Shaik Kebab","amenity":"restaurant","cuisine":"kebab","opening_hours":"Mo-Su 10:00-24:00","phone":"+48516312433","addr:street":"Władysława Jagiełły","addr:housenumber":"22A"}],
+["a721500064",53.236074,20.17178,{"name":"Kebab Grill House Piramida","amenity":"restaurant","cuisine":"kebab","opening_hours":"Mo-Sa 10:00-22:00; Su 12:00-22:00","phone":"+48 787 281 810","addr:street":"Władysława Jagiełły","addr:housenumber":"37"}],
+["n10105905038",53.230586,20.166454,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00"}],
+["n10802054561",53.23637,20.169708,{"name":"Thanh Binh","amenity":"restaurant","opening_hours":"Mo-Su 10:00-21:00","phone":"+48 798 015 889"}],
+["n12111442267",53.236177,20.169896,{"name":"Browar Green Head","craft":"brewery","website":"https://browargreenhead.pl/"}],
+["n14128721010",53.23265,20.179661,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 06:00-22:00"}],
+["n2418319627",53.242247,20.187992,{"name":"Pizzeria 105","brand":"Biesiadowo","operator":"Pizzeria 105","amenity":"restaurant","cuisine":"pizza","opening_hours":"Su-Th 11:00-22:00; Fr-Sa 11:00-23:00","phone":"+48 798 105 106","website":"https://105.pl/pizzeria-dzialdowo/"}],
+["n3373825683",53.238595,20.193621,{"name":"Reaktywacja","amenity":"pub"}],
+["n8337911456",53.235172,20.179967,{"name":"Biesiadowo","brand":"Biesiadowo","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Sa 12:00-22:00","phone":"+482369790","addr:street":"Tadeusza Kościuszki","addr:housenumber":"22"}],
+["n8714244267",53.234836,20.175286,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 11:00-20:00"}],
+["w1233425285",53.2382,20.175393,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-00:00","phone":"+48 880 683 736","website":"https://mcdonalds.pl/restauracje/warminsko-mazurskie/dzialdowo/dzialdowo-olsztynska-2b","addr:street":"Olsztyńska","addr:housenumber":"2B"}],
+["w129727454",53.243063,20.188457,{"name":"Mir kebab","amenity":"restaurant","cuisine":"kebab","opening_hours":"Mo-Sa 10:00-24:00","phone":"+48697781822","addr:street":"Nidzicka","addr:housenumber":"28"}],
+["w129727458",53.243169,20.188494,{"name":"Bar Sabat","amenity":"restaurant","addr:street":"Nidzicka","addr:housenumber":"32"}],
+["w351701642",53.236669,20.182046,{"name":"Pub Aga","amenity":"restaurant","opening_hours":"Mo-Sa 14:00-22:00; Su 13:00-22:00","addr:street":"Stefana Wyszyńskiego","addr:housenumber":"17"}],
+["w354581175",53.234674,20.175857,{"name":"Shaik Kebab","amenity":"restaurant","cuisine":"kebab","opening_hours":"Mo-Su 10:00-24:00","phone":"+48516312433","addr:street":"Władysława Jagiełły","addr:housenumber":"22A"}],
+["w360750032",53.236074,20.17178,{"name":"Kebab Grill House Piramida","amenity":"restaurant","cuisine":"kebab","opening_hours":"Mo-Sa 10:00-22:00; Su 12:00-22:00","phone":"+48 787 281 810","addr:street":"Władysława Jagiełły","addr:housenumber":"37"}]
+]

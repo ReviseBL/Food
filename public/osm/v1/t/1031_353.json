@@ -1,0 +1,12 @@
+[
+["a585862144",51.572826,17.671937,{"name":"Nadbaryczna","amenity":"restaurant","addr:street":"Franciszka Sójki","addr:housenumber":"25"}],
+["a605643612",51.591135,17.662968,{"name":"Kaczory Deluxe","amenity":"restaurant","addr:street":"Raszkowska","addr:housenumber":"14"}],
+["n8420315550",51.574565,17.671867,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"06:00-23:00","addr:street":"Plac Tadeusza Kościuszki","addr:housenumber":"6a"}],
+["n8420315552",51.574774,17.672477,{"name":"Soprano","amenity":"restaurant","cuisine":"pizza;kebab","opening_hours":"13:00-23:00","phone":"+48 62 733 38 88","website":"https://pizzasoprano.eu/","addr:street":"Plac Tadeusza Kościuszki","addr:housenumber":"9"}],
+["n8420315553",51.574693,17.672275,{"name":"Spiżarnia","amenity":"restaurant","cuisine":"burger;meat;ice_cream","opening_hours":"12:00-21:00","phone":"+48 575 970 170","website":"https://spizarniaodolanow.pl/","addr:street":"Plac Tadeusza Kościuszki","addr:housenumber":"8"}],
+["n8420315554",51.575113,17.671927,{"name":"Verona","amenity":"restaurant","cuisine":"pizza","phone":"+48 62 733 18 88","addr:street":"Zamkowa","addr:housenumber":"5"}],
+["n8420315556",51.577778,17.661087,{"name":"Toscania","amenity":"restaurant","cuisine":"pizza","phone":"+48 795 077 008","addr:street":"Strzelecka","addr:housenumber":"41"}],
+["n8420315557",51.577678,17.661093,{"name":"Rene Cafe","amenity":"pub","opening_hours":"15:00-00:00","addr:street":"Strzelecka","addr:housenumber":"41"}],
+["w292931072",51.572826,17.671937,{"name":"Nadbaryczna","amenity":"restaurant","addr:street":"Franciszka Sójki","addr:housenumber":"25"}],
+["w302821806",51.591135,17.662968,{"name":"Kaczory Deluxe","amenity":"restaurant","addr:street":"Raszkowska","addr:housenumber":"14"}]
+]

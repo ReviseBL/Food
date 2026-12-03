@@ -1,0 +1,17 @@
+[
+["a387854180",52.765112,15.244282,{"name":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID01201-gorzow-wielkopolski-gen-jozefa-sowinskiego-14/","addr:street":"Generała Józefa Sowińskiego","addr:housenumber":"14"}],
+["a951747156",52.757988,15.237628,{"name":"Auto Port Gorzów","amenity":"restaurant","phone":"+48 95 752 00 10","website":"https://autoport.info/restauracja-gorzow/","addr:street":"Górczyńska","addr:housenumber":"57"}],
+["n10114370468",52.755808,15.245491,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0B274-gorzow-wielkopolski-ul-pilsudskiego-61-lok-2a/"}],
+["n11673219265",52.765965,15.247994,{"brand":"Żabka","shop":"convenience"}],
+["n13538921161",52.750466,15.231494,{"name":"Kebab Hill","amenity":"fast_food","cuisine":"kebab"}],
+["n14321399201",52.757117,15.247362,{"name":"Maestro Italia 2","amenity":"restaurant","cuisine":"italian;pizza","opening_hours":"Mo-Su 12:00-22:00","phone":"+48 606 763 888","website":"https://www.maestroitalia2.pl","addr:street":"Eugeniusza Kwiatkowskiego","addr:housenumber":"11"}],
+["n4907212549",52.763237,15.243854,{"name":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID02995-gorzow-wielkopolski-ul-oginskiego-213/"}],
+["n4959887445",52.751169,15.244012,{"name":"Kula Hula Bilard & Bar","amenity":"pub","addr:street":"Marszałka Józefa Piłsudskiego","addr:housenumber":"46a"}],
+["n4974114425",52.750048,15.242319,{"name":"Tarantino Grill Bar & Cafe","amenity":"fast_food","cuisine":"burger","addr:street":"Walerego Wróblewskiego","addr:housenumber":"31b"}],
+["n5628663332",52.763323,15.247371,{"name":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID05071-gorzow-wielkopolski-boguslawskiego-33-41-lok-8/"}],
+["n6567652912",52.752004,15.247822,{"name":"Prato Pizza","amenity":"restaurant","cuisine":"pizza;salad","opening_hours":"Mo-Sa 12:00-22:00, Su 12:00-22:00","phone":"+48 95 783 55 55","website":"http://www.pratopizza.pl","addr:street":"Niepodległości","addr:housenumber":"24"}],
+["n6611701982",52.757331,15.248709,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID01102-gorzow-wielkopolski-korfantego-6a/"}],
+["n841778679",52.759371,15.244573,{"name":"Turecki Kebap","amenity":"fast_food","cuisine":"kebab"}],
+["w193927090",52.765112,15.244282,{"name":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID01201-gorzow-wielkopolski-gen-jozefa-sowinskiego-14/","addr:street":"Generała Józefa Sowińskiego","addr:housenumber":"14"}],
+["w475873578",52.757988,15.237628,{"name":"Auto Port Gorzów","amenity":"restaurant","phone":"+48 95 752 00 10","website":"https://autoport.info/restauracja-gorzow/","addr:street":"Górczyńska","addr:housenumber":"57"}]
+]

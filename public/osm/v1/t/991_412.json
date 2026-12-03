@@ -1,0 +1,19 @@
+[
+["a1158072790",49.563904,20.618289,{"name":"Trattoria Delizia Italiana","amenity":"restaurant","cuisine":"pizza;italian","opening_hours":"12:00-22:00; Fr,Sa 12:00-23:00","phone":"+48 793 773 775","website":"https://www.instagram.com/trattoria.delizia.italiana/","addr:street":"Józefa Piłsudskiego","addr:housenumber":"108","outdoor_seating":"yes"}],
+["n11206279512",49.589115,20.62421,{"name":"Aneta Zwolińska - Zameczek Czarnota","amenity":"restaurant","opening_hours":"Mo-Sa 08:00-18:00","mobile":"+48 515 157 522"}],
+["n11494458669",49.563527,20.636688,{"name":"Fida Art Cafe","amenity":"cafe"}],
+["n11676531700",49.562711,20.635696,{"name":"Staro Sądecki sklep z piwami i winami","shop":"alcohol","opening_hours":"Mo-Fr 12:00-19:00, Sa 09:00-19:00, Su 11:00-16:00","mobile":"+48 504 173 451","drink:wine":"yes"}],
+["n11690152544",49.562923,20.637368,{"name":"Cukiernia Sądecka","amenity":"cafe"}],
+["n11691974394",49.564213,20.635202,{"name":"Kebab","amenity":"fast_food"}],
+["n11691974396",49.563941,20.634897,{"name":"Bar Kawowy","amenity":"cafe"}],
+["n11691974401",49.563602,20.634972,{"name":"Delikatesy","shop":"alcohol","opening_hours":"Mo-Fr 08:00-22:00"}],
+["n12126712471",49.564226,20.635087,{"name":"Restauracja Staromiejska","amenity":"restaurant"}],
+["n1559082894",49.563633,20.636904,{"name":"Chata","amenity":"pub"}],
+["n1769418074",49.562745,20.635153,{"name":"Lody Firma BeKa","amenity":"cafe","cuisine":"ice_cream","addr:street":"Kazimierza Wielkiego"}],
+["n3649550386",49.581972,20.64355,{"name":"mała gastronomia","amenity":"fast_food"}],
+["n3896930419",49.564224,20.635326,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00"}],
+["n4692674490",49.56251,20.635216,{"name":"Nowe Bartolini","amenity":"restaurant"}],
+["n4757010035",49.563364,20.635006,{"name":"Restauracja Marysieńka","amenity":"restaurant","cuisine":"polish;regional","opening_hours":"Mo-Fr 10:00-23:00, Sa-Su 11:00-23:00","mobile":"+48 517 657 864","website":"https://www.facebook.com/RestauracjaMarysienkaSS/"}],
+["n5865550712",49.563228,20.637293,{"name":"Pracownia Pieroga","amenity":"restaurant"}],
+["w579036395",49.563904,20.618289,{"name":"Trattoria Delizia Italiana","amenity":"restaurant","cuisine":"pizza;italian","opening_hours":"12:00-22:00; Fr,Sa 12:00-23:00","phone":"+48 793 773 775","website":"https://www.instagram.com/trattoria.delizia.italiana/","addr:street":"Józefa Piłsudskiego","addr:housenumber":"108","outdoor_seating":"yes"}]
+]

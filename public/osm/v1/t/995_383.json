@@ -1,0 +1,7 @@
+[
+["n2216190757",49.786222,19.194598,{"name":"Szarotka","amenity":"restaurant"}],
+["n3867910848",49.784503,19.182177,{"name":"Nad Wodospadem - Pizzeria, Restauracja, Wesela","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 12:00-20:00","contact:phone":"+48 796 862 060","website":"https://nadwodospadem.com.pl/","addr:street":"Medyków","addr:housenumber":"19"}],
+["n5484998657",49.783192,19.197052,{"name":"Okrąglak","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 12:00-21:00","phone":"+48 33 866 18 07","addr:street":"Żywiecka","addr:housenumber":"67"}],
+["n8532853052",49.786057,19.19304,{"name":"Silesia","amenity":"restaurant","cuisine":"pizza"}],
+["n8532857956",49.786431,19.193638,{"name":"Bistro Cafe","amenity":"cafe"}]
+]

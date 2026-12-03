@@ -1,0 +1,16 @@
+[
+["a2024392834",50.382567,16.373237,{"name":"Karczma Bławatek","amenity":"restaurant","cuisine":"regional","addr:street":"Podgórze","addr:housenumber":"4a"}],
+["a348387970",50.395152,16.38573,{"name":"Pod Złotym Kasztanem","amenity":"restaurant"}],
+["a348387972",50.395291,16.38599,{"name":"Cukier Puder","amenity":"cafe","addr:street":"Fryderyka Chopina","addr:housenumber":"2"}],
+["a648935848",50.393219,16.3818,{"name":"Werona","amenity":"restaurant"}],
+["n12032856670",50.394826,16.384458,{"name":"Lawenda","amenity":"cafe","opening_hours":"Mo-Su 10:00-21:00","phone":"+48505185361","addr:street":"Zielona","addr:housenumber":"1A","outdoor_seating":"yes"}],
+["n12307430611",50.394877,16.384231,{"name":"Bistro Paradise","amenity":"fast_food"}],
+["n12308271571",50.394158,16.384168,{"name":"Aleja Smaków","amenity":"restaurant"}],
+["n5653481348",50.394795,16.38466,{"name":"Dobre Smaki","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 11:00-22:00","phone":"+48748669175","website":"https://www.dobre-smaki.com/","addr:street":"Zielona","addr:housenumber":"1","outdoor_seating":"yes"}],
+["n6733454034",50.395386,16.385367,{"name":"Hospoda Česká","amenity":"restaurant","cuisine":"czech"}],
+["n8911072590",50.388361,16.378628,{"name":"Restauracja Czarny Staw Sport & Fun in Duszniki-Zdrój","amenity":"restaurant"}],
+["w1012196417",50.382567,16.373237,{"name":"Karczma Bławatek","amenity":"restaurant","cuisine":"regional","addr:street":"Podgórze","addr:housenumber":"4a"}],
+["w174193985",50.395152,16.38573,{"name":"Pod Złotym Kasztanem","amenity":"restaurant"}],
+["w174193986",50.395291,16.38599,{"name":"Cukier Puder","amenity":"cafe","addr:street":"Fryderyka Chopina","addr:housenumber":"2"}],
+["w324467924",50.393219,16.3818,{"name":"Werona","amenity":"restaurant"}]
+]

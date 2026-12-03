@@ -1,0 +1,20 @@
+[
+["a2836748380",54.827247,18.324589,{"name":"Zanzibar","amenity":"restaurant"}],
+["a607091666",54.833469,18.306171,{"name":"Dom Whisky","amenity":"bar","opening_hours":"Mo-Th 14:00-23:00; Fr 09:00-24:00; Sa 00:00-03:00,09:00-24:00; Su 00:00-03:00,14:00-23:00","website":"https://domwhisky.pl/bary/cocktail-bar-jastrzebia-gora/","addr:street":"Rozewska","addr:housenumber":"6"}],
+["a670575882",54.83233,18.313019,{"name":"Słoneczna","amenity":"restaurant","opening_hours":"Mo-Su 12:00- 18:00","phone":"+48 57 075 62 10","website":"http://www.sloneczna.pl/","addr:street":"Hieronima Derdowskiego","addr:housenumber":"7"}],
+["a672864154",54.832593,18.305667,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID06468-jastrzebia-gora-ul-droga-rybacka-43/"}],
+["n12252459799",54.833231,18.303247,{"name":"U RYBAKA","amenity":"restaurant","cuisine":"regional"}],
+["n13059339379",54.828901,18.326512,{"name":"Nóz Widelec Łyżka","amenity":"fast_food","cuisine":"fish_and_chips","outdoor_seating":"yes"}],
+["n13059339381",54.834886,18.311783,{"name":"bar","amenity":"bar","outdoor_seating":"yes"}],
+["n13059339382",54.83341,18.308865,{"name":"Fiszka","amenity":"fast_food","cuisine":"fish_and_chips","contact:website":"https://www.smazalniefiszka.pl","outdoor_seating":"yes"}],
+["n13059339383",54.832904,18.300007,{"name":"Sisters","amenity":"cafe","outdoor_seating":"yes"}],
+["n13059339386",54.83329,18.303589,{"name":"To-Tu","amenity":"restaurant","cuisine":"regional;fish_and_chips","opening_hours":"09:00-21:00","addr:street":"Rozewska","addr:housenumber":"2","outdoor_seating":"yes"}],
+["n13198891046",54.828559,18.314527,{"name":"u Jędrka","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 12:00-22:00","website":"https://www.pizzajedrek.pl/"}],
+["n14316327001",54.833359,18.328373,{"name":"Faleza Hotel Restaurant","amenity":"restaurant","website":"https://www.faleza.pl/up/files/Karta-na-lato.pdf"}],
+["n4632004919",54.833005,18.306025,{"name":"La Siesta","amenity":"restaurant","phone":"+48 586749197","url":"http://www.lasiesta.pl/restauracja-jastrzebia-gora/","addr:street":"Droga Rybacka","addr:housenumber":"58"}],
+["n8307159234",54.827558,18.325871,{"name":"Aisza","shop":"alcohol"}],
+["w1418374190",54.827247,18.324589,{"name":"Zanzibar","amenity":"restaurant"}],
+["w303545833",54.833469,18.306171,{"name":"Dom Whisky","amenity":"bar","opening_hours":"Mo-Th 14:00-23:00; Fr 09:00-24:00; Sa 00:00-03:00,09:00-24:00; Su 00:00-03:00,14:00-23:00","website":"https://domwhisky.pl/bary/cocktail-bar-jastrzebia-gora/","addr:street":"Rozewska","addr:housenumber":"6"}],
+["w335287941",54.83233,18.313019,{"name":"Słoneczna","amenity":"restaurant","opening_hours":"Mo-Su 12:00- 18:00","phone":"+48 57 075 62 10","website":"http://www.sloneczna.pl/","addr:street":"Hieronima Derdowskiego","addr:housenumber":"7"}],
+["w336432077",54.832593,18.305667,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID06468-jastrzebia-gora-ul-droga-rybacka-43/"}]
+]

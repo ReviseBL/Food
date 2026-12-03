@@ -1,0 +1,21 @@
+[
+["a2736739932",53.682426,19.982416,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0B533-kajkowo-ul-widok-85a/","addr:street":"Widok","addr:housenumber":"85A"}],
+["a341422338",53.698965,19.95937,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Jana Pawła II","addr:housenumber":"3b"}],
+["n10158849552",53.699304,19.960776,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 11:00-20:00","website":"https://www.zabka.pl/znajdz-sklep/ID07435-ostroda-ul-czarnieckiego-9-lok-4/"}],
+["n11131306887",53.699495,19.96227,{"name":"Restauracja Kresowa","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Th 11:00-20:00; Fr-Su 11:00-21:00","phone":"+48896466785","website":"http://www.restauracja-kresowa-ostroda.pl/","addr:street":"Henryka Sienkiewicza","addr:housenumber":"10A/1"}],
+["n11132125283",53.699489,19.956818,{"name":"Jak u Mamy - obiady domowe","amenity":"restaurant","opening_hours":"Mo-Fr 11:00-17:00; Sa, Su 11:00-16:00","addr:street":"Jana Pawła II","addr:housenumber":"16/27"}],
+["n11134595937",53.691606,19.974043,{"name":"Pizzerka","amenity":"fast_food","cuisine":"pizza","opening_hours":"Mo-Th, Su 11:00-21:00; Fr, Sa 11:00-23:00"}],
+["n13059456401",53.697593,19.96383,{"name":"Döneria Ostróda","amenity":"restaurant","addr:street":"Stefana Czarnieckiego","addr:housenumber":"21"}],
+["n1824021245",53.695682,19.972005,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n1824021301",53.697506,19.968573,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Grunwaldzka","addr:housenumber":"16"}],
+["n2175516135",53.694141,19.963634,{"name":"Ostródziak","amenity":"fast_food","website":"http://graffitti.nazwa.pl/CDS/ostrodziak.html","addr:street":"Jana III Sobieskiego"}],
+["n3980836174",53.697106,19.963765,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Stefana Czarnieckiego","addr:housenumber":"23"}],
+["n3980836382",53.697594,19.964057,{"name":"Bar PIK","amenity":"pub","addr:street":"Grunwaldzka","addr:housenumber":"2"}],
+["n4237709106",53.690608,19.975417,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID04011-ostroda-piastowska-4-81/","addr:street":"Piastowska"}],
+["n4237713098",53.699115,19.961917,{"name":"Atlanta","amenity":"pub","addr:street":"Stefana Czarnieckiego"}],
+["n4237713099",53.699129,19.962897,{"name":"Kasandra","amenity":"restaurant","cuisine":"pizza","website":"https://www.pizzeriakasandra.pl/","addr:street":"Stefana Czarnieckiego"}],
+["n4237713100",53.698349,19.963177,{"name":"Kawa na ławę","amenity":"cafe","addr:street":"Stefana Czarnieckiego"}],
+["n4406795151",53.69365,19.965184,{"name":"Bar mleczny Miodzio","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Fr 09:00-18:00; Sa 11:00-17:00; Su 11:00-16:00","phone":"+48 504 900 924","website":"https://www.barmiodzio.pl/","addr:street":"Jana III Sobieskiego","addr:housenumber":"3C/61","outdoor_seating":"yes"}],
+["w1368369966",53.682426,19.982416,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0B533-kajkowo-ul-widok-85a/","addr:street":"Widok","addr:housenumber":"85A"}],
+["w170711169",53.698965,19.95937,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Jana Pawła II","addr:housenumber":"3b"}]
+]

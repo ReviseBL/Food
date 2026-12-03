@@ -1,0 +1,19 @@
+[
+["a596928394",53.149916,17.919642,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID04693-bydgoszcz-kolbego-20a/","addr:street":"Świętego Maksymiliana Kolbego","addr:housenumber":"20a"}],
+["a737533766",53.132444,17.912653,{"name":"Gościniec Nad Strugą","amenity":"restaurant","addr:street":"Augustyna i Romana Trägerów","addr:housenumber":"12"}],
+["a958728932",53.145518,17.91399,{"name":"Browar Osowa Góra","craft":"brewery","website":"http://browarbydgoski.pl/","addr:street":"Ołowiana","addr:housenumber":"1"}],
+["n12708686018",53.124999,17.946146,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID06702-bydgoszcz-ul-zaplotek-2j/"}],
+["n12944652090",53.136102,17.947978,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 10:00-18:00","website":"https://www.zabka.pl/znajdz-sklep/ID0C877-bydgoszcz-ul-minska-2d/"}],
+["n12972055688",53.131684,17.946765,{"name":"Cortez","shop":"alcohol"}],
+["n12972055689",53.131574,17.946721,{"name":"1Doner","amenity":"fast_food","cuisine":"kebab","mobile":"+48 504 541 111","website":"https://www.1doner.pl/"}],
+["n14335921794",53.13241,17.929294,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n3805591807",53.147794,17.921492,{"name":"PizzaMario","amenity":"fast_food","cuisine":"pizza","opening_hours":"Mo-Th 11:30-22:00; Fr-Sa 11:30-23:00; Su 11:30-22:00","phone":"+48 52 348 00 50","website":"https://www.pizzamario.com/","outdoor_seating":"no","brewery":"no"}],
+["n3951898374",53.1305,17.949089,{"name":"Pizza Mario","amenity":"fast_food","cuisine":"pizza","opening_hours":"Su-Th 11:30-22:00; Fr-Sa 11:30-23:30","addr:street":"Nakielska","addr:housenumber":"175A"}],
+["n5121238938",53.132586,17.947426,{"name":"Sushi Garden","amenity":"restaurant"}],
+["n5121238952",53.13246,17.947311,{"name":"Restauracja Wodnik","amenity":"restaurant"}],
+["n5264127325",53.131857,17.941795,{"name":"Pauza Lunch Bar","amenity":"restaurant","opening_hours":"Mo-Fr 11:00-17:00"}],
+["n8168830977",53.14394,17.949079,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID07896-bydgoszcz-ul-filtrowa-27/"}],
+["w298464197",53.149916,17.919642,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID04693-bydgoszcz-kolbego-20a/","addr:street":"Świętego Maksymiliana Kolbego","addr:housenumber":"20a"}],
+["w368766883",53.132444,17.912653,{"name":"Gościniec Nad Strugą","amenity":"restaurant","addr:street":"Augustyna i Romana Trägerów","addr:housenumber":"12"}],
+["w479364466",53.145518,17.91399,{"name":"Browar Osowa Góra","craft":"brewery","website":"http://browarbydgoski.pl/","addr:street":"Ołowiana","addr:housenumber":"1"}]
+]

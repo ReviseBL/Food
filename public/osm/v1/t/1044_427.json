@@ -1,0 +1,10 @@
+[
+["a886922166",52.223213,21.351615,{"name":"Afghan Kebab","amenity":"fast_food","cuisine":"kebab","addr:street":"Józefa Bema","addr:housenumber":"5"}],
+["a886958318",52.23193,21.359279,{"name":"Niebieski Zakątek","amenity":"restaurant","cuisine":"fish"}],
+["n1179888426",52.216385,21.372549,{"name":"Pause - Cafe","amenity":"cafe","phone":"+48 22 78 38 123","website":"http://www.pause-cafe.swobodnaprzestrzen.pl/"}],
+["n1179888452",52.216349,21.37264,{"name":"Zielona Weranda","amenity":"restaurant","cuisine":"italian","opening_hours":"Mo-Fr 10:00-22:00;Sa-Su 09:00-22:00"}],
+["n6066355163",52.223342,21.352,{"name":"Marchewka z Pietruszką","amenity":"restaurant","cuisine":"polish","addr:street":"Józefa Bema","addr:housenumber":"82"}],
+["n7907860450",52.210409,21.390567,{"name":"Morad Kebab","amenity":"restaurant","cuisine":"kebab","opening_hours":"Mo-Su 09:00-22:00","phone":"+48 798 900 148","addr:housenumber":"56b","addr:place":"Wielgolas Brzeziński","diet:vegetarian":"yes"}],
+["w443461083",52.223213,21.351615,{"name":"Afghan Kebab","amenity":"fast_food","cuisine":"kebab","addr:street":"Józefa Bema","addr:housenumber":"5"}],
+["w443479159",52.23193,21.359279,{"name":"Niebieski Zakątek","amenity":"restaurant","cuisine":"fish"}]
+]

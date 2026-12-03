@@ -1,0 +1,17 @@
+[
+["a465970364",52.43314,21.03146,{"name":"McDonald's","brand":"McDonald's","operator":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"07:00-23:00","website":"https://mcdonalds.pl/restauracje/mazowieckie/nieporet/nieporet-ul-zegrzynska-2","addr:street":"Zegrzyńska","addr:housenumber":"2"}],
+["a554625864",52.435289,21.041047,{"name":"Port Kawiarnia","amenity":"cafe","outdoor_seating":"yes"}],
+["a554625904",52.435866,21.039824,{"name":"Tawerna Portowa","amenity":"restaurant","opening_hours":"Sa-Su 10:00-19:00","phone":"+48 602 698 699","website":"http://tawernanieporet.pl/kontakt/","addr:street":"Wojska Polskiego","addr:housenumber":"3"}],
+["a809818078",52.419085,21.036279,{"name":"Passione","amenity":"cafe","addr:street":"Jana Kazimierza","addr:housenumber":"150"}],
+["a813446180",52.438236,21.044204,{"name":"Port Pilawa","amenity":"restaurant","cuisine":"fish","opening_hours":"Mo-Su 10:00-21:00"}],
+["n12385378115",52.401992,21.037453,{"name":"Ross","amenity":"restaurant","phone":"+48 500 027 106"}],
+["n12838258447",52.447145,21.004744,{"name":"Szanta Cafe","amenity":"restaurant"}],
+["n13814328336",52.402684,21.038046,{"name":"Dolce vita","amenity":"restaurant"}],
+["n5131515523",52.435014,21.025171,{"name":"Cicha Woda","amenity":"restaurant","cuisine":"polish;local","phone":"+48 22 772 30 10","website":"https://cichawodanieporet.pl/karczma/","outdoor_seating":"yes"}],
+["n6515203185",52.438976,21.020138,{"name":"Barka","amenity":"fast_food","phone":"+48 781 710 005","website":"https://www.water-club.pl/restauracja/restauracja-barka"}],
+["w232985182",52.43314,21.03146,{"name":"McDonald's","brand":"McDonald's","operator":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"07:00-23:00","website":"https://mcdonalds.pl/restauracje/mazowieckie/nieporet/nieporet-ul-zegrzynska-2","addr:street":"Zegrzyńska","addr:housenumber":"2"}],
+["w277312932",52.435289,21.041047,{"name":"Port Kawiarnia","amenity":"cafe","outdoor_seating":"yes"}],
+["w277312952",52.435866,21.039824,{"name":"Tawerna Portowa","amenity":"restaurant","opening_hours":"Sa-Su 10:00-19:00","phone":"+48 602 698 699","website":"http://tawernanieporet.pl/kontakt/","addr:street":"Wojska Polskiego","addr:housenumber":"3"}],
+["w404909039",52.419085,21.036279,{"name":"Passione","amenity":"cafe","addr:street":"Jana Kazimierza","addr:housenumber":"150"}],
+["w406723090",52.438236,21.044204,{"name":"Port Pilawa","amenity":"restaurant","cuisine":"fish","opening_hours":"Mo-Su 10:00-21:00"}]
+]

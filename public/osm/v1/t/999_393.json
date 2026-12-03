@@ -1,0 +1,14 @@
+[
+["a1865001540",49.989992,19.676751,{"name":"Klasa Bistro","amenity":"restaurant","opening_hours":"Mo-Sa 11:00-20:00; Su 09:00-20:00","phone":"+48 12 357 10 90","website":"www.facebook.com/BistroKlasa/","addr:street":"Pod Lasem","addr:housenumber":"11"}],
+["a2136187670",49.959903,19.66796,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["a2316276244",49.988757,19.675477,{"name":"Rooster Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 11:00-21:00; Su off","phone":"+48 666 662 849","addr:street":"Usługowa","addr:housenumber":"2"}],
+["a642425630",49.991546,19.677676,{"name":"Rapio Pizza","amenity":"restaurant","cuisine":"pizza","addr:street":"Pod Lasem","addr:housenumber":"31"}],
+["a776465248",49.960287,19.686736,{"name":"Zajazd Gzymsik","amenity":"restaurant","opening_hours":"Mo-Sa 10:00-21:00; Su 11:00-21:00","phone":"+48 12 270 60 79","website":"https://www.zajazdgzymsik.pl/","addr:street":"Krakowska","addr:housenumber":"46"}],
+["n13413277578",49.96005,19.663158,{"name":"Primavera","amenity":"restaurant"}],
+["n8699357432",49.972429,19.695384,{"name":"Kaskada","amenity":"cafe","phone":"+48 501 713 433","addr:housenumber":"173","addr:place":"Pozowice"}],
+["w1068093835",49.959903,19.66796,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["w1158138122",49.988757,19.675477,{"name":"Rooster Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 11:00-21:00; Su off","phone":"+48 666 662 849","addr:street":"Usługowa","addr:housenumber":"2"}],
+["w321212815",49.991546,19.677676,{"name":"Rapio Pizza","amenity":"restaurant","cuisine":"pizza","addr:street":"Pod Lasem","addr:housenumber":"31"}],
+["w388232624",49.960287,19.686736,{"name":"Zajazd Gzymsik","amenity":"restaurant","opening_hours":"Mo-Sa 10:00-21:00; Su 11:00-21:00","phone":"+48 12 270 60 79","website":"https://www.zajazdgzymsik.pl/","addr:street":"Krakowska","addr:housenumber":"46"}],
+["w932500770",49.989992,19.676751,{"name":"Klasa Bistro","amenity":"restaurant","opening_hours":"Mo-Sa 11:00-20:00; Su 09:00-20:00","phone":"+48 12 357 10 90","website":"www.facebook.com/BistroKlasa/","addr:street":"Pod Lasem","addr:housenumber":"11"}]
+]

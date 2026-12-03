@@ -1,0 +1,10 @@
+[
+["a1675698172",51.379808,17.83164,{"name":"Drewniana Chałupa","amenity":"restaurant","addr:street":"Kazimierza Tetmajera","addr:housenumber":"2a"}],
+["a1675698184",51.381203,17.8332,{"name":"Sunset Pizza","amenity":"fast_food","cuisine":"pizza;burger","outdoor_seating":"yes"}],
+["a899478214",51.382469,17.832457,{"name":"Epoka","amenity":"nightclub","opening_hours":"Sa-Su 21:00-5:00","addr:street":"Tomasza Sikorskiego","addr:housenumber":"8"}],
+["n7820390108",51.378706,17.838812,{"name":"Monopolowy","shop":"alcohol"}],
+["n7820390111",51.378319,17.838713,{"name":"Jantar","amenity":"restaurant"}],
+["w449739107",51.382469,17.832457,{"name":"Epoka","amenity":"nightclub","opening_hours":"Sa-Su 21:00-5:00","addr:street":"Tomasza Sikorskiego","addr:housenumber":"8"}],
+["w837849086",51.379808,17.83164,{"name":"Drewniana Chałupa","amenity":"restaurant","addr:street":"Kazimierza Tetmajera","addr:housenumber":"2a"}],
+["w837849092",51.381203,17.8332,{"name":"Sunset Pizza","amenity":"fast_food","cuisine":"pizza;burger","outdoor_seating":"yes"}]
+]

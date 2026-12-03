@@ -1,0 +1,13 @@
+[
+["a2264293464",53.358814,18.44016,{"name":"Kuchnia Polowa - Grochówka","amenity":"restaurant"}],
+["a2892932450",53.352959,18.449452,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Sa 06:00-00:00","website":"https://mcdonalds.pl/","addr:street":"Podgórna","addr:housenumber":"65"}],
+["n10911374298",53.350063,18.428573,{"name":"Browar Chełmiński","craft":"brewery","contact:phone":"+48 506 443 641"}],
+["n11073970593",53.350561,18.428025,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID09206-chelmno-ul-podmurna-1-lok-1/"}],
+["n11074001912",53.350304,18.42728,{"name":"Osman","amenity":"fast_food","cuisine":"kebab"}],
+["n13277558853",53.350484,18.422303,{"name":"Wieża Ciśnień","amenity":"cafe","mobile":"+48 728 361 268","outdoor_seating":"no"}],
+["n13703158190",53.350457,18.427746,{"name":"2Wheels 2.0 Bike&Cafe","amenity":"cafe","cuisine":"coffee_shop;dessert;pastry","opening_hours":"Mo-Fr 10:00-17:00, Sa 10:00-14:00","phone":"+48 739 292 022","addr:street":"Szosa Grudziądzka","addr:housenumber":"29"}],
+["n3666259551",53.351099,18.436066,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n5578248847",53.350625,18.423039,{"name":"Bar binh an / Kuchnia orientalna","amenity":"fast_food","cuisine":"thai","opening_hours":"Mo-Sa 10:00-21:00; Su 10:00-20:00","phone":"+48 56 477 56 62","website":"https://www.facebook.com/Bar-binh-an-kuchnie-orientaln-481101488624700/","addr:street":"Rynek","addr:housenumber":"21"}],
+["w1132146732",53.358814,18.44016,{"name":"Kuchnia Polowa - Grochówka","amenity":"restaurant"}],
+["w1446466225",53.352959,18.449452,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Sa 06:00-00:00","website":"https://mcdonalds.pl/","addr:street":"Podgórna","addr:housenumber":"65"}]
+]

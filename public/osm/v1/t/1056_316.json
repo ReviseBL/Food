@@ -1,0 +1,21 @@
+[
+["n12029154773",52.836132,15.831304,{"name":"Sielsko Anielsko","amenity":"cafe","cuisine":"coffee_shop;ice_cream;cake;donut;dessert","outdoor_seating":"no"}],
+["n12049029096",52.83808,15.82261,{"name":"Empire","amenity":"fast_food","cuisine":"kebab;barbecue"}],
+["n12292274427",52.839195,15.831445,{"name":"Kebab Turecki","amenity":"fast_food","cuisine":"kebab;pizza"}],
+["n12359896147",52.828514,15.829225,{"name":"Lotos","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-We 08:00-20:00; Th 09:00; Fr-Su 08:00-22:00"}],
+["n12359946801",52.835289,15.830822,{"name":"Avanti","amenity":"restaurant","cuisine":"pizza"}],
+["n12359946811",52.83568,15.830436,{"name":"Gold","amenity":"restaurant","cuisine":"pizza"}],
+["n12365958602",52.839774,15.830057,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n12365958631",52.839603,15.831769,{"name":"CTG","amenity":"fast_food","cuisine":"kebab"}],
+["n12365958644",52.838556,15.831008,{"name":"Smakuś","amenity":"fast_food","cuisine":"chicken;kebab"}],
+["n12699404946",52.840472,15.831994,{"name":"U Prezesa","amenity":"fast_food","cuisine":"burger;kebab;barbecue","opening_hours":"Mo-Th, Su 12:00-21:00; Fr, Sa 12:00-22:00"}],
+["n13077707054",52.839857,15.833115,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"24/7"}],
+["n2884159996",52.839563,15.830096,{"name":"Kebab na Rondzie","amenity":"fast_food","cuisine":"kebab"}],
+["n2912653577",52.845342,15.833667,{"name":"Gospoda","amenity":"restaurant","cuisine":"polish"}],
+["n4347907693",52.838855,15.831233,{"name":"Ada","amenity":"cafe","cuisine":"ice_cream;cake;dessert;coffee_shop","addr:street":"Tadeusza Kościuszki","outdoor_seating":"seasonal"}],
+["n4347909290",52.839374,15.830117,{"name":"Kamrat","shop":"wine"}],
+["n4348811192",52.836418,15.829001,{"name":"Mohito","amenity":"restaurant","cuisine":"pizza;pub","addr:street":"Mikołaja Kopernika","addr:housenumber":"18","outdoor_seating":"yes"}],
+["n5311787621",52.837117,15.834219,{"name":"We Młynie","amenity":"restaurant"}],
+["n5827132810",52.839103,15.833853,{"name":"Retro","amenity":"restaurant","addr:street":"Lwowska","addr:housenumber":"6"}],
+["n7170467785",52.838399,15.826199,{"name":"4 Strony Świata","operator":"Elżbieta Szlendak","amenity":"restaurant","opening_hours":"Tu-Su 14:00-21:00; Mo 13:00-19:00","website":"https://www.hotel4.pl/restauracja","addr:street":"Ogrodowa","addr:housenumber":"4","outdoor_seating":"yes"}]
+]

@@ -1,0 +1,23 @@
+[
+["a1682639608",54.103149,15.117119,{"name":"Bistro","amenity":"fast_food"}],
+["a601103290",54.103029,15.124821,{"name":"U Dudusia","amenity":"fast_food","cuisine":"burger;kebab;fish_and_chips","addr:street":"Wojska Polskiego","addr:housenumber":"13b","outdoor_seating":"yes"}],
+["n12943533462",54.102912,15.114875,{"name":"Fabryka pączka i naleśnika","amenity":"cafe","cuisine":"coffee_shop;donut;crepe","opening_hours":"Mo-Su 10:00-19:00","addr:street":"Plażowa","addr:housenumber":"3","outdoor_seating":"yes"}],
+["n12956413482",54.104717,15.119718,{"name":"Chill Ton","amenity":"bar","addr:street":"Bursztynowa"}],
+["n3036122064",54.102859,15.115708,{"name":"Jadłodajnia rodzinna","amenity":"restaurant","cuisine":"polish"}],
+["n3036122067",54.10279,15.115511,{"name":"Fit","amenity":"restaurant","cuisine":"kebab;noodle;pizza"}],
+["n3036122068",54.102746,15.115511,{"name":"Smażalnia Rybka","amenity":"fast_food","cuisine":"fish_and_chips"}],
+["n3690394551",54.103304,15.116611,{"name":"Albatros","amenity":"fast_food","outdoor_seating":"yes"}],
+["n3690394554",54.103006,15.116373,{"name":"Róża Wiatrów","amenity":"restaurant","cuisine":"fish;italian","outdoor_seating":"yes"}],
+["n3690394555",54.103471,15.117004,{"name":"U Szklany","shop":"alcohol","opening_hours":"Mo-Su 08:00-22:00"}],
+["n4851384402",54.102477,15.117014,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID05085-pogorzelica-wojska-polskiego-7a-lok-41/"}],
+["n5048373015",54.102382,15.115806,{"name":"Selavi","amenity":"cafe","cuisine":"ice_cream","website":"https://www.facebook.com/Selavi-848503185276581/","outdoor_seating":"yes"}],
+["n5048373016",54.102491,15.117174,{"name":"Lobster Bar","amenity":"fast_food","cuisine":"seafood;fish","website":"https://www.facebook.com/lobsterpogorzelica/","outdoor_seating":"yes"}],
+["n5048373017",54.103368,15.114721,{"name":"Laguna","amenity":"restaurant","outdoor_seating":"yes"}],
+["n5124613857",54.1031,15.114866,{"name":"Tawerna Bryza","amenity":"restaurant","cuisine":"noodle;seafood;pizza;fish","website":"https://www.facebook.com/TawernaBryza/","addr:street":"Plażowa","addr:housenumber":"5","outdoor_seating":"yes"}],
+["n5124613862",54.103685,15.114528,{"name":"Oaza","amenity":"fast_food","cuisine":"pizza;fish_and_chips","outdoor_seating":"yes"}],
+["n5124613863",54.103955,15.114408,{"name":"Złota Rybka","amenity":"restaurant","cuisine":"fish","outdoor_seating":"yes"}],
+["n7816014654",54.103972,15.11401,{"name":"Lodziarnia przy plaży","amenity":"cafe","cuisine":"ice_cream;waffle"}],
+["n7825911627",54.102893,15.118883,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID09701-pogorzelica-ul-wojska-polskiego-34b/"}],
+["w300551645",54.103029,15.124821,{"name":"U Dudusia","amenity":"fast_food","cuisine":"burger;kebab;fish_and_chips","addr:street":"Wojska Polskiego","addr:housenumber":"13b","outdoor_seating":"yes"}],
+["w841319804",54.103149,15.117119,{"name":"Bistro","amenity":"fast_food"}]
+]

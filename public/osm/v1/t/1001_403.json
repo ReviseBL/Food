@@ -1,0 +1,7 @@
+[
+["a2873835590",50.08381,20.198083,{"name":"W zgodzie ze smakiem","amenity":"fast_food","opening_hours":"Sa-Su 10:00-18:00","phone":"+48 534 873 919","addr:housenumber":"133","addr:place":"Wawrzeńczyce"}],
+["a675863624",50.077915,20.153374,{"name":"Bar Markus","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Fr 08:00-17:00; Sa 09:00-15:00","mobile":"+48 506 998 976","website":"https://www.barmarkus.pl/","addr:street":"Jeziorko","addr:housenumber":"1B"}],
+["n2765984029",50.080588,20.186561,{"name":"Janosik","amenity":"fast_food","opening_hours":"Mo-Fr 07:00-19:00; Sa 07:00-17:30; Su 09:00-17:30","phone":"+48 12 645 00 51","website":"https://www.barjanosik.eu/","addr:street":"Wiewiórcza","addr:housenumber":"2"}],
+["w1436917795",50.08381,20.198083,{"name":"W zgodzie ze smakiem","amenity":"fast_food","opening_hours":"Sa-Su 10:00-18:00","phone":"+48 534 873 919","addr:housenumber":"133","addr:place":"Wawrzeńczyce"}],
+["w337931812",50.077915,20.153374,{"name":"Bar Markus","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Fr 08:00-17:00; Sa 09:00-15:00","mobile":"+48 506 998 976","website":"https://www.barmarkus.pl/","addr:street":"Jeziorko","addr:housenumber":"1B"}]
+]

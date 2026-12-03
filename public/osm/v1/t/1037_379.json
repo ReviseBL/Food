@@ -1,0 +1,14 @@
+[
+["a1544017080",51.893833,18.96423,{"name":"Sala Bankietowa \"Skorpion\"","amenity":"restaurant"}],
+["a890344668",51.889233,18.958528,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n13196308577",51.89939,18.965489,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n1531506239",51.891044,18.953062,{"name":"Hot Dog Cafe","amenity":"fast_food","cuisine":"burger;hot_dog;kebab","opening_hours":"Mo-Fr 08:00-22:00; Sa-Su 10:00-22:00","phone":"+48 43 678 35 70","website":"https://hotdogcafe.pl/"}],
+["n1531506245",51.892927,18.963967,{"name":"Sala Bankietowa \"Skorpion\"","amenity":"restaurant","opening_hours":"Mo-Su 08:00-18:00","contact:phone":"+48608663267","contact:website":"http://www.zajazd-skorpion.pl","addr:street":"Łódzka","addr:housenumber":"56"}],
+["n1552749947",51.893075,18.952407,{"name":"Pod Dębem","shop":"alcohol"}],
+["n1619583093",51.892149,18.95113,{"name":"K-2","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th 11:00-22:00; Fr,Sa 11:00-23:00; Su 12:00-22:00","phone":"+48696857070","addr:street":"Kaliska","addr:housenumber":"3"}],
+["n2268332692",51.89428,18.951846,{"name":"Phuong Dong","operator":"Chau Rosa","amenity":"restaurant","cuisine":"chinese","phone":"+48603699966"}],
+["n4529748729",51.893532,18.959918,{"name":"Pierogarnia Złote Jabłko","amenity":"restaurant","cuisine":"dumplings","contact:phone":"+48 72 119 72 72","website":"https://zlote-jablko.pl/","addr:street":"Parzęczewska","addr:housenumber":"2","outdoor_seating":"yes"}],
+["n9523057317",51.898023,18.956078,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 13:00-21:00","phone":"+48 61 856 37 00","website":"https://www.zabka.pl"}],
+["w445172334",51.889233,18.958528,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["w772008540",51.893833,18.96423,{"name":"Sala Bankietowa \"Skorpion\"","amenity":"restaurant"}]
+]

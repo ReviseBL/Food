@@ -1,0 +1,9 @@
+[
+["a343678966",53.927278,18.701102,{"name":"Pizzeria Grill Bar","amenity":"restaurant","cuisine":"pizza","addr:street":"Adama Mickiewicza","addr:housenumber":"20"}],
+["n10056801358",53.926099,18.703538,{"name":"Wielki Kebab 9","amenity":"fast_food","cuisine":"kebab"}],
+["n12899785119",53.925007,18.705038,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n7039865058",53.927075,18.705696,{"name":"Pub Klimat","amenity":"pub","outdoor_seating":"yes"}],
+["n9072190442",53.927491,18.703914,{"name":"Papudajnia","amenity":"restaurant"}],
+["n9072190443",53.927368,18.704024,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID03528-pelplin-wybickiego-7/","addr:street":"Józefa Wybickiego","addr:housenumber":"7/2"}],
+["w171839483",53.927278,18.701102,{"name":"Pizzeria Grill Bar","amenity":"restaurant","cuisine":"pizza","addr:street":"Adama Mickiewicza","addr:housenumber":"20"}]
+]

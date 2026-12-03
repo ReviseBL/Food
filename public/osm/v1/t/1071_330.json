@@ -1,0 +1,14 @@
+[
+["a501740108",53.584864,16.545214,{"name":"Pensjonat Ani","amenity":"restaurant","phone":"+48 606 271 886","website":"http://sulinowo.pl/","addr:street":"Spacerowa","addr:housenumber":"5"}],
+["a501748660",53.586555,16.537837,{"name":"Pensjonat Magnolia","amenity":"restaurant","cuisine":"polish","addr:street":"Bolesława Chrobrego","addr:housenumber":"2a"}],
+["a827818588",53.583834,16.541601,{"name":"Stara Wartownia","amenity":"restaurant","cuisine":"pizza"}],
+["n12260648026",53.584686,16.540354,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0D418-borne-sulinowo-ul-niepodleglosci-12-lok-1/","addr:street":"Aleja Niepodległości","addr:housenumber":"12"}],
+["n2933632028",53.59059,16.542655,{"name":"Restauracja Marina","amenity":"restaurant","opening_hours":"Mo-Su 13:00-22:00","addr:street":"Jeziorna","addr:housenumber":"9"}],
+["n4367679175",53.585826,16.538853,{"name":"Sasza","amenity":"restaurant"}],
+["n4369996690",53.577433,16.532189,{"name":"Wy-Borne Jadło","amenity":"restaurant","cuisine":"steak_house;fish;pancake;grill;chicken;polish;coffee_shop","addr:street":"Orła Białego","addr:housenumber":"32"}],
+["n4714140632",53.586229,16.53669,{"name":"Pierogarnia Bazylia","amenity":"fast_food"}],
+["n4875286458",53.585559,16.540852,{"name":"Bar Pod Orłem","amenity":"restaurant","cuisine":"pizza","phone":"+48 943733327","addr:street":"Zielona","addr:housenumber":"3","outdoor_seating":"yes"}],
+["w250870054",53.584864,16.545214,{"name":"Pensjonat Ani","amenity":"restaurant","phone":"+48 606 271 886","website":"http://sulinowo.pl/","addr:street":"Spacerowa","addr:housenumber":"5"}],
+["w250874330",53.586555,16.537837,{"name":"Pensjonat Magnolia","amenity":"restaurant","cuisine":"polish","addr:street":"Bolesława Chrobrego","addr:housenumber":"2a"}],
+["w413909294",53.583834,16.541601,{"name":"Stara Wartownia","amenity":"restaurant","cuisine":"pizza"}]
+]

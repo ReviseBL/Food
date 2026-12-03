@@ -1,0 +1,18 @@
+[
+["a438498234",50.451611,19.093793,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"Generała Aleksandra Zawadzkiego","addr:housenumber":"3"}],
+["a463587824",50.466431,19.082553,{"name":"Atmosfera","amenity":"restaurant","addr:street":"Józefa Piłsudskiego","addr:housenumber":"11"}],
+["n10990027855",50.471289,19.073824,{"name":"Travel Chef","amenity":"restaurant"}],
+["n10990027858",50.471392,19.074184,{"name":"Business Lounge","amenity":"restaurant"}],
+["n10990027873",50.471199,19.072166,{"name":"Cavarious Cafe","amenity":"cafe","cuisine":"coffee_shop;sandwich"}],
+["n10990027876",50.471351,19.071636,{"name":"Business Lounge","amenity":"restaurant"}],
+["n10990027897",50.470854,19.07049,{"name":"So! Coffee","amenity":"cafe"}],
+["n12245721120",50.471411,19.074034,{"name":"Cavarious","amenity":"cafe"}],
+["n13703678471",50.465516,19.070985,{"name":"Bistro Avoca","amenity":"restaurant","phone":"+48 699715700","website":"https://www.avoca.pl/bistro.html","addr:street":"Wolności","addr:housenumber":"87b"}],
+["n3521954188",50.470957,19.073426,{"name":"AE Coffee","amenity":"cafe","opening_hours":"24/7"}],
+["n3521954296",50.471055,19.072553,{"name":"So! Coffee","amenity":"cafe"}],
+["n4356839891",50.450014,19.064307,{"name":"Gościniec Pama","amenity":"restaurant","cuisine":"polish","opening_hours":"Tu-Su 12:00-22:00; Mo 15:00-22:00","phone":"+48723111152","addr:street":"Męczenników"}],
+["n6238322783",50.462015,19.084725,{"name":"Mr Hamburger","amenity":"fast_food","cuisine":"burger","website":"http://mrhamburger.pl"}],
+["n9050226100",50.470835,19.07418,{"name":"Chyć I Leć","amenity":"fast_food","cuisine":"sandwich;burger;coffee_shop;regional;breakfast","opening_hours":"24/7"}],
+["w219249117",50.451611,19.093793,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"Generała Aleksandra Zawadzkiego","addr:housenumber":"3"}],
+["w231793912",50.466431,19.082553,{"name":"Atmosfera","amenity":"restaurant","addr:street":"Józefa Piłsudskiego","addr:housenumber":"11"}]
+]

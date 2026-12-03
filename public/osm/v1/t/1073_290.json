@@ -1,0 +1,8 @@
+[
+["n3016050771",53.665325,14.50464,{"name":"Delfin","amenity":"restaurant"}],
+["n4300875889",53.659694,14.516996,{"name":"Hotel Restauracja Portowa","amenity":"restaurant","phone":"+48 91 312 82 53;+48 601 576 010","website":"http://www.hotelportowa.pl/","addr:street":"Portowa","addr:housenumber":"28"}],
+["n4379713157",53.66,14.516946,{"name":"Bar Zatoka","amenity":"fast_food","outdoor_seating":"yes"}],
+["n4707409162",53.661083,14.514114,{"name":"Tawerna Sailor","amenity":"restaurant","phone":"+48 511 142 312","website":"https://www.facebook.com/bar.sailor.7/","outdoor_seating":"yes"}],
+["n4961299938",53.656143,14.511464,{"name":"Tawerna","amenity":"restaurant"}],
+["n6418510567",53.661605,14.514362,{"name":"Smażalnia Wiking","amenity":"fast_food","cuisine":"fish","addr:street":"Rybacka","addr:housenumber":"24C"}]
+]

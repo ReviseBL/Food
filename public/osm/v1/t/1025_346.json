@@ -1,0 +1,12 @@
+[
+["a2485563964",51.264186,17.347163,{"name":"Zwolnij ze Smakiem","amenity":"cafe","cuisine":"coffee_shop;ice_cream","opening_hours":"Fr-Su 12:00-18:00","website":"https://www.facebook.com/p/Zwolnij-ze-Smakiem-100071849753970/","addr:street":"Oleśnicka","addr:housenumber":"36a","outdoor_seating":"yes"}],
+["a657124998",51.265134,17.34102,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 07:00-22:00, Su 08:00-21:00","addr:street":"Oleśnicka","addr:housenumber":"6"}],
+["a657639932",51.265189,17.343446,{"name":"Stara Rzeźnia","amenity":"fast_food","cuisine":"pizza","phone":"+48 536 049 332","website":"www.facebook.com/stararzeznia.pizzeria","addr:street":"Oleśnicka","addr:housenumber":"15"}],
+["a837213804",51.264643,17.348123,{"name":"Moya Cafe","amenity":"cafe","cuisine":"sandwich;hot_dog;coffee_shop","addr:street":"Lipowa","addr:housenumber":"39","outdoor_seating":"no"}],
+["n11505882616",51.265516,17.341366,{"name":"Gonzo Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Fr 11:00-20:00; Sa 12:00-21:00; Su 14:00-20:00","phone":"+48 665 038 615","website":"https://m.facebook.com/BazarekStrzelce/","addr:street":"Trzebnicka","addr:housenumber":"2"}],
+["n7161467162",51.265059,17.341728,{"name":"Eksplozja Alkoholi","shop":"alcohol","addr:street":"Oleśnicka"}],
+["w1242781982",51.264186,17.347163,{"name":"Zwolnij ze Smakiem","amenity":"cafe","cuisine":"coffee_shop;ice_cream","opening_hours":"Fr-Su 12:00-18:00","website":"https://www.facebook.com/p/Zwolnij-ze-Smakiem-100071849753970/","addr:street":"Oleśnicka","addr:housenumber":"36a","outdoor_seating":"yes"}],
+["w328562499",51.265134,17.34102,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 07:00-22:00, Su 08:00-21:00","addr:street":"Oleśnicka","addr:housenumber":"6"}],
+["w328819966",51.265189,17.343446,{"name":"Stara Rzeźnia","amenity":"fast_food","cuisine":"pizza","phone":"+48 536 049 332","website":"www.facebook.com/stararzeznia.pizzeria","addr:street":"Oleśnicka","addr:housenumber":"15"}],
+["w418606902",51.264643,17.348123,{"name":"Moya Cafe","amenity":"cafe","cuisine":"sandwich;hot_dog;coffee_shop","addr:street":"Lipowa","addr:housenumber":"39","outdoor_seating":"no"}]
+]

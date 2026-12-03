@@ -1,0 +1,17 @@
+[
+["a578599624",50.453768,19.548037,{"name":"Karczma Jurajska","amenity":"restaurant","addr:housenumber":"1","addr:place":"Plac Jurajski"}],
+["a578599638",50.454108,19.548212,{"name":"Stodoła","amenity":"restaurant","opening_hours":"Mo-Th 11:00-20:00; Fr-Su 10:00-21:00"}],
+["a720583428",50.452584,19.524656,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Tadeusza Kościuszki","addr:housenumber":"76"}],
+["a721201462",50.451745,19.520415,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Tadeusza Kościuszki","addr:housenumber":"102"}],
+["n10169579830",50.455219,19.547875,{"name":"Restauracja Mały Książe","amenity":"restaurant","addr:street":"Zuzanka","addr:housenumber":"7b"}],
+["n10169579831",50.455109,19.547964,{"name":"Galeria Motoryzacji","amenity":"restaurant","addr:street":"Zuzanka","addr:housenumber":"7b"}],
+["n13736204393",50.451897,19.523223,{"name":"Lavendowa Cafe","amenity":"cafe","cuisine":"ice_cream;coffee_shop;dessert;pastry","phone":"+48 501321576","addr:street":"Tadeusza Kościuszki","addr:housenumber":"43"}],
+["n3689798250",50.454318,19.547988,{"name":"Kawiarnia Bonera","amenity":"cafe"}],
+["n6721027487",50.454458,19.548429,{"name":"Gościniec pod Lilijką","amenity":"restaurant"}],
+["n8929855778",50.453381,19.542676,{"name":"Pod Figurą","amenity":"restaurant"}],
+["n9992567200",50.452072,19.52497,{"name":"Pizzeria w Ratuszu","amenity":"restaurant","cuisine":"pizza"}],
+["w289299812",50.453768,19.548037,{"name":"Karczma Jurajska","amenity":"restaurant","addr:housenumber":"1","addr:place":"Plac Jurajski"}],
+["w289299819",50.454108,19.548212,{"name":"Stodoła","amenity":"restaurant","opening_hours":"Mo-Th 11:00-20:00; Fr-Su 10:00-21:00"}],
+["w360291714",50.452584,19.524656,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Tadeusza Kościuszki","addr:housenumber":"76"}],
+["w360600731",50.451745,19.520415,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Tadeusza Kościuszki","addr:housenumber":"102"}]
+]

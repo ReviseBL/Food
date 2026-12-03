@@ -1,0 +1,10 @@
+[
+["a1053797492",50.190934,18.625494,{"name":"Pyszny Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 10:00-23:00; Su 12:00-23:00","phone":"+48 512 917 252","addr:street":"Aleja Piastów","addr:housenumber":"8c"}],
+["a1702966048",50.190726,18.626864,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Aleja Piastów","addr:housenumber":"3d"}],
+["a2918316970",50.189136,18.625878,{"name":"Frytkarz","amenity":"restaurant"}],
+["n12480995897",50.19002,18.630125,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n7761706984",50.190613,18.62454,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["w1459158485",50.189136,18.625878,{"name":"Frytkarz","amenity":"restaurant"}],
+["w526898746",50.190934,18.625494,{"name":"Pyszny Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 10:00-23:00; Su 12:00-23:00","phone":"+48 512 917 252","addr:street":"Aleja Piastów","addr:housenumber":"8c"}],
+["w851483024",50.190726,18.626864,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Aleja Piastów","addr:housenumber":"3d"}]
+]

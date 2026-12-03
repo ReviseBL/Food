@@ -1,0 +1,12 @@
+[
+["a1097085314",50.279676,18.586594,{"name":"Trattoria la rustica","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 12:00-22:00","phone":"+48 32 724 03 08","website":"http://larustica.pl/","addr:street":"Ignacego Daszyńskiego","addr:housenumber":"540"}],
+["a742494640",50.269356,18.562255,{"name":"Zajazd 408","amenity":"food_court","opening_hours":"Mo-Sa 09:00-21:00; Su 10:00-21:00","phone":"+48 32 2384310","website":"https://www.autoshol.pl/zajazd-408","addr:street":"Gliwicka","addr:housenumber":"92"}],
+["n13964991424",50.280921,18.593887,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Ignacego Daszyńskiego","addr:housenumber":"457"}],
+["n13967113320",50.285413,18.593558,{"name":"Bar Pod Gruszą","amenity":"pub","addr:street":"Tokarska","addr:housenumber":"147"}],
+["n14068938172",50.25566,18.55143,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n372813913",50.269062,18.563535,{"name":"Hotel Sylwia","amenity":"restaurant"}],
+["n4769761824",50.261902,18.573421,{"name":"Mały Paryż","amenity":"restaurant","cuisine":"french","opening_hours":"Tu-Sa 17:00-22:00; Su 13:00-21:00","addr:street":"Plac Jaśminu","addr:housenumber":"2"}],
+["n8725914806",50.281064,18.594327,{"name":"Bogacki","amenity":"cafe","addr:street":"Ignacego Daszyńskiego","addr:housenumber":"453"}],
+["w371247320",50.269356,18.562255,{"name":"Zajazd 408","amenity":"food_court","opening_hours":"Mo-Sa 09:00-21:00; Su 10:00-21:00","phone":"+48 32 2384310","website":"https://www.autoshol.pl/zajazd-408","addr:street":"Gliwicka","addr:housenumber":"92"}],
+["w548542657",50.279676,18.586594,{"name":"Trattoria la rustica","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 12:00-22:00","phone":"+48 32 724 03 08","website":"http://larustica.pl/","addr:street":"Ignacego Daszyńskiego","addr:housenumber":"540"}]
+]

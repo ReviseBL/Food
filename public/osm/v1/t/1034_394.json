@@ -1,0 +1,7 @@
+[
+["a695265850",51.734821,19.73572,{"name":"Bar Pod Gruszami","amenity":"bar","opening_hours":"Mo-Th 18:00-22:00; Fr-Sa18:00-24:00; Su16:00-22:00","website":"http://podgruszami.pl/","addr:street":"Główna","addr:housenumber":"32"}],
+["n1389455548",51.724809,19.720602,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/"}],
+["n2586039381",51.722487,19.730727,{"name":"Sklep spożywczo-przemysłowy Bartek","shop":"convenience","addr:street":"Sporna","addr:housenumber":"1b","alcohol":"yes"}],
+["n5567741723",51.72494,19.721451,{"name":"Pizzeria Oregano","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th 12:00-22:00; Fr-Sa 12:00-00:00; Su 12:00-23:00"}],
+["w347632925",51.734821,19.73572,{"name":"Bar Pod Gruszami","amenity":"bar","opening_hours":"Mo-Th 18:00-22:00; Fr-Sa18:00-24:00; Su16:00-22:00","website":"http://podgruszami.pl/","addr:street":"Główna","addr:housenumber":"32"}]
+]

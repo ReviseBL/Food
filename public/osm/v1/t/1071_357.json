@@ -1,0 +1,16 @@
+[
+["a1114247282",53.585338,17.863772,{"name":"Restauracja \"Bory\"","amenity":"restaurant","opening_hours":"Mo-Fr 11:00-19:00; Sa 11:00-19:00; Su 11:00-18:00"}],
+["a2248275498",53.57943,17.876363,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 07:00-00:00","phone":"+48 512 618 867","addr:street":"Świecka","addr:housenumber":"91B"}],
+["a730983114",53.588113,17.855076,{"name":"Patio","amenity":"restaurant"}],
+["a977031424",53.572413,17.887161,{"name":"Telepizza","brand":"Telepizza","amenity":"fast_food","cuisine":"pizza"}],
+["n3648009911",53.565021,17.896668,{"name":"Pod Jeleniem","amenity":"restaurant","outdoor_seating":"yes"}],
+["n4160897769",53.589059,17.856653,{"name":"Pod Halabardami","amenity":"restaurant","cuisine":"regional","addr:street":"Plac Zamkowy","addr:housenumber":"8"}],
+["n5223917766",53.582208,17.868949,{"name":"Tenera","amenity":"fast_food","cuisine":"pizza"}],
+["n5223982445",53.58723,17.860311,{"name":"Wrzos","amenity":"cafe"}],
+["n6762169180",53.588189,17.859945,{"name":"Milano","brand":"Pizza Pizza","amenity":"fast_food","cuisine":"pizza","opening_hours":"Mo-Su 11:00-22:00","website":"http://milano.pl","outdoor_seating":"yes"}],
+["n6762215826",53.588488,17.858197,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-22:45; Su 11:00-19:00","website":"https://www.zabka.pl/znajdz-sklep/ID00614-tuchola-ul-wolnosci-4/"}],
+["w1124137749",53.57943,17.876363,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 07:00-00:00","phone":"+48 512 618 867","addr:street":"Świecka","addr:housenumber":"91B"}],
+["w365491557",53.588113,17.855076,{"name":"Patio","amenity":"restaurant"}],
+["w488515712",53.572413,17.887161,{"name":"Telepizza","brand":"Telepizza","amenity":"fast_food","cuisine":"pizza"}],
+["w557123641",53.585338,17.863772,{"name":"Restauracja \"Bory\"","amenity":"restaurant","opening_hours":"Mo-Fr 11:00-19:00; Sa 11:00-19:00; Su 11:00-18:00"}]
+]

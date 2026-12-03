@@ -1,0 +1,22 @@
+[
+["a2689184868",52.443038,15.561794,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-00:00","phone":"+48 886 290 371","addr:street":"Zachodnia","addr:housenumber":"16","outdoor_seating":"yes"}],
+["a525171544",52.44702,15.578126,{"name":"PMpizza - Międzyrzecz","amenity":"restaurant","cuisine":"italian","opening_hours":"Mo-Th 12:00-20:00, Fr-Su 13:00-21:00","phone":"+48 881 60 61 51","website":"pmpizza.pl","addr:street":"Kazimierza Wielkiego","addr:housenumber":"25c"}],
+["n11892397412",52.445166,15.57485,{"name":"Sushi World","amenity":"restaurant","cuisine":"sushi","website":"https://miedzyrzecz.sushiworld.pl/"}],
+["n11892397413",52.444175,15.577984,{"name":"Chili","amenity":"fast_food","cuisine":"kebab","phone":"+48508590911"}],
+["n11892397414",52.444278,15.579422,{"name":"Stambuł kebap","amenity":"fast_food","cuisine":"kebab"}],
+["n11892397417",52.44238,15.579215,{"name":"Hotpepper","amenity":"fast_food","cuisine":"kebab","phone":"+48535613524"}],
+["n1875808821",52.443255,15.58445,{"name":"Tequila","amenity":"restaurant"}],
+["n2047807765",52.441144,15.575747,{"name":"Milenium","amenity":"fast_food","cuisine":"pizza"}],
+["n2744600559",52.442359,15.5793,{"name":"Belli Boss Kebab 24","amenity":"fast_food","cuisine":"kebab","phone":"+48888500604"}],
+["n2817755106",52.443988,15.584849,{"name":"Pokusa","amenity":"restaurant","opening_hours":"Mo-Th 13:00-21:00; Fr 13:00-23:00; Sa 12:00-23:00; Su 12:00-20:00","mobile":"+48 512 086 656","addr:street":"30 Stycznia","addr:housenumber":"47"}],
+["n3098817952",52.440499,15.564871,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Krasińskiego","addr:housenumber":"9"}],
+["n3190408281",52.444969,15.575433,{"name":"Piastowska","amenity":"restaurant","cuisine":"regional","microbrewery":"no"}],
+["n3190408282",52.443605,15.581767,{"name":"Caruso","amenity":"restaurant","cuisine":"pizza"}],
+["n3476405441",52.429211,15.565777,{"name":"ŁOS","amenity":"bar"}],
+["n4294975853",52.443959,15.582598,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID01679-miedzyrzecz-30-go-stycznia-31/"}],
+["n4939717562",52.441385,15.559598,{"name":"NEO","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Sa 07:00-22:00; Su 08:00-21:00","contact:phone":"+48 796797582"}],
+["n4943144702",52.444851,15.574397,{"name":"Ha-Noi","amenity":"restaurant","cuisine":"vietnamese"}],
+["n8354936035",52.443151,15.583851,{"name":"Pierogarnia","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Fr 10:00-17:00; Sa 10:00-13:00"}],
+["w1344592434",52.443038,15.561794,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-00:00","phone":"+48 886 290 371","addr:street":"Zachodnia","addr:housenumber":"16","outdoor_seating":"yes"}],
+["w262585772",52.44702,15.578126,{"name":"PMpizza - Międzyrzecz","amenity":"restaurant","cuisine":"italian","opening_hours":"Mo-Th 12:00-20:00, Fr-Su 13:00-21:00","phone":"+48 881 60 61 51","website":"pmpizza.pl","addr:street":"Kazimierza Wielkiego","addr:housenumber":"25c"}]
+]

@@ -1,0 +1,13 @@
+[
+["a195483920",54.360323,18.709241,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00","addr:street":"Wilhelma Stryjewskiego","addr:housenumber":"19"}],
+["n12896657304",54.36963,18.729633,{"name":"Bar Muszelka","amenity":"fast_food"}],
+["n13084510410",54.36129,18.715907,{"name":"World Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n13084510419",54.361173,18.715556,{"name":"ControlFood","amenity":"fast_food","cuisine":"kebab;pizza","opening_hours":"We-Su 12:00-20:00; Su 12:00-22:00","phone":"+48 510650478","website":"https://www.controlfood.pl/","addr:street":"Wilhelma Stryjewskiego","addr:housenumber":"29F"}],
+["n1771327430",54.373234,18.729716,{"name":"Restauracja \"Plaża Stogi\"","amenity":"restaurant","cuisine":"fish_and_chips;regional","opening_hours":"Mo-Su 10:00-22:00","website":"http://www.plazastogi.pl","outdoor_seating":"yes"}],
+["n2505866481",54.35999,18.709141,{"name":"Bar Caira","amenity":"fast_food","opening_hours":"Mo-Fr 10:00-18:00; Sa 09:00-14:00"}],
+["n2622728493",54.36151,18.713657,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID04092-gdansk-szpaki-1/"}],
+["n2984297830",54.360889,18.711798,{"name":"Kupiec","shop":"alcohol","opening_hours":"Mo-Sa 06:00-22:00; Su 09:00-22:00"}],
+["n4166083613",54.361061,18.716027,{"name":"Pizza & Kebab FENIX","amenity":"fast_food","cuisine":"kebab","phone":"+48 518 277 866","addr:street":"Pawia","addr:housenumber":"4"}],
+["n9754843677",54.36086,18.71588,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID04198-gdansk-pawia-4/"}],
+["w97741960",54.360323,18.709241,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00","addr:street":"Wilhelma Stryjewskiego","addr:housenumber":"19"}]
+]

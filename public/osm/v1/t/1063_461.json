@@ -1,0 +1,16 @@
+[
+["a611781110",53.153503,23.083834,{"name":"HoNoTu!","amenity":"pub","addr:street":"Michała Pietkiewicza","addr:housenumber":"4"}],
+["a903405860",53.159164,23.094982,{"name":"McDonald's","brand":"McDonald's","operator":"McDonald's Polska","amenity":"fast_food","cuisine":"burger","opening_hours":"08:00-23:00;PH 12:00-23:00","website":"https://mcdonalds.pl/restauracje/podlaskie/bialystok/bialystok-ul-produkcyjna-97","addr:street":"Produkcyjna","addr:housenumber":"97"}],
+["n11348089025",53.152854,23.087871,{"name":"Pan Schabowy","amenity":"restaurant","addr:street":"Hugo Kołłątaja","addr:housenumber":"67"}],
+["n13906903445",53.153188,23.090115,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0E327-bialystok-ul-kamienskiego-4-lok-u4-i-u5/","addr:street":"Kapitana Kazimierza Kamieńskiego \"Huzar\"","addr:housenumber":"4 lok. U4 i U5"}],
+["n3144063025",53.151935,23.081904,{"name":"Sklep monopolowy","shop":"alcohol","addr:street":"Rotmistrza Witolda Pileckiego","addr:housenumber":"8A"}],
+["n3144194170",53.152619,23.084604,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Rotmistrza Witolda Pileckiego","addr:housenumber":"6A"}],
+["n3144215101",53.15427,23.086582,{"name":"Kumar's","amenity":"restaurant","addr:street":"Michała Pietkiewicza","addr:housenumber":"2"}],
+["n3144230979",53.153962,23.087022,{"name":"Lech. Garmażeria Staropolska","amenity":"restaurant","addr:street":"Hugo Kołłątaja","addr:housenumber":"75"}],
+["n3144248144",53.151807,23.088561,{"name":"Kafka","amenity":"cafe","addr:street":"Hugo Kołłątaja","addr:housenumber":"63"}],
+["n3951232421",53.158029,23.089125,{"name":"Savilla","amenity":"restaurant","addr:street":"Generała George'a Smitha Pattona","addr:housenumber":"2"}],
+["n6451380628",53.166892,23.077653,{"name":"Pizzeria Savona","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Sa 10:00-00:00; Su 12:00-00:00","website":"http://savonapizza.pl/","addr:street":"Atłasowa","addr:housenumber":"2"}],
+["n8986967799",53.157966,23.098934,{"name":"The White Bear","amenity":"cafe","addr:street":"Produkcyjna","addr:housenumber":"72"}],
+["w305890555",53.153503,23.083834,{"name":"HoNoTu!","amenity":"pub","addr:street":"Michała Pietkiewicza","addr:housenumber":"4"}],
+["w451702930",53.159164,23.094982,{"name":"McDonald's","brand":"McDonald's","operator":"McDonald's Polska","amenity":"fast_food","cuisine":"burger","opening_hours":"08:00-23:00;PH 12:00-23:00","website":"https://mcdonalds.pl/restauracje/podlaskie/bialystok/bialystok-ul-produkcyjna-97","addr:street":"Produkcyjna","addr:housenumber":"97"}]
+]

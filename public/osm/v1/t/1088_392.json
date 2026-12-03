@@ -1,0 +1,6 @@
+[
+["n12063799054",54.432353,19.602642,{"name":"Restauracyjka Smaki Morza","operator":"Waldemar Gotkowski Jagoda Gotkowska","amenity":"restaurant","cuisine":"regional;polish","opening_hours":"Mo-Su 13:00-19:00","website":"https://smakimorza.pl/restauracja/","addr:street":"Piaskowa","addr:housenumber":"38","outdoor_seating":"yes"}],
+["n13038669195",54.435454,19.612413,{"name":"Rybka na Piaskach","amenity":"restaurant","cuisine":"fast_food;regional","opening_hours":"Mo-Su 14:00-20:00"}],
+["n3038988574",54.430987,19.600727,{"name":"Koniec Świata Cafe","amenity":"cafe","addr:street":"Słoneczna","outdoor_seating":"yes"}],
+["n4261693965",54.432315,19.60482,{"name":"Kawiarnia Na Piaskach","amenity":"cafe","cuisine":"coffee_shop","opening_hours":"Mo-Su 10:00-21:00","website":"https://www.kawiarnia.napiaskach.pl/","addr:street":"Joanny Chmielewskiej","addr:housenumber":"9","outdoor_seating":"yes"}]
+]

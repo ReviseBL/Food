@@ -1,0 +1,10 @@
+[
+["a2566422128",52.499079,16.734842,{"name":"a'QuQu - kawiarnia, bawialnia, warsztaty","amenity":"cafe","cuisine":"coffee_shop;tea;cake;breakfast;ice_cream;crepe;dessert;pastry;brunch;sandwich","phone":"+48 516 707 345","website":"http://www.aququ.pl","addr:street":"Szkolna","addr:housenumber":"30","outdoor_seating":"yes"}],
+["a943304756",52.485798,16.724132,{"name":"Pizza z Napachania","amenity":"fast_food","cuisine":"pizza","opening_hours":"We-Mo 12:00-22:00","phone":"+48 667 237 607","addr:street":"Poznańska","addr:housenumber":"14c"}],
+["a957014730",52.484848,16.728063,{"name":"Kresowa Kuchnia Domowa","amenity":"restaurant","cuisine":"polish;fine_dining;russian","opening_hours":"Mo-Su 11:00-21:00","addr:street":"Poznańska","addr:housenumber":"23","outdoor_seating":"yes"}],
+["n14125905431",52.474898,16.743968,{"name":"Galuszka Express","amenity":"restaurant","addr:street":"Szamotulska","addr:housenumber":"7"}],
+["n5073797928",52.473827,16.74686,{"name":"Zaczarowany Las","amenity":"restaurant","cuisine":"polish;cafe","opening_hours":"Mo-Fr 12:00-21:00; Sa 10:00-21:00; Su 10:00-20:00","phone":"+48531090602","website":"http://zaczarowanylas.com.pl","addr:street":"Szamotulska","addr:housenumber":"14"}],
+["w1283211064",52.499079,16.734842,{"name":"a'QuQu - kawiarnia, bawialnia, warsztaty","amenity":"cafe","cuisine":"coffee_shop;tea;cake;breakfast;ice_cream;crepe;dessert;pastry;brunch;sandwich","phone":"+48 516 707 345","website":"http://www.aququ.pl","addr:street":"Szkolna","addr:housenumber":"30","outdoor_seating":"yes"}],
+["w471652378",52.485798,16.724132,{"name":"Pizza z Napachania","amenity":"fast_food","cuisine":"pizza","opening_hours":"We-Mo 12:00-22:00","phone":"+48 667 237 607","addr:street":"Poznańska","addr:housenumber":"14c"}],
+["w478507365",52.484848,16.728063,{"name":"Kresowa Kuchnia Domowa","amenity":"restaurant","cuisine":"polish;fine_dining;russian","opening_hours":"Mo-Su 11:00-21:00","addr:street":"Poznańska","addr:housenumber":"23","outdoor_seating":"yes"}]
+]

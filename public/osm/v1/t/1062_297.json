@@ -1,0 +1,17 @@
+[
+["a2787149572",53.138082,14.894859,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0E639-pyrzyce-ul-sikorskiego-2a/","addr:street":"Generała Władysława Sikorskiego","addr:housenumber":"2a"}],
+["a655723508",53.145074,14.893371,{"name":"Żabka","brand":"Żabka","shop":"convenience","phone":"+48 618 563 700","website":"https://www.zabka.pl/znajdz-sklep/ID09632-pyrzyce-ul-kilinskiego-2c/","addr:street":"Jana Kilińskiego","addr:housenumber":"2C"}],
+["a655737684",53.147231,14.892708,{"name":"Kawiarnia Maleńka","amenity":"cafe","cuisine":"coffee_shop;ice_cream;cake;dessert","opening_hours":"Mo-Fr 10:00-19:00; Sa,Su 11:00-20:00","phone":"+48 790 554 008","addr:street":"Stargardzka","addr:housenumber":"8","outdoor_seating":"no"}],
+["n10712729114",53.147924,14.891406,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n12098670604",53.14975,14.892147,{"name":"Staromiejska","amenity":"restaurant","cuisine":"pizza;burger;pasta","opening_hours":"Tu-Th 12:00-21:00; Fr, Sa 12:00-22:00; Su 13:00-21:00","phone":"+48 500 652 555","website":"http://www.staromiejskapyrzyce.pl/","addr:street":"Stargardzka","addr:housenumber":"27","outdoor_seating":"yes"}],
+["n12098699089",53.146603,14.890644,{"name":"FOGO Sajgon","amenity":"restaurant","cuisine":"asian","phone":"+48 883 283 869","addr:street":"Księcia Bogusława X","addr:housenumber":"10A"}],
+["n2409307514",53.1466,14.893471,{"name":"Restauracja Park","amenity":"restaurant","cuisine":"regional"}],
+["n718675981",53.145052,14.892776,{"name":"Max Imbiss","amenity":"fast_food","cuisine":"kebab"}],
+["n718675987",53.143436,14.892184,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID05117-pyrzyce-1-go-maja-dz-nr-52/"}],
+["n718692783",53.146433,14.890269,{"name":"EGBET","shop":"beverages","addr:street":"Księcia Bogusława X"}],
+["n7463321401",53.145035,14.892188,{"name":"Al Saida","amenity":"fast_food","cuisine":"kebab"}],
+["n8059723078",53.12602,14.887816,{"name":"Salvador","amenity":"restaurant","cuisine":"polish","website":"http://www.hotel-salvador.pl/restauracja.html"}],
+["w1393574786",53.138082,14.894859,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0E639-pyrzyce-ul-sikorskiego-2a/","addr:street":"Generała Władysława Sikorskiego","addr:housenumber":"2a"}],
+["w327861754",53.145074,14.893371,{"name":"Żabka","brand":"Żabka","shop":"convenience","phone":"+48 618 563 700","website":"https://www.zabka.pl/znajdz-sklep/ID09632-pyrzyce-ul-kilinskiego-2c/","addr:street":"Jana Kilińskiego","addr:housenumber":"2C"}],
+["w327868842",53.147231,14.892708,{"name":"Kawiarnia Maleńka","amenity":"cafe","cuisine":"coffee_shop;ice_cream;cake;dessert","opening_hours":"Mo-Fr 10:00-19:00; Sa,Su 11:00-20:00","phone":"+48 790 554 008","addr:street":"Stargardzka","addr:housenumber":"8","outdoor_seating":"no"}]
+]

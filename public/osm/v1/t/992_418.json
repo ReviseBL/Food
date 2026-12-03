@@ -1,0 +1,10 @@
+[
+["a1321848198",49.624067,20.948049,{"name":"Bazyliszek","amenity":"restaurant","cuisine":"pizza"}],
+["n1031485673",49.62296,20.91243,{"name":"Browar Pilsweizer","craft":"brewery","phone":"+48 18 445 34 31","website":"https://pilsvar.pl/","addr:housenumber":"264","addr:place":"Siołkowa"}],
+["n12317983956",49.622882,20.948227,{"name":"Alcapone","shop":"alcohol"}],
+["n8273859526",49.6252,20.942198,{"name":"Stołówka Miejska","amenity":"restaurant","website":"https://grybow.pl/inne-jednostki/stolowka-miejska/"}],
+["n8273859531",49.62523,20.944601,{"name":"PUB Feniks","amenity":"restaurant","opening_hours":"Mo-Su 10:00-21:00","website":"https://www.pubfeniks.pl/"}],
+["n8273859533",49.625121,20.944335,{"name":"Family Pizza","amenity":"fast_food","cuisine":"pizza"}],
+["n8273859543",49.623406,20.948521,{"name":"Family Pizza","amenity":"fast_food","cuisine":"pizza","outdoor_seating":"yes"}],
+["w660924099",49.624067,20.948049,{"name":"Bazyliszek","amenity":"restaurant","cuisine":"pizza"}]
+]

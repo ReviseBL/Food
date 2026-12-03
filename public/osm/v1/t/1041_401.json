@@ -1,0 +1,13 @@
+[
+["a1024385702",52.073007,20.051192,{"name":"Oberża pod Złotym Prosiakiem","amenity":"restaurant","opening_hours":"Mo-Th 09:00-21:00; Fr-Su 08:00-22:00","phone":"+48698342811"}],
+["a1871025330",52.066786,20.082863,{"name":"W Ogrodzie","amenity":"restaurant","addr:street":"Janusza Radziwiłła","addr:housenumber":"24"}],
+["a843758300",52.063371,20.064722,{"name":"Posterunek 77","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Th 10:00-21:00; Fr-Su 10:00-22:00","website":"http://restauracja.stacjanieborow.pl","addr:street":"Heleny Radziwiłłowej","addr:housenumber":"3","outdoor_seating":"no"}],
+["n1281757484",52.0678,20.063367,{"name":"Zajazd Rozdroże","amenity":"restaurant","phone":"+48468385051","addr:housenumber":"163c","addr:place":"Nieborów"}],
+["n3049990695",52.068717,20.074506,{"name":"Gospodarstwo Agroturystyczne Stajnia \"U Kowala\"","amenity":"restaurant","phone":"+48 46 838 55 18;+48 501 148 284;+48 500 034 625;+48 500 237 779","website":"https://stajniaukowala.pl/","addr:housenumber":"233","addr:place":"Nieborów"}],
+["n4744539423",52.06931,20.072184,{"name":"Kawiarnia buffina","amenity":"cafe","opening_hours":"Sa-Su 11:00-18:00","phone":"+48 781 781 306"}],
+["n4744539424",52.069333,20.072359,{"name":"La Toscana","amenity":"restaurant","cuisine":"pizza;pasta;italian","opening_hours":"Tu-Su 12:00-22:00","phone":"+48 536 867 697","website":"http://latoscana.com.pl/kontakt/","addr:street":"Aleja Lipowa","addr:housenumber":"88"}],
+["n499858637",52.069037,20.070267,{"name":"Dworek Biała Dama","amenity":"restaurant","phone":"+48 510 060 922","website":"https://dworek-nieborow.pl","addr:street":"Aleja Legionów Polskich","addr:housenumber":"2"}],
+["w421879150",52.063371,20.064722,{"name":"Posterunek 77","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Th 10:00-21:00; Fr-Su 10:00-22:00","website":"http://restauracja.stacjanieborow.pl","addr:street":"Heleny Radziwiłłowej","addr:housenumber":"3","outdoor_seating":"no"}],
+["w512192851",52.073007,20.051192,{"name":"Oberża pod Złotym Prosiakiem","amenity":"restaurant","opening_hours":"Mo-Th 09:00-21:00; Fr-Su 08:00-22:00","phone":"+48698342811"}],
+["w935512665",52.066786,20.082863,{"name":"W Ogrodzie","amenity":"restaurant","addr:street":"Janusza Radziwiłła","addr:housenumber":"24"}]
+]

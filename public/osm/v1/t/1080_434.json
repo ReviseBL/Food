@@ -1,0 +1,15 @@
+[
+["a609581712",54.040284,21.739122,{"name":"Okrąglak","amenity":"restaurant","cuisine":"regional","addr:street":"Stanisława Moniuszki","addr:housenumber":"22"}],
+["n11128600960",54.011143,21.735166,{"name":"Bar Baxter","amenity":"bar"}],
+["n14021764020",54.031005,21.732707,{"name":"Bae Lésny","amenity":"fast_food","opening_hours":"Mo-Sa 09:00-17:00","outdoor_seating":"yes"}],
+["n2407846913",54.012002,21.736115,{"name":"Kormoran","amenity":"restaurant"}],
+["n2407846920",54.010398,21.736688,{"name":"Tawerna Dezeta","amenity":"restaurant"}],
+["n2407846925",54.008667,21.737186,{"name":"Tawerna Rozbitek","amenity":"restaurant"}],
+["n2624174586",54.043851,21.742047,{"name":"Biały Szkwał","amenity":"pub"}],
+["n3093913078",54.042646,21.737682,{"name":"Stranda","amenity":"restaurant","cuisine":"fish_and_chips;international;breakfast;coffee_shop;grill","phone":"+48502033033","website":"https://stranda.pl/","addr:housenumber":"36","addr:place":"Pierkunowo"}],
+["n3210388294",54.01027,21.71191,{"name":"Karczma Zacisze","amenity":"restaurant","addr:street":"Lipowa","addr:housenumber":"68A"}],
+["n5055752522",54.033062,21.719796,{"name":"Łabędzi Ostrów","amenity":"restaurant","cuisine":"international;polish;regional;fish","phone":"+48 87 735 20 21","website":"https://restauracjalabedziostrow.pl/"}],
+["n6502349886",54.034362,21.749824,{"name":"Tawerna Boyen","amenity":"restaurant","cuisine":"regional","phone":"+48 509 693 392","website":"https://www.facebook.com/TawernaBoyen/","addr:street":"Turystyczna","addr:housenumber":"1"}],
+["n7864357392",54.014523,21.737699,{"name":"Agromargot - Restauracja Kuchnia Regionalna Noclegi","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Th 13:00-18:00; Fr-Su 13:00-19:00","contact:phone":"+48 505 649 634","website":"https://agromargot.business.site/","addr:street":"Olsztyńska","addr:housenumber":"20","outdoor_seating":"yes"}],
+["w304790856",54.040284,21.739122,{"name":"Okrąglak","amenity":"restaurant","cuisine":"regional","addr:street":"Stanisława Moniuszki","addr:housenumber":"22"}]
+]

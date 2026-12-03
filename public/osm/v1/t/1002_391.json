@@ -1,0 +1,13 @@
+[
+["a2845465860",50.102705,19.578391,{"name":"Caramel Bakery","amenity":"cafe","website":"https://www.facebook.com/p/Caramel-Bakery-100083006657472/","outdoor_seating":"yes"}],
+["a372220802",50.134587,19.578987,{"name":"Restauracja Tiffany","amenity":"restaurant","cuisine":"regional,polish","opening_hours":"11:00-22:00","phone":"+48 12 283 77 88; +48 604 065 649","website":"https://www.restauracjatiffany.pl/","addr:street":"Chrzanowska","addr:housenumber":"2"}],
+["a373951518",50.133811,19.582522,{"name":"Zajazd Pokusa","amenity":"restaurant","cuisine":"polish","phone":"+48 889 806 103","website":"http://torcik.com/zajazd","addr:street":"Krzeszowicka","addr:housenumber":"1","addr:place":"Wola Filipowska"}],
+["n11076045047",50.100305,19.583912,{"name":"Zapieksówka","amenity":"fast_food","cuisine":"sandwich"}],
+["n12981098917",50.102168,19.566584,{"name":"Widokówka","amenity":"fast_food","cuisine":"pizza","opening_hours":"Sa-Su sunrise-sunset"}],
+["n13074970756",50.102206,19.579289,{"name":"Fura Zieleni","amenity":"cafe","cuisine":"donut;pastry","phone":"+48501096590","website":"https://www.facebook.com/furazieleni/","outdoor_seating":"yes"}],
+["n3904575112",50.1338,19.582266,{"name":"Pizzeria","amenity":"restaurant","addr:street":"Krzeszowicka","addr:housenumber":"1"}],
+["n8867620699",50.13466,19.575584,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","website":"https://www.zabka.pl/","addr:street":"Chrzanowska","addr:housenumber":"21"}],
+["w1422732930",50.102705,19.578391,{"name":"Caramel Bakery","amenity":"cafe","website":"https://www.facebook.com/p/Caramel-Bakery-100083006657472/","outdoor_seating":"yes"}],
+["w186110401",50.134587,19.578987,{"name":"Restauracja Tiffany","amenity":"restaurant","cuisine":"regional,polish","opening_hours":"11:00-22:00","phone":"+48 12 283 77 88; +48 604 065 649","website":"https://www.restauracjatiffany.pl/","addr:street":"Chrzanowska","addr:housenumber":"2"}],
+["w186975759",50.133811,19.582522,{"name":"Zajazd Pokusa","amenity":"restaurant","cuisine":"polish","phone":"+48 889 806 103","website":"http://torcik.com/zajazd","addr:street":"Krzeszowicka","addr:housenumber":"1","addr:place":"Wola Filipowska"}]
+]

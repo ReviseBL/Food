@@ -1,0 +1,8 @@
+[
+["a1284258404",51.277921,22.659247,{"name":"Restauracja Bella Vita","amenity":"restaurant","cuisine":"pizza;polish;italian","opening_hours":"Mo-Th 12:00-22:00; Fr 12:00-23:00; Sa 12:00-24:00; Su 12:00-22:00","addr:street":"Klonowa","addr:housenumber":"33","outdoor_seating":"yes"}],
+["a417216840",51.258556,22.661989,{"name":"Bar u Marcina","amenity":"fast_food","cuisine":"pizza"}],
+["n2188716033",51.27424,22.666286,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-22:00","website":"https://www.zabka.pl/znajdz-sklep/ID02727-turka-ul-konwaliowa-5-u2/"}],
+["n9705465941",51.274331,22.666275,{"name":"Kontynenty","amenity":"restaurant","cuisine":"pizza"}],
+["w208608420",51.258556,22.661989,{"name":"Bar u Marcina","amenity":"fast_food","cuisine":"pizza"}],
+["w642129202",51.277921,22.659247,{"name":"Restauracja Bella Vita","amenity":"restaurant","cuisine":"pizza;polish;italian","opening_hours":"Mo-Th 12:00-22:00; Fr 12:00-23:00; Sa 12:00-24:00; Su 12:00-22:00","addr:street":"Klonowa","addr:housenumber":"33","outdoor_seating":"yes"}]
+]

@@ -1,0 +1,20 @@
+[
+["a112635406",53.398269,14.52457,{"name":"Domowe frykasy","amenity":"restaurant","cuisine":"regional"}],
+["a1358121720",53.39316,14.501506,{"name":"Berlin Döner Kebap","amenity":"fast_food","cuisine":"kebab","addr:street":"Południowa","addr:housenumber":"26"}],
+["n12239691947",53.39352,14.501653,{"name":"Rong Restaurant","amenity":"fast_food","cuisine":"vietnamese","opening_hours":"Th-Su 09:00-21:00; Mo off","phone":"+48 789 496 908","website":"https://www.facebook.com/people/RONG-Restaurant-Wietnam-w-Szczecinie/61561401511115/?_rdr"}],
+["n12239691965",53.393513,14.502091,{"name":"KFC SZCZECIN HAKENA","operator":"KFC","amenity":"fast_food","cuisine":"chicken","opening_hours":"09:00-23:00"}],
+["n13119641402",53.380736,14.538063,{"name":"Szczecin Toys Garden","amenity":"restaurant","cuisine":"fish_and_chips"}],
+["n1776902631",53.384561,14.505952,{"name":"Pasztecik","amenity":"fast_food","cuisine":"regional","opening_hours":"Mo-Sa 09:00-21:00; Su 09:30-19:30","phone":"+48 508 853 860"}],
+["n1776902634",53.384634,14.505888,{"name":"Berlin Döner Kebap","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 09:00-21:00; Su 09:30-19:30","phone":"+48 91 883 98 58","website":"https://berlindonerkebab.pl/"}],
+["n1776902635",53.384597,14.506052,{"name":"Kuchnia Szanghaj","amenity":"restaurant","cuisine":"chinese","opening_hours":"Mo-Sa 09:00-21:00; Su 09:30-19:30"}],
+["n2890020543",53.397253,14.523596,{"name":"Arsenał","shop":"alcohol","opening_hours":"Mo-Sa 08:00-22:00; Su 10:00-20:00"}],
+["n2891004718",53.399592,14.525674,{"name":"Nefis","amenity":"fast_food","cuisine":"kebab"}],
+["n2891005191",53.397914,14.525684,{"name":"Żabka","name:en":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID08095-szczecin-ul-wloscianska-1-lok-u-9/"}],
+["n6579827645",53.36486,14.503225,{"name":"Dworek Kurowski","amenity":"restaurant"}],
+["n7897367162",53.39399,14.501014,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00"}],
+["n7897367165",53.393919,14.501633,{"name":"China Town","amenity":"restaurant","cuisine":"thai;chinese;asian"}],
+["n7897367166",53.393904,14.501853,{"name":"La Rotonda","amenity":"restaurant","cuisine":"pizza"}],
+["n8933706403",53.384369,14.519638,{"name":"Eko szynk","amenity":"restaurant"}],
+["w56317703",53.398269,14.52457,{"name":"Domowe frykasy","amenity":"restaurant","cuisine":"regional"}],
+["w679060860",53.39316,14.501506,{"name":"Berlin Döner Kebap","amenity":"fast_food","cuisine":"kebab","addr:street":"Południowa","addr:housenumber":"26"}]
+]

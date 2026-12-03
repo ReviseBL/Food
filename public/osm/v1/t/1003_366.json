@@ -1,0 +1,10 @@
+[
+["a2391643624",50.15274,18.303202,{"name":"#krata","shop":"alcohol","addr:street":"Topolowa","addr:housenumber":"1A"}],
+["n12179660929",50.198848,18.318904,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n12285111321",50.197659,18.320448,{"name":"Pizzeria Venezia","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 15:00-22:00","phone":"+48324191020","website":"https://www.venezia-pizzeria.pl/"}],
+["n12729578231",50.161288,18.310939,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Jana Pawła II","addr:housenumber":"31"}],
+["n2283941597",50.160506,18.310054,{"name":"Zajazd w Centrum","amenity":"restaurant","cuisine":"regional","phone":"+4832 410 20 77"}],
+["n500140979",50.160059,18.310699,{"name":"Pizzeria Vega","amenity":"restaurant","cuisine":"italian","phone":"+4832 418 72 21","addr:street":"Jana Pawła II","addr:housenumber":"28A","outdoor_seating":"yes"}],
+["n5799504972",50.193478,18.304375,{"name":"Bar Wodnik","amenity":"bar"}],
+["w1195821812",50.15274,18.303202,{"name":"#krata","shop":"alcohol","addr:street":"Topolowa","addr:housenumber":"1A"}]
+]

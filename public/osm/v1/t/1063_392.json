@@ -1,0 +1,5 @@
+[
+["n1745829403",53.195571,19.643362,{"name":"Mała gastronomia \"U Włodka\"","amenity":"bar","phone":"+48 56 4989531"}],
+["n3002084438",53.19817,19.645155,{"name":"Bursa Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 06:00-21:00; Su 09:00-17:00","addr:street":"Rynek","addr:housenumber":"6"}],
+["n3020486030",53.197576,19.645186,{"name":"Restauracja Zdrojowa","amenity":"restaurant","cuisine":"polish;ice_cream","opening_hours":"Mo-Sa 06:00+; Su 08:00+","phone":"+48 667 557 657","addr:street":"Rynek","addr:housenumber":"10"}]
+]

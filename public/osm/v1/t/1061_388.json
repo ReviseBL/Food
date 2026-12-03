@@ -1,0 +1,22 @@
+[
+["a1793024936",53.091202,19.408932,{"name":"Restauracja Modrzewiowa","amenity":"restaurant","addr:street":"Starorypin Rządowy","addr:housenumber":"26A"}],
+["a2836387920",53.066018,19.428306,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/kujawsko-pomorskie/rypin/rypin-mlawska","addr:street":"Mławska","addr:housenumber":"49A"}],
+["n10102641546",53.064575,19.417439,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 11:00-21:00"}],
+["n10221981598",53.064729,19.409563,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n13032576183",53.066171,19.411397,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0E550-rypin-ul-mlawska-13/"}],
+["n13032576184",53.066643,19.420036,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n14155942640",53.063346,19.400798,{"name":"Aty-aTy","amenity":"restaurant"}],
+["n14156019587",53.066526,19.407521,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n2597772256",53.06593,19.41337,{"name":"Tina","amenity":"nightclub","addr:street":"Mławska","addr:housenumber":"16a"}],
+["n2597773045",53.06452,19.41932,{"name":"Szabelek","amenity":"pub","addr:street":"Księdza Czesława Lissowskiego","addr:housenumber":"35"}],
+["n2597773397",53.07206,19.42155,{"name":"Klasyka","amenity":"restaurant","cuisine":"pizza","addr:street":"11 Listopada","addr:housenumber":"4e"}],
+["n2597773411",53.06644,19.40901,{"name":"Kebabownia","amenity":"fast_food","cuisine":"kebab","addr:street":"Józefa Piłsudskiego","addr:housenumber":"14"}],
+["n2597773416",53.065265,19.419509,{"name":"Haos","amenity":"restaurant","addr:street":"Księdza Czesława Lissowskiego","addr:housenumber":"5"}],
+["n2597773592",53.06853,19.40366,{"name":"Pod Jastrzębiem","amenity":"restaurant","addr:street":"Tadeusza Kościuszki","addr:housenumber":"6"}],
+["n2597773939",53.06515,19.40998,{"name":"La Scala","amenity":"restaurant","cuisine":"pizza","addr:street":"Warszawska","addr:housenumber":"9"}],
+["n2653770940",53.064532,19.418822,{"name":"Pizzeria Vega","amenity":"pub"}],
+["n2653770941",53.072758,19.421301,{"name":"Me Gusta","amenity":"pub","website":"https://www.facebook.com/pizza.me.gusta.rypin","addr:street":"Adama Asnyka","addr:housenumber":"2a"}],
+["n8793118712",53.065835,19.421669,{"name":"Bistro Grill","amenity":"restaurant","cuisine":"kebab"}],
+["w1418193960",53.066018,19.428306,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/kujawsko-pomorskie/rypin/rypin-mlawska","addr:street":"Mławska","addr:housenumber":"49A"}],
+["w896512468",53.091202,19.408932,{"name":"Restauracja Modrzewiowa","amenity":"restaurant","addr:street":"Starorypin Rządowy","addr:housenumber":"26A"}]
+]

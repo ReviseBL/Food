@@ -1,0 +1,8 @@
+[
+["a509181830",50.72684,18.789588,{"name":"Restauracja 58","amenity":"restaurant","addr:street":"Stawowa","addr:housenumber":"58"}],
+["a509185188",50.727863,18.78848,{"name":"Restauracja Vega","amenity":"restaurant","addr:street":"Wiejska","addr:housenumber":"1"}],
+["n12685681033",50.71117,18.752057,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n13077829683",50.73076,18.793793,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00, Su 08:00-22:00","addr:street":"Częstochowska","addr:housenumber":"18"}],
+["w254590915",50.72684,18.789588,{"name":"Restauracja 58","amenity":"restaurant","addr:street":"Stawowa","addr:housenumber":"58"}],
+["w254592594",50.727863,18.78848,{"name":"Restauracja Vega","amenity":"restaurant","addr:street":"Wiejska","addr:housenumber":"1"}]
+]

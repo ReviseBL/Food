@@ -1,0 +1,9 @@
+[
+["n12785798968",49.511043,22.26363,{"name":"Malibu Pizzeria","amenity":"fast_food","cuisine":"pizza;kebab","opening_hours":"Mo-Sa 10:00-21:45; Su 12:00-22:00","outdoor_seating":"yes"}],
+["n13067359332",49.500833,22.272067,{"name":"Sezonowo w Zagórzu na Wzgórzu","amenity":"restaurant","phone":"+48 790 742200","outdoor_seating":"yes"}],
+["n13081485592",49.500886,22.299556,{"name":"Proziakarnia","amenity":"fast_food","opening_hours":"Mo-Su 10:00-22:00","diet:vegetarian":"yes","outdoor_seating":"yes"}],
+["n14286724061",49.513037,22.266217,{"name":"U Orłosia Zagórz - FoodTrack","operator":"U Orłosia","amenity":"fast_food","cuisine":"kebab;burger","opening_hours":"Mo-Sa 11:00-20:00, Su 14:00-20:00","phone":"+48 532 709 529","website":"https://www.facebook.com/uOrlosia","addr:street":"Pocztowa","addr:housenumber":"2"}],
+["n1843234660",49.50535,22.296486,{"name":"Bar Przylesie","amenity":"bar","outdoor_seating":"yes"}],
+["n3984154542",49.512485,22.265147,{"name":"Hotel nad Osławą","amenity":"restaurant"}],
+["n4166465924",49.518047,22.26055,{"name":"Zajazd Zagórzanka","amenity":"restaurant","outdoor_seating":"yes"}]
+]

@@ -1,0 +1,10 @@
+[
+["a920761990",52.736922,14.699397,{"name":"Bistro Oczko","amenity":"restaurant","opening_hours":"Mo-Th 12:00-22:00; Fr,Sa 12:00-23:00; Su 12:00-22:00","phone":"+48508122844","addr:street":"Planty","addr:housenumber":"6","diet:vegan":"yes","diet:vegetarian":"yes","outdoor_seating":"yes"}],
+["a923469008",52.741074,14.694998,{"name":"Żabka","shop":"convenience","addr:street":"Chojeńska","addr:housenumber":"8"}],
+["n12888414826",52.738749,14.697988,{"name":"Paris Kebab","amenity":"restaurant","cuisine":"bangladesh;turkish;kebab;fries","opening_hours":"Mo-Th 10:00-23:00, Fr-Su 00:00-23:59","phone":"+48 780 004 362","addr:street":"Bohaterów Września","addr:housenumber":"9"}],
+["n14336123525",52.739174,14.698113,{"name":"La Dolce Vita","amenity":"cafe"}],
+["n5577011570",52.738438,14.696828,{"name":"Bar Marco","amenity":"restaurant","cuisine":"regional","outdoor_seating":"no"}],
+["n5643568727",52.735198,14.69807,{"name":"Mimoza","amenity":"restaurant","opening_hours":"Mo-Sa 12:00-22:00, Su 13:00-22:00","phone":"+48 95 760 3448","website":"https://www.mimoza.net.pl/","outdoor_seating":"yes"}],
+["w460380995",52.736922,14.699397,{"name":"Bistro Oczko","amenity":"restaurant","opening_hours":"Mo-Th 12:00-22:00; Fr,Sa 12:00-23:00; Su 12:00-22:00","phone":"+48508122844","addr:street":"Planty","addr:housenumber":"6","diet:vegan":"yes","diet:vegetarian":"yes","outdoor_seating":"yes"}],
+["w461734504",52.741074,14.694998,{"name":"Żabka","shop":"convenience","addr:street":"Chojeńska","addr:housenumber":"8"}]
+]

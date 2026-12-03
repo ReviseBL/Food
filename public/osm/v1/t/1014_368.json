@@ -1,0 +1,9 @@
+[
+["n10712685066",50.728778,18.443348,{"name":"Promil","shop":"alcohol"}],
+["n10712816488",50.728986,18.440447,{"name":"Tibesti 2 GO!","amenity":"restaurant","cuisine":"pizza;salad","phone":"+48 514 013 133","website":"https://www.tibesti2go.com.pl/","addr:street":"Księdza Gładysza","addr:housenumber":"13"}],
+["n10716070725",50.728141,18.44351,{"name":"Bistro Jarzomb. Dania na wagę i lody","amenity":"restaurant","cuisine":"ice_cream;polish","phone":"+48 501 042 607","addr:street":"Plac Wolności","addr:housenumber":"6"}],
+["n14221068940",50.72781,18.441869,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0E318-dobrodzien-ul-opolska-5/","addr:housenumber":"5","addr:place":"Dobrodzień"}],
+["n1783597681",50.728802,18.444849,{"name":"Mistella","amenity":"restaurant"}],
+["n1783597686",50.726898,18.449355,{"name":"Park Hotel","amenity":"restaurant","contact:phone":"+48 34 357 54 17; +48 604 457 502","website":"http://parkhoteldobrodzien.pl/","outdoor_seating":"yes"}],
+["n3535341987",50.737512,18.442657,{"name":"Dobroteka","amenity":"cafe"}]
+]

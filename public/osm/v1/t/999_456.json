@@ -1,0 +1,12 @@
+[
+["a495808470",49.956476,22.80971,{"name":"Zajazd Smyk","amenity":"restaurant","addr:street":"Juliusza Słowackiego","addr:housenumber":"19A"}],
+["a792284698",49.952396,22.818967,{"name":"Kebab Friends","amenity":"restaurant","addr:street":"Rynek","addr:housenumber":"10"}],
+["n14172967097",49.952311,22.818949,{"name":"Kebab Friends","amenity":"restaurant","cuisine":"kebab"}],
+["n2547563680",49.960307,22.803957,{"name":"Dwór Kresowy","amenity":"restaurant","phone":"+48 16 623 60 00","website":"https://www.dwor-kresowy.pl/"}],
+["n2547576359",49.956475,22.809658,{"name":"Zajazd Smyk","amenity":"restaurant","phone":"+48 16 628 19 32","website":"http://www.barsmyk.ovh.org","addr:street":"Juliusza Słowackiego","addr:housenumber":"19"}],
+["n4110077890",49.961143,22.803817,{"name":"Basen","shop":"beverages"}],
+["n5012839830",49.951427,22.817059,{"name":"Hurtownia Spożywcza Henryk Maik","shop":"beverages","phone":"+48 16 6282134","addr:street":"Rynek","addr:housenumber":"26"}],
+["n8528162131",49.950289,22.828288,{"name":"Bar u Marysienki","amenity":"fast_food"}],
+["w247904235",49.956476,22.80971,{"name":"Zajazd Smyk","amenity":"restaurant","addr:street":"Juliusza Słowackiego","addr:housenumber":"19A"}],
+["w396142349",49.952396,22.818967,{"name":"Kebab Friends","amenity":"restaurant","addr:street":"Rynek","addr:housenumber":"10"}]
+]

@@ -1,0 +1,17 @@
+[
+["a633792920",51.777063,22.622723,{"name":"\"Karczma\" Pizzeria Club. Sawicz Ł.","amenity":"pub","addr:street":"Lubelska","addr:housenumber":"7"}],
+["a633792922",51.776786,22.611037,{"name":"Tomato","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 14:00-22:00","addr:street":"Wojska Polskiego","addr:housenumber":"5"}],
+["n11657962604",51.783892,22.619966,{"name":"The Best","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th 09:00-21:00","addr:street":"Pocztowa","addr:housenumber":"4"}],
+["n11665828146",51.783514,22.621244,{"name":"Pałacowa Restauracja & Hotel","amenity":"restaurant","opening_hours":"Mo-Th 11:00-24:00; Fr-Sa 11:00-02:00; Su 12:00-24:00","phone":"+48 505 800 042","website":"https://palacowa.eatbu.com/"}],
+["n13359114214",51.77867,22.620987,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n14175184696",51.785229,22.616546,{"name":"Wrząca Woda","amenity":"restaurant"}],
+["n14175184697",51.783999,22.61999,{"name":"Farina","amenity":"restaurant","cuisine":"pizza"}],
+["n14175184698",51.782356,22.619207,{"name":"Królewska","amenity":"restaurant","cuisine":"pizza"}],
+["n14175243626",51.782568,22.618442,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n2452110920",51.782377,22.616546,{"name":"Kofi&Ti - Kawiarnia i Herbaciarnia Artystyczna","amenity":"cafe","opening_hours":"Mo,Tu,Th 12:00-20:00; Fr 12:00-21:00; Sa 13:00-22:00; Su 14:00-20:00","phone":"+48 577 803 851","website":"https://www.facebook.com/kawiarnia.kofiti"}],
+["n4665244195",51.784177,22.615962,{"name":"Gryzli Bar","amenity":"restaurant","cuisine":"pizza"}],
+["n7128040961",51.783508,22.621309,{"name":"Kebab Oaza","amenity":"restaurant","phone":"+48 572 457 425"}],
+["n7696049746",51.772906,22.616681,{"name":"Doner Kebab Hans","amenity":"fast_food","cuisine":"kebab"}],
+["w316896460",51.777063,22.622723,{"name":"\"Karczma\" Pizzeria Club. Sawicz Ł.","amenity":"pub","addr:street":"Lubelska","addr:housenumber":"7"}],
+["w316896461",51.776786,22.611037,{"name":"Tomato","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 14:00-22:00","addr:street":"Wojska Polskiego","addr:housenumber":"5"}]
+]

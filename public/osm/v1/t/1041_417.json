@@ -1,0 +1,22 @@
+[
+["a1830125496",52.086156,20.878853,{"name":"Burger King","brand":"Burger King","amenity":"fast_food","cuisine":"burger","opening_hours":"Su-Th 08:00-22:00; Fr,Sa 08:00-23:30","addr:street":"Aleja Krakowska","addr:housenumber":"215C"}],
+["a2015620030",52.080722,20.881002,{"name":"Bardzo Znana Pizzeria","amenity":"restaurant","cuisine":"pizza","phone":"+48 888 888 450","website":"https://bardzoznanapizzeria.eatbu.com/","addr:street":"Łączności","addr:housenumber":"19A"}],
+["n1055981740",52.057449,20.861061,{"name":"Dồng Quê","amenity":"restaurant","cuisine":"asian"}],
+["n1055984674",52.058682,20.858036,{"name":"Bar \"Si-pa\"","amenity":"fast_food","cuisine":"asian"}],
+["n1055984675",52.058127,20.858038,{"name":"Bar \"China Restaurant\"","amenity":"fast_food","cuisine":"asian"}],
+["n1058177840",52.057252,20.855924,{"name":"Kuchnia Turecka","amenity":"fast_food","cuisine":"turkish"}],
+["n1058177903",52.057276,20.858236,{"name":"Ha Noi","amenity":"fast_food","cuisine":"asian"}],
+["n1058177975",52.057221,20.856833,{"name":"Yến Béo","amenity":"restaurant","cuisine":"asian"}],
+["n1058177988",52.059923,20.85562,{"name":"Trang An","amenity":"fast_food","cuisine":"asian"}],
+["n1058178058",52.057038,20.858241,{"name":"Truc Xanh - Bambus","amenity":"restaurant","cuisine":"asian"}],
+["n1058178101",52.057226,20.857354,{"name":"San Siro","amenity":"restaurant","cuisine":"pizza"}],
+["n1175698572",52.056529,20.860262,{"name":"Huongsen","amenity":"fast_food","cuisine":"asian"}],
+["n1175698630",52.057711,20.853283,{"name":"Đông Đô","amenity":"fast_food","cuisine":"asian"}],
+["n2400984041",52.058764,20.857823,{"name":"Numan Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n3847718207",52.056375,20.867062,{"name":"Bar Sunrise","amenity":"restaurant","cuisine":"vietnamese"}],
+["n4008794482",52.080942,20.878317,{"name":"Bar Pewex","amenity":"fast_food"}],
+["n4382967190",52.086567,20.878747,{"name":"Kurczak z różna","amenity":"bar","opening_hours":"Mo-Su 10:00-22:00","addr:street":"Aleja Krakowska","addr:housenumber":"215a"}],
+["n537221272",52.078496,20.892054,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"PH,Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID08600-lazy-lacznosci-1b/"}],
+["w1007810015",52.080722,20.881002,{"name":"Bardzo Znana Pizzeria","amenity":"restaurant","cuisine":"pizza","phone":"+48 888 888 450","website":"https://bardzoznanapizzeria.eatbu.com/","addr:street":"Łączności","addr:housenumber":"19A"}],
+["w915062748",52.086156,20.878853,{"name":"Burger King","brand":"Burger King","amenity":"fast_food","cuisine":"burger","opening_hours":"Su-Th 08:00-22:00; Fr,Sa 08:00-23:30","addr:street":"Aleja Krakowska","addr:housenumber":"215C"}]
+]

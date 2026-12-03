@@ -1,0 +1,7 @@
+[
+["a705373132",50.90425,20.72865,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 11:00-21:00","phone":"+48 618 563 700","website":"https://www.zabka.pl/","addr:street":"Księdza Józefa Marszałka","addr:housenumber":"8"}],
+["a843371592",50.901617,20.715214,{"name":"Pizzeria Małomiasteczkowa","amenity":"restaurant","cuisine":"pizza;burger","website":"http://malomiasteczkowa.pl/","addr:street":"Jana Pawła II","addr:housenumber":"45"}],
+["n11141996279",50.900667,20.720213,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","addr:street":"Jana Pawła II","addr:housenumber":"21"}],
+["w352686566",50.90425,20.72865,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 11:00-21:00","phone":"+48 618 563 700","website":"https://www.zabka.pl/","addr:street":"Księdza Józefa Marszałka","addr:housenumber":"8"}],
+["w421685796",50.901617,20.715214,{"name":"Pizzeria Małomiasteczkowa","amenity":"restaurant","cuisine":"pizza;burger","website":"http://malomiasteczkowa.pl/","addr:street":"Jana Pawła II","addr:housenumber":"45"}]
+]

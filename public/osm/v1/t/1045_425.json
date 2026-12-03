@@ -1,0 +1,7 @@
+[
+["a2448070732",52.25002,21.288471,{"name":"Isola","amenity":"restaurant","cuisine":"italian","addr:street":"Gdańska","addr:housenumber":"20"}],
+["a450798926",52.264441,21.295753,{"name":"Restauracja Eden","amenity":"restaurant","addr:street":"Warszawska","addr:housenumber":"51"}],
+["n2143604659",52.25017,21.274849,{"name":"Klubokawiarnia \"Wzorcownia\"","amenity":"cafe","opening_hours":"Th 14:00-22:00; Fr 14:00-23:45; Sa 14:00-22:00; Su 14:00-20:00","addr:street":"Marii Skłodowskiej-Curie","addr:housenumber":"3","outdoor_seating":"yes"}],
+["w1224035366",52.25002,21.288471,{"name":"Isola","amenity":"restaurant","cuisine":"italian","addr:street":"Gdańska","addr:housenumber":"20"}],
+["w225399463",52.264441,21.295753,{"name":"Restauracja Eden","amenity":"restaurant","addr:street":"Warszawska","addr:housenumber":"51"}]
+]

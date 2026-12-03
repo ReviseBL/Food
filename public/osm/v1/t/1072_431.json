@@ -1,0 +1,16 @@
+[
+["a2443452910",53.649399,21.564084,{"name":"Restauracja Chata","amenity":"restaurant","addr:street":"Dworcowa","addr:housenumber":"12"}],
+["a638558308",53.648755,21.565259,{"name":"Amida","amenity":"restaurant","addr:street":"Dworcowa","addr:housenumber":"8"}],
+["a638558534",53.648973,21.568386,{"name":"Tawerna \"U Faryja\"","amenity":"restaurant","website":"https://www.tawerna-faryj.pl/","addr:street":"Dworcowa","addr:housenumber":"6G"}],
+["a904900284",53.648932,21.564781,{"name":"pod kogutami","amenity":"restaurant","cuisine":"burger;ice_cream;pizza;fish_and_chips;fish","addr:street":"Dworcowa","addr:housenumber":"10D","outdoor_seating":"yes"}],
+["a904900286",53.649055,21.564637,{"name":"Roxana","amenity":"restaurant","cuisine":"burger;ice_cream;pizza;fish_and_chips;fish","addr:street":"Dworcowa","addr:housenumber":"10B","outdoor_seating":"yes"}],
+["n2410265422",53.648163,21.56608,{"name":"Kolorada","amenity":"restaurant","addr:street":"Dworcowa","addr:housenumber":"6b"}],
+["n3280638667",53.648264,21.565942,{"name":"Kapiodoro","amenity":"restaurant","addr:street":"Dworcowa","addr:housenumber":"6f"}],
+["n9812384223",53.649246,21.564274,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"06:00-23:00"}],
+["n9889503929",53.647428,21.56804,{"name":"Letnia Kolorada","amenity":"restaurant"}],
+["w1221726455",53.649399,21.564084,{"name":"Restauracja Chata","amenity":"restaurant","addr:street":"Dworcowa","addr:housenumber":"12"}],
+["w319279154",53.648755,21.565259,{"name":"Amida","amenity":"restaurant","addr:street":"Dworcowa","addr:housenumber":"8"}],
+["w319279267",53.648973,21.568386,{"name":"Tawerna \"U Faryja\"","amenity":"restaurant","website":"https://www.tawerna-faryj.pl/","addr:street":"Dworcowa","addr:housenumber":"6G"}],
+["w452450142",53.648932,21.564781,{"name":"pod kogutami","amenity":"restaurant","cuisine":"burger;ice_cream;pizza;fish_and_chips;fish","addr:street":"Dworcowa","addr:housenumber":"10D","outdoor_seating":"yes"}],
+["w452450143",53.649055,21.564637,{"name":"Roxana","amenity":"restaurant","cuisine":"burger;ice_cream;pizza;fish_and_chips;fish","addr:street":"Dworcowa","addr:housenumber":"10B","outdoor_seating":"yes"}]
+]

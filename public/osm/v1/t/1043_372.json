@@ -1,0 +1,23 @@
+[
+["a2109220256",52.197819,18.640559,{"name":"Bistro Szamka","amenity":"fast_food","cuisine":"regional","opening_hours":"Mo-Sa 09:00-17:00","phone":"+48 790 636 363","addr:street":"3 Maja","addr:housenumber":"20A","outdoor_seating":"no"}],
+["a598030324",52.196498,18.642943,{"name":"Carmen","shop":"alcohol","opening_hours":"Mo-Th 06:00-23:00; Fr-Sa 06:00-24:00; Su 08:00-23:00","phone":"+48 576 727 000","website":"http://carmen.turek.pl/","addr:street":"Gabriela Narutowicza","addr:housenumber":"10"}],
+["a884033096",52.199688,18.642244,{"name":"Drinks","shop":"alcohol","opening_hours":"Mo-Fr 09:00-19:00; Sa 09:00-16:00","phone":"+48 575 954 529","website":"https://www.drinks.biz.pl/","addr:street":"Szkolna","addr:housenumber":"7a"}],
+["a884838358",52.194013,18.633742,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Nowowarszawska","addr:housenumber":"2"}],
+["a927711768",52.178284,18.635968,{"name":"Wodnik","amenity":"restaurant","addr:street":"Bogumiła","addr:housenumber":"71a"}],
+["n10178627629",52.199413,18.636821,{"name":"Obiady domowe u Kasi","amenity":"restaurant"}],
+["n10188249308",52.199733,18.638006,{"name":"Loko Sushi","amenity":"restaurant","cuisine":"sushi","opening_hours":"Su-Th 11:00-21:00; Fr-Sa 11:00-22:00","phone":"+48 693 328 572","outdoor_seating":"no"}],
+["n10615220455",52.167673,18.636732,{"name":"Brejk","amenity":"restaurant"}],
+["n10621298722",52.198254,18.637412,{"name":"Chuc An","amenity":"fast_food","cuisine":"vietnamese"}],
+["n14004838759",52.197928,18.634869,{"name":"Lakki","amenity":"cafe","opening_hours":"Mo-Fr 10:00-17:00; Sa 11:00-17:00","contact:phone":"+48 502 444 690","diet:vegan":"yes","diet:vegetarian":"yes","outdoor_seating":"yes"}],
+["n14004857201",52.199658,18.637937,{"name":"Kanapkarnia","amenity":"fast_food","opening_hours":"Mo-Fr 06:00-12:00","outdoor_seating":"no"}],
+["n5072111849",52.199374,18.636935,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n5912479686",52.194207,18.648518,{"name":"China BAR","amenity":"fast_food","cuisine":"asian","opening_hours":"Mo-Fr 10:30-21:30; Su 11:00-22:00; Su[-1] off","phone":"+48 535 557 533","website":"https://chinabarkolo.pl/","diet:vegan":"yes","outdoor_seating":"yes"}],
+["n8318886487",52.19849,18.635718,{"name":"Gusto","amenity":"restaurant","cuisine":"kebab;pizza","opening_hours":"Mo-Su 12:00-22:00"}],
+["n9879423268",52.197266,18.642305,{"name":"Córka Mazurka","amenity":"restaurant","phone":"+48 63 223 22 64","website":"https://hotelmazurek.com/restauracja.html","diet:vegetarian":"yes"}],
+["n9980587272",52.199162,18.636697,{"name":"Kebab Turecki","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Su 10:00-24:00","diet:vegan":"limited","diet:vegetarian":"yes","outdoor_seating":"no"}],
+["w1054610128",52.197819,18.640559,{"name":"Bistro Szamka","amenity":"fast_food","cuisine":"regional","opening_hours":"Mo-Sa 09:00-17:00","phone":"+48 790 636 363","addr:street":"3 Maja","addr:housenumber":"20A","outdoor_seating":"no"}],
+["w299015162",52.196498,18.642943,{"name":"Carmen","shop":"alcohol","opening_hours":"Mo-Th 06:00-23:00; Fr-Sa 06:00-24:00; Su 08:00-23:00","phone":"+48 576 727 000","website":"http://carmen.turek.pl/","addr:street":"Gabriela Narutowicza","addr:housenumber":"10"}],
+["w442016548",52.199688,18.642244,{"name":"Drinks","shop":"alcohol","opening_hours":"Mo-Fr 09:00-19:00; Sa 09:00-16:00","phone":"+48 575 954 529","website":"https://www.drinks.biz.pl/","addr:street":"Szkolna","addr:housenumber":"7a"}],
+["w442419179",52.194013,18.633742,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Nowowarszawska","addr:housenumber":"2"}],
+["w463855884",52.178284,18.635968,{"name":"Wodnik","amenity":"restaurant","addr:street":"Bogumiła","addr:housenumber":"71a"}]
+]

@@ -1,0 +1,9 @@
+[
+["a210700364",52.753455,18.108839,{"name":"Restauracja \"Marzenie\"","amenity":"restaurant","addr:street":"Główna","addr:housenumber":"10"}],
+["a2356142540",52.750298,18.110621,{"name":"Pizzeria CheNoJo","amenity":"restaurant","opening_hours":"Mo-Fr 12:00-21:00","phone":"+48 780 162 773","addr:street":"Dworcowa","addr:housenumber":"10G"}],
+["n3334391839",52.752897,18.106484,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID03465-janikowo-glowna-27-a/"}],
+["n5287661643",52.763727,18.105452,{"name":"Stołówka zakładowa","amenity":"fast_food"}],
+["n5420954249",52.753012,18.109361,{"name":"Kebab Imbiss","amenity":"fast_food"}],
+["w105350182",52.753455,18.108839,{"name":"Restauracja \"Marzenie\"","amenity":"restaurant","addr:street":"Główna","addr:housenumber":"10"}],
+["w1178071270",52.750298,18.110621,{"name":"Pizzeria CheNoJo","amenity":"restaurant","opening_hours":"Mo-Fr 12:00-21:00","phone":"+48 780 162 773","addr:street":"Dworcowa","addr:housenumber":"10G"}]
+]

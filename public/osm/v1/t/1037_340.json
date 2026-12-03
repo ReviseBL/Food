@@ -1,0 +1,22 @@
+[
+["a1027379458",51.888723,17.002169,{"name":"Żabka","shop":"convenience","addr:street":"Księdza Jana Twardowskiego","addr:housenumber":"9"}],
+["a530129220",51.873314,17.011609,{"name":"Żabka","shop":"convenience","addr:street":"Wrocławska","addr:housenumber":"247A"}],
+["n11343461641",51.878657,17.011215,{"name":"BurgersLand","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo off; Tu-Fr 14:00-20:30; Sa 14:00-21:00; Su 15:00-21:00","phone":"+48696308784","website":"https://burgersland.pl/"}],
+["n12736555729",51.883796,17.011844,{"name":"Czarny Piec","amenity":"restaurant","cuisine":"pizza;noodle","addr:street":"Poznańska","addr:housenumber":"200"}],
+["n12736572692",51.884863,17.011337,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n13062498438",51.884387,17.036943,{"name":"Pellegrino","amenity":"cafe","opening_hours":"10:00-19:00"}],
+["n13063048842",51.882375,17.01858,{"name":"Werni","amenity":"restaurant","cuisine":"polish"}],
+["n13063067301",51.880439,17.012097,{"name":"Roma pizzeria","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th 11:30-22:00; Fr-Sa 11:30-23:00; Su 13:00-22:00"}],
+["n13063067302",51.88015,17.012118,{"name":"Kebab Berlin","amenity":"fast_food","cuisine":"kebab"}],
+["n13063067303",51.880028,17.012343,{"name":"NooR Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n13063067306",51.879824,17.012456,{"name":"Wiśnia","amenity":"pub"}],
+["n13063067312",51.878916,17.012408,{"name":"Beer Shop","shop":"alcohol"}],
+["n13063067316",51.878726,17.011778,{"name":"Kawka","amenity":"cafe"}],
+["n13063067321",51.87905,17.011467,{"name":"Euforia kuchnia domowa","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo off; Tu-Su 12:00-17:00","phone":"+48727003463"}],
+["n13063067325",51.878653,17.011257,{"name":"Tabasco","amenity":"restaurant","cuisine":"pizza"}],
+["n13063067346",51.881645,17.010667,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n3923713506",51.879494,17.009557,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n5031395794",51.880552,17.012096,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["w265064610",51.873314,17.011609,{"name":"Żabka","shop":"convenience","addr:street":"Wrocławska","addr:housenumber":"247A"}],
+["w513689729",51.888723,17.002169,{"name":"Żabka","shop":"convenience","addr:street":"Księdza Jana Twardowskiego","addr:housenumber":"9"}]
+]

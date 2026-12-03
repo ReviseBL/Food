@@ -1,0 +1,16 @@
+[
+["a517762400",50.354314,20.028486,{"name":"Kojot","amenity":"restaurant","addr:street":"Józefa Piłsudskiego","addr:housenumber":"21","outdoor_seating":"yes"}],
+["a714547536",50.351312,20.029551,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 09:00-21:00; Su 11:00-20:00","website":"https://www.zabka.pl/znajdz-sklep/ID0E381-miechow-ul-osiedle-stefana-zeromskiego-1/","addr:housenumber":"1","addr:place":"Osiedle Stefana Żeromskiego"}],
+["a715887092",50.379776,20.046504,{"name":"Karczma Siedlisko","amenity":"restaurant","cuisine":"polish","opening_hours":"10:00-21:00","phone":"+48413833900","website":"http://www.karczmasiedlisko.pl","addr:housenumber":"46","addr:place":"Strzeżów Drugi"}],
+["n10650052907",50.357841,20.030111,{"name":"Burgerownia zKURczyBYK","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Fr 10:00-21:00; Sa 11:00-21:00; Su 14:00-21:00","phone":"+48 538 107 219","website":"https://www.zkurczybyk.pl/","outdoor_seating":"yes"}],
+["n10650059305",50.357832,20.030172,{"name":"Prossimo","amenity":"restaurant","cuisine":"italian;italian_pizza;pasta","opening_hours":"Mo-Th 11:00-22:00; Fr-Sa 11:00-24:00; Su 12:00-21:00","phone":"+48 693 481 308","website":"https://www.prossimo.pl/","outdoor_seating":"yes"}],
+["n12466068875",50.355409,20.026633,{"name":"Adria","amenity":"restaurant","opening_hours":"Mo-Su 08:00-18:00","phone":"+48518208470","addr:street":"Adama Mickiewicza","addr:housenumber":"10"}],
+["n12466115367",50.35585,20.029341,{"name":"Diamond Kebab Miechów","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Th 10:00-24:00; Fr-Sa 10:00-01:00; Su 11:00-24:00","phone":"+48579203655","addr:street":"Jagiellońska","addr:housenumber":"2"}],
+["n12483949872",50.353588,20.022203,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n12484137905",50.35691,20.029865,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n13682351671",50.355885,20.029041,{"name":"Jagiellońska 2","amenity":"restaurant","cuisine":"coffee_shop;polish","addr:street":"Jagiellońska","addr:housenumber":"2"}],
+["n13682351673",50.355984,20.025265,{"name":"Nazar  Keyif Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["w258881200",50.354314,20.028486,{"name":"Kojot","amenity":"restaurant","addr:street":"Józefa Piłsudskiego","addr:housenumber":"21","outdoor_seating":"yes"}],
+["w357273768",50.351312,20.029551,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 09:00-21:00; Su 11:00-20:00","website":"https://www.zabka.pl/znajdz-sklep/ID0E381-miechow-ul-osiedle-stefana-zeromskiego-1/","addr:housenumber":"1","addr:place":"Osiedle Stefana Żeromskiego"}],
+["w357943546",50.379776,20.046504,{"name":"Karczma Siedlisko","amenity":"restaurant","cuisine":"polish","opening_hours":"10:00-21:00","phone":"+48413833900","website":"http://www.karczmasiedlisko.pl","addr:housenumber":"46","addr:place":"Strzeżów Drugi"}]
+]

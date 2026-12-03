@@ -1,0 +1,10 @@
+[
+["a2158582840",52.172347,21.293304,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00","addr:street":"Lubelska","addr:housenumber":"32C"}],
+["a419519976",52.170141,21.292185,{"name":"Restauracja Mazowsze","amenity":"restaurant","addr:street":"Lubelska","addr:housenumber":"18"}],
+["n10766158596",52.176553,21.294473,{"name":"Pizzeria Trentadue","amenity":"restaurant","cuisine":"pizza"}],
+["n12848842032",52.182208,21.288078,{"name":"Am Am Kebab","amenity":"fast_food","cuisine":"kebab","diet:vegetarian":"yes"}],
+["n13610131186",52.171594,21.293035,{"name":"U Piotrusia Pana","amenity":"cafe","cuisine":"coffee_shop;pastry","opening_hours":"Mo-Su 11:00-19:00","addr:street":"Lubelska","addr:housenumber":"30","outdoor_seating":"yes"}],
+["n2558914962",52.181848,21.288109,{"name":"WBT Sports Pub","amenity":"pub","sport":"darts"}],
+["w1079291420",52.172347,21.293304,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00","addr:street":"Lubelska","addr:housenumber":"32C"}],
+["w209759988",52.170141,21.292185,{"name":"Restauracja Mazowsze","amenity":"restaurant","addr:street":"Lubelska","addr:housenumber":"18"}]
+]

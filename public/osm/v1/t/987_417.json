@@ -1,0 +1,22 @@
+[
+["n11425833883",49.371409,20.881293,{"name":"Karczma u Jędrusia","amenity":"restaurant"}],
+["n11425848761",49.354566,20.895909,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00"}],
+["n14258178145",49.356183,20.888662,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 10:00-20:00"}],
+["n2446000427",49.380159,20.870131,{"name":"Żabka","shop":"supermarket","opening_hours":"Mo-Sa 06:00-23:00"}],
+["n3328078283",49.355914,20.895939,{"name":"Bar Panorama","amenity":"restaurant","addr:street":"Rynek","addr:housenumber":"26","outdoor_seating":"yes"}],
+["n4322659792",49.35045,20.89029,{"name":"Grzyb - Hans caffe","amenity":"bar","cuisine":"burger;breakfast;hot_dog;ice_cream;grill;kebab;coffee_shop","opening_hours":"Mo-Su 10:00-22:00","addr:street":"Doktora Seweryna Mściwujewskiego"}],
+["n4790846221",49.356696,20.897844,{"name":"Kawiarnia i cukiernia \"Szarotka\"","amenity":"cafe"}],
+["n4790846222",49.354361,20.893901,{"name":"Kawiarnia w \"Dworze starostów\"","amenity":"cafe"}],
+["n4790846321",49.354756,20.894676,{"name":"Kawiarnia \"Słodki zakątek\"","amenity":"cafe"}],
+["n4790846323",49.352503,20.893583,{"name":"U Hutka","amenity":"pub","opening_hours":"Mo-Fr 11:00-20:00; Sa,Su 11:00-21:00"}],
+["n4790846325",49.35181,20.893269,{"name":"Lodziarnia \"Wanda\"","amenity":"cafe","cuisine":"coffee_shop;ice_cream","addr:street":"Józefa Piłsudskiego","outdoor_seating":"yes"}],
+["n4790846326",49.350166,20.888333,{"name":"Restauracja \"Zapopradzie\"","amenity":"restaurant"}],
+["n4790846422",49.355974,20.896033,{"name":"Rzym","amenity":"restaurant","cuisine":"pasta;regional;italian;pizza;polish;italian_pizza;coffee_shop","opening_hours":"Mo-Su 10:00-22:00","phone":"+48 184408370","website":"https://www.restauracjarzym.pl/","addr:street":"Rynek","addr:housenumber":"25"}],
+["n4791575021",49.356326,20.898283,{"name":"Stołówka szkolna","amenity":"fast_food","access":"yes"}],
+["n4793299124",49.356335,20.896597,{"name":"Ratel","amenity":"restaurant","cuisine":"polish;italian","opening_hours":"Th-Mo 12:00-20:30","phone":"+48 515082034","website":"http://www.restauracjaratel.pl","addr:street":"Rynek","addr:housenumber":"18"}],
+["n8581049385",49.356511,20.896864,{"name":"Kamran Kebab","amenity":"fast_food","cuisine":"kebab","website":"https://pl-pl.facebook.com/bosphorKebab"}],
+["n8649120561",49.365103,20.885716,{"name":"Strakija","amenity":"restaurant","cuisine":"regional","website":"https://www.pensjonatklimek.pl/smaki/restauracja-strakija"}],
+["n8670104912",49.357893,20.890306,{"name":"Lid-Jan","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Sa 10:00-13:30","phone":"+48 18 471 45 64"}],
+["n8699715020",49.355451,20.89614,{"name":"Alkohole","shop":"alcohol"}],
+["n9933500778",49.355848,20.896493,{"name":"Kawiarnia i Pijalnia Milusia","amenity":"cafe","opening_hours":"10:00-19:00"}]
+]

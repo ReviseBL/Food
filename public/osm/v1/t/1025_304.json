@@ -1,0 +1,7 @@
+[
+["n10314386809",51.288872,15.222061,{"name":"Kebab-Kurczak","amenity":"fast_food","cuisine":"chicken;kebab","opening_hours":"Mo-Sa 11:30-18:00"}],
+["n10774382374",51.288461,15.222488,{"name":"Bistro u ANI","amenity":"restaurant","cuisine":"polish","opening_hours":"Tu-Fr 08:00-18:00; Sa 10:00-21:00; Su 12:00-18:00","phone":"+48668188283","website":"https://bistro-u-ani.eatbu.com/?lang=pl"}],
+["n10774382375",51.287501,15.223136,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00, Su 11:00-20:00","website":"https://www.zabka.pl","addr:street":"Karola Wojtyły","addr:housenumber":"23"}],
+["n13388344428",51.287981,15.222389,{"name":"WojRad Sklep Monopolowy","shop":"alcohol","opening_hours":"Mo-Su 08:00-23:00, Sa 11:00-20:00","mobile":"+48 575 371 683"}],
+["n13388344429",51.288041,15.222424,{"name":"Gastro Stacja Wegliniec Pizzeria","amenity":"fast_food","cuisine":"italian","opening_hours":"Mo-Sa 13:00-20:00","mobile":"+48 889 200 845","website":"https://www.gastrostacjawegliniec.pl/"}]
+]

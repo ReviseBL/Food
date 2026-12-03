@@ -1,0 +1,14 @@
+[
+["a795982548",50.797532,15.823505,{"name":"Zajazd Przywodzie","amenity":"restaurant","cuisine":"polish","phone":"+48 75 61 61 656","mobile":"+48 667 635 511","addr:street":"Rzemieślnicza","addr:housenumber":"1b","outdoor_seating":"yes"}],
+["n11463617407",50.792102,15.837832,{"name":"Bistro Cicha","amenity":"restaurant","cuisine":"regional","phone":"+48 661 512 868","website":"https://chrzcinyikomunie.pl/restauracje/bistro-cicha-kowary","addr:street":"Pocztowa","addr:housenumber":"12"}],
+["n12666718414",50.794278,15.833728,{"name":"Urania Bistro","amenity":"restaurant","opening_hours":"Tu-Th 13:00-21:00; Fr,Sa 13:00-23:00; Su 13:00-21:00"}],
+["n12806114346",50.794509,15.833857,{"name":"Ekspresja","amenity":"cafe","cuisine":"coffee_shop;cake;ice_cream;dessert;drinki;wina","opening_hours":"Mo-Su 12:00-20:00","website":"https://ekspresjacoffe.eu/","addr:street":"1 maja","addr:housenumber":"27","outdoor_seating":"yes"}],
+["n13056323724",50.793147,15.835286,{"name":"Smaki Natury","amenity":"restaurant","cuisine":"regional"}],
+["n13370167593",50.79833,15.827964,{"name":"Ameryka Restobar","amenity":"restaurant"}],
+["n13914607985",50.759131,15.840065,{"name":"Podpłomyki","amenity":"fast_food"}],
+["n3131012105",50.758284,15.847582,{"name":"Oro Nero","operator":"Jelenia Struga Medical SPA","amenity":"restaurant","cuisine":"international","opening_hours":"Mo-Fr 12:00-21:00; Sa-Su 12:00-22:00","phone":"+48 75 752 84 04","website":"https://www.jeleniastruga.pl/"}],
+["n9257653554",50.79781,15.820958,{"name":"Wyspa Kowarska","amenity":"restaurant","cuisine":"polish","outdoor_seating":"yes"}],
+["n9284018728",50.794293,15.831468,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n9839371106",50.793104,15.835482,{"name":"Niespodzianka","amenity":"restaurant"}],
+["w397991274",50.797532,15.823505,{"name":"Zajazd Przywodzie","amenity":"restaurant","cuisine":"polish","phone":"+48 75 61 61 656","mobile":"+48 667 635 511","addr:street":"Rzemieślnicza","addr:housenumber":"1b","outdoor_seating":"yes"}]
+]

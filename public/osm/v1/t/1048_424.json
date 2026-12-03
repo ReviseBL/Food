@@ -1,0 +1,7 @@
+[
+["a1864626332",52.433131,21.24494,{"name":"Willa Emilianów","amenity":"restaurant","phone":"+48 602 290 084","website":"https://willaemilianow.pl/","addr:street":"Objazdowa","addr:housenumber":"10"}],
+["a2872959984",52.440529,21.245459,{"name":"KFC","brand":"KFC","operator":"KFC","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 08:00-23:00","addr:street":"Komandora Wiktora Węgrzyna","addr:housenumber":"2","outdoor_seating":"yes"}],
+["n6089965688",52.441941,21.24776,{"name":"Subway","brand":"Subway","amenity":"fast_food","cuisine":"sandwich","opening_hours":"24/7","phone":"+48 519 075 749","website":"http://subway.pl"}],
+["w1436479992",52.440529,21.245459,{"name":"KFC","brand":"KFC","operator":"KFC","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 08:00-23:00","addr:street":"Komandora Wiktora Węgrzyna","addr:housenumber":"2","outdoor_seating":"yes"}],
+["w932313166",52.433131,21.24494,{"name":"Willa Emilianów","amenity":"restaurant","phone":"+48 602 290 084","website":"https://willaemilianow.pl/","addr:street":"Objazdowa","addr:housenumber":"10"}]
+]

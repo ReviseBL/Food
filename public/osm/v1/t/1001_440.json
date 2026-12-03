@@ -1,0 +1,18 @@
+[
+["a2240821818",50.078049,22.03711,{"name":"Locanta","amenity":"fast_food","addr:housenumber":"883","addr:place":"Trzebownisko"}],
+["a2470299316",50.056732,22.035337,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","addr:street":"Rzecha","addr:housenumber":"2c"}],
+["a3167794812",50.056123,22.035763,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 07:00-23:00","phone":"+48 571 420 921","website":"https://kfc.pl/restauracje/kfc-rzeszow-rondo-kuronia-1717/","addr:street":"Rzecha","addr:housenumber":"2F"}],
+["a626840012",50.054241,22.003783,{"name":"Parrilla - Grill & Cocktail Bar","amenity":"restaurant","cuisine":"mexican","contact:mobile":"+48 790705801","contact:website":"https://parrilla-rzeszow.pl/","addr:street":"Staromiejska","addr:housenumber":"2","outdoor_seating":"yes"}],
+["n10234785670",50.054185,22.003317,{"name":"Altamira","shop":"alcohol","opening_hours":"Mo-Fr 06:00-00:00; Sa 07:30-00:00; Su 09:00-22:00","phone":"+48 785 787 140","addr:street":"Staromiejska","addr:housenumber":"5"}],
+["n10273652614",50.050958,22.012178,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 10:00-22:00"}],
+["n10852984420",50.089702,22.045136,{"name":"Bar Amor","amenity":"fast_food"}],
+["n10896840161",50.064533,22.008367,{"name":"Boston Pizza & Burger","amenity":"fast_food","cuisine":"pizza;burger","outdoor_seating":"yes"}],
+["n11201850241",50.082405,22.031902,{"name":"Pizzeria Podkowa","amenity":"restaurant","cuisine":"pizza"}],
+["n11201850242",50.078225,22.035032,{"name":"Bistro Szamka","amenity":"restaurant","opening_hours":"Mo off; Tu-Th 12:00-20:00; Fr-Sa 12:00-22:00; Su 12:00-20:00","phone":"+48888426484","website":"https://bistro-szamka.pl/","outdoor_seating":"no"}],
+["n5206228729",50.059089,22.047037,{"name":"Pizzeria & Pub Alcatraz","amenity":"pub","opening_hours":"Mo-Su 13:00-23:00","phone":"+48507571126","addr:street":"Księdza Jana Stączka","addr:housenumber":"47"}],
+["n7865937449",50.089323,22.046572,{"name":"Simple","amenity":"restaurant","phone":"+48177722666","website":"https://www.restauracjasimple.pl/","addr:housenumber":"414","addr:place":"Nowa Wieś","outdoor_seating":"yes"}],
+["w1120410909",50.078049,22.03711,{"name":"Locanta","amenity":"fast_food","addr:housenumber":"883","addr:place":"Trzebownisko"}],
+["w1235149658",50.056732,22.035337,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","addr:street":"Rzecha","addr:housenumber":"2c"}],
+["w1583897406",50.056123,22.035763,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 07:00-23:00","phone":"+48 571 420 921","website":"https://kfc.pl/restauracje/kfc-rzeszow-rondo-kuronia-1717/","addr:street":"Rzecha","addr:housenumber":"2F"}],
+["w313420006",50.054241,22.003783,{"name":"Parrilla - Grill & Cocktail Bar","amenity":"restaurant","cuisine":"mexican","contact:mobile":"+48 790705801","contact:website":"https://parrilla-rzeszow.pl/","addr:street":"Staromiejska","addr:housenumber":"2","outdoor_seating":"yes"}]
+]

@@ -1,0 +1,18 @@
+[
+["a1992095808",54.6099,18.199312,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-00:00","website":"https://mcdonalds.pl/restauracje/pomorskie/wejherowo/wejherowo-ul-tartaczna-1","addr:street":"Tartaczna","addr:housenumber":"1"}],
+["a296433816",54.608536,18.189499,{"name":"I love pizza Bolszewo","amenity":"restaurant","cuisine":"pizza","website":"https://www.ilove-pizza.pl/restauracja/i-love-pizza-bolszewo","addr:street":"Majora Henryka Sucharskiego","addr:housenumber":"21","outdoor_seating":"yes"}],
+["a296458460",54.613908,18.187192,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID06629-bolszewo-ul-szkolna-36/","addr:street":"Szkolna","addr:housenumber":"36"}],
+["a555284496",54.618798,18.17133,{"name":"ĆwierćPizza","amenity":"restaurant","cuisine":"pizza","addr:street":"Zamostna","addr:housenumber":"65B"}],
+["n11942752971",54.625036,18.174615,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n12759357622",54.618616,18.175724,{"name":"Besova","amenity":"cafe","phone":"+48 535 322 282","addr:street":"Mikołaja Reja","addr:housenumber":"8"}],
+["n13946141858",54.633088,18.172767,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n2387155661",54.608338,18.189886,{"name":"Żabka","brand":"Żabka","operator":"Żabka Polska S.A","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID02716-wejherowo-ul-sucharskiego-23/","addr:street":"Majora Henryka Sucharskiego","addr:housenumber":"23"}],
+["n6822831886",54.618822,18.174698,{"name":"U Bąbli","amenity":"restaurant"}],
+["n6986912330",54.61865,18.172248,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID02428-bolszewo-ul-zamostna-9/"}],
+["n9205046975",54.618051,18.181503,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00","website":"https://www.zabka.pl/znajdz-sklep/ID09218-bolszewo-ul-orzechowa-1/","addr:street":"Orzechowa","addr:housenumber":"1"}],
+["n9205046976",54.622602,18.18521,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID09547-bolszewo-ul-sloneczna-21/","addr:street":"Słoneczna","addr:housenumber":"21"}],
+["w148216908",54.608536,18.189499,{"name":"I love pizza Bolszewo","amenity":"restaurant","cuisine":"pizza","website":"https://www.ilove-pizza.pl/restauracja/i-love-pizza-bolszewo","addr:street":"Majora Henryka Sucharskiego","addr:housenumber":"21","outdoor_seating":"yes"}],
+["w148229230",54.613908,18.187192,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID06629-bolszewo-ul-szkolna-36/","addr:street":"Szkolna","addr:housenumber":"36"}],
+["w277642248",54.618798,18.17133,{"name":"ĆwierćPizza","amenity":"restaurant","cuisine":"pizza","addr:street":"Zamostna","addr:housenumber":"65B"}],
+["w996047904",54.6099,18.199312,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-00:00","website":"https://mcdonalds.pl/restauracje/pomorskie/wejherowo/wejherowo-ul-tartaczna-1","addr:street":"Tartaczna","addr:housenumber":"1"}]
+]

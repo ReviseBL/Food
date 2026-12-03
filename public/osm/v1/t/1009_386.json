@@ -1,0 +1,9 @@
+[
+["n10696511668",50.48728,19.34075,{"name":"Bar Piwny","amenity":"bar","opening_hours":"Mo-Su 11:00-22:00","addr:street":"Wojska Polskiego","addr:housenumber":"24G","brewery":"żywiec"}],
+["n11283476471",50.487592,19.3406,{"name":"Kolporter","shop":"alcohol"}],
+["n11730375517",50.49016,19.341321,{"name":"Moon Lark","craft":"brewery","opening_hours":"Mo-Th off; Fr 14:00-19:00; Sa 10:00-14:00; Su off","phone":"+48 509 932 100","website":"https://moonlark.pl/","addr:street":"Fabryczna","addr:housenumber":"9"}],
+["n12657429478",50.487193,19.334817,{"name":"Fufu","amenity":"fast_food","cuisine":"kebab"}],
+["n14184059902",50.487339,19.340242,{"name":"Piwnica Pizza","amenity":"restaurant","addr:street":"Wojska Polskiego","addr:housenumber":"22D"}],
+["n1895280539",50.486903,19.330263,{"name":"Karczma Wiejskie Jadło","amenity":"restaurant"}],
+["n9230141725",50.485907,19.337301,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Fryderyka Chopina"}]
+]

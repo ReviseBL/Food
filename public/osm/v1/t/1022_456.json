@@ -1,0 +1,8 @@
+[
+["a2326018922",51.139847,22.843817,{"name":"Pyszny Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Su 10:00-22:00","phone":"+48 514 281 904","addr:street":"Lubelska","addr:housenumber":"103"}],
+["n1013230555",51.139174,22.844445,{"name":"Rarytas","amenity":"restaurant"}],
+["n4935250927",51.137631,22.847114,{"name":"Pizzeria Dorota","amenity":"bar"}],
+["n4936816821",51.139202,22.845529,{"name":"Kebab","amenity":"fast_food"}],
+["n4936818722",51.140315,22.84179,{"name":"U Elizy","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 11:00-21:00","outdoor_seating":"yes"}],
+["w1163009461",51.139847,22.843817,{"name":"Pyszny Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Su 10:00-22:00","phone":"+48 514 281 904","addr:street":"Lubelska","addr:housenumber":"103"}]
+]

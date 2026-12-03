@@ -1,0 +1,18 @@
+[
+["a358689064",51.049629,16.194652,{"name":"Cafe Staszica","amenity":"cafe","addr:street":"Stanisława Staszica","addr:housenumber":"24"}],
+["a359062880",51.048992,16.19528,{"name":"Akwarium","amenity":"bar","addr:street":"Stanisława Staszica","addr:housenumber":"10a"}],
+["a359065984",51.049846,16.193413,{"name":"Ferayna Cafe","amenity":"cafe","addr:street":"Rynek","addr:housenumber":"19"}],
+["a363315216",51.044606,16.19466,{"name":"ECMEN","amenity":"cafe","addr:street":"Parkowa","addr:housenumber":"5"}],
+["a793424302",51.026988,16.182978,{"name":"PIZZA BAR Sawana","amenity":"restaurant","phone":"+48 797 162 656","website":"https://www.facebook.com/PIZZA-BAR-Sawana-396005730547360/","outdoor_seating":"yes"}],
+["n10261810401",51.04907,16.190712,{"name":"Pizzeria- Bar Podzamcze","amenity":"restaurant","contact:phone":"+48 76 870 61 06","website":"https://pizzeria-bar-podzamcze.business.site/"}],
+["n12776967380",51.049928,16.192272,{"name":"Coffee Molly","amenity":"cafe"}],
+["n2001839328",51.048307,16.190702,{"name":"EX","amenity":"pub"}],
+["n2346451322",51.041157,16.193762,{"name":"U Jasia","amenity":"cafe"}],
+["n3122205651",51.028971,16.188707,{"name":"Amber","amenity":"restaurant","phone":"+48 76 870 17 23","addr:housenumber":"25","addr:place":"Paszowice","outdoor_seating":"yes"}],
+["n3715692160",51.049846,16.192169,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["w179344532",51.049629,16.194652,{"name":"Cafe Staszica","amenity":"cafe","addr:street":"Stanisława Staszica","addr:housenumber":"24"}],
+["w179531440",51.048992,16.19528,{"name":"Akwarium","amenity":"bar","addr:street":"Stanisława Staszica","addr:housenumber":"10a"}],
+["w179532992",51.049846,16.193413,{"name":"Ferayna Cafe","amenity":"cafe","addr:street":"Rynek","addr:housenumber":"19"}],
+["w181657608",51.044606,16.19466,{"name":"ECMEN","amenity":"cafe","addr:street":"Parkowa","addr:housenumber":"5"}],
+["w396712151",51.026988,16.182978,{"name":"PIZZA BAR Sawana","amenity":"restaurant","phone":"+48 797 162 656","website":"https://www.facebook.com/PIZZA-BAR-Sawana-396005730547360/","outdoor_seating":"yes"}]
+]

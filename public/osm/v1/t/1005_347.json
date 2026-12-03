@@ -1,0 +1,10 @@
+[
+["n2357528063",50.264275,17.396258,{"name":"U Radnice","amenity":"restaurant","cuisine":"italian;burger;sandwich;pizza;dessert;juice;pancake","phone":"+420584425630","website":"http://www.uradnice-zlatehory.cz/","addr:street":"Náměstí Svobody","addr:housenumber":"40"}],
+["n2357528064",50.265145,17.395252,{"name":"Bar Herna Nonstop","amenity":"bar","opening_hours":"24/7","addr:street":"Palackého","addr:housenumber":"68"}],
+["n2357638975",50.263671,17.396438,{"name":"Bufet Lukas","amenity":"restaurant","cuisine":"regional","addr:street":"Náměstí Svobody","addr:housenumber":"28"}],
+["n2357638987",50.263287,17.396569,{"name":"Hostinec Koruna","amenity":"pub","addr:street":"Náměstí Svobody","addr:housenumber":"23"}],
+["n2357638988",50.263217,17.396591,{"name":"Pivní bar Lyra","amenity":"pub","opening_hours":"Su-Th 10:00-22:00; Fr-Sa 10:00-24:00","addr:street":"Náměstí Svobody","addr:housenumber":"22"}],
+["n2445409023",50.258912,17.398832,{"name":"Hotel Praděd Thamm","amenity":"restaurant","cuisine":"regional"}],
+["n2445419296",50.26047,17.394938,{"name":"U Barona","amenity":"pub","addr:street":"Wolkerova"}],
+["n6633067142",50.260508,17.394962,{"name":"U Barona","amenity":"restaurant"}]
+]

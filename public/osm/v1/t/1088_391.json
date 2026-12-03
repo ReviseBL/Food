@@ -1,0 +1,7 @@
+[
+["a2617160134",54.42981,19.599188,{"name":"Smażalnia Rybna","amenity":"fast_food","cuisine":"fish_and_chips","opening_hours":"Mo-Su 14:00-18:00","addr:street":"Słoneczna","addr:housenumber":"27","outdoor_seating":"yes"}],
+["n12052392552",54.430394,19.599977,{"name":"Restauracja Four Winds","amenity":"restaurant","cuisine":"pizza;regional;coffee_shop;burger;fish;salad;steak_house;polish","opening_hours":"Mo-Su 12:00-22:00","website":"https://fourwinds.com.pl/restauracja/","addr:street":"Słoneczna","addr:housenumber":"37","outdoor_seating":"yes","microbrewery":"yes","brewery":"własne"}],
+["n12052392555",54.430554,19.599876,{"name":"Browar Four Winds","craft":"brewery","opening_hours":"Mo-Su 12:00-22:00","website":"https://fourwinds.com.pl/browar/","addr:street":"Słoneczna","addr:housenumber":"37"}],
+["n12118217285",54.428888,19.597802,{"name":"Sofa Pizza & Pasta","amenity":"restaurant","cuisine":"pizza;italian","opening_hours":"Mo-Su 14:00-21:00","website":"https://sofapiaski.pl/","addr:street":"Słoneczna","addr:housenumber":"17","outdoor_seating":"yes"}],
+["w1308580067",54.42981,19.599188,{"name":"Smażalnia Rybna","amenity":"fast_food","cuisine":"fish_and_chips","opening_hours":"Mo-Su 14:00-18:00","addr:street":"Słoneczna","addr:housenumber":"27","outdoor_seating":"yes"}]
+]

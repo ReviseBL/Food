@@ -1,0 +1,7 @@
+[
+["a720567042",51.493962,22.853078,{"name":"Klubokawiarnia Stara Księgarnia","amenity":"fast_food","cuisine":"pizza;coffee_shop;gofry;gumijagody","addr:street":"Lubartowska","addr:housenumber":"5"}],
+["a720567852",51.494293,22.853296,{"name":"Pyszny Kebab","amenity":"fast_food","cuisine":"turkish;burger;kebab","opening_hours":"Mo-Su 09:00-23:00","phone":"+48 512 703 064","addr:street":"Czerwonego Krzyża","addr:housenumber":"4"}],
+["n3086268052",51.494627,22.853126,{"name":"Żabka","brand":"Żabka","operator":"GS Ostrów Lubelski","shop":"convenience","opening_hours":"Mo-Su 07:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID0B805-ostrow-lubelski-ul-czerwonego-krzyza-1/","addr:street":"Czerwonego Krzyża","addr:housenumber":"1"}],
+["w360283521",51.493962,22.853078,{"name":"Klubokawiarnia Stara Księgarnia","amenity":"fast_food","cuisine":"pizza;coffee_shop;gofry;gumijagody","addr:street":"Lubartowska","addr:housenumber":"5"}],
+["w360283926",51.494293,22.853296,{"name":"Pyszny Kebab","amenity":"fast_food","cuisine":"turkish;burger;kebab","opening_hours":"Mo-Su 09:00-23:00","phone":"+48 512 703 064","addr:street":"Czerwonego Krzyża","addr:housenumber":"4"}]
+]

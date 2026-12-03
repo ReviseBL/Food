@@ -1,0 +1,6 @@
+[
+["a491457064",52.473705,20.739346,{"name":"Magnolia","amenity":"restaurant","cuisine":"polska","phone":"+48 22 785 41 42","website":"http://zajazdmagnolia.pl","addr:street":"Modlińska","addr:housenumber":"1"}],
+["n12760074867",52.488346,20.715756,{"name":"Rzekawa - kawiarnia","amenity":"cafe","cuisine":"coffee_shop;dessert;ice_cream","phone":"+48 508 095 264","website":"https://rzekawa.pl/","addr:street":"Rzeczna","addr:housenumber":"4","outdoor_seating":"yes"}],
+["n13807767659",52.474376,20.744056,{"name":"Spiżarnia Kuchnia Polska","amenity":"restaurant","cuisine":"polish","outdoor_seating":"yes","brewery":"various"}],
+["w245728532",52.473705,20.739346,{"name":"Magnolia","amenity":"restaurant","cuisine":"polska","phone":"+48 22 785 41 42","website":"http://zajazdmagnolia.pl","addr:street":"Modlińska","addr:housenumber":"1"}]
+]

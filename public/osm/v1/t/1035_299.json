@@ -1,0 +1,17 @@
+[
+["a905928924",51.775025,14.991634,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:housenumber":"20","addr:place":"Budziechów"}],
+["n275564848",51.788662,14.972983,{"name":"Emocja","amenity":"pub"}],
+["n275564879",51.789564,14.973055,{"name":"Jaskółka","amenity":"pub"}],
+["n275565060",51.786393,14.972344,{"name":"Trójkąt","amenity":"fast_food"}],
+["n275565221",51.78507,14.96715,{"name":"Alex Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n275566930",51.786369,14.969734,{"name":"Duet","amenity":"restaurant"}],
+["n4077462694",51.788072,14.97276,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/","addr:street":"Plac Wolności","addr:housenumber":"21"}],
+["n4467112714",51.787566,14.970897,{"name":"Bella Italia","amenity":"restaurant","addr:street":"Śródmiejska","addr:housenumber":"9"}],
+["n5339601478",51.789317,14.973247,{"name":"Olin","shop":"alcohol"}],
+["n5339601509",51.787632,14.971875,{"name":"Fiamp","shop":"alcohol"}],
+["n5339601921",51.788999,14.97311,{"name":"Czekadelo","amenity":"cafe"}],
+["n5339602622",51.78587,14.968578,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Mikołaja Reja","addr:housenumber":"22"}],
+["n5794556831",51.785986,14.966353,{"name":"Mafia","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th 11:00-22:00; Fr-Sa 11:00-00:00; Su 12:00-22:00","phone":"+48 500 077 050","addr:street":"Przemysłowa","addr:housenumber":"12","outdoor_seating":"no"}],
+["n5981133740",51.785376,14.976492,{"name":"Bar Sajgonka","amenity":"restaurant","cuisine":"asian","opening_hours":"Tu-Th 10:00-19:00; Fr-Su 11:00-20:00","phone":"+48 501 590 527","website":"http://www.barsajgonka.lubsko.biz/","addr:street":"Bohaterów","addr:housenumber":"3D"}],
+["w452964462",51.775025,14.991634,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:housenumber":"20","addr:place":"Budziechów"}]
+]

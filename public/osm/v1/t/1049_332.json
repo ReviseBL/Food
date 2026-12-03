@@ -1,0 +1,8 @@
+[
+["a2367521828",52.456788,16.641401,{"name":"Kurczak z Rożna","amenity":"fast_food","cuisine":"roasted_chicken;pork_knuckle"}],
+["n10299567271",52.464592,16.642465,{"name":"Bistro Prowent","amenity":"restaurant","opening_hours":"Mo-Su 12:00-21:00","phone":"+48883773700","website":"https://www.prowentrestauracja.pl/"}],
+["n12451608011",52.454635,16.619235,{"name":"Browar \"Za Miastem\"","craft":"brewery"}],
+["n4677347536",52.457863,16.645175,{"name":"Jucca Restauracja","operator":"Jucca","amenity":"restaurant","opening_hours":"Mo-Fr 08:00-20:00; Sa-Su 09:00-19:00","phone":"+48618164108","website":"http://restauracja.jucca.pl","addr:street":"Poznańska","addr:housenumber":"161"}],
+["n5103969827",52.457422,16.613332,{"name":"Grochówka z Napachania","amenity":"fast_food","cuisine":"soup"}],
+["w1183760914",52.456788,16.641401,{"name":"Kurczak z Rożna","amenity":"fast_food","cuisine":"roasted_chicken;pork_knuckle"}]
+]

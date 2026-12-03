@@ -1,0 +1,9 @@
+[
+["a1213997768",51.302694,19.646601,{"name":"Pizzeria Rukola","amenity":"restaurant","cuisine":"pizza;italian","phone":"+48 697255255","addr:street":"Piotrkowska","addr:housenumber":"2"}],
+["a1213997782",51.303726,19.646843,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Piotrkowska","addr:housenumber":"11"}],
+["n3657208580",51.30124,19.643707,{"name":"Zagłoba","shop":"alcohol","opening_hours":"24/7","addr:street":"Rynek Piastowski","addr:housenumber":"15"}],
+["n8330586225",51.301366,19.645651,{"name":"Piekielnie Głodny Turek","amenity":"fast_food","cuisine":"kebab"}],
+["n9403828502",51.303886,19.646442,{"name":"Kasztelanka","amenity":"restaurant"}],
+["w606998884",51.302694,19.646601,{"name":"Pizzeria Rukola","amenity":"restaurant","cuisine":"pizza;italian","phone":"+48 697255255","addr:street":"Piotrkowska","addr:housenumber":"2"}],
+["w606998891",51.303726,19.646843,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Piotrkowska","addr:housenumber":"11"}]
+]

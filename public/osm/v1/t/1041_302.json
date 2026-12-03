@@ -1,0 +1,20 @@
+[
+["a2771316954",52.051933,15.1005,{"name":"Winoteka cafe","amenity":"cafe","opening_hours":"Fr,Sa 12:00-22:00; Su 12:00-20:00; Tu-Th 12:00-20:00; Mo off"}],
+["a3170132738",52.054367,15.115619,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","addr:street":"Szosa Poznańska","addr:housenumber":"2"}],
+["a472181050",52.052925,15.105195,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","addr:street":"Poznańska","addr:housenumber":"49"}],
+["a538068466",52.053687,15.101788,{"name":"King Kebap","amenity":"fast_food","cuisine":"kebab","addr:street":"Poznańska","addr:housenumber":"21"}],
+["a549063828",52.055333,15.11046,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID01601-krosno-odrzanskie-kopernika-12/","addr:street":"Mikołaja Kopernika","addr:housenumber":"12"}],
+["n10089980578",52.054254,15.100661,{"name":"Century Kebab & Grill","amenity":"fast_food","cuisine":"kebab","addr:street":"Poznańska","addr:housenumber":"19"}],
+["n11027953031",52.050647,15.10252,{"name":"Mafia","amenity":"restaurant","opening_hours":"Mo-Th 11:00-22:00; Fr-Sa 11:00-23:00; Su 12:00-22:00","phone":"+48 500 150 890","outdoor_seating":"yes"}],
+["n11333066282",52.054664,15.113198,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID0B977-krosno-odrzanskie-ul-wakacyjna-13-lok-1/"}],
+["n12833138239",52.053322,15.105368,{"name":"Stenia","amenity":"cafe"}],
+["n13702749069",52.052562,15.10486,{"name":"K.O. Burger","amenity":"fast_food","cuisine":"burger","opening_hours":"Tu-Su 12:00-20:00; Mo off","addr:street":"Poznańska"}],
+["n13797763056",52.053896,15.105153,{"name":"Swojskie Jadło - obiady, catering, imprezy","amenity":"restaurant","opening_hours":"Mo-Su 11:00-18:30"}],
+["n4484033497",52.053561,15.102181,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00"}],
+["n4484033502",52.05416,15.10118,{"name":"Duży Ben","brand":"Duży Ben","shop":"alcohol","opening_hours":"Mo-Sa 09:00-23:00","addr:street":"Poznańska","addr:housenumber":"19A"}],
+["w1385658477",52.051933,15.1005,{"name":"Winoteka cafe","amenity":"cafe","opening_hours":"Fr,Sa 12:00-22:00; Su 12:00-20:00; Tu-Th 12:00-20:00; Mo off"}],
+["w1585066369",52.054367,15.115619,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","addr:street":"Szosa Poznańska","addr:housenumber":"2"}],
+["w236090525",52.052925,15.105195,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","addr:street":"Poznańska","addr:housenumber":"49"}],
+["w269034233",52.053687,15.101788,{"name":"King Kebap","amenity":"fast_food","cuisine":"kebab","addr:street":"Poznańska","addr:housenumber":"21"}],
+["w274531914",52.055333,15.11046,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID01601-krosno-odrzanskie-kopernika-12/","addr:street":"Mikołaja Kopernika","addr:housenumber":"12"}]
+]

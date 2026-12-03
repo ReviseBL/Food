@@ -1,0 +1,22 @@
+[
+["a1680596462",50.114791,19.919717,{"name":"Stacja Winiarska","craft":"winery"}],
+["a646541932",50.11932,19.925582,{"name":"Gospoda Obżarciuch","amenity":"restaurant","cuisine":"regional","website":"http://gospodaobzarciuch.pl/","outdoor_seating":"yes"}],
+["a646542960",50.118481,19.920681,{"name":"Żabka","operator":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-22:00"}],
+["n10709854383",50.101344,19.915202,{"name":"sTrava-wegańska cukiernia & catering","amenity":"cafe","cuisine":"coffee_shop;breakfast;sandwich;pastry","opening_hours":"Mo-Su 08:00-19:00","phone":"+48 724 757 144","website":"https://stravacatering.pl/","addr:street":"Wiarusa","addr:housenumber":"17"}],
+["n1158362248",50.133767,19.908067,{"name":"Pallatia","amenity":"restaurant"}],
+["n12214460254",50.111347,19.914823,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"06:00-23:00"}],
+["n12311751553",50.119043,19.921197,{"name":"TU-TAJ THAI RESTO","amenity":"restaurant"}],
+["n12731327355",50.109719,19.915676,{"name":"Mniam","amenity":"cafe","opening_hours":"We-Fr 09:00-12:00, 15:00-18:00; Sa-Su 11:00-18:00"}],
+["n12917509373",50.11133,19.92232,{"name":"I H'ate' Pizza","amenity":"restaurant","cuisine":"pizza;noodle;italian","opening_hours":"Su-Th 11:00-21:00; Fr-Sa 11:00-23:00","phone":"+48 536 475 468","website":"https://www.ihatepizza.pl/","addr:street":"Krakowskie Przedmieście","addr:housenumber":"53"}],
+["n13524371958",50.101085,19.915572,{"name":"Quattro","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Sa 12:00-22:00","phone":"+48 12 420 18 20","website":"https://www.quattro-pizza.pl/","addr:street":"Wiarusa","addr:housenumber":"7"}],
+["n2331380170",50.120332,19.921568,{"name":"Malinowy Anioł","amenity":"restaurant","cuisine":"italian_pizza","opening_hours":"Mo-Su 09:00-22:00","phone":"+48 12 419 04 09; +48 518 479 006","website":"https://www.malinowy-aniol.pl/"}],
+["n4213673946",50.118573,19.926867,{"name":"Carmen","amenity":"restaurant","opening_hours":"Mo-Su 11:00-20:00"}],
+["n4303980721",50.118328,19.920686,{"name":"Ryby i Owoce Morza","amenity":"fast_food","cuisine":"seafood"}],
+["n4303980723",50.117977,19.920173,{"name":"Wolove Burgers","amenity":"fast_food","cuisine":"burger"}],
+["n4303980724",50.117512,19.920983,{"name":"Lodowa Chatka","amenity":"fast_food","cuisine":"ice_cream","opening_hours":"\"Open only around summer\""}],
+["n4732782543",50.105354,19.90533,{"name":"Good Burger","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Sa 11:00-22:00; Su 11:00-22:00","website":"https://www.goodburger.pl/","addr:street":"Władysława Łokietka","addr:housenumber":"244 a"}],
+["n9586509193",50.101532,19.915149,{"name":"Żabka","operator":"Żabka Polska Sp. z o.o.","shop":"supermarket","opening_hours":"Mo-Sa 06:00-23:00; Su 08:00-23:00","website":"https://www.zabka.pl/","addr:street":"Wiarusa","addr:housenumber":"23"}],
+["w323270966",50.11932,19.925582,{"name":"Gospoda Obżarciuch","amenity":"restaurant","cuisine":"regional","website":"http://gospodaobzarciuch.pl/","outdoor_seating":"yes"}],
+["w323271480",50.118481,19.920681,{"name":"Żabka","operator":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-22:00"}],
+["w840298231",50.114791,19.919717,{"name":"Stacja Winiarska","craft":"winery"}]
+]

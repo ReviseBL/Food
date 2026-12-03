@@ -1,0 +1,18 @@
+[
+["a2109021292",52.385961,16.74651,{"name":"Food Faza Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n10198594073",52.385751,16.744585,{"name":"Mizuki","amenity":"fast_food","cuisine":"sushi"}],
+["n10582701273",52.372412,16.713212,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID09189-dopiewiec-ul-polarna-1/"}],
+["n10582701278",52.37224,16.713233,{"name":"Chleba i przyjaciół-dopiewiec","amenity":"cafe","cuisine":"coffee_shop;ice_cream;bubble_tea;donut;chleb","website":"https://chlebak.pl/","outdoor_seating":"yes"}],
+["n11083553355",52.377719,16.742953,{"name":"Bafra","amenity":"fast_food","cuisine":"kebab"}],
+["n1218987701",52.394924,16.722127,{"name":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID03186-zakrzewo-ul-niezlomnych-1-1/"}],
+["n13118799138",52.376293,16.746252,{"name":"Berłowa","amenity":"restaurant","opening_hours":"Mo off; Tu-Th 12:00-21:00; Fr-Sa 12:00-23:00; Su 12:00-21:00","phone":"+48 690 298 947","website":"https://www.berlowa.pl/"}],
+["n13118799140",52.376161,16.746259,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0D679-dabrowka-ul-kolejowa-18/"}],
+["n5758975209",52.373149,16.739044,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 10:00-22:00","website":"https://www.zabka.pl/znajdz-sklep/ID05778-paledzie-pocztowa-7-lok-1/"}],
+["n5758975211",52.381447,16.745348,{"name":"Silva Rerum","amenity":"restaurant","opening_hours":"Mo-Su 12:00-19:00","phone":"+48 725 903 040","website":"https://www.silvarerum.biz/","addr:street":"Poznańska","addr:housenumber":"31"}],
+["n5758976163",52.381681,16.745175,{"name":"Vininova","shop":"alcohol","opening_hours":"Mo-Fr 11:00-20:00; Sa 10:00-20:00; Su 10:00-14:00"}],
+["n6002652133",52.378999,16.7447,{"name":"Żabka","name:en":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 10:00-22:00","website":"https://www.zabka.pl/znajdz-sklep/ID02946-dabrowka-ul-kolejowa-67-lok-4-i-6/"}],
+["n7313966059",52.385441,16.744302,{"name":"Obiadówka","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Su 12:00-17:00","phone":"+48 698 327 473","website":"https://www.obiadowka.pl/","addr:street":"Poznańska","addr:housenumber":"6"}],
+["n8441755742",52.385704,16.744624,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 10:00-22:00","website":"https://www.zabka.pl/znajdz-sklep/ID08866-dabrowka-ul-sloneczna-1/"}],
+["n9470145181",52.381762,16.744419,{"name":"Bomba pizza","amenity":"fast_food","cuisine":"pizza","phone":"+48787787761"}],
+["w1054510646",52.385961,16.74651,{"name":"Food Faza Kebab","amenity":"fast_food","cuisine":"kebab"}]
+]

@@ -1,0 +1,22 @@
+[
+["a198405894",50.325959,16.386194,{"name":"Masarykova chata","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 08:00-20:00","phone":"+420 737 078 555;+420 728 650 811","website":"https://www.ubytovani-serlich.cz","addr:housenumber":"322","addr:place":"Deštné v Orlických horách","outdoor_seating":"yes"}],
+["a654226584",50.331411,16.389939,{"name":"Tu Sklep","shop":"convenience","opening_hours":"Mo-Th 08:00-21:00; Fr-Sa 08:00-22:00; Su 10:00-21:00","alcohol":"yes"}],
+["n11573238031",50.338334,16.383916,{"name":"Disco-Bar 5","amenity":"nightclub"}],
+["n11573238040",50.336374,16.386643,{"name":"Alpejski Zieleniec","amenity":"restaurant","opening_hours":"12:30-20:30"}],
+["n11573266578",50.329507,16.391607,{"name":"Mała Karczma","amenity":"restaurant"}],
+["n12508184939",50.333951,16.388947,{"name":"Grapa","amenity":"restaurant"}],
+["n1865667835",50.328177,16.371071,{"name":"Šerlišský mlýn","amenity":"restaurant"}],
+["n3308668146",50.339463,16.383491,{"name":"Bar Hanka","amenity":"restaurant","addr:street":"Zieleniec","addr:housenumber":"17"}],
+["n3940475948",50.335541,16.38867,{"name":"Restauracja Gryglówka","amenity":"restaurant","phone":"+48 74 866 04 28","website":"https://gryglowka.pl/","addr:street":"Zieleniec","addr:housenumber":"67"}],
+["n3940475950",50.335096,16.391041,{"name":"Pegaz","amenity":"restaurant","phone":"+48 74 886 05 24","website":"http://www.pegaz.zieleniec.pl/","addr:street":"Zieleniec","addr:housenumber":"52"}],
+["n3940475952",50.336462,16.387236,{"name":"Restauracja Regle","amenity":"restaurant","phone":"+48 603 941 500","website":"https://reglezieleniec.wix.com/regle","addr:street":"Zieleniec","addr:housenumber":"71"}],
+["n4642890393",50.339798,16.383481,{"name":"Bar Mieszko","amenity":"restaurant"}],
+["n4642890407",50.340863,16.382306,{"name":"Bar Straszny Dwór","amenity":"restaurant","cuisine":"pizza","addr:street":"Zieleniec","addr:housenumber":"87"}],
+["n4645293454",50.335436,16.388316,{"name":"Bar Jakubcówka","amenity":"restaurant"}],
+["n4645293456",50.335525,16.387825,{"name":"tasty cafe&restaurant","amenity":"restaurant"}],
+["n4653575801",50.329889,16.39183,{"name":"Karczma Diemanet","amenity":"restaurant"}],
+["n4653575809",50.329955,16.394469,{"name":"Bar Gawra","amenity":"restaurant","cuisine":"regional"}],
+["n4657015967",50.328991,16.395577,{"name":"Nartorama","amenity":"restaurant"}],
+["w327113292",50.331411,16.389939,{"name":"Tu Sklep","shop":"convenience","opening_hours":"Mo-Th 08:00-21:00; Fr-Sa 08:00-22:00; Su 10:00-21:00","alcohol":"yes"}],
+["w99202947",50.325959,16.386194,{"name":"Masarykova chata","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 08:00-20:00","phone":"+420 737 078 555;+420 728 650 811","website":"https://www.ubytovani-serlich.cz","addr:housenumber":"322","addr:place":"Deštné v Orlických horách","outdoor_seating":"yes"}]
+]

@@ -1,0 +1,11 @@
+[
+["n14248713401",50.296978,16.654645,{"name":"Bistro Tajemnicza Stacja","amenity":"cafe"}],
+["n14248714701",50.297077,16.651688,{"name":"Cukiernio-Kawiarnia Pudrowa","amenity":"cafe","addr:street":"Plac Wolności","addr:housenumber":"13"}],
+["n3581802264",50.296713,16.652283,{"name":"La Salle","amenity":"restaurant","cuisine":"italian;international","phone":"+48 74 869 17 84","website":"https://www.facebook.com/Restauracja-La-Salle-291703117507942/","addr:street":"Plac Wolności","addr:housenumber":"1","outdoor_seating":"yes"}],
+["n4831055070",50.299834,16.652492,{"name":"Expansja","amenity":"restaurant","cuisine":"_italian_food","opening_hours":"Th-Tu 14:00-21:00","phone":"+48 74 811 13 13","website":"http://www.restauracja-expansja.pl/","addr:street":"Henryka Sienkiewicza","addr:housenumber":"2","outdoor_seating":"yes"}],
+["n5462419023",50.297626,16.652768,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00"}],
+["n5818174507",50.297371,16.652615,{"name":"Kaktus","amenity":"restaurant","opening_hours":"Mo-Fr 11:00-17:00; Sa 11:00-16:00","addr:street":"Stefana Okrzei","addr:housenumber":"2"}],
+["n6849402550",50.299704,16.650173,{"name":"Bar Dobry Obiadek","amenity":"fast_food","opening_hours":"Mo-Fr 10:00-17:00; PH closed","phone":"+48 661 054 698"}],
+["n6974176623",50.296309,16.652048,{"name":"Warsztat Bistro","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Th,Su 09:30-21:00; Fr-Sa 09:30-23:00","addr:street":"Plac Wolności","addr:housenumber":"3","outdoor_seating":"yes"}],
+["n6974176625",50.296621,16.651529,{"name":"Sultan Gastro","amenity":"restaurant","opening_hours":"Mo-Sa 10:00-23:00; Su 12:00-22:00"}]
+]

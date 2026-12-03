@@ -1,0 +1,22 @@
+[
+["a1519373722",52.371706,18.314561,{"name":"K-2","amenity":"restaurant","cuisine":"pizza"}],
+["a1519373764",52.373015,18.314148,{"name":"Bar Arena","amenity":"bar"}],
+["a2685007758",52.371718,18.314134,{"name":"Swojaki","amenity":"restaurant","cuisine":"grill;burger","opening_hours":"Mo-Fr 14:00-21:00; Sa-Su 12:00-21:00","phone":"+48601827361"}],
+["a728993350",52.370047,18.307646,{"name":"Pod Kulawą Gęsią","amenity":"restaurant","opening_hours":"Mo-Sa 12:00-21:00","phone":"+48 63 270 43 41; +48 601 987 241","addr:street":"Napoleona","addr:housenumber":"14"}],
+["a745458274",52.371745,18.313611,{"name":"Karmazyn","amenity":"restaurant","phone":"+48 721 073 491","website":"https://www.facebook.com/KarmazynSlesin/","addr:street":"Napoleona","addr:housenumber":"15C"}],
+["a747594204",52.374219,18.315482,{"name":"Smażalnia Pod Złotym Leszczem","amenity":"restaurant","cuisine":"fish","phone":"+48 501 420 994","website":"https://www.przystanslesin.pl/","addr:street":"Napoleona","addr:housenumber":"15E"}],
+["a749100488",52.364359,18.31393,{"name":"Vivat","amenity":"restaurant","addr:housenumber":"55","addr:place":"Półwiosek Stary"}],
+["n12027948663",52.374426,18.316199,{"name":"Stara Zapiekarnia","amenity":"fast_food"}],
+["n13020982601",52.370432,18.308797,{"name":"Mozaikowy Piec","amenity":"restaurant","addr:street":"Napoleona","addr:housenumber":"15A"}],
+["n1858661783",52.369768,18.306683,{"name":"Alkohole Świata","shop":"alcohol"}],
+["n1858661824",52.369764,18.307075,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID03128-slesin-pl-wolnosci-3/"}],
+["n1858661828",52.369065,18.307262,{"name":"Apetito","amenity":"restaurant"}],
+["n3762783502",52.372909,18.315155,{"name":"Marina","amenity":"restaurant","addr:street":"Napoleona","addr:housenumber":"15b"}],
+["w1342503879",52.371718,18.314134,{"name":"Swojaki","amenity":"restaurant","cuisine":"grill;burger","opening_hours":"Mo-Fr 14:00-21:00; Sa-Su 12:00-21:00","phone":"+48601827361"}],
+["w364496675",52.370047,18.307646,{"name":"Pod Kulawą Gęsią","amenity":"restaurant","opening_hours":"Mo-Sa 12:00-21:00","phone":"+48 63 270 43 41; +48 601 987 241","addr:street":"Napoleona","addr:housenumber":"14"}],
+["w372729137",52.371745,18.313611,{"name":"Karmazyn","amenity":"restaurant","phone":"+48 721 073 491","website":"https://www.facebook.com/KarmazynSlesin/","addr:street":"Napoleona","addr:housenumber":"15C"}],
+["w373797102",52.374219,18.315482,{"name":"Smażalnia Pod Złotym Leszczem","amenity":"restaurant","cuisine":"fish","phone":"+48 501 420 994","website":"https://www.przystanslesin.pl/","addr:street":"Napoleona","addr:housenumber":"15E"}],
+["w374550244",52.364359,18.31393,{"name":"Vivat","amenity":"restaurant","addr:housenumber":"55","addr:place":"Półwiosek Stary"}],
+["w759686861",52.371706,18.314561,{"name":"K-2","amenity":"restaurant","cuisine":"pizza"}],
+["w759686882",52.373015,18.314148,{"name":"Bar Arena","amenity":"bar"}]
+]

@@ -1,0 +1,11 @@
+[
+["a1193584252",53.418638,18.474517,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 08:00-24:00","addr:street":"Wojska Polskiego","addr:housenumber":"209"}],
+["a1981867276",53.418938,18.476605,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-00:00","website":"https://mcdonalds.pl/restauracje/kujawsko-pomorskie/swiecie/swiecie-morsk-25a","addr:street":"Wojska Polskiego","addr:housenumber":"213","outdoor_seating":"yes"}],
+["n2495002821",53.412181,18.450828,{"name":"Pizzeria Gucio","amenity":"restaurant","cuisine":"pizza","addr:street":"Tadeusza Kościuszki"}],
+["n2538922875",53.409071,18.451924,{"name":"Trojan Horse","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Th 10:00-22:00; Fr,Sa 10:00-23:00; Su 12:00-22:00"}],
+["n599467048",53.408521,18.452519,{"name":"Pizzeria Gucio","amenity":"restaurant","cuisine":"pizza;italian;ice_cream;kebab","phone":"+48525626777","addr:street":"Duży Rynek","addr:housenumber":"7","outdoor_seating":"yes"}],
+["n599467054",53.408634,18.452139,{"name":"Bocian Lody","amenity":"cafe","cuisine":"coffee_shop","opening_hours":"Mo-Th 10:00-20:00; Fr,Sa 10:00-21:00; Su 11:00-20:00","addr:street":"Duży Rynek","outdoor_seating":"yes"}],
+["n9524437350",53.408896,18.450292,{"name":"Chilli Kebab&Grill","amenity":"restaurant"}],
+["w596792126",53.418638,18.474517,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 08:00-24:00","addr:street":"Wojska Polskiego","addr:housenumber":"209"}],
+["w990933638",53.418938,18.476605,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-00:00","website":"https://mcdonalds.pl/restauracje/kujawsko-pomorskie/swiecie/swiecie-morsk-25a","addr:street":"Wojska Polskiego","addr:housenumber":"213","outdoor_seating":"yes"}]
+]

@@ -1,0 +1,8 @@
+[
+["a2446085116",53.393209,14.496684,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","contact:mobile":"+48 532 478 366","website":"https://mcdonalds.pl/restauracje/zachodniopomorskie/szczecin/szczecin-ul-floriana-krygiera","addr:street":"Floriana Krygiera","addr:housenumber":"5","outdoor_seating":"yes"}],
+["n11845382012",53.397308,14.493724,{"name":"Ciasto i farsz","amenity":"restaurant","cuisine":"polish;dumplings","opening_hours":"Mo-Fr 11:00-18:00; Sa-Su 11:00-17:00","phone":"+48 505 477 142","website":"https://www.facebook.com/ciastoifarsz/","outdoor_seating":"yes"}],
+["n13984790051",53.386782,14.48174,{"name":"Fryt Bar","amenity":"fast_food","cuisine":"kebab;burger","opening_hours":"11:00-22:00","addr:housenumber":"44A","addr:place":"Warzymice"}],
+["n4580254503",53.375566,14.472356,{"name":"Pizzeria Lawendowa IZBA","amenity":"restaurant","opening_hours":"Mo-Su 12:00-22:00","website":"https://www.pizzeria-izba.pl/"}],
+["n4699963405",53.386266,14.481286,{"name":"Pizzeria Ancora","amenity":"restaurant","opening_hours":"Mo-Fr 10:00-22:00; Sa 11:00-23:00; Su 11:00-21:00"}],
+["w1223042558",53.393209,14.496684,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","contact:mobile":"+48 532 478 366","website":"https://mcdonalds.pl/restauracje/zachodniopomorskie/szczecin/szczecin-ul-floriana-krygiera","addr:street":"Floriana Krygiera","addr:housenumber":"5","outdoor_seating":"yes"}]
+]

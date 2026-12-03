@@ -1,0 +1,9 @@
+[
+["a881132852",51.638981,22.447285,{"name":"Pyszny Kebab","operator":"KABO Sp.Z.O.O","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Fr 10:00-21:00","phone":"+48 780 639 709","addr:street":"Plac Anny Jabłonowskiej","addr:housenumber":"36"}],
+["n13125179313",51.638509,22.445428,{"name":"PasiTrackBurger","amenity":"fast_food","cuisine":"burger","opening_hours":"closed"}],
+["n13205011882",51.644518,22.437382,{"name":"Dhaka Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Su-Th 10:00-23:00; Fr-Sa 10:00-24:00","phone":"+48534948505","website":"https://www.dhakakebab.pl/","addr:street":"Łukowska","addr:housenumber":"2"}],
+["n3220845685",51.638895,22.446962,{"name":"Anabella","amenity":"bar","addr:street":"1 Maja","addr:housenumber":"2"}],
+["n6677330110",51.642252,22.446852,{"name":"President","amenity":"restaurant"}],
+["n9921282991",51.63895,22.447557,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00 Su 10:00-20:00","addr:street":"Plac Anny Jabłonowskiej","addr:housenumber":"38"}],
+["w440566426",51.638981,22.447285,{"name":"Pyszny Kebab","operator":"KABO Sp.Z.O.O","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Fr 10:00-21:00","phone":"+48 780 639 709","addr:street":"Plac Anny Jabłonowskiej","addr:housenumber":"36"}]
+]

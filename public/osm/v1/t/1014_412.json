@@ -1,0 +1,9 @@
+[
+["a1693881470",50.746712,20.617826,{"name":"Saray","amenity":"fast_food","cuisine":"kebab"}],
+["a846952600",50.738882,20.630018,{"name":"Pizzeria Oliva","amenity":"fast_food","addr:street":"Wolności","addr:housenumber":"3"}],
+["n11942234117",50.743818,20.61884,{"name":"Koralowa pizza","amenity":"restaurant","cuisine":"pizza"}],
+["n12003347982",50.749778,20.619638,{"name":"Pod Młynem","amenity":"restaurant","opening_hours":"Tu-Th 12:00-21:00; Fr 12:00-22:00; Sa 12:00-21:00","mobile":"+48 605 982 977"}],
+["n8913219047",50.749589,20.619492,{"name":"U Formalskich","amenity":"fast_food","cuisine":"kebab"}],
+["w423476300",50.738882,20.630018,{"name":"Pizzeria Oliva","amenity":"fast_food","addr:street":"Wolności","addr:housenumber":"3"}],
+["w846940735",50.746712,20.617826,{"name":"Saray","amenity":"fast_food","cuisine":"kebab"}]
+]

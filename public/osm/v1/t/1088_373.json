@@ -1,0 +1,10 @@
+[
+["a190934920",54.40133,18.66207,{"name":"Mim Kebab","operator":"M.S HOQUE sp. z o.o.","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Su 10:00-00:00","phone":"+48 503 666 707","website":"https://www.mimkebab.pl/","addr:street":"Wolności","addr:housenumber":"21A"}],
+["a512746386",54.402803,18.681405,{"name":"Bar Przystań","amenity":"fast_food"}],
+["n12176564604",54.400682,18.662068,{"name":"Borys","shop":"alcohol","opening_hours":"Mo-Su 08:00-23:00"}],
+["n13910366811",54.402958,18.652019,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n2401246204",54.401809,18.672739,{"name":"Perła Bałtyku","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 10:00-22:00","phone":"+48 512 677 282","addr:street":"Oliwska","addr:housenumber":"65"}],
+["n9759374919",54.40113,18.661877,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00"}],
+["w256373193",54.402803,18.681405,{"name":"Bar Przystań","amenity":"fast_food"}],
+["w95467460",54.40133,18.66207,{"name":"Mim Kebab","operator":"M.S HOQUE sp. z o.o.","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Su 10:00-00:00","phone":"+48 503 666 707","website":"https://www.mimkebab.pl/","addr:street":"Wolności","addr:housenumber":"21A"}]
+]

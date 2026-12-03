@@ -1,0 +1,15 @@
+[
+["a527229984",50.178358,18.763308,{"name":"Cukiernia Cichoń","amenity":"cafe","cuisine":"ice_cream","addr:street":"Zamkowa","addr:housenumber":"4B"}],
+["a554849940",50.169036,18.758301,{"name":"Sala weselna PUS","amenity":"restaurant","cuisine":"regional","addr:street":"Żabik","addr:housenumber":"1"}],
+["a568676392",50.175927,18.761307,{"name":"Szychta","amenity":"bar","addr:street":"Zamkowa","addr:housenumber":"6D"}],
+["a568676612",50.187887,18.757544,{"name":"Dom Przyjęć Calvados","amenity":"restaurant","addr:street":"Zwycięstwa","addr:housenumber":"33"}],
+["a594663060",50.166321,18.773629,{"name":"Cafe & Pizza Kuźnia","amenity":"fast_food","addr:street":"Orzeska","addr:housenumber":"78"}],
+["n10732282524",50.182217,18.762103,{"name":"Leon Burger","amenity":"fast_food","cuisine":"burger;pizza"}],
+["n11286427952",50.184876,18.799464,{"name":"Sielanka Bistro Słodko&Słono","amenity":"restaurant","cuisine":"coffee_shop;ice_cream;chocolate;regional;italian;polish","phone":"+48 510 261 018","website":"https://www.facebook.com/sielankabistro/","addr:street":"Księdza Franciszka Górka","addr:housenumber":"31B"}],
+["n1778176500",50.169457,18.779381,{"name":"Pub DUET","amenity":"pub","addr:street":"Bujakowska","addr:housenumber":"1"}],
+["w263614992",50.178358,18.763308,{"name":"Cukiernia Cichoń","amenity":"cafe","cuisine":"ice_cream","addr:street":"Zamkowa","addr:housenumber":"4B"}],
+["w277424970",50.169036,18.758301,{"name":"Sala weselna PUS","amenity":"restaurant","cuisine":"regional","addr:street":"Żabik","addr:housenumber":"1"}],
+["w284338196",50.175927,18.761307,{"name":"Szychta","amenity":"bar","addr:street":"Zamkowa","addr:housenumber":"6D"}],
+["w284338306",50.187887,18.757544,{"name":"Dom Przyjęć Calvados","amenity":"restaurant","addr:street":"Zwycięstwa","addr:housenumber":"33"}],
+["w297331530",50.166321,18.773629,{"name":"Cafe & Pizza Kuźnia","amenity":"fast_food","addr:street":"Orzeska","addr:housenumber":"78"}]
+]

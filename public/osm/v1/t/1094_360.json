@@ -1,0 +1,8 @@
+[
+["a1530464934",54.749879,18.047853,{"name":"Chmaryczówka w Stolemowej Grocie","amenity":"restaurant","cuisine":"regional;polish","opening_hours":"Mo-Th 13:00-18:00, Fr 12:00-19:00, Sa-Su 12:00-20:00","phone":"+48 608 740 932","addr:street":"Bałtycka","addr:housenumber":"30","outdoor_seating":"yes"}],
+["n11092271320",54.716983,18.012031,{"name":"Aladdin Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Su 10:00-22:00; PH off","phone":"+48 882 001 084"}],
+["n13821901601",54.716775,18.025613,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00","addr:street":"Pomorska","addr:housenumber":"67"}],
+["n1929197985",54.711221,18.018286,{"name":"Smaki Natury","operator":"Pomorsko Tatrzańska Grupa Inwestycyjna","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 13:00-22:00","contact:phone":"+48 58 736 46 00","website":"https://hotelmistralsport.pl/restauracja/restauracja-smaki-natury","addr:street":"Sportowa","addr:housenumber":"5"}],
+["n3037812897",54.712301,18.015275,{"name":"Trzy Korony","amenity":"restaurant","opening_hours":"closed","addr:street":"Sportowa","addr:housenumber":"8"}],
+["w765232467",54.749879,18.047853,{"name":"Chmaryczówka w Stolemowej Grocie","amenity":"restaurant","cuisine":"regional;polish","opening_hours":"Mo-Th 13:00-18:00, Fr 12:00-19:00, Sa-Su 12:00-20:00","phone":"+48 608 740 932","addr:street":"Bałtycka","addr:housenumber":"30","outdoor_seating":"yes"}]
+]

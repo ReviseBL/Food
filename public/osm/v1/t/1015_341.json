@@ -1,0 +1,20 @@
+[
+["a447743644",50.780311,17.078876,{"name":"Pizzeria Perfetta","amenity":"restaurant","opening_hours":"Mo-Sa 10:00-22:00; Su 14:00-22:00"}],
+["a447765640",50.789631,17.071166,{"name":"Pizzeria Sycylia","amenity":"restaurant","cuisine":"pizza","addr:street":"Grunwaldzka","addr:housenumber":"5"}],
+["a793050092",50.78367,17.065801,{"name":"Ha-Noi","amenity":"restaurant","cuisine":"vietnamese"}],
+["n11780735011",50.767477,17.069793,{"name":"Gospoda pod Lipką","amenity":"restaurant","opening_hours":"Mo-Th 11:00-18:00; Fr 11:00-24:00; Sa 13:00-24:00; Su 13:00-21:00","phone":"+48797254392","addr:street":"Świerkowa","addr:housenumber":"5"}],
+["n13938109863",50.7811,17.072455,{"name":"Małomiasteczkowy","amenity":"fast_food","cuisine":"burger"}],
+["n13938109864",50.780484,17.072423,{"name":"Złota","amenity":"cafe"}],
+["n1977762917",50.781637,17.06937,{"name":"U Buka","amenity":"restaurant","cuisine":"pizza"}],
+["n2447536584",50.781079,17.071534,{"name":"Caffeteria pod Ratuszem","amenity":"pub"}],
+["n2536329906",50.782767,17.063263,{"name":"Lody","amenity":"cafe"}],
+["n2538090376",50.775082,17.069872,{"name":"Rest.hotelowa","amenity":"restaurant"}],
+["n3338506978",50.775242,17.069786,{"name":"Parkowy Klub Muzyczny","amenity":"pub"}],
+["n5997607749",50.780269,17.072191,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Kościelna","addr:housenumber":"4"}],
+["n6624738385",50.782332,17.067463,{"name":"Pizzeria Biesiadowo","amenity":"restaurant","cuisine":"pizza","website":"https://biesiadowo.pl/"}],
+["n6676217285",50.781124,17.067616,{"name":"Żabka","name:en":"Zabka","brand":"Żabka","shop":"convenience"}],
+["n7603488559",50.781537,17.072463,{"name":"Bistro Przepis","amenity":"fast_food","cuisine":"burger;polish"}],
+["w223871822",50.780311,17.078876,{"name":"Pizzeria Perfetta","amenity":"restaurant","opening_hours":"Mo-Sa 10:00-22:00; Su 14:00-22:00"}],
+["w223882820",50.789631,17.071166,{"name":"Pizzeria Sycylia","amenity":"restaurant","cuisine":"pizza","addr:street":"Grunwaldzka","addr:housenumber":"5"}],
+["w396525046",50.78367,17.065801,{"name":"Ha-Noi","amenity":"restaurant","cuisine":"vietnamese"}]
+]

@@ -1,0 +1,17 @@
+[
+["a1215481084",50.084829,18.351723,{"name":"Smażalnia Rybaczówka","amenity":"restaurant","phone":"+48 32 440 84 89","addr:street":"Leśna","addr:housenumber":"21"}],
+["a1273892780",50.077379,18.367872,{"name":"Sala Przyjęć Baba Jaga","amenity":"restaurant","phone":"+48790354138","addr:street":"Pstrązka","addr:housenumber":"25"}],
+["a1529212068",50.071789,18.356213,{"name":"Browar Kraftwerk","craft":"brewery","phone":"+48 733 057 238","website":"http://www.browar-kraftwerk.pl/"}],
+["a599814098",50.083467,18.373147,{"name":"\"CATERING\" Jolanta Lazar","amenity":"restaurant","phone":"+48723699402","website":"http://3w1gastronomia.pl/","addr:street":"Topolowa","addr:housenumber":"2c"}],
+["a600706570",50.088891,18.357011,{"name":"Tawerna Pstrążna","operator":"Tawerna Pstrążna","amenity":"restaurant","cuisine":"pizza","phone":"+48324300431","website":"http://www.tawernapstrazna.pl/","addr:street":"Wyzwolenia","addr:housenumber":"19"}],
+["a609269524",50.051356,18.398004,{"name":"Ignacowy Dwór","amenity":"restaurant","addr:street":"Franciszka Chrószcza","addr:housenumber":"22"}],
+["n12193934957",50.056259,18.356724,{"name":"Smażalnia ryb Tinca Nova","amenity":"restaurant","cuisine":"fish","opening_hours":"Mo-Su 12:00-20:00","phone":"+48324532147","website":"https://tincanova.pl/index.html","addr:street":"Żużlowa","addr:housenumber":"55i"}],
+["n3078864146",50.073211,18.37215,{"name":"Trio","amenity":"restaurant"}],
+["n6588842752",50.053145,18.379092,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; PH off"}],
+["w299907049",50.083467,18.373147,{"name":"\"CATERING\" Jolanta Lazar","amenity":"restaurant","phone":"+48723699402","website":"http://3w1gastronomia.pl/","addr:street":"Topolowa","addr:housenumber":"2c"}],
+["w300353285",50.088891,18.357011,{"name":"Tawerna Pstrążna","operator":"Tawerna Pstrążna","amenity":"restaurant","cuisine":"pizza","phone":"+48324300431","website":"http://www.tawernapstrazna.pl/","addr:street":"Wyzwolenia","addr:housenumber":"19"}],
+["w304634762",50.051356,18.398004,{"name":"Ignacowy Dwór","amenity":"restaurant","addr:street":"Franciszka Chrószcza","addr:housenumber":"22"}],
+["w607740542",50.084829,18.351723,{"name":"Smażalnia Rybaczówka","amenity":"restaurant","phone":"+48 32 440 84 89","addr:street":"Leśna","addr:housenumber":"21"}],
+["w636946390",50.077379,18.367872,{"name":"Sala Przyjęć Baba Jaga","amenity":"restaurant","phone":"+48790354138","addr:street":"Pstrązka","addr:housenumber":"25"}],
+["w764606034",50.071789,18.356213,{"name":"Browar Kraftwerk","craft":"brewery","phone":"+48 733 057 238","website":"http://www.browar-kraftwerk.pl/"}]
+]

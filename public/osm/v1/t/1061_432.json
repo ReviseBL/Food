@@ -1,0 +1,7 @@
+[
+["a224937736",53.075751,21.608245,{"name":"Restauracja i Dom Weselny \"Augustyniak\"","amenity":"restaurant","opening_hours":"Mo-Fr 09:00-18:00","addr:street":"Graniczna","addr:housenumber":"15"}],
+["a226005530",53.060194,21.611548,{"name":"Sala bankietowa Alicja","amenity":"food_court","opening_hours":"\"Sala weselna\"","addr:street":"Kaczyńska","addr:housenumber":"49","outdoor_seating":"no"}],
+["n10095437761",53.099184,21.606885,{"name":"B3 Bufet Zakładowy SE Poland","amenity":"fast_food","cuisine":"polish;regional","opening_hours":"Mo-Fr 08:00-16:00","addr:street":"Papierna","addr:housenumber":"B3","outdoor_seating":"no"}],
+["w112468868",53.075751,21.608245,{"name":"Restauracja i Dom Weselny \"Augustyniak\"","amenity":"restaurant","opening_hours":"Mo-Fr 09:00-18:00","addr:street":"Graniczna","addr:housenumber":"15"}],
+["w113002765",53.060194,21.611548,{"name":"Sala bankietowa Alicja","amenity":"food_court","opening_hours":"\"Sala weselna\"","addr:street":"Kaczyńska","addr:housenumber":"49","outdoor_seating":"no"}]
+]

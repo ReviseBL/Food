@@ -1,0 +1,16 @@
+[
+["n11133790316",49.563169,21.789791,{"name":"Pijalnia Czekolady M.Pelczar","amenity":"cafe","outdoor_seating":"yes"}],
+["n11169945573",49.565192,21.798972,{"name":"Alchemia Dobrego Smaku","amenity":"restaurant","cuisine":"pizza"}],
+["n11528267376",49.558206,21.787321,{"name":"Zaczątek przy Czesławie","amenity":"cafe"}],
+["n11528267485",49.561601,21.789569,{"name":"Klimat","amenity":"restaurant"}],
+["n13624914218",49.565478,21.787896,{"name":"Górnik","amenity":"cafe"}],
+["n4140296657",49.560612,21.78788,{"name":"Krakowiak","amenity":"restaurant","phone":"+48 517 801 299","website":"http://www.krakowiak.iwonicz.pl","addr:street":"Plac Karola i Józefa","addr:housenumber":"1","outdoor_seating":"no"}],
+["n4293790188",49.564753,21.792009,{"name":"Glorietta","amenity":"restaurant","opening_hours":"Mo-Th 11:00-23:00; Fr-Su 11:00-01:00"}],
+["n4293790692",49.563887,21.791707,{"name":"Iwoniczanka","amenity":"restaurant","opening_hours":"Mo-Fr 10:00-22:00; Sa-Su 09:00-22:00","outdoor_seating":"yes"}],
+["n4293790695",49.564922,21.792106,{"name":"Słodka Koza","amenity":"cafe"}],
+["n4293790697",49.562263,21.788563,{"name":"Zdrojowa","amenity":"restaurant","opening_hours":"Mo-Fr 10:00-22:00, Sa 10:00-23:00; Su 10:00-22:00","outdoor_seating":"yes"}],
+["n4293790705",49.564431,21.791884,{"name":"Simpatico","amenity":"fast_food","cuisine":"pizza","outdoor_seating":"yes"}],
+["n4294510383",49.563516,21.791033,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n9796399890",49.562525,21.788238,{"name":"Ballada","amenity":"restaurant","opening_hours":"Mo-Su 13:00-21:00","diet:vegan":"no","diet:vegetarian":"yes","outdoor_seating":"yes"}],
+["n9894628352",49.566831,21.788519,{"name":"Bar na Górce","amenity":"fast_food","opening_hours":"Mo-Su 10:00-22:00","diet:vegan":"no","diet:vegetarian":"yes","outdoor_seating":"yes"}]
+]

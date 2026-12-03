@@ -1,0 +1,14 @@
+[
+["a640658300",53.487119,14.383062,{"name":"Stylowa","amenity":"restaurant","addr:street":"Szczecińska","addr:housenumber":"20b"}],
+["a658398026",53.452406,14.374427,{"name":"Pierogarnia \"BAR\" - Pierogi","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Fr 09:00-16:00; Sa 09:00-15:00","addr:housenumber":"10I","addr:place":"Lubieszyn"}],
+["n10137231391",53.487516,14.388658,{"name":"Kuś Mnie","amenity":"restaurant"}],
+["n12070325100",53.486378,14.381976,{"name":"Berlin Döner Kebap","brand":"Berlin Döner Kebap","amenity":"fast_food","cuisine":"kebab","opening_hours":"11:00-22:00","phone":"+48 786 908 803","website":"https://www.berlindonerkebap.com","addr:street":"Osiedlowa"}],
+["n12709501908",53.450098,14.385905,{"name":"Berliner Curry","amenity":"fast_food","cuisine":"german","opening_hours":"Mo-Th 10:00-17:00; Fr-Sa 10:00-18:00"}],
+["n12985364942",53.487228,14.388716,{"name":"Azja mix","amenity":"fast_food","cuisine":"asian","diet:vegan":"yes","diet:vegetarian":"yes"}],
+["n8200159588",53.486774,14.383118,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID08817-dobra-ul-szczecinska-18c/"}],
+["n8200159632",53.48013,14.389064,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00;Sa 08:00-22:00","website":"https://www.zabka.pl/znajdz-sklep/ID0A603-dobra-ul-wiklinowa-3/"}],
+["n9878907401",53.486772,14.383339,{"name":"Layla kebab","amenity":"fast_food","cuisine":"kebab","phone":"+48 698 891 020"}],
+["n9878907402",53.486774,14.383262,{"name":"Lepione Dobra Pierogarnia","amenity":"restaurant"}],
+["w320329150",53.487119,14.383062,{"name":"Stylowa","amenity":"restaurant","addr:street":"Szczecińska","addr:housenumber":"20b"}],
+["w329199013",53.452406,14.374427,{"name":"Pierogarnia \"BAR\" - Pierogi","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Fr 09:00-16:00; Sa 09:00-15:00","addr:housenumber":"10I","addr:place":"Lubieszyn"}]
+]

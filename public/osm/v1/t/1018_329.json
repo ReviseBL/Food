@@ -1,0 +1,22 @@
+[
+["a1315030340",50.936026,16.489283,{"name":"Stołówka","amenity":"restaurant","cuisine":"regional","opening_hours":"12:30 - 15:00","addr:street":"Piastowska","addr:housenumber":"10"}],
+["a1351937394",50.933872,16.495342,{"name":"Żarówka","amenity":"restaurant","cuisine":"regional"}],
+["a1353634796",50.94033,16.49418,{"name":"Przystanek Kebab","amenity":"fast_food","cuisine":"kebab","phone":"+48 663 129 177","addr:street":"Dworcowa","addr:housenumber":"9a"}],
+["a1368632242",50.942466,16.492567,{"name":"Kogucik","amenity":"fast_food","cuisine":"barbecue","addr:street":"Gen. Władysława Sikorskiego"}],
+["a1368636292",50.943053,16.492642,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Armii Krajowej","addr:housenumber":"47"}],
+["a1373187116",50.940878,16.493715,{"name":"Nefryt","amenity":"restaurant","cuisine":"regional","addr:street":"Dworcowa","addr:housenumber":"1"}],
+["a1373187120",50.940933,16.493474,{"name":"Pizzeria u Daniela","amenity":"fast_food","cuisine":"pizza","addr:street":"Dworcowa","addr:housenumber":"2","outdoor_seating":"yes"}],
+["a430215194",50.93585,16.492826,{"name":"Karczma Zbych","amenity":"restaurant","cuisine":"regional","addr:street":"Piastowska","addr:housenumber":"1a"}],
+["a433031800",50.943965,16.491166,{"name":"Parkowa","amenity":"fast_food","cuisine":"pizza","addr:street":"Zamkowa","addr:housenumber":"3","outdoor_seating":"yes","sport":"10pin"}],
+["a439817804",50.94041,16.495267,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Armii Krajowej","addr:housenumber":"38d"}],
+["w215107597",50.93585,16.492826,{"name":"Karczma Zbych","amenity":"restaurant","cuisine":"regional","addr:street":"Piastowska","addr:housenumber":"1a"}],
+["w216515900",50.943965,16.491166,{"name":"Parkowa","amenity":"fast_food","cuisine":"pizza","addr:street":"Zamkowa","addr:housenumber":"3","outdoor_seating":"yes","sport":"10pin"}],
+["w219908902",50.94041,16.495267,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Armii Krajowej","addr:housenumber":"38d"}],
+["w657515170",50.936026,16.489283,{"name":"Stołówka","amenity":"restaurant","cuisine":"regional","opening_hours":"12:30 - 15:00","addr:street":"Piastowska","addr:housenumber":"10"}],
+["w675968697",50.933872,16.495342,{"name":"Żarówka","amenity":"restaurant","cuisine":"regional"}],
+["w676817398",50.94033,16.49418,{"name":"Przystanek Kebab","amenity":"fast_food","cuisine":"kebab","phone":"+48 663 129 177","addr:street":"Dworcowa","addr:housenumber":"9a"}],
+["w684316121",50.942466,16.492567,{"name":"Kogucik","amenity":"fast_food","cuisine":"barbecue","addr:street":"Gen. Władysława Sikorskiego"}],
+["w684318146",50.943053,16.492642,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Armii Krajowej","addr:housenumber":"47"}],
+["w686593558",50.940878,16.493715,{"name":"Nefryt","amenity":"restaurant","cuisine":"regional","addr:street":"Dworcowa","addr:housenumber":"1"}],
+["w686593560",50.940933,16.493474,{"name":"Pizzeria u Daniela","amenity":"fast_food","cuisine":"pizza","addr:street":"Dworcowa","addr:housenumber":"2","outdoor_seating":"yes"}]
+]

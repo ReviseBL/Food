@@ -1,0 +1,14 @@
+[
+["a2250533638",51.076882,16.89263,{"name":"Kebsownia","amenity":"fast_food","cuisine":"kebab","phone":"+48 574 748 288","addr:street":"Wrocławska","addr:housenumber":"1A"}],
+["a227591316",51.072139,16.879659,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Główna","addr:housenumber":"37A"}],
+["a694401352",51.078789,16.893779,{"name":"Biała Róża","amenity":"restaurant","addr:street":"Chłopska","addr:housenumber":"38"}],
+["n10865803353",51.08934,16.891492,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 10:30-20:00","addr:street":"Tymiankowa","addr:housenumber":"1"}],
+["n14113114511",51.090284,16.880715,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-22:00","website":"https://www.zabka.pl/znajdz-sklep/ID0E391-krzeptow-ul-debowa-2/"}],
+["n2434493529",51.073027,16.883618,{"name":"Sklep piwny \"U Magdy\"","shop":"alcohol","addr:street":"Główna","addr:housenumber":"82"}],
+["n9165661076",51.078313,16.891985,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00, Su 08:00-22:00","phone":"+48570008280","addr:street":"Słoneczna","addr:housenumber":"1"}],
+["n9696371149",51.074602,16.883631,{"name":"Bilard Klub","amenity":"pub","addr:street":"Główna","addr:housenumber":"69"}],
+["n9870644258",51.054658,16.880789,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Główna","addr:housenumber":"7"}],
+["w1125266819",51.076882,16.89263,{"name":"Kebsownia","amenity":"fast_food","cuisine":"kebab","phone":"+48 574 748 288","addr:street":"Wrocławska","addr:housenumber":"1A"}],
+["w113795658",51.072139,16.879659,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Główna","addr:housenumber":"37A"}],
+["w347200676",51.078789,16.893779,{"name":"Biała Róża","amenity":"restaurant","addr:street":"Chłopska","addr:housenumber":"38"}]
+]

@@ -1,0 +1,11 @@
+[
+["a447084170",50.524091,16.871762,{"name":"Pod Wieżą","amenity":"restaurant","phone":"+48 74 817 36 95","url":"https://polska-org.pl/5602815,Kamieniec_Zabkowicki,Restauracja_Pod_Wieza.html","addr:street":"Ząbkowicka","addr:housenumber":"9"}],
+["n10273199352",50.519088,16.873162,{"name":"Bistro & Kawiarnia Marianna","amenity":"cafe","cuisine":"bistro","opening_hours":"Mo-Fr 12:00-17:00; Sa-Su 12:00-18:00","phone":"+48 505 361 896","addr:street":"Złotostocka"}],
+["n10896649965",50.519305,16.873244,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00"}],
+["n12005862508",50.524543,16.877254,{"name":"Sowa na rondlu","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Su 10:00-19:00","phone":"+48780637014","addr:street":"Kolejowa","addr:housenumber":"19A"}],
+["n13430478668",50.534682,16.894073,{"name":"Burada Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Th-Su 12:00-20:00","phone":"+48 690 877 677","addr:street":"Parkowa","addr:housenumber":"1"}],
+["n13430478670",50.524215,16.881973,{"name":"Pizzeria Mozzarella","amenity":"restaurant","cuisine":"pizza","opening_hours":"We-Su 14:00-21:00","phone":"+48 784 337 491","website":"https://pizzamozzarella.pl/","addr:street":"XXX-lecia","addr:housenumber":"22"}],
+["n14221625263",50.520752,16.881575,{"name":"Kawiarenka","amenity":"cafe","outdoor_seating":"yes"}],
+["n3796091265",50.523238,16.873543,{"name":"Spiżarnia Pałacowa","amenity":"restaurant","cuisine":"regional;polish;italian","phone":"+48 790 622 855","addr:street":"Ząbkowicka","addr:housenumber":"2"}],
+["w223542085",50.524091,16.871762,{"name":"Pod Wieżą","amenity":"restaurant","phone":"+48 74 817 36 95","url":"https://polska-org.pl/5602815,Kamieniec_Zabkowicki,Restauracja_Pod_Wieza.html","addr:street":"Ząbkowicka","addr:housenumber":"9"}]
+]

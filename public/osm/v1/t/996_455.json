@@ -1,0 +1,10 @@
+[
+["a662679486",49.807003,22.763964,{"name":"Restauracja Na Górce","amenity":"restaurant","opening_hours":"Mo-Su 08:00-00:00","phone":"+48 16 670 75 33; +48 535 807 533","website":"http://www.restauracjanagorce.pl/","addr:street":"Armii Krajowej","addr:housenumber":"13a"}],
+["a792025296",49.802536,22.799855,{"name":"Galeon","amenity":"restaurant","phone":"+48 509 750 239","website":"https://www.restauracjagalleon.pl/","addr:street":"Ignacego Daszyńskiego","addr:housenumber":"72"}],
+["a792039488",49.810205,22.777847,{"name":"As szałAS","amenity":"fast_food","cuisine":"pizza","addr:street":"Krakowska","addr:housenumber":"41A"}],
+["n9871044409",49.823246,22.788117,{"name":"Samir Kebab","amenity":"fast_food","cuisine":"kebab","addr:street":"3 Maja","addr:housenumber":"1"}],
+["n9871067043",49.823517,22.789282,{"name":"Royal Pizza","amenity":"restaurant","cuisine":"pizza","addr:street":"Rzeszowska","addr:housenumber":"2"}],
+["w331339743",49.807003,22.763964,{"name":"Restauracja Na Górce","amenity":"restaurant","opening_hours":"Mo-Su 08:00-00:00","phone":"+48 16 670 75 33; +48 535 807 533","website":"http://www.restauracjanagorce.pl/","addr:street":"Armii Krajowej","addr:housenumber":"13a"}],
+["w396012648",49.802536,22.799855,{"name":"Galeon","amenity":"restaurant","phone":"+48 509 750 239","website":"https://www.restauracjagalleon.pl/","addr:street":"Ignacego Daszyńskiego","addr:housenumber":"72"}],
+["w396019744",49.810205,22.777847,{"name":"As szałAS","amenity":"fast_food","cuisine":"pizza","addr:street":"Krakowska","addr:housenumber":"41A"}]
+]

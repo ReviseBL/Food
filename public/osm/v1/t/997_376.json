@@ -1,0 +1,9 @@
+[
+["a1209862468",49.889012,18.833207,{"name":"Gastronomia U Tadina","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 08:00-21:00","phone":"+48 781709162","website":"https://www.facebook.com/utadinachybie/","addr:street":"Bielska","addr:housenumber":"5"}],
+["a2275411250",49.89423,18.814525,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00, Su 11:00-20:00","addr:street":"Bielska","addr:housenumber":"53"}],
+["n10602686448",49.885359,18.814742,{"name":"U Wacka","amenity":"bar","addr:street":"Juliusza Słowackiego","outdoor_seating":"yes","brewery":"yes"}],
+["n1751760443",49.891877,18.819514,{"name":"EMI 3 - Vertigo","shop":"alcohol","opening_hours":"Mo-Sa 10:00-22:00","addr:street":"Bielska","addr:housenumber":"47"}],
+["n1751760448",49.895076,18.81301,{"name":"Smakosz","amenity":"restaurant"}],
+["w1137705625",49.89423,18.814525,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00, Su 11:00-20:00","addr:street":"Bielska","addr:housenumber":"53"}],
+["w604931234",49.889012,18.833207,{"name":"Gastronomia U Tadina","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 08:00-21:00","phone":"+48 781709162","website":"https://www.facebook.com/utadinachybie/","addr:street":"Bielska","addr:housenumber":"5"}]
+]

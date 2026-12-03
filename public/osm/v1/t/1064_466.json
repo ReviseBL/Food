@@ -1,0 +1,20 @@
+[
+["a2833240608",53.207834,23.347265,{"name":"Fabryka","amenity":"food_court","addr:street":"Plac Tadeusza Kościuszki","addr:housenumber":"6"}],
+["a614634866",53.206169,23.342243,{"name":"Mały Sklepik","shop":"alcohol","addr:street":"3 Maja","addr:housenumber":"1A"}],
+["a616583494",53.201286,23.340471,{"name":"Łukaszówka","amenity":"restaurant","addr:street":"Nowy Świat","addr:housenumber":"2"}],
+["n11780441813",53.204713,23.3429,{"name":"Ostoja","amenity":"restaurant","cuisine":"polish;regional","opening_hours":"Su-Fr 12:00-19:00; Sa 12:00-20:00","mobile":"+48 507 518 518; +48 780 187 401; +48 667 989 744","addr:street":"11 Listopada","addr:housenumber":"7","outdoor_seating":"yes"}],
+["n12168190347",53.210672,23.33807,{"name":"Duchowe Łąki","amenity":"restaurant","opening_hours":"Tu-Su 09:00-20:00","phone":"+48 736 861 955","website":"https://duchowelaki.pl/","addr:street":"Klasztorna","addr:housenumber":"1"}],
+["n13238914873",53.205915,23.343438,{"name":"Zajma","amenity":"restaurant","addr:street":"Cieliczańska","addr:housenumber":"2"}],
+["n14248867912",53.209121,23.329239,{"name":"U Pana Boga w Supraślu","amenity":"restaurant","cuisine":"regional","mobile":"+48 729 849 000","contact:mobile":"+48 729 849 000","website":"https://upanaboga.pl/","contact:website":"https://upanaboga.pl/","addr:street":"Białostocka","addr:housenumber":"19"}],
+["n1747324469",53.206265,23.342654,{"name":"Sielanka","amenity":"restaurant","addr:street":"Plac Tadeusza Kościuszki","addr:housenumber":"14/1"}],
+["n1747324948",53.206709,23.342308,{"name":"Bohema","amenity":"restaurant","addr:street":"Plac Tadeusza Kościuszki","addr:housenumber":"1"}],
+["n1747331463",53.206322,23.337206,{"name":"Restauracja Wspólny Stół","amenity":"restaurant","addr:street":"Józefa Piłsudskiego","addr:housenumber":"11"}],
+["n1747423489",53.205991,23.340042,{"name":"Jarzębinka","amenity":"fast_food","cuisine":"regional","opening_hours":"Apr-Sep 11:00-19:00; Oct-Mar Tu-Su 11:00-18:00","phone":"+48 884008043","website":"https://pl-pl.facebook.com/Bar-Jarz%C4%99binka-Supra%C5%9Bl-149370101826389","addr:street":"3 Maja","addr:housenumber":"22"}],
+["n1749516350",53.220455,23.325039,{"name":"Pięć Dębów","amenity":"restaurant","addr:street":"Rymarka","addr:housenumber":"7"}],
+["n3279533215",53.206013,23.341393,{"name":"Spiżarnia Smaków","amenity":"restaurant","cuisine":"regional","opening_hours":"24/7","addr:street":"3 Maja","addr:housenumber":"5"}],
+["n5580403529",53.206006,23.342778,{"name":"Sękaczownia","amenity":"cafe","addr:street":"Plac Tadeusza Kościuszki","addr:housenumber":"14/6"}],
+["n5580409640",53.205967,23.341198,{"name":"Podlaski Zakątek","amenity":"restaurant","addr:street":"3 Maja","addr:housenumber":"5A"}],
+["w1416620304",53.207834,23.347265,{"name":"Fabryka","amenity":"food_court","addr:street":"Plac Tadeusza Kościuszki","addr:housenumber":"6"}],
+["w307317433",53.206169,23.342243,{"name":"Mały Sklepik","shop":"alcohol","addr:street":"3 Maja","addr:housenumber":"1A"}],
+["w308291747",53.201286,23.340471,{"name":"Łukaszówka","amenity":"restaurant","addr:street":"Nowy Świat","addr:housenumber":"2"}]
+]

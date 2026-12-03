@@ -1,0 +1,16 @@
+[
+["a1004214808",51.813382,19.486123,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0D791-lodz-ul-warszawska-142/","addr:street":"Warszawska","addr:housenumber":"142"}],
+["a569927778",51.800484,19.464844,{"name":"Bistro Zmiana Tematu","amenity":"restaurant","cuisine":"italian;polish","phone":"+48 691 114 296","addr:street":"Inflancka","addr:housenumber":"29a"}],
+["a572957094",51.805317,19.467006,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","addr:street":"Warszawska","addr:housenumber":"56a"}],
+["a614030410",51.801117,19.460075,{"name":"DaVella","amenity":"restaurant","cuisine":"italian","opening_hours":"Su-Th 12:00-22:00; Fr-Sa 12:00-23:00","phone":"+48 42 239 47 47","website":"https://www.davella.pl/","addr:street":"Inflancka","addr:housenumber":"6","outdoor_seating":"yes"}],
+["n4253842189",51.823755,19.47416,{"name":"Grill Bar","amenity":"bar","outdoor_seating":"yes","brewery":"various"}],
+["n431131677",51.847272,19.471021,{"name":"Pod Kapliczkami","amenity":"cafe"}],
+["n4379274296",51.823079,19.476035,{"name":"Królewskie Gofry","amenity":"cafe","cuisine":"coffee_shop;dessert;ice_cream","phone":"+48 509 410 200","website":"https://www.facebook.com/KrolewskieGofry/","outdoor_seating":"yes"}],
+["n4424029189",51.813653,19.487571,{"name":"Spożywczy","shop":"wine","addr:street":"Kryształowa","addr:housenumber":"5"}],
+["n9727824675",51.800885,19.465305,{"name":"Con Ga Moi","amenity":"restaurant","cuisine":"asian","opening_hours":"Mo-Sa 10:00-21:00; Su 11:00-20:00","phone":"+48 720 827 727","website":"https://www.congamoilodz.pl/"}],
+["n9828762413",51.801621,19.45739,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00"}],
+["w284963889",51.800484,19.464844,{"name":"Bistro Zmiana Tematu","amenity":"restaurant","cuisine":"italian;polish","phone":"+48 691 114 296","addr:street":"Inflancka","addr:housenumber":"29a"}],
+["w286478547",51.805317,19.467006,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","addr:street":"Warszawska","addr:housenumber":"56a"}],
+["w307015205",51.801117,19.460075,{"name":"DaVella","amenity":"restaurant","cuisine":"italian","opening_hours":"Su-Th 12:00-22:00; Fr-Sa 12:00-23:00","phone":"+48 42 239 47 47","website":"https://www.davella.pl/","addr:street":"Inflancka","addr:housenumber":"6","outdoor_seating":"yes"}],
+["w502107404",51.813382,19.486123,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0D791-lodz-ul-warszawska-142/","addr:street":"Warszawska","addr:housenumber":"142"}]
+]

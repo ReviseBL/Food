@@ -1,0 +1,12 @@
+[
+["a195942562",52.16837,22.239282,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID05614-siedlce-poznanska-24-lok-1/","addr:street":"Poznańska","addr:housenumber":"24"}],
+["a195943144",52.162003,22.236915,{"name":"Cicha Stanica","amenity":"biergarten","addr:street":"Mazowiecka","addr:housenumber":"80"}],
+["a477503310",52.171265,22.222317,{"name":"McDonald's","brand":"McDonald's","operator":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/mazowieckie/nowe-iganie/nowe-iganie-ul-siedlecka-4a","addr:street":"Siedlecka","addr:housenumber":"4A"}],
+["n11027624052",52.167202,22.249872,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID07475-siedlce-ul-warszawska-53/","addr:street":"Warszawska","addr:housenumber":"53"}],
+["n11032054297",52.157523,22.248527,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Romanówka","addr:housenumber":"26"}],
+["n11137777466",52.172924,22.214812,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/","addr:street":"Siedlecka","addr:housenumber":"37"}],
+["n11137777467",52.172266,22.214845,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/","addr:street":"Siedlecka","addr:housenumber":"14"}],
+["w238751655",52.171265,22.222317,{"name":"McDonald's","brand":"McDonald's","operator":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/mazowieckie/nowe-iganie/nowe-iganie-ul-siedlecka-4a","addr:street":"Siedlecka","addr:housenumber":"4A"}],
+["w97971281",52.16837,22.239282,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID05614-siedlce-poznanska-24-lok-1/","addr:street":"Poznańska","addr:housenumber":"24"}],
+["w97971572",52.162003,22.236915,{"name":"Cicha Stanica","amenity":"biergarten","addr:street":"Mazowiecka","addr:housenumber":"80"}]
+]

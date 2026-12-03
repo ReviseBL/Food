@@ -1,0 +1,11 @@
+[
+["a586317704",54.467372,17.053327,{"name":"Biały Dom","amenity":"restaurant","opening_hours":"Mo-Fr 13:00-20:00","website":"https://www.bialydom.info.pl/pl/restauracja.html","outdoor_seating":"yes"}],
+["n10698038135",54.453713,17.05937,{"name":"Bistro Skandal","amenity":"fast_food","cuisine":"burger;pizza","addr:street":"Leszczynowa","addr:housenumber":"20"}],
+["n11942853579",54.49258,17.058098,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0B741-siemianice-ul-slupska-8/"}],
+["n12431753561",54.49067,17.057142,{"name":"Forno Rustico","amenity":"restaurant","cuisine":"italian","opening_hours":"Mo-Su 10:00-21:00","phone":"+48 452 903 202","addr:street":"Kaszubska","addr:housenumber":"78"}],
+["n13946141866",54.456885,17.060836,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n13946141867",54.45148,17.059555,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n7636436389",54.456486,17.060771,{"name":"Pico Bello","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Sa 11:00-22:00; Su 12:00-21:00","phone":"+48575576255"}],
+["n7636442390",54.453796,17.059306,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Fr 06:00-23:00; Sa 06:00-23:00; Su 11:00-19:00"}],
+["w293158852",54.467372,17.053327,{"name":"Biały Dom","amenity":"restaurant","opening_hours":"Mo-Fr 13:00-20:00","website":"https://www.bialydom.info.pl/pl/restauracja.html","outdoor_seating":"yes"}]
+]

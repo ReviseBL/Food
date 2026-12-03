@@ -1,0 +1,20 @@
+[
+["a449287560",50.265073,18.721746,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","addr:street":"Pszczyńska","addr:housenumber":"325"}],
+["a538804302",50.299141,18.702386,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Chorzowska","addr:housenumber":"51b"}],
+["a614847528",50.254268,18.705862,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Rolników","addr:housenumber":"358"}],
+["n10016831035",50.293329,18.725439,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/sklep/ID02634,gliwice-ul-odrowazow-65"}],
+["n11481079158",50.283831,18.726532,{"name":"Bar Pod Różą","amenity":"pub","addr:street":"Jesienna"}],
+["n11866650402",50.258294,18.728805,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n12158450777",50.294535,18.729551,{"name":"Express Pizza","amenity":"restaurant","cuisine":"pizza","opening_hours":"12:00-22:00","phone":"+48 579 68 68 68","website":"https://expresspizza.pl/pizzeria-gliwice","addr:street":"Skarbnika","addr:housenumber":"3","diet:vegan":"no","diet:vegetarian":"yes"}],
+["n12206461263",50.29485,18.728993,{"name":"Na Winklu Pub & Cafe","amenity":"pub","opening_hours":"Mo-Tu off; We-Th 17:00-22:00; Fr-Sa 17:00-00:00; Su 17:00-22:00","addr:street":"Skarbnika","addr:housenumber":"3"}],
+["n12741100890",50.29001,18.738979,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 10:00-20:00","addr:street":"Władysława Sikorskiego","addr:housenumber":"102"}],
+["n13026959775",50.251373,18.726942,{"name":"Zimno Fest","amenity":"cafe","cuisine":"coffee_shop;ice_cream","opening_hours":"Mo-Su 12:00-20:00","outdoor_seating":"yes"}],
+["n2109366294",50.286934,18.730381,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00"}],
+["n2147665120",50.265123,18.721701,{"name":"McDonald's","brand":"McDonald's","operator":"McDonald's","amenity":"fast_food","cuisine":"burger;fast_food;breakfast","diet:vegetarian":"yes"}],
+["n2321205904",50.266553,18.711805,{"name":"KFC","brand":"KFC","operator":"AmRest","amenity":"fast_food","cuisine":"chicken","phone":"+48 71 386 1654","addr:street":"Okrężna","addr:housenumber":"32a"}],
+["n5316030348",50.265565,18.710576,{"name":"Easy Rider","amenity":"restaurant"}],
+["n9867514034",50.287791,18.725935,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["w224643780",50.265073,18.721746,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","addr:street":"Pszczyńska","addr:housenumber":"325"}],
+["w269402151",50.299141,18.702386,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Chorzowska","addr:housenumber":"51b"}],
+["w307423764",50.254268,18.705862,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Rolników","addr:housenumber":"358"}]
+]

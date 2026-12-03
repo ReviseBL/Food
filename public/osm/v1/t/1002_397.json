@@ -1,0 +1,9 @@
+[
+["a1575322594",50.125407,19.871124,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","addr:street":"Częstochowska","addr:housenumber":"72A","outdoor_seating":"yes"}],
+["n10050689029",50.102555,19.870773,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","addr:street":"Starego Dębu","addr:housenumber":"54"}],
+["n11459870726",50.12619,19.87211,{"name":"Miła Moja","amenity":"restaurant","cuisine":"regional","outdoor_seating":"yes"}],
+["n13301722762",50.139649,19.898012,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 07:00-22:00","website":"https://www.zabka.pl/znajdz-sklep/ID0D227-trojanowice-ul-krakowskie-przedmiescie-450/"}],
+["n4556448822",50.12222,19.870349,{"name":"Bacchus sklep firmowy","shop":"alcohol"}],
+["n4738774844",50.115602,19.856296,{"name":"Żabka","brand":"Żabka","operator":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00, Su 08:00-20:00","addr:street":"Krakowska","addr:housenumber":"26"}],
+["w787661297",50.125407,19.871124,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","addr:street":"Częstochowska","addr:housenumber":"72A","outdoor_seating":"yes"}]
+]

@@ -1,0 +1,22 @@
+[
+["a2210407224",52.722563,23.571856,{"name":"Browar Markowy","craft":"brewery","phone":"+48 535 381 703","website":"https://browarmarkowy.pl/","addr:street":"Gajowa","addr:housenumber":"1A"}],
+["a906980700",52.737482,23.564907,{"name":"Pizzeria Siciliana","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 12:00-21:30","phone":"+48 85 683 22 66","website":"https://siciliana.pl","addr:street":"Górna","addr:housenumber":"17"}],
+["n11470977802",52.738837,23.585212,{"name":"kebab amigos","amenity":"restaurant"}],
+["n11470977804",52.7391,23.583417,{"name":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0A761-hajnowka-ul-3-maja-37/"}],
+["n11470977812",52.738619,23.584253,{"name":"Turkish King Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n14245834801",52.737438,23.586201,{"name":"Mozaika","amenity":"restaurant","opening_hours":"Mo-Fr 12:00-21:00; Sa 12:00-23:00; Su 12:00-20:00"}],
+["n1963713339",52.739261,23.582117,{"name":"Royal Max Kebab","amenity":"fast_food","shop":"florist","cuisine":"kebab"}],
+["n1976456217",52.733379,23.5916,{"name":"Trio","amenity":"fast_food","cuisine":"pizza"}],
+["n1985786979",52.73823,23.590246,{"name":"Tartaczna","amenity":"restaurant"}],
+["n1985787000",52.741813,23.585458,{"name":"Pizzeria Alto","amenity":"fast_food","cuisine":"pizza"}],
+["n4346173290",52.741294,23.584254,{"name":"Bar & restauracja Starówka","amenity":"restaurant","addr:street":"Księdza Ignacego Wierobieja","addr:housenumber":"21"}],
+["n468405879",52.734188,23.591613,{"name":"Wrota Lasu","amenity":"restaurant"}],
+["n5650352005",52.737636,23.586658,{"name":"Leśny Dworek","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 11:00-22:00","contact:phone":"+48 602633040"}],
+["n6628182827",52.73747,23.592393,{"name":"Kebab w Piwnicy","amenity":"fast_food","cuisine":"kebab","outdoor_seating":"yes"}],
+["n7728321786",52.739111,23.58876,{"name":"kebab BD king","amenity":"fast_food","addr:street":"Stefana Batorego","addr:housenumber":"4"}],
+["n7989364485",52.738163,23.588089,{"name":"Emma","amenity":"restaurant"}],
+["n8898420626",52.738146,23.587506,{"name":"Niezapominajka","amenity":"restaurant","cuisine":"regional","diet:vegan":"yes","diet:vegetarian":"yes","outdoor_seating":"yes"}],
+["n9921987884",52.737143,23.592937,{"name":"Babuszka","amenity":"restaurant","cuisine":"wschodnia"}],
+["w1105203612",52.722563,23.571856,{"name":"Browar Markowy","craft":"brewery","phone":"+48 535 381 703","website":"https://browarmarkowy.pl/","addr:street":"Gajowa","addr:housenumber":"1A"}],
+["w453490350",52.737482,23.564907,{"name":"Pizzeria Siciliana","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 12:00-21:30","phone":"+48 85 683 22 66","website":"https://siciliana.pl","addr:street":"Górna","addr:housenumber":"17"}]
+]

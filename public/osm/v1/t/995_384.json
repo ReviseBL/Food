@@ -1,0 +1,17 @@
+[
+["a700910864",49.768763,19.219371,{"name":"Chatka pod Żarem","amenity":"cafe","addr:street":"Beskidzka","addr:housenumber":"61A"}],
+["a724949270",49.766918,19.214379,{"name":"Karczma jak Dawniej","amenity":"restaurant","opening_hours":"Mo-Su,PH 11:00-21:00"}],
+["n10287801958",49.799421,19.228652,{"name":"W cztery strony stołu","amenity":"restaurant"}],
+["n10758239284",49.76834,19.210172,{"name":"Pizza u GaFiego","amenity":"restaurant","cuisine":"pizza"}],
+["n13058007082",49.752436,19.208044,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Żywiecka","addr:housenumber":"19"}],
+["n14130539350",49.787093,19.224979,{"name":"Żar Bagieta","amenity":"fast_food"}],
+["n2412270889",49.766904,19.214335,{"name":"Karczma Jak Dawniej","amenity":"restaurant","addr:street":"Beskidzka","addr:housenumber":"14"}],
+["n2701539062",49.787011,19.22518,{"name":"Restauracja Góra Żar","amenity":"restaurant","cuisine":"polish;cake;dessert;coffee_shop;fish","opening_hours":"Mo-Su 10:00-19:00","phone":"+48 506 104 265","website":"https://restauracjepkl.pl/gora-zar/restauracja-gora-zar/","diet:vegetarian":"yes"}],
+["n5400076793",49.75269,19.208356,{"name":"Kacper. Pizzeria","amenity":"restaurant","cuisine":"pizza","opening_hours":"Tu-Su 12:00-21:00","phone":"+48 722226224","website":"http://kacperpizzeria.parquedacidade9.co","addr:street":"Żywiecka","addr:housenumber":"21"}],
+["n5400076802",49.787651,19.201527,{"name":"Gościniec nad Jeziorem","amenity":"restaurant","phone":"+48 531 035 006","addr:street":"Księdza Prałata Jana Banasia","addr:housenumber":"26","outdoor_seating":"yes"}],
+["n8529733502",49.765341,19.212516,{"name":"Jagnię na Winie","amenity":"restaurant"}],
+["n8532858263",49.769297,19.209338,{"name":"Nad Wodą","amenity":"restaurant"}],
+["n8532858404",49.768839,19.218191,{"name":"Kryształowe Wzgórze","amenity":"restaurant","cuisine":"pizza"}],
+["w350455432",49.768763,19.219371,{"name":"Chatka pod Żarem","amenity":"cafe","addr:street":"Beskidzka","addr:housenumber":"61A"}],
+["w362474635",49.766918,19.214379,{"name":"Karczma jak Dawniej","amenity":"restaurant","opening_hours":"Mo-Su,PH 11:00-21:00"}]
+]

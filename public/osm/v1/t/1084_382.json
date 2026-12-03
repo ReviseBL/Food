@@ -1,0 +1,18 @@
+[
+["a1459490104",54.241708,19.143751,{"name":"Gospoda Mały Holender","amenity":"restaurant","cuisine":"regional","website":"https://www.malyholender.pl/","addr:housenumber":"31A","addr:place":"Żelichowo"}],
+["a2205871244",54.212107,19.106027,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","addr:street":"Warszawska","addr:housenumber":"2N"}],
+["n10045012868",54.211219,19.118856,{"name":"Willa Joker","amenity":"restaurant","cuisine":"regional;burger","opening_hours":"Mo-Su 11:00-23:00","phone":"+48 55 247 27 77","website":"https://willajoker.pl","addr:street":"Henryka Sienkiewicza","addr:housenumber":"2"}],
+["n11233545764",54.211526,19.105882,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/pomorskie/nowy-dwor-gdanski/nowy-dwor-gdanski-ul-warszawska-2i","outdoor_seating":"yes"}],
+["n11940083141",54.217681,19.112638,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID05360-nowy-dwor-gdanski-morska-53/"}],
+["n11940083147",54.211952,19.107283,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0A411-nowy-dwor-gdanski-ul-warszawska-2l/"}],
+["n11940083149",54.213582,19.115466,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID05772-nowy-dwor-gdanski-sikorskiego-11-lok-9/"}],
+["n11940083150",54.210647,19.115893,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID01956-nowy-dwor-gdanski-drzymaly-1-41/"}],
+["n11940083151",54.208636,19.129449,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0D361-nowy-dwor-gdanski-ul-warszawska-48/"}],
+["n13905318201",54.213772,19.115811,{"name":"Smaczna stacja","amenity":"fast_food","cuisine":"kebab;pizza","addr:street":"Generała Władysława Sikorskiego","addr:housenumber":"14"}],
+["n13948128892",54.211588,19.121217,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n3711597428",54.214736,19.107661,{"name":"Karczma Sielska Zagroda","amenity":"restaurant","phone":"+48 572 760 066","website":"www.sielskazagroda.com.pl"}],
+["n6798186213",54.211936,19.118486,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"Dworcowa","addr:housenumber":"2"}],
+["n6825283071",54.211376,19.117033,{"name":"Cafe Starówka","amenity":"cafe"}],
+["w1102935622",54.212107,19.106027,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","addr:street":"Warszawska","addr:housenumber":"2N"}],
+["w729745052",54.241708,19.143751,{"name":"Gospoda Mały Holender","amenity":"restaurant","cuisine":"regional","website":"https://www.malyholender.pl/","addr:housenumber":"31A","addr:place":"Żelichowo"}]
+]

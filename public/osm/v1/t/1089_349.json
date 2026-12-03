@@ -1,0 +1,8 @@
+[
+["a2067640578",54.49263,17.489921,{"name":"Restauracja pod Wiatrakami","amenity":"restaurant","opening_hours":"Tu-Th,Su 12:00-20:00; Fr,Sa 12:00-21:00; Mo off","phone":"+48 881 267 320","website":"https://www.restauracjapodwiatrakami.pl/","addr:housenumber":"15","addr:place":"Nowe Skórowo"}],
+["a872256190",54.466964,17.464335,{"name":"Pizzeria Piekielna","amenity":"restaurant","cuisine":"pizza","addr:housenumber":"11a","addr:place":"Darżyno"}],
+["n13752042287",54.48384,17.491938,{"name":"Klasyczna","amenity":"restaurant","opening_hours":"Mo-Su 12:00-20:00","outdoor_seating":"yes"}],
+["n9412433559",54.477321,17.491518,{"name":"Kebab najlepszy na wsi","amenity":"restaurant","cuisine":"kebab","addr:street":"Tadeusza Kościuszki"}],
+["w1033820289",54.49263,17.489921,{"name":"Restauracja pod Wiatrakami","amenity":"restaurant","opening_hours":"Tu-Th,Su 12:00-20:00; Fr,Sa 12:00-21:00; Mo off","phone":"+48 881 267 320","website":"https://www.restauracjapodwiatrakami.pl/","addr:housenumber":"15","addr:place":"Nowe Skórowo"}],
+["w436128095",54.466964,17.464335,{"name":"Pizzeria Piekielna","amenity":"restaurant","cuisine":"pizza","addr:housenumber":"11a","addr:place":"Darżyno"}]
+]

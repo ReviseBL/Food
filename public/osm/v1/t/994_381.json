@@ -1,0 +1,14 @@
+[
+["a1348380806",49.708329,19.089465,{"name":"Bajeczna","amenity":"cafe","cuisine":"cookies","opening_hours":"Mo-Sa 07:00-18:00; Su 08:00-16:30","phone":"+48 33 474 11 12; +48 530 920 211","website":"https://cukierniabajeczna.pl/"}],
+["a1659465944",49.712761,19.077879,{"name":"Pizzeria Pomarańcza","amenity":"restaurant","cuisine":"burger;kebab;pizza","opening_hours":"Mo-Th 14:00-22:00; Fr 14:00-23:00; Sa 12:00-23:00; Su 12:00-22:00","phone":"+48 735 124 440","outdoor_seating":"yes"}],
+["a552348844",49.749925,19.06557,{"name":"Zajazd Sum","amenity":"restaurant"}],
+["n10048205287",49.741267,19.062887,{"name":"Żabka","operator":"Żbaka","shop":"convenience"}],
+["n10048268222",49.748964,19.064066,{"name":"Żabka","brand":"Żabka","operator":"Żabka Polska","shop":"convenience","opening_hours":"Mo-Su 06:00-22:00"}],
+["n13040894822",49.727179,19.055157,{"name":"Burger&Cafe Nad Żylicą","amenity":"cafe","cuisine":"coffee_shop;burger;fast_food;tea;crepe;hot_dog","opening_hours":"Mo-Su 10:00-20:00","website":"https://www.facebook.com/p/BurgerCafe-Nad-%C5%BBylic%C4%85-100092361397182/","addr:street":"Wczasowa","addr:housenumber":"1064"}],
+["n5924446185",49.731661,19.071246,{"name":"Szafran","amenity":"restaurant"}],
+["n7745070265",49.712545,19.078089,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n9284307458",49.728953,19.076237,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["w276174422",49.749925,19.06557,{"name":"Zajazd Sum","amenity":"restaurant"}],
+["w674190403",49.708329,19.089465,{"name":"Bajeczna","amenity":"cafe","cuisine":"cookies","opening_hours":"Mo-Sa 07:00-18:00; Su 08:00-16:30","phone":"+48 33 474 11 12; +48 530 920 211","website":"https://cukierniabajeczna.pl/"}],
+["w829732972",49.712761,19.077879,{"name":"Pizzeria Pomarańcza","amenity":"restaurant","cuisine":"burger;kebab;pizza","opening_hours":"Mo-Th 14:00-22:00; Fr 14:00-23:00; Sa 12:00-23:00; Su 12:00-22:00","phone":"+48 735 124 440","outdoor_seating":"yes"}]
+]

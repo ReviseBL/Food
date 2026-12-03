@@ -1,0 +1,12 @@
+[
+["a775429610",54.10889,18.765141,{"name":"Bar Kasia","amenity":"restaurant","opening_hours":"Mo-Sa 10:00-21:00, Su 10:00-20:00","addr:street":"Działkowa","addr:housenumber":"20"}],
+["a899446000",54.100638,18.766592,{"name":"Hacjenda","amenity":"restaurant","addr:street":"Armii Krajowej","addr:housenumber":"50"}],
+["n11945920023",54.10346,18.772289,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0C488-tczew-ul-armii-krajowej-3a/"}],
+["n11945920024",54.100207,18.765919,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n1833110603",54.100919,18.769171,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID01712-tczew-armii-krajowej-17/"}],
+["n1833110604",54.100537,18.775927,{"name":"Hot Paper","amenity":"restaurant","cuisine":"modern"}],
+["n7159043940",54.10069,18.77835,{"name":"Pizzeria Rucola","amenity":"restaurant","cuisine":"pizza","addr:street":"Gdańska","addr:housenumber":"20"}],
+["n7176431202",54.100451,18.767264,{"name":"Underground","amenity":"pub","addr:street":"Armii Krajowej","addr:housenumber":"19c"}],
+["w387714805",54.10889,18.765141,{"name":"Bar Kasia","amenity":"restaurant","opening_hours":"Mo-Sa 10:00-21:00, Su 10:00-20:00","addr:street":"Działkowa","addr:housenumber":"20"}],
+["w449723000",54.100638,18.766592,{"name":"Hacjenda","amenity":"restaurant","addr:street":"Armii Krajowej","addr:housenumber":"50"}]
+]

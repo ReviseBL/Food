@@ -1,0 +1,10 @@
+[
+["a1339076568",52.067599,17.354914,{"name":"Zajazd u Jagódki","amenity":"restaurant","cuisine":"regional","addr:street":"Śremska","addr:housenumber":"4"}],
+["a1339089888",52.067909,17.35363,{"name":"Restauracja Rozalia","amenity":"restaurant","cuisine":"regional","opening_hours":"Th-Su 01:00-20:00; Mo-We off","phone":"+48516153335","addr:street":"Śremska","addr:housenumber":"5","diet:vegan":"no","diet:vegetarian":"yes"}],
+["a2134303276",52.088884,17.391383,{"name":"Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Su 12:00-22:00","addr:street":"Leśna","addr:housenumber":"1","diet:vegetarian":"no"}],
+["n12347460064",52.089313,17.390392,{"name":"Pod Sosną","amenity":"restaurant","cuisine":"fish;polish","opening_hours":"Mo-Fr 11:00-21:00; Sa-Su 11:00-22:00"}],
+["n7359256917",52.069783,17.357914,{"name":"Pizza&Burger Chocicza","amenity":"fast_food","opening_hours":"Tu-Th 12:00-21:00; Fr-Su 12:00-22:00","phone":"+48519 661 618","website":"https://www.facebook.com/PizzaBurger-Chocicza-109239434005801/?ref=py_c","addr:street":"Leśna","addr:housenumber":"2","diet:vegan":"no","diet:vegetarian":"yes"}],
+["w1067151638",52.088884,17.391383,{"name":"Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Su 12:00-22:00","addr:street":"Leśna","addr:housenumber":"1","diet:vegetarian":"no"}],
+["w669538284",52.067599,17.354914,{"name":"Zajazd u Jagódki","amenity":"restaurant","cuisine":"regional","addr:street":"Śremska","addr:housenumber":"4"}],
+["w669544944",52.067909,17.35363,{"name":"Restauracja Rozalia","amenity":"restaurant","cuisine":"regional","opening_hours":"Th-Su 01:00-20:00; Mo-We off","phone":"+48516153335","addr:street":"Śremska","addr:housenumber":"5","diet:vegan":"no","diet:vegetarian":"yes"}]
+]

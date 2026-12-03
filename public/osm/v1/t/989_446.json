@@ -1,0 +1,18 @@
+[
+["a1812553912",49.457087,22.338342,{"name":"Tęczowy Pstrąg","amenity":"fast_food","cuisine":"fish_and_chips;coffee_shop;regional;juice"}],
+["a2303320174",49.480436,22.323795,{"name":"Kebab HUT","amenity":"fast_food","cuisine":"kebab"}],
+["a627942894",49.48143,22.322885,{"name":"Słodki Domek","amenity":"cafe","opening_hours":"Mo-Su 07:30-21:00","phone":"+48 13 469 87 11","website":"https://slodkidomek.szelc.eu/","addr:street":"Józefa Piłsudskiego","addr:housenumber":"33","outdoor_seating":"yes"}],
+["n11248881684",49.481509,22.324381,{"name":"Halo Obiad!","amenity":"fast_food","craft":"caterer","cuisine":"polish;burger;fish;dumpling","opening_hours":"Mo-Su 10:00-18:00","contact:phone":"+48 534 162 978;+48 515 515 130","website":"https://www.haloobiad.pl/"}],
+["n12213981956",49.470148,22.329728,{"name":"Żabka","amenity":"fast_food","opening_hours":"Mo-Su 06:00-23:00","addr:housenumber":"2","addr:place":"Plac Pułaskiego"}],
+["n12222654403",49.468311,22.328637,{"name":"Pizzeria Bar Kasyno","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Fr 11:00-20:30; Sa 17:00-22:00; Su 16:00-22:00","phone":"+48728789296","addr:street":"Krasickich","addr:housenumber":"4"}],
+["n12252815312",49.478188,22.323621,{"name":"Al.Capone","shop":"alcohol","opening_hours":"Mo-Su 06:00-24:00","phone":"+48697303988","website":"https://alejacapone.pl/","addr:street":"Józefa Piłsudskiego","addr:housenumber":"29A"}],
+["n1501837658",49.47007,22.329497,{"name":"Kawiarnia Szelców","amenity":"cafe"}],
+["n1501838430",49.468924,22.329314,{"name":"cukiernia Pierzów","amenity":"cafe"}],
+["n1501839531",49.47023,22.328271,{"name":"Pizzeria Roma","amenity":"fast_food","opening_hours":"Mo-Sa 11:00-22:00; Su 13:00-22:00"}],
+["n6859412193",49.470017,22.32921,{"name":"Magda","amenity":"fast_food"}],
+["n9142291455",49.468781,22.331131,{"name":"Dersim Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n9900296630",49.470461,22.329103,{"name":"Marysieńka","amenity":"restaurant","opening_hours":"Mo-Fr 11:00-17:00; Sa-Su 12:00-17:00"}],
+["w1151660087",49.480436,22.323795,{"name":"Kebab HUT","amenity":"fast_food","cuisine":"kebab"}],
+["w313971447",49.48143,22.322885,{"name":"Słodki Domek","amenity":"cafe","opening_hours":"Mo-Su 07:30-21:00","phone":"+48 13 469 87 11","website":"https://slodkidomek.szelc.eu/","addr:street":"Józefa Piłsudskiego","addr:housenumber":"33","outdoor_seating":"yes"}],
+["w906276956",49.457087,22.338342,{"name":"Tęczowy Pstrąg","amenity":"fast_food","cuisine":"fish_and_chips;coffee_shop;regional;juice"}]
+]

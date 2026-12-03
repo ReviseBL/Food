@@ -1,0 +1,11 @@
+[
+["a1659956552",50.48566,19.397735,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"06:00-01:00","phone":"+48 601 336 235","website":"https://mcdonalds.pl/restauracje/slaskie/zawiercie/zawiercie-ul-zaglebiowska-1","addr:street":"Zagłębiowska","addr:housenumber":"1"}],
+["a2669626010",50.486053,19.398294,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","addr:street":"Jałowcowa","addr:housenumber":"2A"}],
+["a2899233356",50.483957,19.394173,{"name":"Cafe Crema","amenity":"cafe"}],
+["a2899233412",50.484925,19.393944,{"name":"The Flame","amenity":"restaurant"}],
+["n2381101458",50.450068,19.369171,{"name":"Euforia","amenity":"restaurant","cuisine":"regional"}],
+["w1334813005",50.486053,19.398294,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","addr:street":"Jałowcowa","addr:housenumber":"2A"}],
+["w1449616678",50.483957,19.394173,{"name":"Cafe Crema","amenity":"cafe"}],
+["w1449616706",50.484925,19.393944,{"name":"The Flame","amenity":"restaurant"}],
+["w829978276",50.48566,19.397735,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"06:00-01:00","phone":"+48 601 336 235","website":"https://mcdonalds.pl/restauracje/slaskie/zawiercie/zawiercie-ul-zaglebiowska-1","addr:street":"Zagłębiowska","addr:housenumber":"1"}]
+]

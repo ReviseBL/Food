@@ -1,0 +1,11 @@
+[
+["a545665254",49.742394,19.601536,{"name":"Karczma \"Rzym\"","amenity":"restaurant","opening_hours":"Mo-Su 10:00-22:00","addr:street":"Rynek","addr:housenumber":"17"}],
+["a921212998",49.741438,19.600816,{"name":"Magnolia","amenity":"restaurant","cuisine":"italian","website":"https://magnoliarestobar.pl/"}],
+["n11891364196",49.733674,19.630569,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n11994777705",49.741509,19.600844,{"name":"Pizzeria Magnolia","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Sa 12:00-22:00; Su 13:00-22:00","phone":"+48733660662","website":"https://magnoliarestobar.pl/","addr:street":"Kościelna","addr:housenumber":"1"}],
+["n13726260581",49.745992,19.600577,{"name":"Cafeteria Oranżeria","amenity":"cafe","outdoor_seating":"yes"}],
+["n1783448162",49.736852,19.615893,{"name":"Bistro","amenity":"fast_food"}],
+["n6429393698",49.741846,19.600723,{"name":"Cofeina Jazz Cafe","amenity":"cafe","addr:street":"Rynek","addr:housenumber":"20"}],
+["w272832627",49.742394,19.601536,{"name":"Karczma \"Rzym\"","amenity":"restaurant","opening_hours":"Mo-Su 10:00-22:00","addr:street":"Rynek","addr:housenumber":"17"}],
+["w460606499",49.741438,19.600816,{"name":"Magnolia","amenity":"restaurant","cuisine":"italian","website":"https://magnoliarestobar.pl/"}]
+]

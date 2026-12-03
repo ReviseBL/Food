@@ -1,0 +1,19 @@
+[
+["a480780044",51.981957,20.834506,{"name":"Sklep u Szmajchela","amenity":"fast_food","shop":"alcohol","cuisine":"burger;hot_dog;sandwich","addr:street":"Warszawska","addr:housenumber":"10"}],
+["a925546866",51.976385,20.83658,{"name":"Karczma Ceprówka, Restauracja Małe Zakopane","amenity":"restaurant","cuisine":"regional","opening_hours":"11:00-21:00","phone":"+48 572 226 482","website":"https://malezakopane.pl/","addr:street":"Aleja Krakowska","addr:housenumber":"44","outdoor_seating":"yes"}],
+["n11625038276",51.990274,20.837975,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0B434-tarczyn-ul-warszawska-67a/"}],
+["n11914859031",51.978851,20.830095,{"name":"Kawiarnia Bez Liku","amenity":"cafe","addr:street":"1 Maja","addr:housenumber":"27","outdoor_seating":"yes"}],
+["n1543473715",51.978624,20.834457,{"name":"Pierogarnia","amenity":"bar"}],
+["n1543473778",51.978205,20.834411,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 08:00-20:00"}],
+["n1543473817",51.979467,20.83277,{"name":"24","shop":"alcohol"}],
+["n1543473832",51.979189,20.832888,{"name":"Kuflandia","amenity":"restaurant"}],
+["n2469287399",51.959631,20.838219,{"name":"Biała Chatka","amenity":"restaurant","website":"https://bialachatka.pl"}],
+["n2486623254",51.983501,20.842584,{"name":"Restauracja Maluch","amenity":"restaurant"}],
+["n3738485779",51.979536,20.836392,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID04015-tarczyn-majora-edwarda-ziolkowskiego-8-10-l/"}],
+["n3738485839",51.978284,20.836348,{"name":"Asian food","amenity":"fast_food"}],
+["n3858090129",51.981088,20.834325,{"name":"Manufaktura Sushi","amenity":"restaurant","cuisine":"sushi","website":"https://www.manufaktura-sushi-tarczyn.pl/"}],
+["n3858090130",51.98103,20.834301,{"name":"Boska Krowa","amenity":"restaurant","cuisine":"american"}],
+["n3858473659",51.980678,20.837368,{"name":"Basima Kebab","amenity":"fast_food"}],
+["w240390022",51.981957,20.834506,{"name":"Sklep u Szmajchela","amenity":"fast_food","shop":"alcohol","cuisine":"burger;hot_dog;sandwich","addr:street":"Warszawska","addr:housenumber":"10"}],
+["w462773433",51.976385,20.83658,{"name":"Karczma Ceprówka, Restauracja Małe Zakopane","amenity":"restaurant","cuisine":"regional","opening_hours":"11:00-21:00","phone":"+48 572 226 482","website":"https://malezakopane.pl/","addr:street":"Aleja Krakowska","addr:housenumber":"44","outdoor_seating":"yes"}]
+]

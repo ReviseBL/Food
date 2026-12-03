@@ -1,0 +1,8 @@
+[
+["a1135752838",52.066871,21.482826,{"name":"Bar Stefek","amenity":"fast_food","phone":"+48 668 427 054","addr:street":"Franciszka Stefczyka","addr:housenumber":"22"}],
+["a1583066632",52.052451,21.489455,{"name":"Sala Weselna U Matuska","amenity":"restaurant","cuisine":"regional","addr:street":"Strażacka","addr:housenumber":"19A"}],
+["a565742052",52.054142,21.453454,{"name":"Karczma Człekówka","amenity":"restaurant","opening_hours":"Mo-Su 12:00-21:00","phone":"+48 509 280 501","website":"https://www.karczmaczlekowka.pl/","url":"http://pl-pl.facebook.com/karczmaczlekowka","addr:housenumber":"50","addr:place":"Skorupy"}],
+["w282871026",52.054142,21.453454,{"name":"Karczma Człekówka","amenity":"restaurant","opening_hours":"Mo-Su 12:00-21:00","phone":"+48 509 280 501","website":"https://www.karczmaczlekowka.pl/","url":"http://pl-pl.facebook.com/karczmaczlekowka","addr:housenumber":"50","addr:place":"Skorupy"}],
+["w567876419",52.066871,21.482826,{"name":"Bar Stefek","amenity":"fast_food","phone":"+48 668 427 054","addr:street":"Franciszka Stefczyka","addr:housenumber":"22"}],
+["w791533316",52.052451,21.489455,{"name":"Sala Weselna U Matuska","amenity":"restaurant","cuisine":"regional","addr:street":"Strażacka","addr:housenumber":"19A"}]
+]

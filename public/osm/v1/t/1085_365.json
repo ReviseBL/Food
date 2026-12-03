@@ -1,0 +1,8 @@
+[
+["a1828483180",54.268762,18.285991,{"name":"Magnat","amenity":"restaurant","addr:street":"Nowowiejska","addr:housenumber":"3"}],
+["a880601356",54.273494,18.294384,{"name":"Spichrz","amenity":"restaurant","cuisine":"regional","addr:street":"Kościerska","addr:housenumber":"37C","microbrewery":"yes"}],
+["n4625677989",54.262077,18.257201,{"name":"Gościniec dla przyjaciół","amenity":"restaurant","cuisine":"polish;regional;sausage"}],
+["n8633167840",54.273531,18.294197,{"name":"Lubrow","craft":"brewery","contact:phone":"+48 509 143 707","website":"http://www.lubrowsklep.pl/","contact:website":"https://www.facebook.com/browar.lubrow/"}],
+["w440300678",54.273494,18.294384,{"name":"Spichrz","amenity":"restaurant","cuisine":"regional","addr:street":"Kościerska","addr:housenumber":"37C","microbrewery":"yes"}],
+["w914241590",54.268762,18.285991,{"name":"Magnat","amenity":"restaurant","addr:street":"Nowowiejska","addr:housenumber":"3"}]
+]

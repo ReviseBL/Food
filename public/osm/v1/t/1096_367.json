@@ -1,0 +1,16 @@
+[
+["a1095556342",54.805607,18.383885,{"name":"Restauracja Chłapowska","amenity":"restaurant","phone":"+48 696 519 410","addr:street":"Stefana Żeromskiego","addr:housenumber":"171"}],
+["a333099422",54.805786,18.379555,{"name":"Tawerna u Pirata","amenity":"restaurant","addr:street":"Kliprów","addr:housenumber":"1"}],
+["n10860369990",54.808506,18.374529,{"name":"Krówka Caffe","amenity":"bar"}],
+["n11942784946",54.805458,18.384158,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID06328-chlapowo-al-zeromskiego-dz-174-2/"}],
+["n12013302733",54.800109,18.392664,{"name":"Bar Fala","amenity":"restaurant","opening_hours":"SH open","website":"https://www.falawladyslawowo.info/pl/bar-fala/","outdoor_seating":"yes"}],
+["n12178908911",54.804192,18.370229,{"name":"Pizza Prosto z Pieca Chłapowo","amenity":"restaurant","website":"https://www.chlapowo.net.pl/gastronomia/5/pizzerie/22/pizza_prosto_z_pieca","addr:street":"Władysławowska","addr:housenumber":"71"}],
+["n12701799479",54.805416,18.375953,{"name":"Klif bar","amenity":"restaurant","opening_hours":"closed","phone":"+48793344655","website":"https://www.chlapowo.net.pl/gastronomia/5/pizzerie/6/pizzeria_klif","addr:street":"Maszoperii","addr:housenumber":"18"}],
+["n13090703271",54.80532,18.364601,{"name":"Zapiecek","amenity":"restaurant","website":"https://dw-rudnik.pl/restauracja/"}],
+["n1366784637",54.800143,18.399171,{"name":"Jolanta","amenity":"fast_food","cuisine":"regional","addr:street":"Brzozowa","addr:housenumber":"35"}],
+["n5029688721",54.807925,18.375853,{"name":"Miedzianka","amenity":"restaurant","phone":"+48606397435","addr:street":"Stefana Żeromskiego","addr:housenumber":"44"}],
+["n5029689021",54.80511,18.382923,{"name":"Taras","amenity":"bar"}],
+["n7801501888",54.800062,18.393403,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID07028-wladyslawowo-ul-zeromskiego-50/"}],
+["w166549711",54.805786,18.379555,{"name":"Tawerna u Pirata","amenity":"restaurant","addr:street":"Kliprów","addr:housenumber":"1"}],
+["w547778171",54.805607,18.383885,{"name":"Restauracja Chłapowska","amenity":"restaurant","phone":"+48 696 519 410","addr:street":"Stefana Żeromskiego","addr:housenumber":"171"}]
+]

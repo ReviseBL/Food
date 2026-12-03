@@ -1,0 +1,6 @@
+[
+["a895152440",50.753187,22.329488,{"name":"Kebab Zone","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Th 10:00-23:00; Fr-Sa 10:00-00:00; Su 10:00-22:00","phone":"+48 574 444 659","addr:street":"Józefa Piłsudskiego","addr:housenumber":"42"}],
+["a895155508",50.753645,22.328075,{"name":"A'la Caffe","amenity":"restaurant","cuisine":"pizza;regional","opening_hours":"Mo-Sa 11:00-22:00; Sa 12:00-21:45","addr:street":"Armii Krajowej","addr:housenumber":"5"}],
+["w447576220",50.753187,22.329488,{"name":"Kebab Zone","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Th 10:00-23:00; Fr-Sa 10:00-00:00; Su 10:00-22:00","phone":"+48 574 444 659","addr:street":"Józefa Piłsudskiego","addr:housenumber":"42"}],
+["w447577754",50.753645,22.328075,{"name":"A'la Caffe","amenity":"restaurant","cuisine":"pizza;regional","opening_hours":"Mo-Sa 11:00-22:00; Sa 12:00-21:45","addr:street":"Armii Krajowej","addr:housenumber":"5"}]
+]

@@ -1,0 +1,11 @@
+[
+["a791934158",50.14386,16.662461,{"name":"Mała Toskania","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 12:00-22:00; PH open","phone":"+48746675269","addr:street":"Pionierów","addr:housenumber":"1A","outdoor_seating":"yes"}],
+["n13438015031",50.146492,16.6659,{"name":"Tara Kebab","amenity":"fast_food","cuisine":"kebab","phone":"+48 739 465 179"}],
+["n13745647140",50.143201,16.661612,{"name":"Bar Nasza Chata","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Su 11:30-17:00"}],
+["n1835004754",50.146163,16.666035,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 10:00-20:00"}],
+["n1835017122",50.14818,16.666313,{"name":"Restauracja Zamkowa","amenity":"restaurant","cuisine":"regional"}],
+["n5159572447",50.123451,16.659525,{"name":"\"ŁOWISKO I SMAŻALNIA\" Gospodarstwo Rybne Żubr","amenity":"restaurant","cuisine":"fish_and_chips","opening_hours":"Mo off; Tu-Su 11:00-18:30","addr:housenumber":"1A","addr:place":"Kamieńczyk","outdoor_seating":"yes"}],
+["n7750440029",50.146503,16.666336,{"name":"Monopol Luks","shop":"alcohol","opening_hours":"Mo-Fr 07:00-22:00; Sa 08:00-17:00; Su 14:00-20:00"}],
+["n9197843844",50.147339,16.666274,{"name":"Alkohole","shop":"alcohol"}],
+["w395967079",50.14386,16.662461,{"name":"Mała Toskania","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 12:00-22:00; PH open","phone":"+48746675269","addr:street":"Pionierów","addr:housenumber":"1A","outdoor_seating":"yes"}]
+]

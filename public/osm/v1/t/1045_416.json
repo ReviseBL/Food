@@ -1,0 +1,15 @@
+[
+["a817259544",52.283709,20.831489,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 10:00-21:00","addr:street":"Henryka Sienkiewicza","addr:housenumber":"17A","alcohol":"yes"}],
+["n12259439206",52.29283,20.844415,{"name":"Ma Maison","amenity":"restaurant","phone":"+48 698 161 171","website":"https://www.mamaisonrestaurant.pl/"}],
+["n13808135330",52.29601,20.811072,{"name":"Kram","amenity":"cafe","diet:vegetarian":"yes"}],
+["n14080339901",52.29445,20.813036,{"name":"Spiżarnia","amenity":"restaurant","cuisine":"breakfast;cake;fish_and_chips;polish;sandwich","opening_hours":"Mo-Su 09:00-20:00","website":"https://www.facebook.com/profile.php?id=61573510474922","addr:street":"Stanisława Augusta Poniatowskiego","addr:housenumber":"7"}],
+["n2180607878",52.250288,20.842695,{"name":"Ristorante Da Santi","amenity":"restaurant","cuisine":"italian","opening_hours":"Tu-Th,Su 12:00-21:00; Fr,Sa 12:00-21:30","contact:phone":"+48 22 541 20 29","contact:website":"https://dasanti.pl/"}],
+["n339504932",52.265813,20.845683,{"name":"Karczma w Janowie","amenity":"restaurant","cuisine":"regional","opening_hours":"Tu-Su 12:00-22:00"}],
+["n3870231621",52.29266,20.846205,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID0B631-laski-ul-3-maja-57/"}],
+["n4262248520",52.25196,20.843797,{"name":"Pierogarnia","amenity":"fast_food","cuisine":"polish","addr:street":"Rynek","addr:housenumber":"21"}],
+["n4909201942",52.290554,20.827203,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00"}],
+["n6484266818",52.29437,20.813143,{"name":"Mięta","amenity":"restaurant","cuisine":"italian","opening_hours":"We-Fr 14:00-21:00, 09:00-18:00; Sa, Su 13:00-21:00","phone":"+48 733 833 056","website":"pizzeriamieta.pl"}],
+["n6791145379",52.250215,20.844545,{"name":"Alkohole świata","shop":"alcohol","opening_hours":"Mo-Sa 09:00-20:00; Su 10:00-18:00"}],
+["n8655418742",52.291866,20.841707,{"name":"Bartek","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 11:00-22:00","phone":"+48 574 460 987","website":"https://m.me/restauracjaBARTEKLaski","addr:street":"3 Maja","addr:housenumber":"48A"}],
+["w408629772",52.283709,20.831489,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 10:00-21:00","addr:street":"Henryka Sienkiewicza","addr:housenumber":"17A","alcohol":"yes"}]
+]

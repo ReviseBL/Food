@@ -1,0 +1,15 @@
+[
+["a1041990996",52.761367,16.9665,{"name":"Zajazd Pod Fartuszkiem (nieczynny)","amenity":"restaurant","phone":"+48 67 261 83 10;+48 601 15 99 15","website":"http://www.podfartuszkiem.pl/","addr:housenumber":"1A","addr:place":"Ruda"}],
+["n12090285217",52.752135,16.989535,{"name":"Pizzeria Kociak","amenity":"fast_food","cuisine":"pizza"}],
+["n12124859937",52.758802,16.970966,{"name":"Bafra Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n12265718841",52.75175,16.992948,{"name":"Mybest Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n12265718946",52.750991,16.98776,{"name":"Food Place","amenity":"fast_food","cuisine":"kebab","phone":"+48609684034"}],
+["n12265718953",52.751043,16.98794,{"name":"Prosiaczek","amenity":"fast_food","opening_hours":"Mo-Fr 11:00-17:00; Sa-Su 10:00-14:00"}],
+["n12265718955",52.754101,16.979197,{"name":"Pizza Hit Rogoźno","amenity":"restaurant","cuisine":"pizza"}],
+["n3163804804",52.75075,16.97613,{"name":"Rabhael","amenity":"fast_food","addr:street":"Wojska Polskiego","addr:housenumber":"46"}],
+["n3163805912",52.7525,16.98661,{"name":"Bar Cyrk","amenity":"fast_food","addr:street":"Fabryczna","addr:housenumber":"7J"}],
+["n4382255001",52.751065,16.98855,{"name":"Bar u Piotra","amenity":"fast_food"}],
+["n4839212589",52.770627,16.959052,{"name":"Car's bar","amenity":"restaurant"}],
+["n7859521821",52.75137,16.985064,{"name":"Żabka","shop":"convenience","opening_hours":"06:00-23:00"}],
+["w520995498",52.761367,16.9665,{"name":"Zajazd Pod Fartuszkiem (nieczynny)","amenity":"restaurant","phone":"+48 67 261 83 10;+48 601 15 99 15","website":"http://www.podfartuszkiem.pl/","addr:housenumber":"1A","addr:place":"Ruda"}]
+]

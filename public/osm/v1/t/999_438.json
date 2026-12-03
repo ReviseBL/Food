@@ -1,0 +1,12 @@
+[
+["a680493136",49.978967,21.946118,{"name":"Czarna Perła","amenity":"restaurant","phone":"+48 570 513 886","website":"https://czarna-perla.eu/","addr:street":"Akacjowa","addr:housenumber":"50"}],
+["n13018985798",49.981429,21.941741,{"name":"Genius Loci","amenity":"restaurant","opening_hours":"Mo-Th 12:00-21:00; Fr-Su 12:00-22:00"}],
+["n2521162795",49.985418,21.947407,{"name":"Pizzeria \"Pippo\"","amenity":"fast_food"}],
+["n3061897047",49.97886,21.946067,{"name":"Tortuga","amenity":"restaurant"}],
+["n3658012799",49.983556,21.940827,{"name":"Snackbar","amenity":"bar","opening_hours":"Mo-Su 10:00-20:00","outdoor_seating":"no"}],
+["n3719642852",49.985238,21.938203,{"name":"Żabka","shop":"convenience","opening_hours":"06:00-23:00"}],
+["n4910816910",49.984815,21.936945,{"name":"Crazy Horse Pub&Pizzeria","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Fr 12:00-22:00, Su-Sa 13:00-22:00","phone":"+48 733 830 230","website":"https://crazy-horse.pl/"}],
+["n5348083074",49.986049,21.947616,{"name":"Bar Mirella Catering","amenity":"fast_food"}],
+["n7395932976",49.99129,21.920457,{"name":"Restauracja Pietraszówka","amenity":"restaurant","opening_hours":"Mo-Su 11:00-21:00","phone":"+48 17 230 52 85","website":"https://pietraszowka.pl/","addr:street":"Adama Mickiewicza","addr:housenumber":"1","outdoor_seating":"yes"}],
+["w340246568",49.978967,21.946118,{"name":"Czarna Perła","amenity":"restaurant","phone":"+48 570 513 886","website":"https://czarna-perla.eu/","addr:street":"Akacjowa","addr:housenumber":"50"}]
+]

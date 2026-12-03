@@ -1,0 +1,20 @@
+[
+["a2425437360",51.273005,15.936431,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Legnicka","addr:housenumber":"8"}],
+["n1089068399",51.272713,15.934349,{"name":"Bar Popularny","amenity":"fast_food"}],
+["n1089069423",51.270874,15.931454,{"name":"Duszka","amenity":"restaurant"}],
+["n1089079837",51.273515,15.93734,{"name":"Restauracja Millenium","amenity":"restaurant"}],
+["n1089088554",51.272869,15.934772,{"name":"Fast Food","amenity":"fast_food"}],
+["n10963385751",51.273274,15.942893,{"name":"Pomodoro Due Włoska pizza","amenity":"restaurant","website":"https://pomodorodue.pl/"}],
+["n1102411336",51.273706,15.944211,{"name":"Kuźnia","amenity":"restaurant","cuisine":"polish","outdoor_seating":"yes"}],
+["n11388498685",51.276392,15.935547,{"name":"Duet","amenity":"bar"}],
+["n14158109142",51.267506,15.943385,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/"}],
+["n1711269973",51.271261,15.930881,{"name":"Niezły Młyn","amenity":"restaurant","opening_hours":"Mo-Sa 12:00-22:00; Su 13:00-21:00","phone":"+48 536 297 479","website":"https://niezly-mlyn.pl"}],
+["n4837327800",51.271486,15.937016,{"name":"Prestige","amenity":"restaurant","cuisine":"pizza","addr:street":"Szpitalna","addr:housenumber":"4"}],
+["n4837327801",51.270436,15.939674,{"name":"Kebab Classic","amenity":"restaurant","cuisine":"kebab","addr:street":"Grodzka","addr:housenumber":"10"}],
+["n5275318961",51.272203,15.931942,{"name":"Akademia Smaku","amenity":"restaurant"}],
+["n6786295942",51.272137,15.933867,{"name":"Piccolo Mondo","amenity":"restaurant","cuisine":"italian","opening_hours":"Mo-Fr 11:00-22:00; Sa 12:00-23:00; Su 13:00-22:00","phone":"+48 76 819 74 17","website":"https://www.piccolomondo.com.pl/","addr:street":"Rynek","addr:housenumber":"3b","outdoor_seating":"yes"}],
+["n6788786054",51.271629,15.932168,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"Rynek","addr:housenumber":"17"}],
+["n7578130279",51.271713,15.94681,{"name":"Record Pub","amenity":"pub","addr:street":"Legnicka","addr:housenumber":"58","outdoor_seating":"yes"}],
+["n7592938207",51.273921,15.942602,{"name":"Jubilatka","amenity":"restaurant","addr:street":"Legnicka","addr:housenumber":"69"}],
+["w1212718680",51.273005,15.936431,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Legnicka","addr:housenumber":"8"}]
+]

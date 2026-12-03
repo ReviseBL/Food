@@ -1,0 +1,8 @@
+[
+["a1755381554",52.460854,19.621995,{"name":"Żabka","brand":"Żabka","operator":"Żabka","shop":"convenience","addr:street":"Warszawska","addr:housenumber":"23"}],
+["a582799128",52.482707,19.640629,{"name":"Hotel i restauracja Rusałka","amenity":"restaurant","phone":"+48 24 384 18 00","website":"https://rusalkaplock.pl/","addr:street":"Płocka","addr:housenumber":"14"}],
+["n11223318070",52.498985,19.649988,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID09747-plock-ul-kutnowska-28-lok-u-1/","addr:street":"Kutnowska","addr:housenumber":"28"}],
+["n12187705060",52.465752,19.608675,{"name":"Sahara","amenity":"restaurant","cuisine":"pizza;italian;regional","opening_hours":"Mo-Sa 10:00-22:00; Su 12:00-22:00","phone":"+48 572 555 077","addr:street":"Gostynińska","addr:housenumber":"2a","outdoor_seating":"yes"}],
+["w291399564",52.482707,19.640629,{"name":"Hotel i restauracja Rusałka","amenity":"restaurant","phone":"+48 24 384 18 00","website":"https://rusalkaplock.pl/","addr:street":"Płocka","addr:housenumber":"14"}],
+["w877690777",52.460854,19.621995,{"name":"Żabka","brand":"Żabka","operator":"Żabka","shop":"convenience","addr:street":"Warszawska","addr:housenumber":"23"}]
+]

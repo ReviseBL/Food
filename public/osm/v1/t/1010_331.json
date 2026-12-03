@@ -1,0 +1,14 @@
+[
+["a551116470",50.544446,16.553207,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","addr:street":"Kłodzka","addr:housenumber":"12a"}],
+["a653779936",50.514917,16.577013,{"name":"Bistro Kwadrat","amenity":"restaurant","opening_hours":"Mo-Th 10:00-20:00; Fr 10:00-21:00; Sa 12:00-21:15","addr:housenumber":"98c","addr:place":"Bożków"}],
+["n12049273607",50.546363,16.552178,{"name":"Bar Mleczny Biało Czerwony","amenity":"restaurant","opening_hours":"Mo-Fr 09:30-17:00; Sa-Su off","phone":"+48788713020","addr:street":"Eugeniusza Kwiatkowskiego","addr:housenumber":"5"}],
+["n13358000001",50.544438,16.554195,{"name":"Domowe Jedzenie","amenity":"restaurant","opening_hours":"Mo-Fr 10:00-17:00; Sa 10:00-15:00","phone":"+48666677711"}],
+["n13358000201",50.546592,16.552545,{"name":"Cukiernia Ratajczak","amenity":"cafe","addr:street":"Osiedle XXX-lecia","addr:housenumber":"23d"}],
+["n14098475511",50.544412,16.554444,{"name":"Caffe e Basta","amenity":"cafe"}],
+["n14098479213",50.540102,16.56121,{"name":"Sportowa","amenity":"restaurant","phone":"+48 74 872 62 12"}],
+["n1514448143",50.54218,16.560104,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00"}],
+["n1514448507",50.544715,16.554448,{"name":"Życie Made In Polska","shop":"alcohol"}],
+["n1870309031",50.539149,16.562345,{"name":"Restauracja Nova Renoma","amenity":"restaurant","phone":"+48 74 872 97 55","website":"http://www.nowarenoma.pl","addr:street":"Kłodzka","addr:housenumber":"22"}],
+["w275558235",50.544446,16.553207,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","addr:street":"Kłodzka","addr:housenumber":"12a"}],
+["w326889968",50.514917,16.577013,{"name":"Bistro Kwadrat","amenity":"restaurant","opening_hours":"Mo-Th 10:00-20:00; Fr 10:00-21:00; Sa 12:00-21:15","addr:housenumber":"98c","addr:place":"Bożków"}]
+]

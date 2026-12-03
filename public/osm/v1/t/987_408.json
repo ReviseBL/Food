@@ -1,0 +1,17 @@
+[
+["a1010724386",49.399166,20.412988,{"name":"Tawerna Przystań Tu","amenity":"fast_food","phone":"+48 884 867 377"}],
+["n12083271880",49.392887,20.409545,{"name":"Ogrudek","amenity":"restaurant","contact:phone":"+421 907 477 412"}],
+["n1500654446",49.398132,20.412899,{"name":"Biały Domek","amenity":"restaurant","opening_hours":"11:00-24:00","addr:street":"Trzech Koron","addr:housenumber":"32"}],
+["n1502700073",49.399236,20.416147,{"name":"Bufet Cyprián","amenity":"fast_food","shop":"gift","cuisine":"burger"}],
+["n1502700074",49.393573,20.410856,{"name":"Espresso Tulip","amenity":"cafe","addr:housenumber":"35","addr:place":"Červený Kláštor"}],
+["n1502700075",49.394825,20.413063,{"name":"Jolla","amenity":"restaurant","cuisine":"pizza"}],
+["n1502700078",49.393947,20.411613,{"name":"U Jakuba","amenity":"restaurant","cuisine":"regional"}],
+["n1503535224",49.391137,20.405092,{"name":"Bar u \"Omka\"","amenity":"pub"}],
+["n1503535225",49.391789,20.405964,{"name":"Goralská reštaurácia","amenity":"restaurant","cuisine":"regional"}],
+["n1506036509",49.398754,20.41335,{"name":"Dunajec","amenity":"restaurant","cuisine":"pizza","opening_hours":"10:00-22:00"}],
+["n1506036513",49.399515,20.412232,{"name":"Flisak","amenity":"restaurant"}],
+["n2972073542",49.399047,20.416128,{"name":"Krčma Pod lipami","amenity":"pub","cuisine":"regional","opening_hours":"Mo-Su 09:00-17:00","outdoor_seating":"yes"}],
+["n4177739291",49.395226,20.409842,{"name":"Kiosk u Kowola","amenity":"cafe"}],
+["n846323298",49.395984,20.414292,{"name":"Chyža Pltníkov","amenity":"restaurant"}],
+["w505362193",49.399166,20.412988,{"name":"Tawerna Przystań Tu","amenity":"fast_food","phone":"+48 884 867 377"}]
+]

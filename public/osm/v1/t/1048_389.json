@@ -1,0 +1,18 @@
+[
+["a1187829582",52.41421,19.458019,{"name":"Flapper","amenity":"restaurant","addr:street":"Kutnowska","addr:housenumber":"74"}],
+["a1956308106",52.426168,19.461725,{"name":"Restauracja \"Bajka\"","amenity":"restaurant","addr:street":"Tadeusza Kościuszki","addr:housenumber":"19"}],
+["a2999809018",52.424168,19.462982,{"name":"Zapiek-ANKA","amenity":"fast_food","cuisine":"burger","addr:street":"Legionów Polskich","addr:housenumber":"6B"}],
+["a751223208",52.42836,19.467945,{"name":"Bar \"Duet\"","amenity":"restaurant","addr:street":"Armii Krajowej","addr:housenumber":"5"}],
+["a753018140",52.427625,19.460582,{"name":"Bar orientalny \"Erebuni\"","amenity":"fast_food","addr:street":"3 Maja","addr:housenumber":"5"}],
+["n10951532091",52.428976,19.4647,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00"}],
+["n10951599589",52.429975,19.462326,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 11:00-20:00","website":"https://www.zabka.pl/znajdz-sklep/ID04418-gostynin-jana-pawla-ii-2e/"}],
+["n11464011936",52.428578,19.462008,{"name":"Kuźnia Smaków","amenity":"restaurant","phone":"+48666899777","website":"https://www.facebook.com/profile.php?id=100076140596518"}],
+["n12770602028",52.428345,19.461325,{"name":"Arena","amenity":"restaurant"}],
+["n6631505708",52.429184,19.464787,{"name":"Domino","amenity":"restaurant","cuisine":"regional;kebab;chicken;fish_and_chips","opening_hours":"Mo-Th 12:00-22:00, Fr-Sa 12:00-02:00","phone":"+48 882 509 201","addr:street":"Floriańska","addr:housenumber":"21"}],
+["n8740423817",52.423145,19.462881,{"name":"Zapiekanki Mariana","amenity":"fast_food"}],
+["w1499904509",52.424168,19.462982,{"name":"Zapiek-ANKA","amenity":"fast_food","cuisine":"burger","addr:street":"Legionów Polskich","addr:housenumber":"6B"}],
+["w375611604",52.42836,19.467945,{"name":"Bar \"Duet\"","amenity":"restaurant","addr:street":"Armii Krajowej","addr:housenumber":"5"}],
+["w376509070",52.427625,19.460582,{"name":"Bar orientalny \"Erebuni\"","amenity":"fast_food","addr:street":"3 Maja","addr:housenumber":"5"}],
+["w593914791",52.41421,19.458019,{"name":"Flapper","amenity":"restaurant","addr:street":"Kutnowska","addr:housenumber":"74"}],
+["w978154053",52.426168,19.461725,{"name":"Restauracja \"Bajka\"","amenity":"restaurant","addr:street":"Tadeusza Kościuszki","addr:housenumber":"19"}]
+]

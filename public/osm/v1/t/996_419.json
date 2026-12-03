@@ -1,0 +1,8 @@
+[
+["a514066464",49.838276,20.95909,{"name":"Bagger Bar","amenity":"fast_food","addr:street":"Generała Władysława Sikorskiego","addr:housenumber":"2B"}],
+["n13086802701",49.809964,20.968209,{"name":"Filiżanka Café","amenity":"cafe"}],
+["n13242972269",49.838067,20.961022,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Jana Pawła II","addr:housenumber":"1"}],
+["n13290504341",49.834266,20.95913,{"name":"Al.Capone","shop":"alcohol","addr:street":"Krynicka","addr:housenumber":"28"}],
+["n4315165552",49.833479,20.959365,{"name":"Restauracja Pasja","amenity":"restaurant","cuisine":"burger;pizza;polish","phone":"+48 535 536 945","website":"https://www.restropasja.pl/","addr:street":"Krynicka","addr:housenumber":"45"}],
+["w257033232",49.838276,20.95909,{"name":"Bagger Bar","amenity":"fast_food","addr:street":"Generała Władysława Sikorskiego","addr:housenumber":"2B"}]
+]

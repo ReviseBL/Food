@@ -1,0 +1,11 @@
+[
+["a1408542286",50.074155,18.662475,{"name":"Bar Taurus","amenity":"fast_food"}],
+["a431051236",50.066127,18.656281,{"name":"Żabka","operator":"Żabka","shop":"convenience","addr:street":"Rybnicka","addr:housenumber":"214"}],
+["n12773074282",50.074997,18.66465,{"name":"Wild Bean Cafe","brand":"Wild Bean Cafe","amenity":"cafe","cuisine":"coffee_shop"}],
+["n1839216556",50.078142,18.670727,{"name":"Borowik","amenity":"bar"}],
+["n3190334120",50.068959,18.650244,{"name":"Restauracja Hetman","amenity":"restaurant","opening_hours":"Mo-Sa 11:30-24:00;Sa 00:00-01:00;Su 00:00-02:00;Su 09:00-24:00","phone":"+48324340173","website":"http://www.restauracjahetman.pl/","addr:street":"Rybnicka","addr:housenumber":"244"}],
+["n4004946611",50.055725,18.677804,{"name":"Żabka","brand":"Żabka","operator":"Żabka Polska sp. z o.o.","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","website":"http://zabka.pl/","contact:website":"http://zabka.pl/","addr:street":"Rybnicka","addr:housenumber":"85"}],
+["n6612764928",50.074454,18.66246,{"name":"Subway","brand":"Subway","amenity":"fast_food","cuisine":"sandwich","phone":"+48 519 075 859","website":"http://subway.pl/"}],
+["w215525618",50.066127,18.656281,{"name":"Żabka","operator":"Żabka","shop":"convenience","addr:street":"Rybnicka","addr:housenumber":"214"}],
+["w704271143",50.074155,18.662475,{"name":"Bar Taurus","amenity":"fast_food"}]
+]

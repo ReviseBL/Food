@@ -1,0 +1,9 @@
+[
+["a544038696",51.274149,15.792766,{"name":"Bar Pod Kogutem","amenity":"restaurant"}],
+["a806223810",51.274026,15.78721,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 07:00-01:00","addr:housenumber":"1B","addr:place":"Okmiany","outdoor_seating":"yes"}],
+["a806223892",51.273376,15.785263,{"name":"Grill-Raj na rusztach","amenity":"restaurant","cuisine":"barbecue","opening_hours":"24/7","phone":"+48 790 474 028","addr:place":"Okmiany 1D"}],
+["n5929049086",51.268111,15.751497,{"name":"Bar Mobilek","amenity":"restaurant","outdoor_seating":"yes"}],
+["w272019348",51.274149,15.792766,{"name":"Bar Pod Kogutem","amenity":"restaurant"}],
+["w403111905",51.274026,15.78721,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 07:00-01:00","addr:housenumber":"1B","addr:place":"Okmiany","outdoor_seating":"yes"}],
+["w403111946",51.273376,15.785263,{"name":"Grill-Raj na rusztach","amenity":"restaurant","cuisine":"barbecue","opening_hours":"24/7","phone":"+48 790 474 028","addr:place":"Okmiany 1D"}]
+]

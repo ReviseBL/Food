@@ -1,0 +1,20 @@
+[
+["a1370611310",51.699329,17.436081,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/wielkopolskie/krotoszyn/krotoszyn-ul-benicka-11a","addr:street":"Benicka","addr:housenumber":"11A"}],
+["a1919100184",51.691708,17.449605,{"name":"Restauracja Iskra","amenity":"restaurant"}],
+["n10903381454",51.695641,17.4377,{"name":"Bila Krotoszyn","amenity":"bar","opening_hours":"Mo-Su 17:00-23:00","addr:street":"Rynek","addr:housenumber":"1R","brewery":"yes"}],
+["n14005072990",51.699923,17.43708,{"name":"The Slow","amenity":"restaurant"}],
+["n14005255380",51.695824,17.438412,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n14005255384",51.69509,17.438504,{"name":"By The Way","amenity":"cafe"}],
+["n1900064652",51.698766,17.428895,{"name":"Pizzeria PapaPizza","amenity":"fast_food"}],
+["n2349048854",51.676321,17.411763,{"name":"Zajazd pod Szyszkami","amenity":"restaurant","cuisine":"regional","opening_hours":"10:00-22:00","phone":"+48 62 722 7000","website":"http://www.podszyszkami.pl"}],
+["n5354243036",51.695518,17.435876,{"name":"La Rosa","amenity":"restaurant","addr:street":"Rynek","addr:housenumber":"2"}],
+["n6016653427",51.696145,17.437617,{"name":"u Bielawnego","amenity":"restaurant","addr:street":"Rynek","addr:housenumber":"15"}],
+["n6016653429",51.696081,17.435635,{"name":"Kamienica Caffe","amenity":"cafe","addr:street":"Rynkowa","addr:housenumber":"1"}],
+["n6016653430",51.695228,17.436842,{"name":"Ministerstwo Kotleta","amenity":"restaurant","opening_hours":"Mo-Su 11:00-18:00","addr:street":"Rynek","addr:housenumber":"31"}],
+["n6016653432",51.694894,17.435592,{"name":"Capri","amenity":"restaurant","addr:street":"Piastowska","addr:housenumber":"28"}],
+["n6016653437",51.695224,17.438593,{"name":"Loft","amenity":"restaurant","addr:street":"Farna","addr:housenumber":"1"}],
+["n6016653446",51.697827,17.434723,{"name":"Czak Cafe","amenity":"cafe","addr:street":"Słodowa","addr:housenumber":"13"}],
+["n8890977979",51.670329,17.428097,{"name":"Noclegi i Restauracja Leśniczówka","amenity":"restaurant","phone":"+48 62 725 76 60","mobile":"+48 691 830 555","website":"https://restauracjalesniczowka.pl/"}],
+["w685305655",51.699329,17.436081,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/wielkopolskie/krotoszyn/krotoszyn-ul-benicka-11a","addr:street":"Benicka","addr:housenumber":"11A"}],
+["w959550092",51.691708,17.449605,{"name":"Restauracja Iskra","amenity":"restaurant"}]
+]

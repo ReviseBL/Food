@@ -1,0 +1,22 @@
+[
+["a751102648",53.801494,21.566172,{"name":"Smażalnia","amenity":"food_court"}],
+["n11236875823",53.838936,21.550025,{"name":"Restart & Bar - Sun Port","amenity":"restaurant"}],
+["n11478583704",53.809698,21.568438,{"name":"Dj Macu Burger","amenity":"fast_food","cuisine":"burger","addr:street":"Jana Henryka Dąbrowskiego","addr:housenumber":"18"}],
+["n13983300175",53.800794,21.572278,{"name":"Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n13983300183",53.801361,21.571629,{"name":"Bella Italia 2.0","amenity":"restaurant","cuisine":"pizza","diet:vegan":"limited","diet:vegetarian":"yes"}],
+["n13985564200",53.802376,21.562393,{"name":"Słoneczny Port","amenity":"restaurant","opening_hours":"Mo-Su 09:00-22:00","outdoor_seating":"yes"}],
+["n13985749211",53.802045,21.573699,{"name":"Peter's Pub & Restaurant","amenity":"restaurant","cuisine":"pizza","diet:vegan":"no","diet:vegetarian":"no"}],
+["n1649250156",53.800697,21.571154,{"name":"Przystań","amenity":"restaurant","cuisine":"international","outdoor_seating":"yes"}],
+["n2399245007",53.801748,21.573947,{"name":"JoValiMarAnt","amenity":"restaurant","outdoor_seating":"yes"}],
+["n2557706737",53.800982,21.572195,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID02591-mikolajki-pl-wolnosci-14-3ua-i-3a/"}],
+["n3623121095",53.800408,21.571104,{"name":"Sielawa","amenity":"restaurant","cuisine":"international","opening_hours":"Mo-Th 08:00-20:00; Fr-Su 08:00-22:00","website":"https://www.facebook.com/restauracjasielawa","addr:street":"Plac Wolności","addr:housenumber":"13"}],
+["n4293860368",53.801947,21.573669,{"name":"Bella Italia","amenity":"restaurant","cuisine":"italian","website":"http://bella-mikolajki.pl/","addr:street":"Plac Handlowy","addr:housenumber":"11","diet:vegan":"yes","diet:vegetarian":"yes"}],
+["n5123502922",53.800648,21.571907,{"name":"Kuchnie Świata","amenity":"restaurant","cuisine":"international","opening_hours":"Su-Fr 11:00-22:00; Sa 11:00-23:00","addr:street":"Plac Wolności","addr:housenumber":"11","outdoor_seating":"yes"}],
+["n5909732379",53.800532,21.572154,{"name":"Gospoda Rybacka","amenity":"restaurant","cuisine":"polish;regional","addr:street":"Plac Wolności","addr:housenumber":"10","outdoor_seating":"yes"}],
+["n6702887619",53.802095,21.574128,{"name":"spizarnia","amenity":"restaurant","opening_hours":"Mo-Su 12:00-21:00","phone":"+48874215218","website":"https://www.spizarnia.mazury.pl/","addr:street":"Plac Handlowy","addr:housenumber":"14"}],
+["n8983945188",53.801261,21.572014,{"name":"Pizzeria Margarita","amenity":"restaurant","cuisine":"pizza"}],
+["n8995877805",53.801733,21.573134,{"name":"Bar Mleczny","amenity":"restaurant","cuisine":"dumplings","diet:vegetarian":"yes"}],
+["n9013834839",53.800231,21.572579,{"name":"Ristorante Italiano","amenity":"restaurant","cuisine":"italian","outdoor_seating":"yes"}],
+["n9013936917",53.801211,21.572365,{"name":"Dwa wiosła","amenity":"cafe","cuisine":"ice_cream"}],
+["w375551324",53.801494,21.566172,{"name":"Smażalnia","amenity":"food_court"}]
+]

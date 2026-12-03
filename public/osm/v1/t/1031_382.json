@@ -1,0 +1,14 @@
+[
+["a2282651796",51.591605,19.148475,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 07:00-00:00","phone":"+48 571 609 933","website":"https://mcdonalds.pl/restauracje/lodzkie/lask/lask-ul-warszawska-81","addr:street":"Warszawska","addr:housenumber":"81"}],
+["a577590158",51.587841,19.140069,{"name":"Retro Cafe","amenity":"restaurant","addr:street":"Polna","addr:housenumber":"21"}],
+["a577593324",51.588725,19.142109,{"name":"Wenecja","amenity":"restaurant","cuisine":"pizza","addr:street":"9 Maja","addr:housenumber":"45"}],
+["a898050732",51.594663,19.133078,{"name":"Hurtownia Alkoholi Marcus","shop":"alcohol","phone":"+48 43 676 28 10","mobile":"+48 609 469 400","website":"https://www.pphumarkus.pl/","addr:street":"Objazdowa","addr:housenumber":"1D"}],
+["n11818523794",51.587784,19.143889,{"name":"Pierożkowa Kraina","amenity":"restaurant","cuisine":"polish","phone":"+48 519 102 895","addr:street":"Aleja Niepodległości","addr:housenumber":"2"}],
+["n12959888540",51.591846,19.143811,{"name":"Bafra Kebab","brand":"Bafra Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n13418787659",51.587745,19.133473,{"name":"Duży Ben","brand":"Duży Ben","shop":"alcohol"}],
+["n14293541924",51.588545,19.143211,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["w1141325898",51.591605,19.148475,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 07:00-00:00","phone":"+48 571 609 933","website":"https://mcdonalds.pl/restauracje/lodzkie/lask/lask-ul-warszawska-81","addr:street":"Warszawska","addr:housenumber":"81"}],
+["w288795079",51.587841,19.140069,{"name":"Retro Cafe","amenity":"restaurant","addr:street":"Polna","addr:housenumber":"21"}],
+["w288796662",51.588725,19.142109,{"name":"Wenecja","amenity":"restaurant","cuisine":"pizza","addr:street":"9 Maja","addr:housenumber":"45"}],
+["w449025366",51.594663,19.133078,{"name":"Hurtownia Alkoholi Marcus","shop":"alcohol","phone":"+48 43 676 28 10","mobile":"+48 609 469 400","website":"https://www.pphumarkus.pl/","addr:street":"Objazdowa","addr:housenumber":"1D"}]
+]

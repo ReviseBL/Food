@@ -1,0 +1,14 @@
+[
+["a1076596320",52.251395,17.084571,{"name":"Nestor","amenity":"restaurant","addr:street":"Poznańska","addr:housenumber":"34"}],
+["a1236721760",52.298022,17.050763,{"name":"Zajazd Non-Stop","amenity":"restaurant"}],
+["a2472499530",52.251664,17.07675,{"name":"Okładka Bistro","amenity":"cafe"}],
+["a260662486",52.252708,17.076227,{"name":"Spiżarnia Kórnicka","amenity":"restaurant","opening_hours":"Mo-Sa 13; 00-22:00; Su 12:00-19:00","phone":"+48 61 897 27 00;+48 510 290 718","website":"http://hoteldaglezja.pl/restauracja/","addr:street":"Stanisława Woźniaka","addr:housenumber":"7"}],
+["a746359842",52.255339,17.07611,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/wielkopolskie/kornik/kornik-poznanska-85","addr:street":"Poznańska","addr:housenumber":"85"}],
+["n11160526322",52.299124,17.091459,{"name":"MammaPizza","amenity":"restaurant","cuisine":"pizza","phone":"+48 798 487 574","website":"https://www.facebook.com/profile.php?id=100094943956625","addr:street":"Poznańska"}],
+["n9315668440",52.297684,17.065359,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID0A556-robakowo-ul-nowina-34/","addr:street":"Nowina","addr:housenumber":"34"}],
+["w1236249765",52.251664,17.07675,{"name":"Okładka Bistro","amenity":"cafe"}],
+["w130331243",52.252708,17.076227,{"name":"Spiżarnia Kórnicka","amenity":"restaurant","opening_hours":"Mo-Sa 13; 00-22:00; Su 12:00-19:00","phone":"+48 61 897 27 00;+48 510 290 718","website":"http://hoteldaglezja.pl/restauracja/","addr:street":"Stanisława Woźniaka","addr:housenumber":"7"}],
+["w373179921",52.255339,17.07611,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/wielkopolskie/kornik/kornik-poznanska-85","addr:street":"Poznańska","addr:housenumber":"85"}],
+["w538298160",52.251395,17.084571,{"name":"Nestor","amenity":"restaurant","addr:street":"Poznańska","addr:housenumber":"34"}],
+["w618360880",52.298022,17.050763,{"name":"Zajazd Non-Stop","amenity":"restaurant"}]
+]

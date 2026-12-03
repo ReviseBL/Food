@@ -1,0 +1,20 @@
+[
+["a584585390",54.158371,15.39826,{"name":"Bar Delfin","amenity":"restaurant","cuisine":"polish","opening_hours":"12:00-18:00","addr:street":"Ogrodowa","addr:housenumber":"3","outdoor_seating":"yes"}],
+["n11164551788",54.155912,15.37048,{"name":"Sand Bistro","amenity":"cafe","opening_hours":"Tu-Su 10:00-22:00","phone":"+48 669 707 808","outdoor_seating":"yes"}],
+["n11569349069",54.157884,15.39332,{"name":"Pobite Gary","amenity":"restaurant","cuisine":"cake;coffee_shop;fish_and_chips;grill;italian;italian_pizza;pasta","opening_hours":"Mo-Su 11:00-21:30","access":"customers"}],
+["n13033881421",54.15827,15.394602,{"name":"Smażalnia Ryb","amenity":"restaurant","cuisine":"seafood","opening_hours":"Mo-Su 13:00-21:00"}],
+["n13369063338",54.158888,15.397372,{"name":"Berlin Doner & Grill","amenity":"fast_food","outdoor_seating":"yes"}],
+["n13509565215",54.154699,15.370983,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"May-Sep Mo-Sa 06:00-23:00"}],
+["n1801538047",54.158044,15.393832,{"name":"Tawerna Buczkowski","amenity":"restaurant","cuisine":"seafood","opening_hours":"Mo-Su 11:00-21:00"}],
+["n2450882524",54.159039,15.39816,{"name":"Żabka","shop":"convenience","opening_hours":"06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID04340-dzwirzyno-wyzwolenia-6a/","access":"customers"}],
+["n2968778869",54.158964,15.397799,{"name":"Jungla Cafe","amenity":"cafe","cuisine":"italian","phone":"+48 785 572 703","outdoor_seating":"yes","microbrewery":"yes"}],
+["n3518879098",54.158952,15.398476,{"name":"Pizza & Kebab","amenity":"fast_food","outdoor_seating":"yes"}],
+["n3518879294",54.156736,15.391414,{"name":"Ryba","amenity":"biergarten"}],
+["n3518879296",54.156464,15.391644,{"name":"U Lecha","amenity":"biergarten"}],
+["n3518879297",54.156347,15.391875,{"name":"Portowa","amenity":"restaurant","cuisine":"fish_and_chips","opening_hours":"Mo-Su 11:00-22:00","outdoor_seating":"yes","microbrewery":"yes"}],
+["n4313910036",54.158138,15.394234,{"name":"Mesa","amenity":"restaurant","opening_hours":"12:00-19:00; Fr,Sa 12:00-20:00","phone":"+48 513 503 203","website":"https://mesa.pl/","addr:street":"Wyzwolenia","addr:housenumber":"4j","access":"customers","outdoor_seating":"yes","microbrewery":"yes"}],
+["n7807702556",54.156518,15.39172,{"name":"U Lecha","amenity":"restaurant","cuisine":"fish_and_chips","phone":"+48 504 757 061","outdoor_seating":"yes"}],
+["n7807702557",54.156589,15.391553,{"name":"Rybakówka","amenity":"restaurant","cuisine":"fish_and_chips","outdoor_seating":"yes","microbrewery":"yes"}],
+["n7807702558",54.156821,15.391361,{"name":"Zatoka Smaków","amenity":"restaurant","cuisine":"fish_and_chips","outdoor_seating":"yes"}],
+["w292292695",54.158371,15.39826,{"name":"Bar Delfin","amenity":"restaurant","cuisine":"polish","opening_hours":"12:00-18:00","addr:street":"Ogrodowa","addr:housenumber":"3","outdoor_seating":"yes"}]
+]

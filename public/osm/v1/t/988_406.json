@@ -1,0 +1,19 @@
+[
+["a1011841768",49.42004,20.320855,{"name":"Lolly Polly","amenity":"cafe"}],
+["a653789868",49.421708,20.317963,{"name":"Karczma Hajduk","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 09:00-19:00","phone":"+48 18 26 29 507;+48 509 353 162","website":"https://karczmahajduk.pl/","addr:street":"Zamkowa","addr:housenumber":"2A"}],
+["n11025865129",49.409511,20.30151,{"name":"Caffe Latte Pub","amenity":"pub","addr:street":"3 Maja","addr:housenumber":"44"}],
+["n1905066398",49.436543,20.310457,{"name":"Przystań Harnaś","amenity":"fast_food","outdoor_seating":"yes"}],
+["n1944849942",49.40535,20.333605,{"name":"Restauracja \"Dwór\"","amenity":"restaurant"}],
+["n4323443316",49.444166,20.302847,{"name":"Tawerna kapitańska","amenity":"restaurant","cuisine":"regional","addr:street":"Przedszkolaków","addr:housenumber":"3"}],
+["n4438159024",49.419579,20.320696,{"name":"Turbinka Cafe","amenity":"cafe"}],
+["n5018609122",49.42136,20.317515,{"name":"Restauracja by Marco","amenity":"restaurant","addr:street":"Zamkowa","addr:housenumber":"3"}],
+["n5018609123",49.421501,20.317601,{"name":"Pizzeria Czardasz","amenity":"fast_food","cuisine":"ice_cream;pizza;cake","outdoor_seating":"yes"}],
+["n5018609153",49.437235,20.32606,{"name":"Przystanek Gastronomiczny","amenity":"fast_food","cuisine":"ice_cream;kebab"}],
+["n5018609169",49.436136,20.328231,{"name":"Pizzeria Alibi","amenity":"pub","cuisine":"pizza;kebab","opening_hours":"Mo-Su 14:00-23:00","contact:phone":"+48 787 476 066","website":"https://pizzeriaalibi.pl/","outdoor_seating":"yes"}],
+["n5018609188",49.438106,20.331956,{"name":"Zajazd Pod Smrekami","amenity":"restaurant","cuisine":"regional","website":"http://podsmrekami.pieniny.net"}],
+["n5994749424",49.417589,20.31801,{"name":"Zadyma","amenity":"restaurant"}],
+["n725312430",49.437248,20.32751,{"name":"Karczma Zamkowa","amenity":"pub","cuisine":"regional","contact:phone":"+48 508 087 058"}],
+["n9420223723",49.423387,20.312781,{"name":"Trzy Zorze","amenity":"restaurant","opening_hours":"Mo-Th 12:00-20:00; Fr-Su 11:00-21:00","contact:mobile":"+48 508456785","contact:website":"https://niedzicazamek.eu/trzy-zorze/"}],
+["w326894934",49.421708,20.317963,{"name":"Karczma Hajduk","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 09:00-19:00","phone":"+48 18 26 29 507;+48 509 353 162","website":"https://karczmahajduk.pl/","addr:street":"Zamkowa","addr:housenumber":"2A"}],
+["w505920884",49.42004,20.320855,{"name":"Lolly Polly","amenity":"cafe"}]
+]

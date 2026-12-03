@@ -1,0 +1,16 @@
+[
+["a520633440",53.645102,22.45467,{"name":"Piecuch Retro","amenity":"restaurant","opening_hours":"Mo-Th 10:00-22:00; Fr-Sa 10:00-23:00; Su 11:00-22:00","phone":"+48862724000","website":"https://www.facebook.com/PiecuchRetro/","addr:street":"Wojska Polskiego","addr:housenumber":"23C"}],
+["a521816538",53.641797,22.46038,{"name":"Pizzeria 4 You","amenity":"restaurant","cuisine":"pizza;burger;kebab","addr:street":"Wojska Polskiego","addr:housenumber":"50A","outdoor_seating":"yes"}],
+["n2524858401",53.638474,22.468636,{"name":"Da Grasso","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th 11:00-22:00; Fr-Sa 11:00-23:00; Su 11:00-22:00","phone":"+48504915147","website":"https://www.dagrasso.pl/grajewo/kontakt","addr:street":"Wojska Polskiego","addr:housenumber":"72/17"}],
+["n2524858546",53.643609,22.455911,{"name":"Bar Cezar","amenity":"restaurant"}],
+["n2554542276",53.647304,22.452013,{"name":"Speranza","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Fr 10:00-22:30; Sa-Su 11:00-23:00","phone":"+48695532558","website":"http://speranzagrajewo.pl/","addr:street":"Jana Kilińskiego","addr:housenumber":"12"}],
+["n2659224395",53.644474,22.455946,{"name":"Barbados","amenity":"fast_food"}],
+["n2661878873",53.645197,22.462866,{"name":"Piwnica","amenity":"pub"}],
+["n2669508206",53.64077,22.463739,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0B254-grajewo-os-poludnie-26a-lok-7/"}],
+["n7161335999",53.646615,22.455047,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","phone":"+48618563700","website":"https://www.zabka.pl/znajdz-sklep/ID06524-grajewo-ul-wojska-polskiego-6/","addr:street":"Wojska Polskiego","addr:housenumber":"6"}],
+["n7161336088",53.64154,22.461028,{"name":"Alkohole Świata","shop":"alcohol","addr:street":"Wojska Polskiego","addr:housenumber":"52/4"}],
+["n7178159707",53.646172,22.453855,{"name":"Good Food","amenity":"restaurant","opening_hours":"Mo-Fr 11:00-17:00","website":"https://restauracja-good-food.business.site/","addr:street":"Józefa Piłsudskiego","addr:housenumber":"8"}],
+["n7807293922",53.640211,22.46617,{"name":"Bar Bingo","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Fr 11:00-17:00; Sa-Su off","phone":"+48669157976","website":"https://bingo-grajewo.pl/","addr:street":"9 Pułku Strzelców Konnych","addr:housenumber":"1"}],
+["w260316720",53.645102,22.45467,{"name":"Piecuch Retro","amenity":"restaurant","opening_hours":"Mo-Th 10:00-22:00; Fr-Sa 10:00-23:00; Su 11:00-22:00","phone":"+48862724000","website":"https://www.facebook.com/PiecuchRetro/","addr:street":"Wojska Polskiego","addr:housenumber":"23C"}],
+["w260908269",53.641797,22.46038,{"name":"Pizzeria 4 You","amenity":"restaurant","cuisine":"pizza;burger;kebab","addr:street":"Wojska Polskiego","addr:housenumber":"50A","outdoor_seating":"yes"}]
+]

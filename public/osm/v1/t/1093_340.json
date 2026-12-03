@@ -1,0 +1,21 @@
+[
+["a2067630752",54.661591,17.046784,{"name":"Bistro","amenity":"fast_food"}],
+["a357115254",54.663583,17.04996,{"name":"Wczasowa","amenity":"restaurant","cuisine":"pizza;burger","opening_hours":"09:00-22:00","addr:street":"Wczasowa","addr:housenumber":"1F"}],
+["a726784052",54.666136,17.048482,{"name":"Smażalnia ryb Akwarium","amenity":"fast_food","opening_hours":"Mo-Su 12:00-22:00","addr:street":"Nadmorska","addr:housenumber":"50"}],
+["a726785204",54.665107,17.04945,{"name":"U Marynarza","amenity":"fast_food","opening_hours":"Mar-Oct: Mo-Su,PH 08:00-18:00","outdoor_seating":"yes"}],
+["n11942853575",54.663302,17.049416,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Apr-Oct: Mo-Sa 08:00-18:00","website":"https://www.zabka.pl/znajdz-sklep/ID07323-rowy-ul-wczasowa-1/"}],
+["n11942853576",54.666544,17.049525,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID06230-rowy-ul-plazowa-8/"}],
+["n1888904638",54.664992,17.049989,{"name":"Bar Kaszubka","amenity":"restaurant","cuisine":"polish;regional","website":"http://www.kaszubka.pl/","addr:street":"Słoneczna","addr:housenumber":"9"}],
+["n2272499987",54.666021,17.049433,{"name":"U Juliusza","amenity":"fast_food","cuisine":"fish_and_chips","opening_hours":"Mo-Su 11:00-19:00","addr:street":"Nadmorska","addr:housenumber":"48","outdoor_seating":"yes"}],
+["n3002360222",54.666387,17.04936,{"name":"Truskawka","amenity":"cafe","cuisine":"ice_cream"}],
+["n3006900462",54.666458,17.049558,{"name":"Albatros","amenity":"fast_food","cuisine":"pizza;polish;regional"}],
+["n3006900463",54.666619,17.049414,{"name":"Pełny Brzuch","amenity":"fast_food","addr:street":"Plażowa","addr:housenumber":"10"}],
+["n3006900464",54.666796,17.049219,{"name":"Plażowa","amenity":"fast_food"}],
+["n3022041083",54.666693,17.0493,{"name":"Piast","amenity":"cafe","outdoor_seating":"yes"}],
+["n3690505871",54.666656,17.049354,{"name":"Da Vinci","amenity":"fast_food","cuisine":"pizza","outdoor_seating":"yes"}],
+["n3693399791",54.666745,17.048956,{"name":"Tościarnia","amenity":"fast_food"}],
+["w1033815376",54.661591,17.046784,{"name":"Bistro","amenity":"fast_food"}],
+["w178557627",54.663583,17.04996,{"name":"Wczasowa","amenity":"restaurant","cuisine":"pizza;burger","opening_hours":"09:00-22:00","addr:street":"Wczasowa","addr:housenumber":"1F"}],
+["w363392026",54.666136,17.048482,{"name":"Smażalnia ryb Akwarium","amenity":"fast_food","opening_hours":"Mo-Su 12:00-22:00","addr:street":"Nadmorska","addr:housenumber":"50"}],
+["w363392602",54.665107,17.04945,{"name":"U Marynarza","amenity":"fast_food","opening_hours":"Mar-Oct: Mo-Su,PH 08:00-18:00","outdoor_seating":"yes"}]
+]

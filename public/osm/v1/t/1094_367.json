@@ -1,0 +1,8 @@
+[
+["a382785816",54.718077,18.392712,{"name":"McDonald's","brand":"McDonald's","operator":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 08:00-23:00","phone":"+48 513 120 343","website":"https://mcdonalds.pl/restauracje/pomorskie/puck/puck-ul-10-lutego-45","addr:street":"10 Lutego","addr:housenumber":"45"}],
+["n13852848701",54.717675,18.391228,{"name":"Ideolo Pizza","amenity":"restaurant","cuisine":"pizza","opening_hours":"Su-Th 12:00-21:30; Fr-Sa 12:00-22:30","phone":"+48 577 300 177","website":"https://ideolo-pizza.pl","addr:street":"Żarnowiecka","addr:housenumber":"1"}],
+["n2673988912",54.710767,18.39329,{"name":"Beka ( Po Kuchennych Rewolucjach Magdy Gessler )","amenity":"restaurant","phone":"+48 58 673 22 22","website":"https://www.restauracjabeka.pl/"}],
+["n5425462231",54.71765,18.390898,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Żarnowiecka","addr:housenumber":"1"}],
+["n5890591272",54.718764,18.392412,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","addr:street":"10 Lutego","addr:housenumber":"52"}],
+["w191392908",54.718077,18.392712,{"name":"McDonald's","brand":"McDonald's","operator":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 08:00-23:00","phone":"+48 513 120 343","website":"https://mcdonalds.pl/restauracje/pomorskie/puck/puck-ul-10-lutego-45","addr:street":"10 Lutego","addr:housenumber":"45"}]
+]

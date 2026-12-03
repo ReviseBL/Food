@@ -1,0 +1,13 @@
+[
+["n10727477952",51.164909,16.589458,{"name":"Say sushi","amenity":"restaurant","cuisine":"sushi","opening_hours":"Mo-Th 12:00-20:00; Fr-Sa 12:00-22:00; Su 12:00-20:00","phone":"+48 739 988 559","website":"https://saysushi.pl/","addr:street":"Legnicka","addr:housenumber":"12"}],
+["n11745841984",51.165947,16.596309,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00"}],
+["n12476626049",51.163898,16.593141,{"name":"Nogor Kebab","amenity":"fast_food","cuisine":"kebab","phone":"+48 731 550 165"}],
+["n12476626050",51.163605,16.594121,{"name":"Duży Ben","brand":"Duży Ben","shop":"alcohol"}],
+["n12896321701",51.166967,16.586319,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00","addr:street":"Malczycka","addr:housenumber":"7"}],
+["n13013773004",51.1637,16.585411,{"name":"Kurczak w 7 smakach","amenity":"restaurant"}],
+["n13013868501",51.163627,16.599812,{"name":"Restauracja Średzka Korona","amenity":"restaurant","cuisine":"polish","addr:street":"Wrocławska","addr:housenumber":"11B"}],
+["n5300706919",51.163359,16.592952,{"name":"Hashtag Burger","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo off; Tu-Th 13:00-22:00; Fr 13:00-22:30; Sa 14:00-22:30; Su 14:00-22:00","phone":"+48724504403","addr:street":"Świdnicka","addr:housenumber":"8"}],
+["n6440649985",51.163704,16.593727,{"name":"Żabka","brand":"Żabka","amenity":"cafe","shop":"convenience","website":"https://www.zabka.pl/"}],
+["n6440652033",51.163007,16.596648,{"name":"Lola","amenity":"cafe"}],
+["n8550549937",51.163262,16.596464,{"name":"Pizza&Bar","amenity":"fast_food","opening_hours":"Mo-Th 10:30-21:00; Fr-Sa 10:30-23:00; Su 13:00-21:00","phone":"+48 534 888 838","website":"https://pizza-quattro.pl/"}]
+]

@@ -1,0 +1,15 @@
+[
+["a430464544",53.757427,19.200914,{"name":"Dom Smaku","amenity":"restaurant"}],
+["a430464996",53.756325,19.206267,{"name":"Wielki Kebab 8","amenity":"fast_food","cuisine":"kebab","addr:street":"Ignacego Daszyńskiego","addr:housenumber":"15"}],
+["a430465062",53.756408,19.204749,{"name":"Ranczo","amenity":"restaurant","cuisine":"pizza","addr:street":"Ignacego Daszyńskiego","addr:housenumber":"1B"}],
+["a709016982",53.755643,19.203963,{"name":"Pod Listkiem","amenity":"restaurant","addr:street":"Warszawska","addr:housenumber":"18"}],
+["a723701682",53.754175,19.209865,{"name":"U Chmiela","shop":"alcohol","addr:street":"Władysława Jagiełły","addr:housenumber":"20A"}],
+["a732866138",53.754537,19.208788,{"name":"BAR BISTRO","amenity":"restaurant","addr:street":"Władysława Jagiełły","addr:housenumber":"16B"}],
+["n12899785124",53.755063,19.207422,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0E175-prabuty-ul-wladyslawa-jagielly-10c/"}],
+["w215232272",53.757427,19.200914,{"name":"Dom Smaku","amenity":"restaurant"}],
+["w215232498",53.756325,19.206267,{"name":"Wielki Kebab 8","amenity":"fast_food","cuisine":"kebab","addr:street":"Ignacego Daszyńskiego","addr:housenumber":"15"}],
+["w215232531",53.756408,19.204749,{"name":"Ranczo","amenity":"restaurant","cuisine":"pizza","addr:street":"Ignacego Daszyńskiego","addr:housenumber":"1B"}],
+["w354508491",53.755643,19.203963,{"name":"Pod Listkiem","amenity":"restaurant","addr:street":"Warszawska","addr:housenumber":"18"}],
+["w361850841",53.754175,19.209865,{"name":"U Chmiela","shop":"alcohol","addr:street":"Władysława Jagiełły","addr:housenumber":"20A"}],
+["w366433069",53.754537,19.208788,{"name":"BAR BISTRO","amenity":"restaurant","addr:street":"Władysława Jagiełły","addr:housenumber":"16B"}]
+]

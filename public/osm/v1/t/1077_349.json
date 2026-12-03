@@ -1,0 +1,10 @@
+[
+["a1005452354",53.860716,17.499914,{"name":"Restauracja Wagant","amenity":"restaurant","addr:street":"Mestwina","addr:housenumber":"7"}],
+["n11945844666",53.860209,17.499547,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00"}],
+["n12134113562",53.85911,17.498787,{"name":"Don Pablo","amenity":"fast_food"}],
+["n1859711998",53.859583,17.497048,{"name":"Restauracja Swornegace","amenity":"restaurant","opening_hours":"Mo-Su 11:00-20:00"}],
+["n3658114520",53.85739,17.493782,{"name":"Restauracja Jeziorna","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 10:00-20:00","phone":"+48694113939","addr:street":"Jeziorna","addr:housenumber":"1"}],
+["n6710918184",53.858891,17.495314,{"name":"Restauracja Leśna","amenity":"restaurant"}],
+["n7761603025",53.860316,17.499306,{"name":"Przystanek Burger","amenity":"fast_food","cuisine":"burger"}],
+["w502726177",53.860716,17.499914,{"name":"Restauracja Wagant","amenity":"restaurant","addr:street":"Mestwina","addr:housenumber":"7"}]
+]

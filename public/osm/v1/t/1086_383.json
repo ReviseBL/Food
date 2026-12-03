@@ -1,0 +1,9 @@
+[
+["a2381738656",54.332797,19.175185,{"name":"Na Morskiej","amenity":"restaurant","addr:street":"Morska","addr:housenumber":"2A"}],
+["n2959875481",54.326221,19.174701,{"name":"Alga","amenity":"restaurant"}],
+["n3658887955",54.327161,19.178534,{"name":"Smażalnia Za Zakrętem","amenity":"fast_food"}],
+["n5561171372",54.332669,19.176309,{"name":"Sztutozzeria","amenity":"restaurant","cuisine":"pizza","opening_hours":"12:00-22:00","phone":"+48 721 392 958","website":"https://www.sztutozzeria.pl/","diet:vegetarian":"yes","outdoor_seating":"yes"}],
+["n6681602245",54.332091,19.17119,{"name":"Bar \"Łosoś\"","amenity":"fast_food","cuisine":"fish_and_chips;polish","addr:street":"Obozowa","addr:housenumber":"9B"}],
+["n6681602246",54.32864,19.178478,{"name":"Naturalne Lody Rzemieślnicze","amenity":"cafe","addr:street":"Zalewowa","addr:housenumber":"5A","outdoor_seating":"yes"}],
+["w1190869328",54.332797,19.175185,{"name":"Na Morskiej","amenity":"restaurant","addr:street":"Morska","addr:housenumber":"2A"}]
+]

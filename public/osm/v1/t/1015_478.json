@@ -1,0 +1,7 @@
+[
+["a1726547002",50.792187,23.901067,{"name":"Browar Sulewski","craft":"brewery","addr:street":"Kolejowa","addr:housenumber":"53"}],
+["a491669066",50.797584,23.904212,{"name":"Staropolska","amenity":"restaurant","website":"http://www.staropolska.hrubieszow.info","addr:street":"Kolejowa","addr:housenumber":"8b"}],
+["n9754563243",50.798466,23.903548,{"name":"Gniecki","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Fr 09:00-24:00; Sa 11:00-24:00; Su 13:00-23:00","phone":"+48 84 696 59 04","website":"https://gniecki.com/"}],
+["w245834533",50.797584,23.904212,{"name":"Staropolska","amenity":"restaurant","website":"http://www.staropolska.hrubieszow.info","addr:street":"Kolejowa","addr:housenumber":"8b"}],
+["w863273501",50.792187,23.901067,{"name":"Browar Sulewski","craft":"brewery","addr:street":"Kolejowa","addr:housenumber":"53"}]
+]

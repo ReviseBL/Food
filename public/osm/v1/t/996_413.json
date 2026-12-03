@@ -1,0 +1,5 @@
+[
+["n13089031501",49.834962,20.67906,{"name":"Trzy Zupy Bistro&Food","amenity":"restaurant","cuisine":"sandwich;coffee_shop;ice_cream;soup;polish;salad;dessert;zapiekanki;piwo","opening_hours":"Mo-Su 08:00-20:00","phone":"+48790467900","addr:street":"Basztowa","addr:housenumber":"17","diet:vegan":"yes","diet:vegetarian":"yes","outdoor_seating":"yes"}],
+["n3754863084",49.812748,20.680404,{"name":"Bar Taurus","amenity":"fast_food"}],
+["n4051971815",49.810999,20.674739,{"name":"Pod sosną","amenity":"restaurant","phone":"+48 601 224 725","addr:street":"Kolonia","addr:housenumber":"2","outdoor_seating":"yes"}]
+]

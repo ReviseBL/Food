@@ -1,0 +1,15 @@
+[
+["a634538898",54.832641,18.29849,{"name":"Bar Morski","amenity":"bar","addr:street":"Królewska","addr:housenumber":"7"}],
+["a672696984",54.832276,18.297927,{"name":"Pizzeria Dominium","amenity":"restaurant"}],
+["a672696988",54.832964,18.298202,{"name":"Restauracja Hawana","amenity":"restaurant"}],
+["a672771542",54.833489,18.298403,{"name":"Papaj Resort","amenity":"restaurant","addr:street":"Kaszubska","addr:housenumber":"2"}],
+["a712592370",54.834117,18.299106,{"name":"Promenada","amenity":"restaurant","cuisine":"fish;italian;pizza;polish","opening_hours":"Mo-Su 12:00-21:00; Fr,Sa 12:00-22:00"}],
+["n13056023189",54.834094,18.298686,{"name":"Wędzarnia Przypiecek","amenity":"restaurant","cuisine":"fish_and_chips","opening_hours":"07:00-22:00"}],
+["n13645086901",54.833269,18.298801,{"name":"Kredens","amenity":"restaurant","cuisine":"fish;italian_pizza;polish","addr:street":"Królewska","addr:housenumber":"2"}],
+["n14102976463",54.834579,18.299147,{"name":"Restauracja „Na klifie”","amenity":"restaurant","mobile":"+48 726 688 512"}],
+["w317269449",54.832641,18.29849,{"name":"Bar Morski","amenity":"bar","addr:street":"Królewska","addr:housenumber":"7"}],
+["w336348492",54.832276,18.297927,{"name":"Pizzeria Dominium","amenity":"restaurant"}],
+["w336348494",54.832964,18.298202,{"name":"Restauracja Hawana","amenity":"restaurant"}],
+["w336385771",54.833489,18.298403,{"name":"Papaj Resort","amenity":"restaurant","addr:street":"Kaszubska","addr:housenumber":"2"}],
+["w356296185",54.834117,18.299106,{"name":"Promenada","amenity":"restaurant","cuisine":"fish;italian;pizza;polish","opening_hours":"Mo-Su 12:00-21:00; Fr,Sa 12:00-22:00"}]
+]

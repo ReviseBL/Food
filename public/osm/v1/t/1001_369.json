@@ -1,0 +1,11 @@
+[
+["a1667625452",50.061078,18.466251,{"name":"foodstop.pl","amenity":"fast_food","cuisine":"burger;american;kebab;hot_dog;ice_cream","website":"https://www.foodstop.pl/","addr:street":"Sportowa","addr:housenumber":"138"}],
+["a1667752888",50.0582,18.456819,{"name":"Arkadia","amenity":"food_court","addr:street":"Wiosenna","addr:housenumber":"14","outdoor_seating":"yes"}],
+["a545588674",50.053267,18.462064,{"name":"Feniks","amenity":"restaurant","phone":"+48 32 425 96 65; +48 695 888 470","addr:street":"Rydułtowska","addr:housenumber":"27"}],
+["n10837488921",50.059613,18.492711,{"name":"Bistro z Ikrą","amenity":"restaurant","cuisine":"regional","addr:street":"Barbary","addr:housenumber":"22a"}],
+["n13268668325",50.059258,18.489426,{"name":"Yummy","amenity":"fast_food","cuisine":"burger","opening_hours":"12:00-22:00","phone":"+48 537 776 907","website":"https://yummy-3.upmenusite.com/","addr:street":"Generała Władysława Andersa","addr:housenumber":"7","diet:vegan":"yes"}],
+["n7330954385",50.080854,18.479255,{"name":"Leśna Ostoja","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Su 07:00-22:00","phone":"+48 32 425 91 01","website":"https://lesnaostoja.pl/"}],
+["w272794337",50.053267,18.462064,{"name":"Feniks","amenity":"restaurant","phone":"+48 32 425 96 65; +48 695 888 470","addr:street":"Rydułtowska","addr:housenumber":"27"}],
+["w833812726",50.061078,18.466251,{"name":"foodstop.pl","amenity":"fast_food","cuisine":"burger;american;kebab;hot_dog;ice_cream","website":"https://www.foodstop.pl/","addr:street":"Sportowa","addr:housenumber":"138"}],
+["w833876444",50.0582,18.456819,{"name":"Arkadia","amenity":"food_court","addr:street":"Wiosenna","addr:housenumber":"14","outdoor_seating":"yes"}]
+]

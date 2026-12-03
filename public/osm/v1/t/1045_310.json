@@ -1,0 +1,23 @@
+[
+["a1820965396",52.260715,15.523777,{"name":"RESET","amenity":"nightclub"}],
+["a2238465038",52.261455,15.532663,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 07:00-00:00","website":"https://mcdonalds.pl/restauracje/lubuskie/swiebodzin/swiebodzin-ul-wojska-polskiego-43","addr:street":"Wojska Polskiego","addr:housenumber":"43"}],
+["a460190058",52.253519,15.517429,{"name":"KARO","shop":"alcohol"}],
+["a636430220",52.253438,15.517329,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID03014-swiebodzin-os-widok-23e-5/","addr:street":"Osiedle Widok","addr:housenumber":"23E/5"}],
+["n10084174487",52.250199,15.532575,{"name":"Słodki Klimat","amenity":"cafe","opening_hours":"Mo-Fr 07:00-20:00; Sa,Su 10:00-20:00","addr:street":"Plac Jana Pawła II","addr:housenumber":"23"}],
+["n10084174489",52.250942,15.530865,{"name":"Esencja","shop":"alcohol","addr:street":"Wałowa","addr:housenumber":"4"}],
+["n13428706589",52.250263,15.532773,{"name":"Bistro Miseczka","amenity":"restaurant","opening_hours":"Mo-Su 12:00-20:00"}],
+["n13432062256",52.250332,15.53294,{"name":"Miyagi Sushi & Thai","amenity":"restaurant","cuisine":"asian"}],
+["n1400004052",52.250403,15.534176,{"name":"U Toma","amenity":"restaurant","cuisine":"local","addr:street":"Wiejska","addr:housenumber":"1"}],
+["n1400026080",52.250353,15.533406,{"name":"Sofa Pub","amenity":"pub"}],
+["n1400030379",52.250358,15.532166,{"name":"Pizzeria Duet","amenity":"restaurant","cuisine":"pizza;kebab","contact:phone":"+48 68 382 82 10","contact:website":"http://www.pizzeriaduet.pl/","addr:street":"1 Maja","addr:housenumber":"5"}],
+["n1436506277",52.261412,15.533859,{"name":"Tho-Man","amenity":"fast_food","cuisine":"thai","phone":"+48 68 4756700","addr:street":"Wojska Polskiego","addr:housenumber":"10"}],
+["n2484705059",52.250406,15.533152,{"name":"L'angolo Italiano","amenity":"restaurant","cuisine":"italian","opening_hours":"Su-Th 10:00-21:30; Fr-Sa 10:00-22:30","mobile":"+48 792 253 060","contact:website":"http://www.marianoitaliano.com/","addr:street":"Plac Jana Pawła II","addr:housenumber":"15a"}],
+["n3116395997",52.250086,15.532307,{"name":"Mimoza","amenity":"restaurant"}],
+["n3116395998",52.250165,15.532327,{"name":"Mimoza","amenity":"cafe"}],
+["n4893791722",52.25358,15.531417,{"name":"bar u krychy","amenity":"fast_food","cuisine":"polish;fish_and_chips;cake;hotdog;sandwich;coffee_shop;kebab"}],
+["n6404939490",52.250043,15.534822,{"name":"Caruso","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Fr 11:00-22:00; Sa 12:00-22:00; Su 13:00-22:00","phone":"+48 68 38 254 09","addr:street":"Plac Browarniany","addr:housenumber":"3"}],
+["w1119232519",52.261455,15.532663,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 07:00-00:00","website":"https://mcdonalds.pl/restauracje/lubuskie/swiebodzin/swiebodzin-ul-wojska-polskiego-43","addr:street":"Wojska Polskiego","addr:housenumber":"43"}],
+["w230095029",52.253519,15.517429,{"name":"KARO","shop":"alcohol"}],
+["w318215110",52.253438,15.517329,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID03014-swiebodzin-os-widok-23e-5/","addr:street":"Osiedle Widok","addr:housenumber":"23E/5"}],
+["w910482698",52.260715,15.523777,{"name":"RESET","amenity":"nightclub"}]
+]

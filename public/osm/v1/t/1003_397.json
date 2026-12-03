@@ -1,0 +1,13 @@
+[
+["a1533114546",50.178017,19.87982,{"name":"Winnica Słońce i Wiatr","operator":"Winnica Słońce i Wiatr","craft":"winery","phone":"+48 668668621","website":"https://www.slonceiwiatr.pl/","addr:street":"Świńczów","addr:housenumber":"69"}],
+["a645865816",50.152026,19.884977,{"name":"Zajazd Polesie","amenity":"restaurant","cuisine":"international","opening_hours":"Mo-Su 10:00-21:00","website":"http://zajazd-polesie.eu/","addr:street":"Młyńska","addr:housenumber":"29"}],
+["a647299758",50.171975,19.897795,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Krakowska","addr:housenumber":"37"}],
+["n11053461306",50.155739,19.864563,{"name":"Pod Bażantami","amenity":"restaurant","cuisine":"polish"}],
+["n12119023534",50.16248,19.885202,{"name":"Piekorzki Pierogarnia","amenity":"fast_food"}],
+["n4196885625",50.157355,19.895595,{"name":"Żabka","shop":"convenience"}],
+["n5303549624",50.157376,19.894995,{"name":"Pizzeria Santorini","amenity":"restaurant","cuisine":"italian_pizza","opening_hours":"Mo-Fr 12:00-21:45, Sa-Su 13:00-21:45","phone":"+48 12 265 55 55","addr:street":"Krakowska","addr:housenumber":"39"}],
+["n9921445796",50.175702,19.896068,{"name":"Restauracja Ducka","amenity":"restaurant","opening_hours":"Mo-Su 11:00-21:00","website":"https://www.facebook.com/restauracjaducka/","addr:street":"Krakowska","addr:housenumber":"40"}],
+["w322932908",50.152026,19.884977,{"name":"Zajazd Polesie","amenity":"restaurant","cuisine":"international","opening_hours":"Mo-Su 10:00-21:00","website":"http://zajazd-polesie.eu/","addr:street":"Młyńska","addr:housenumber":"29"}],
+["w323649879",50.171975,19.897795,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Krakowska","addr:housenumber":"37"}],
+["w766557273",50.178017,19.87982,{"name":"Winnica Słońce i Wiatr","operator":"Winnica Słońce i Wiatr","craft":"winery","phone":"+48 668668621","website":"https://www.slonceiwiatr.pl/","addr:street":"Świńczów","addr:housenumber":"69"}]
+]

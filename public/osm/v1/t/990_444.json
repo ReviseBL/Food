@@ -1,0 +1,13 @@
+[
+["a2678118338",49.536473,22.224842,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","website":"https://kfc.pl","addr:street":"Lipińskiego","outdoor_seating":"yes"}],
+["a672556976",49.540562,22.220691,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Lipińskiego","addr:housenumber":"178"}],
+["n10225688335",49.540231,22.213729,{"name":"Wiki Restobar","operator":"Hotel Wiki Sanok","amenity":"restaurant","opening_hours":"Mo-Th 15:00-23:00; Fr,Sa 13:00-24:00; Su 13:00-22:00","phone":"+48 500 701746","website":"https://wikirestobar.pl/"}],
+["n10578937393",49.52352,22.24777,{"name":"Winiarnia JAROSZ","craft":"winery","opening_hours":"Mo-Su 11:00-18:00","phone":"+48 601162723","website":"https://www.winajarosz.pl/","addr:street":"Wolności","addr:housenumber":"99"}],
+["n12422648057",49.547632,22.217249,{"name":"Bafra Kebab","brand":"Bafra Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n1416479779",49.535003,22.224698,{"name":"Bar","amenity":"restaurant"}],
+["n14402450651",49.536196,22.219823,{"name":"Kurczak z rożna","amenity":"fast_food","cuisine":"chicken"}],
+["n2714715604",49.527176,22.241854,{"name":"Chata Starych Znajomych","amenity":"restaurant","cuisine":"regional","phone":"+48 134930370","mobile":"+48 609088665","website":"https://www.chatastarychznajomych.pl/","addr:street":"Zahutyń","addr:housenumber":"281"}],
+["n8504863917",49.548961,22.21128,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"Robotnicza","addr:housenumber":"11"}],
+["w1339059169",49.536473,22.224842,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","website":"https://kfc.pl","addr:street":"Lipińskiego","outdoor_seating":"yes"}],
+["w336278488",49.540562,22.220691,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Lipińskiego","addr:housenumber":"178"}]
+]

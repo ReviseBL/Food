@@ -1,0 +1,21 @@
+[
+["n1074232966",51.542952,14.727277,{"name":"ilt Confine","amenity":"restaurant","cuisine":"italian","phone":"+49 176 62347414","website":"https://www.zur-grenze.de","addr:street":"Clara-Zetkin-Straße","addr:housenumber":"29","outdoor_seating":"yes"}],
+["n1074233049",51.542672,14.726641,{"name":"King Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n1074233168",51.546653,14.719951,{"name":"Kaffee König","amenity":"cafe","phone":"+49 35771 60326","website":"http://www.kaffeekoenig.de","addr:street":"Kirchstraße","addr:housenumber":"73"}],
+["n10980908137",51.535774,14.742743,{"name":"Pfannkuchenhaus","amenity":"cafe","outdoor_seating":"yes"}],
+["n1771663197",51.548995,14.711159,{"name":"Böckelbart mein Getränkerevier","operator":"Getränkevertrieb Neißeland GmbH","shop":"beverages","opening_hours":"Mo-Fr 09:00-18:00, Sa 08:00-13:00; PH off","contact:phone":"+49 35771 68910","website":"https://www.getraenkevertrieb-neisseland.de/Getraenkemaerkte.html","addr:street":"Gablenzer Straße","addr:housenumber":"12"}],
+["n262310516",51.544557,14.722208,{"name":"Muskauer Hof","amenity":"biergarten","opening_hours":"Mar-Oct: Th-Sa 17:00-21:00+; Mar-Oct: Su 11:30-14:00"}],
+["n270306746",51.54623,14.724751,{"name":"Café Vorwerg","amenity":"cafe","cuisine":"coffee_shop","phone":"+49 35771 64488","website":"https://cafe-vorwerg-badmuskau.de/","addr:street":"Bauhof","addr:housenumber":"14","outdoor_seating":"yes"}],
+["n2771910691",51.538542,14.737387,{"name":"Pizzeria Miro","amenity":"restaurant","cuisine":"pizza"}],
+["n2857654988",51.536927,14.739549,{"name":"Bar Dana","amenity":"fast_food","cuisine":"regional","website":"https://www.dana-leknica.noclegiw.pl"}],
+["n3802039457",51.547604,14.722861,{"name":"Schloßcafé","amenity":"cafe","addr:street":"Schloßstraße","addr:housenumber":"2","outdoor_seating":"yes"}],
+["n3918859867",51.540752,14.730792,{"name":"Kompot & Café","amenity":"restaurant","addr:street":"Graniczna"}],
+["n4407041490",51.543046,14.726261,{"name":"Schloss Schänke","amenity":"restaurant","opening_hours":"Fr-We 11:00-18:00+","outdoor_seating":"yes"}],
+["n4471634191",51.541826,14.729868,{"name":"Café O'la","amenity":"cafe","opening_hours":"Mo-Fr 08:00-18:00; Sa-Su 08:00-19:00","website":"https://www.facebook.com/p/Caf%C3%A9-Ola-100057460358973/"}],
+["n484830801",51.548675,14.718523,{"name":"Getränkeservice Leißner","shop":"beverages"}],
+["n6614454068",51.543012,14.727053,{"name":"maxim","amenity":"cafe","outdoor_seating":"yes"}],
+["n9963591494",51.535664,14.741574,{"name":"caffe moya","amenity":"cafe","addr:street":"Tadeusza Kościuszki","addr:housenumber":"19"}],
+["n9963658082",51.541553,14.729941,{"name":"Kava Pub Manhattan","amenity":"fast_food"}],
+["n9964366359",51.542314,14.726237,{"name":"Thang Long Asia Imbiss","amenity":"fast_food","cuisine":"asian;kebab","phone":"+49 1520 5824462"}],
+["n9964402686",51.542554,14.726498,{"name":"Euro Bistro","amenity":"restaurant"}]
+]

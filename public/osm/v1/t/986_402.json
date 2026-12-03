@@ -1,0 +1,12 @@
+[
+["a695036088",49.305544,20.114368,{"name":"Głodówka Bigosówka","amenity":"restaurant","opening_hours":"10:00-22:00","phone":"+48 18 207 76 92","website":"https://www.glodowka-bigosowka.pl/"}],
+["a695144352",49.339417,20.10149,{"name":"Schronisko Bukowina","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 12:00-22:00","phone":"+48 732 124 111","website":"https://restauracja.schroniskobukowina.pl/","addr:street":"Tadeusza Kościuszki","addr:housenumber":"94"}],
+["a695144828",49.340597,20.102683,{"name":"Karczma Giewont","amenity":"restaurant"}],
+["n13983271600",49.339881,20.138507,{"name":"Pizzeria Margo","amenity":"restaurant","cuisine":"pizza;burger;polish","phone":"+48 667 484 991","website":"https://www.facebook.com/profile.php?id=100069168882679","addr:street":"Jurgów","addr:housenumber":"194"}],
+["n2499991151",49.317912,20.104532,{"name":"Karczma Widokowa","amenity":"restaurant","opening_hours":"Mo-Fr 12:00-18:00; Sa,Su 12:00-20:00","phone":"+48513022551","website":"https://www.szymkowka.pl/","addr:street":"Szymkówka","addr:housenumber":"1"}],
+["n3949928632",49.305522,20.114376,{"name":"Bigosówka PSTRĄG","amenity":"restaurant","cuisine":"fish;polish","opening_hours":"Th-Mo 11:00-22:00; Tu-We 11:00-21:00","phone":"+48 18 207 76 92","website":"https://www.glodowka-bigosowka.pl/","outdoor_seating":"no"}],
+["n7107978957",49.326529,20.104646,{"name":"Karczma Wanta","amenity":"restaurant","cuisine":"regional","addr:street":"Leśna","addr:housenumber":"24"}],
+["w347518044",49.305544,20.114368,{"name":"Głodówka Bigosówka","amenity":"restaurant","opening_hours":"10:00-22:00","phone":"+48 18 207 76 92","website":"https://www.glodowka-bigosowka.pl/"}],
+["w347572176",49.339417,20.10149,{"name":"Schronisko Bukowina","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 12:00-22:00","phone":"+48 732 124 111","website":"https://restauracja.schroniskobukowina.pl/","addr:street":"Tadeusza Kościuszki","addr:housenumber":"94"}],
+["w347572414",49.340597,20.102683,{"name":"Karczma Giewont","amenity":"restaurant"}]
+]

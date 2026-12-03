@@ -1,0 +1,6 @@
+[
+["a2519631856",53.986421,15.43609,{"name":"KFC","brand":"KFC","operator":"AmRest Sp. z o.o.","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 08:00-22:00","website":"https://kfc.pl/","addr:housenumber":"2b","addr:place":"Kinowo","outdoor_seating":"yes"}],
+["a2519631858",53.988358,15.433858,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 08:00-22:00","website":"https://kfc.pl/","addr:housenumber":"17b","addr:place":"Jarkowo","outdoor_seating":"yes"}],
+["w1259815928",53.986421,15.43609,{"name":"KFC","brand":"KFC","operator":"AmRest Sp. z o.o.","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 08:00-22:00","website":"https://kfc.pl/","addr:housenumber":"2b","addr:place":"Kinowo","outdoor_seating":"yes"}],
+["w1259815929",53.988358,15.433858,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 08:00-22:00","website":"https://kfc.pl/","addr:housenumber":"17b","addr:place":"Jarkowo","outdoor_seating":"yes"}]
+]

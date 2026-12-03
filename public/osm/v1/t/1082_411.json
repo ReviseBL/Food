@@ -1,0 +1,16 @@
+[
+["a2834982918",54.114604,20.568994,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo,Tu,We,Fr,Sa,Su 07:00-24:00;Th 07:00-23:00","phone":"+48 694 473 173","website":"https://mcdonalds.pl/restauracje/warminsko-mazurskie/lidzbark-warminski/lidzbark-warminski-ul-karola-kurpinskiego-2","addr:street":"Karola Kurpińskiego","addr:housenumber":"2"}],
+["a682046782",54.134748,20.590988,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0A141-lidzbark-warminski-ul-sloneczna-29/","addr:street":"Słoneczna","addr:housenumber":"29B"}],
+["n10157876862",54.12618,20.578698,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 11:00-20:00"}],
+["n1343796496",54.126886,20.581103,{"name":"Restauracja Starówka","amenity":"restaurant","cuisine":"international","website":"https://restauracja-starowka.pl/en/home/","addr:street":"Hoża","addr:housenumber":"39"}],
+["n1349327897",54.12815,20.580852,{"name":"Gospoda Gościniec Myśliwski","amenity":"restaurant","cuisine":"regional","website":"http://www.organizacjawesel.go3.pl/gospoda.html","addr:street":"Spółdzielców","addr:housenumber":"2b"}],
+["n13951563401",54.127234,20.568631,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 11:00-20:00","addr:street":"Księcia Józefa Poniatowskiego","addr:housenumber":"18"}],
+["n3090624726",54.126783,20.576218,{"name":"smak","amenity":"restaurant"}],
+["n3090624728",54.131878,20.58325,{"name":"Pizza Venezia","amenity":"restaurant","cuisine":"pizza","phone":"+48 89 767 33 33"}],
+["n3090624729",54.12422,20.578151,{"name":"Pizza Bar","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo,We-Su 12:00-21:00","phone":"+48897670306","website":"https://facebook.com/PIZZA-BAR-1696796203880325/"}],
+["n4127865671",54.126882,20.574554,{"name":"Camera Cafe","amenity":"restaurant","cuisine":"pizza","addr:street":"Wysokiej Bramy","addr:housenumber":"27"}],
+["n4723949889",54.126153,20.581172,{"name":"Piwnica","amenity":"pub"}],
+["n5583046370",54.126002,20.578541,{"name":"Chilli's Kebab","amenity":"fast_food"}],
+["w1417491459",54.114604,20.568994,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo,Tu,We,Fr,Sa,Su 07:00-24:00;Th 07:00-23:00","phone":"+48 694 473 173","website":"https://mcdonalds.pl/restauracje/warminsko-mazurskie/lidzbark-warminski/lidzbark-warminski-ul-karola-kurpinskiego-2","addr:street":"Karola Kurpińskiego","addr:housenumber":"2"}],
+["w341023391",54.134748,20.590988,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0A141-lidzbark-warminski-ul-sloneczna-29/","addr:street":"Słoneczna","addr:housenumber":"29B"}]
+]

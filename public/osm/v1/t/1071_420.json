@@ -1,0 +1,13 @@
+[
+["a1564371116",53.5605,21.004149,{"name":"Pałacyk","shop":"alcohol","addr:street":"Polska","addr:housenumber":"38D"}],
+["a312349230",53.559801,21.005936,{"name":"Gruby Benek","amenity":"fast_food","cuisine":"pizza","opening_hours":"Mo-Th 11:00-23:00, Fr-Sa 11:00-01:00; Sa 11:00-23:00","phone":"+48 89 627 15 55","website":"https://www.grubybenek.pl/restauracja/gruby-benek-szczytno","addr:street":"Polska","addr:housenumber":"42E","outdoor_seating":"yes"}],
+["n11677612242",53.561781,21.000312,{"name":"Jadłodajnia na rynku","amenity":"restaurant"}],
+["n11677612249",53.560961,21.001992,{"name":"Sake","amenity":"bar","addr:street":"Polska","addr:housenumber":"53"}],
+["n11677612303",53.561365,21.011473,{"name":"Alkohole Świata","shop":"alcohol","addr:street":"Józefa Piłsudskiego","addr:housenumber":"23"}],
+["n11677612309",53.565063,21.004085,{"name":"Great Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n11677612310",53.565161,21.00397,{"name":"Alkohole Świata","shop":"alcohol"}],
+["n1938249509",53.561451,21.014147,{"name":"Cela","amenity":"pub"}],
+["n3029574184",53.566505,21.000464,{"name":"Stołówka Mazurska","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Fr 10:30-17:00; Sa-Su 11:00-16:00","phone":"+48 512 492 076","website":"https://m.facebook.com/stolowka.mazurska/"}],
+["w156174615",53.559801,21.005936,{"name":"Gruby Benek","amenity":"fast_food","cuisine":"pizza","opening_hours":"Mo-Th 11:00-23:00, Fr-Sa 11:00-01:00; Sa 11:00-23:00","phone":"+48 89 627 15 55","website":"https://www.grubybenek.pl/restauracja/gruby-benek-szczytno","addr:street":"Polska","addr:housenumber":"42E","outdoor_seating":"yes"}],
+["w782185558",53.5605,21.004149,{"name":"Pałacyk","shop":"alcohol","addr:street":"Polska","addr:housenumber":"38D"}]
+]

@@ -1,0 +1,7 @@
+[
+["n12875296084",52.42735,14.533155,{"name":"Yilmaz Kebab","amenity":"fast_food"}],
+["n13050584901",52.426058,14.533014,{"name":"Wir für Lebus e.V.","amenity":"cafe","cuisine":"cake;coffee_shop;ice_cream","opening_hours":"We-Su 14:00-18:00","addr:street":"Frankfurter Straße","addr:housenumber":"43"}],
+["n4824784566",52.417211,14.529429,{"name":"Getränkeland","shop":"beverages","opening_hours":"Mo-Fr 08:00-18:30, Sa 08:00-13:00; PH,Su off","addr:street":"Gewerbepark Kirschallee","addr:housenumber":"2"}],
+["n759780457",52.429194,14.543064,{"name":"Trattoria Anglerheim","amenity":"restaurant","opening_hours":"Mo-Su 11:30-22:00","phone":"+49 33604 5691"}],
+["n759780466",52.424453,14.542233,{"name":"Oderblick","amenity":"restaurant","cuisine":"regional","opening_hours":"PH,Tu-Su 11:00-22:00","phone":"+49 33604 449449","website":"http://www.restaurant-oderblick.de","addr:street":"Kietzer Straße","addr:housenumber":"22","outdoor_seating":"yes"}]
+]

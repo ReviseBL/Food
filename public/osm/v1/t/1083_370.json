@@ -1,0 +1,10 @@
+[
+["a1583863400",54.191227,18.522714,{"name":"Gościniec dla przyjaciół","operator":"Hilary Gościniec dla Przyjaciół","amenity":"restaurant","cuisine":"regional","phone":"+48 58 682 83 81","website":"https://www.gosciniecdlaprzyjaciol.com.pl/","addr:street":"Gdańska","addr:housenumber":"1","outdoor_seating":"yes"}],
+["a638959566",54.171463,18.539185,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 08:00-21:00","website":"https://www.zabka.pl/znajdz-sklep/ID0D550-trabki-wielkie-ul-sportowa-17a/","addr:street":"Sportowa"}],
+["n10719382332",54.171274,18.536261,{"name":"Kafe Szpilka","amenity":"cafe","opening_hours":"Mo-Su 10:30-19:30","phone":"+48 606 303 890","website":"https://szpilkadecor.pl/","addr:street":"Kunegundy Pawłowskiej","addr:housenumber":"5A"}],
+["n13508488203",54.169025,18.540612,{"name":"Grill Bar Max","amenity":"fast_food","opening_hours":"Mo-Th 10:00-18:00; Fr, Sa 10:00-20:00","phone":"57520828","addr:street":"Gdańska"}],
+["n8887582339",54.171148,18.538391,{"name":"U Żany","amenity":"restaurant","opening_hours":"Tu-Th 11:00-20:00; Fr-Sa 11:00-21:00; Su 12:00-20:00","phone":"+48 58 691 46 21","website":"https://m.facebook.com/pages/category/Pizza-Place/Bistro-U-%C5%BBANY-100462965224245/","addr:street":"Gdańska","addr:housenumber":"10"}],
+["n8887582340",54.170949,18.538628,{"name":"Alko","shop":"alcohol","opening_hours":"Mo-We 09:00-21:00; Th09:00-22:00:Fr-Sa 08:00-22:00","addr:street":"Gdańska","addr:housenumber":"10"}],
+["w319479783",54.171463,18.539185,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 08:00-21:00","website":"https://www.zabka.pl/znajdz-sklep/ID0D550-trabki-wielkie-ul-sportowa-17a/","addr:street":"Sportowa"}],
+["w791931700",54.191227,18.522714,{"name":"Gościniec dla przyjaciół","operator":"Hilary Gościniec dla Przyjaciół","amenity":"restaurant","cuisine":"regional","phone":"+48 58 682 83 81","website":"https://www.gosciniecdlaprzyjaciol.com.pl/","addr:street":"Gdańska","addr:housenumber":"1","outdoor_seating":"yes"}]
+]

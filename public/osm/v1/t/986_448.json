@@ -1,0 +1,13 @@
+[
+["a2596274754",49.33688,22.435775,{"name":"Restauracja Wataha","amenity":"restaurant","cuisine":"pizza;polish"}],
+["a585165514",49.333385,22.416637,{"name":"Zajazd Kuźnia","amenity":"restaurant","addr:street":"Bieszczadzka","addr:housenumber":"9"}],
+["a586959216",49.337891,22.44124,{"name":"Ostatnia Deska Ratunku","amenity":"restaurant","addr:housenumber":"23","addr:place":"Zawóz"}],
+["n11217827431",49.307967,22.418288,{"name":"Bar Pod Gontami","amenity":"restaurant","cuisine":"chicken;crepe;pierogi","opening_hours":"Mo-Su 12:00-19:00","outdoor_seating":"yes"}],
+["n13065398001",49.329381,22.430785,{"name":"Bolo Bar","amenity":"restaurant","phone":"+48 509 619 803","addr:housenumber":"193"}],
+["n13311321524",49.334069,22.416718,{"name":"Dom nad rozlewiskiem","amenity":"restaurant","phone":"+48 601 233 234","addr:street":"Słoneczna","addr:housenumber":"1"}],
+["n4338821099",49.337021,22.443117,{"name":"Domowe Obiady","amenity":"restaurant"}],
+["n6547262885",49.334125,22.424979,{"name":"Złoty Pstrag","amenity":"restaurant"}],
+["w1298137377",49.33688,22.435775,{"name":"Restauracja Wataha","amenity":"restaurant","cuisine":"pizza;polish"}],
+["w292582757",49.333385,22.416637,{"name":"Zajazd Kuźnia","amenity":"restaurant","addr:street":"Bieszczadzka","addr:housenumber":"9"}],
+["w293479608",49.337891,22.44124,{"name":"Ostatnia Deska Ratunku","amenity":"restaurant","addr:housenumber":"23","addr:place":"Zawóz"}]
+]

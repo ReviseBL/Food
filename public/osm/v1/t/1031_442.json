@@ -1,0 +1,8 @@
+[
+["a718397490",51.557863,22.135386,{"name":"Kebab Center Baranów","operator":"Kebab Center","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Th 10:00-23:00; Fr-Sa 10:00-24:00; Su 10:30-23:00","phone":"+48575424700","website":"https://www.kebabcenter.com.pl/","addr:street":"Rynek","addr:housenumber":"14"}],
+["a718398200",51.55675,22.134848,{"name":"PUB 28","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th 12:00-22:00; Fr-Sa 12:00-24:00; Su 12:00-22:00","phone":"+48669322111","website":"https://www.pub28.pl","addr:street":"Długa","addr:housenumber":"28","outdoor_seating":"yes"}],
+["a718399116",51.556293,22.134715,{"name":"Dom Weselny BARANOVIA","amenity":"restaurant","opening_hours":"Mo-Su 09:00-20:00","phone":"+48600258804","website":"https://dom-weselny-baranovia.eatbu.com/","addr:street":"Długa","addr:housenumber":"19","outdoor_seating":"yes"}],
+["w359198745",51.557863,22.135386,{"name":"Kebab Center Baranów","operator":"Kebab Center","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Th 10:00-23:00; Fr-Sa 10:00-24:00; Su 10:30-23:00","phone":"+48575424700","website":"https://www.kebabcenter.com.pl/","addr:street":"Rynek","addr:housenumber":"14"}],
+["w359199100",51.55675,22.134848,{"name":"PUB 28","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th 12:00-22:00; Fr-Sa 12:00-24:00; Su 12:00-22:00","phone":"+48669322111","website":"https://www.pub28.pl","addr:street":"Długa","addr:housenumber":"28","outdoor_seating":"yes"}],
+["w359199558",51.556293,22.134715,{"name":"Dom Weselny BARANOVIA","amenity":"restaurant","opening_hours":"Mo-Su 09:00-20:00","phone":"+48600258804","website":"https://dom-weselny-baranovia.eatbu.com/","addr:street":"Długa","addr:housenumber":"19","outdoor_seating":"yes"}]
+]

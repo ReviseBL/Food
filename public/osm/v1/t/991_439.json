@@ -1,0 +1,7 @@
+[
+["a1092025414",49.585925,21.961766,{"name":"Ogródek restauracyjny","amenity":"food_court","addr:street":"Bieszczadzka","addr:housenumber":"35","outdoor_seating":"yes"}],
+["a804705644",49.586019,21.961931,{"name":"Kandefer","amenity":"restaurant","cuisine":"regional;pizza;burger;chicken;fish_and_chips;ice_cream","addr:street":"Bieszczadzka","addr:housenumber":"35","outdoor_seating":"yes"}],
+["n1992431177",49.587514,21.952556,{"name":"Pizza Vegas Pub","amenity":"restaurant","cuisine":"pizza","opening_hours":"24/7","phone":"+48 669 558 221","website":"https://www.pizzavegas.pl/","addr:street":"Podkarpacka","addr:housenumber":"2","outdoor_seating":"yes"}],
+["w402352822",49.586019,21.961931,{"name":"Kandefer","amenity":"restaurant","cuisine":"regional;pizza;burger;chicken;fish_and_chips;ice_cream","addr:street":"Bieszczadzka","addr:housenumber":"35","outdoor_seating":"yes"}],
+["w546012707",49.585925,21.961766,{"name":"Ogródek restauracyjny","amenity":"food_court","addr:street":"Bieszczadzka","addr:housenumber":"35","outdoor_seating":"yes"}]
+]

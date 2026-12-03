@@ -1,0 +1,13 @@
+[
+["a636401936",53.153767,23.120794,{"name":"Pablo's","amenity":"fast_food","cuisine":"kebab","addr:street":"Gajowa","addr:housenumber":"61B","outdoor_seating":"yes"}],
+["n10875861784",53.154056,23.121864,{"name":"Na Malinach","amenity":"restaurant","cuisine":"fast_food","addr:street":"Gajowa","addr:housenumber":"68A","outdoor_seating":"yes"}],
+["n11049152386",53.152992,23.121379,{"name":"Bar Hermes","operator":"PSS Społem Białystok","amenity":"fast_food","cuisine":"regional","opening_hours":"Mo-Sa 08:00-20:00, Su 10:00-18:00; PH off","phone":"+48 85 652 66 99","website":"https://bialostockagastronomia.pl/","addr:street":"Zagórna","addr:housenumber":"10"}],
+["n3097726950",53.152352,23.124727,{"name":"Foodie Friendly Resto","amenity":"restaurant","opening_hours":"Mo-Th 11:00-22:00; Fr 11:00-00:00; Sa 12:00-00:00; Su 12:00-22:00","phone":"+48 533 044 633","website":"https://foodie-resto.pl","addr:street":"Generała Józefa Hallera","addr:housenumber":"17A"}],
+["n3097756396",53.155174,23.101802,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID00386-bialystok-bacieczki-4/","addr:street":"Bacieczki","addr:housenumber":"4C"}],
+["n3099600399",53.152738,23.122281,{"name":"Melanż","shop":"alcohol","addr:street":"Gajowa","addr:housenumber":"57A"}],
+["n3128186493",53.151242,23.124277,{"name":"Tawerna u Ojca","amenity":"bar","addr:street":"Generała Józefa Hallera","addr:housenumber":"10"}],
+["n3139348318",53.152534,23.12495,{"name":"Ramzes","amenity":"bar","addr:street":"Generała Józefa Hallera","addr:housenumber":"17C"}],
+["n4904478280",53.151097,23.11188,{"name":"Ambrozja","amenity":"restaurant","addr:street":"Jarzębinowa","addr:housenumber":"2A"}],
+["n8949024362",53.151846,23.125085,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0A068-bialystok-ul-hallera-12-lok-u4-i-u5/","addr:street":"Generała Józefa Hallera","addr:housenumber":"12"}],
+["w318200968",53.153767,23.120794,{"name":"Pablo's","amenity":"fast_food","cuisine":"kebab","addr:street":"Gajowa","addr:housenumber":"61B","outdoor_seating":"yes"}]
+]

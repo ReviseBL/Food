@@ -1,0 +1,8 @@
+[
+["a2179034018",51.647126,20.90435,{"name":"Smażone i Wędzone","amenity":"restaurant","cuisine":"fish","opening_hours":"Mo-Tu off; We-Th 14:00-20:00; Fr 14:00-22:00; Sa 12:00-22:00; Su 12:00-20:00","addr:housenumber":"6","addr:place":"Klamy","outdoor_seating":"garden"}],
+["a531647402",51.648524,20.949289,{"name":"Sala zabaw i kawiarnia Lecę w Kulki","amenity":"cafe","website":"https://lecewkulki.eu/","addr:street":"Targowicka","addr:housenumber":"4"}],
+["n11981084827",51.644663,20.949765,{"name":"Galeria Smaku","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Fr 09:00-17:00; Sa 10:00-15:00; Su 11:00-15:00","phone":"+48 695 176 793","website":"https://www.galeria-smaku.com","outdoor_seating":"yes"}],
+["n7633283472",51.642585,20.948358,{"name":"La Cava","amenity":"restaurant","cuisine":"pizza","website":"https://www.lacavapizzeria.pl","outdoor_seating":"no"}],
+["w1089517009",51.647126,20.90435,{"name":"Smażone i Wędzone","amenity":"restaurant","cuisine":"fish","opening_hours":"Mo-Tu off; We-Th 14:00-20:00; Fr 14:00-22:00; Sa 12:00-22:00; Su 12:00-20:00","addr:housenumber":"6","addr:place":"Klamy","outdoor_seating":"garden"}],
+["w265823701",51.648524,20.949289,{"name":"Sala zabaw i kawiarnia Lecę w Kulki","amenity":"cafe","website":"https://lecewkulki.eu/","addr:street":"Targowicka","addr:housenumber":"4"}]
+]

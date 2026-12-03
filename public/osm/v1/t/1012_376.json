@@ -1,0 +1,11 @@
+[
+["a508861632",50.638308,18.840235,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 11:00-20:00","addr:street":"Lubliniecka","addr:housenumber":"4"}],
+["a508865308",50.634609,18.840906,{"name":"Browar Śląsk Koszęcin","craft":"brewery","opening_hours":"Mo, Tu 17:00-22:00; We, Th 12:00-22:00; Fr, Sa 12:00-23:00; Su 12:00-22:00","phone":"+48 690 270 040","website":"https://browarslask.pl","addr:street":"Powstańców Śląskich","addr:housenumber":"1"}],
+["n10681685006",50.632464,18.845552,{"name":"Picca","amenity":"fast_food","cuisine":"burger;italian_pizza;pizza","opening_hours":"Sa-We 12:00-21:00; Th-Fr 12:00-23:00","phone":"+48 450 190 212","addr:street":"Szkolna"}],
+["n10920671737",50.634567,18.84052,{"name":"Sala Bankietowa „Pod Pałacem”","amenity":"restaurant","phone":"+48 722 338 897","website":"https://browarslask.pl/restauracja.html","addr:street":"Zamkowa","addr:housenumber":"2"}],
+["n10920672239",50.63466,18.840943,{"name":"Restauracja „Pod Pałacem”","amenity":"restaurant","opening_hours":"We, Th 12:00-19:00; Fr, Sa 12:00-20:00; Su 12:00-19:00","phone":"+48 690 270 040","website":"https://browarslask.pl/restauracja.html","addr:street":"Powstańców Śląskich","addr:housenumber":"1"}],
+["n5640388442",50.634335,18.845972,{"name":"Rubinowa","amenity":"restaurant","cuisine":"regional;european;traditional","phone":"+48 509 587 525","website":"https://www.rubinowa.pl/","addr:street":"Juliusza Ligonia","addr:housenumber":"11i"}],
+["n9862481613",50.630357,18.841956,{"name":"Kebabownia","amenity":"fast_food","cuisine":"kebab","opening_hours":"Tu-Sa 12:00-21:00; Su 15:00-21:00","phone":"+48 509 860 204","addr:street":"Jana Sobieskiego","addr:housenumber":"12","outdoor_seating":"yes"}],
+["w254430816",50.638308,18.840235,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 11:00-20:00","addr:street":"Lubliniecka","addr:housenumber":"4"}],
+["w254432654",50.634609,18.840906,{"name":"Browar Śląsk Koszęcin","craft":"brewery","opening_hours":"Mo, Tu 17:00-22:00; We, Th 12:00-22:00; Fr, Sa 12:00-23:00; Su 12:00-22:00","phone":"+48 690 270 040","website":"https://browarslask.pl","addr:street":"Powstańców Śląskich","addr:housenumber":"1"}]
+]

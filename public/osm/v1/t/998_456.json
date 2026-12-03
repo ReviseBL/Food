@@ -1,0 +1,9 @@
+[
+["a792282854",49.947525,22.824796,{"name":"Zajazd pod Dębem","amenity":"restaurant","cuisine":"pizza;burger;regional","phone":"+48 720 720 345","addr:street":"Budowlanych","addr:housenumber":"3"}],
+["a858131224",49.949262,22.829386,{"name":"Zekoland","amenity":"food_court","addr:street":"Budowlanych","addr:housenumber":"5A"}],
+["n3386735263",49.945158,22.825249,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-21:30","website":"http://www.delikatesy-piotruspan.pl/","addr:housenumber":"14","addr:place":"Osiedle Władysława Jagiełły"}],
+["n4318702289",49.94549,22.827584,{"name":"Pizzeria Palermo","operator":"Bożena","amenity":"restaurant","cuisine":"burger;pizza;polish;cake;coffee_shop","opening_hours":"Mo-Su 10:00-22:00","phone":"+16 628 14 08","website":"https://www.facebook.com/PalermoRadymno/","addr:housenumber":"8","addr:place":"Osiedle Władysława Jagiełły"}],
+["n8529192161",49.94961,22.822111,{"name":"Kapsalon","amenity":"fast_food","cuisine":"kebab","phone":"+48 535 512 199","addr:street":"Lwowska","addr:housenumber":"9"}],
+["w396141427",49.947525,22.824796,{"name":"Zajazd pod Dębem","amenity":"restaurant","cuisine":"pizza;burger;regional","phone":"+48 720 720 345","addr:street":"Budowlanych","addr:housenumber":"3"}],
+["w429065612",49.949262,22.829386,{"name":"Zekoland","amenity":"food_court","addr:street":"Budowlanych","addr:housenumber":"5A"}]
+]

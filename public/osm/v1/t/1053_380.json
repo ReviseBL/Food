@@ -1,0 +1,22 @@
+[
+["a1720884926",52.653419,19.047394,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","addr:street":"Kapitulna","addr:housenumber":"39b"}],
+["a2685866384",52.652973,19.048359,{"name":"Bafra Kebab","brand":"Bafra Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Th 10:00-20:00; Fr-Sa 10:00-21:00; Su 13:00-19:00","contact:mobile":"+48 793 611 828","website":"https://bafrakebab.pl/","addr:street":"Kapitulna"}],
+["a3099472548",52.658938,19.047166,{"name":"Kawiarenka na Słodowie","amenity":"cafe"}],
+["a490524984",52.659841,19.02971,{"name":"Przy Lesie","amenity":"fast_food","cuisine":"barbecue"}],
+["a584039434",52.671384,19.033748,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Toruńska","addr:housenumber":"95a"}],
+["n13527465270",52.667257,19.032721,{"name":"87-800","amenity":"fast_food","cuisine":"kebab","phone":"+48 788 482 339"}],
+["n13542983508",52.665184,19.042802,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n13543008359",52.666982,19.039754,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n13543134773",52.664938,19.038002,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n13543134774",52.664852,19.037976,{"name":"Mast","amenity":"fast_food","cuisine":"kebab"}],
+["n13621444736",52.668206,19.033987,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n1374144299",52.667817,19.037662,{"name":"Cafe Bar","amenity":"pub","opening_hours":"Mo-Su 10:00-22:00","phone":"+48 54 236 89 67","website":"http://www.cafebar.com.pl","addr:street":"Promienna","addr:housenumber":"11c","brewery":"various"}],
+["n1374749139",52.671151,19.038299,{"name":"Bar Guliwer","amenity":"fast_food","cuisine":"kebab"}],
+["n2934107673",52.673124,19.031372,{"name":"Garage Hotel","amenity":"restaurant","cuisine":"american","opening_hours":"Mo-Fr 13:00-22:00; Sa 11:00-22:00; Su 12:00-21:00","addr:street":"Toruńska","addr:housenumber":"113"}],
+["n5047984427",52.663716,19.044538,{"name":"Radiant Kebab","amenity":"fast_food"}],
+["w1342933192",52.652973,19.048359,{"name":"Bafra Kebab","brand":"Bafra Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Th 10:00-20:00; Fr-Sa 10:00-21:00; Su 13:00-19:00","contact:mobile":"+48 793 611 828","website":"https://bafrakebab.pl/","addr:street":"Kapitulna"}],
+["w1549736274",52.658938,19.047166,{"name":"Kawiarenka na Słodowie","amenity":"cafe"}],
+["w245262492",52.659841,19.02971,{"name":"Przy Lesie","amenity":"fast_food","cuisine":"barbecue"}],
+["w292019717",52.671384,19.033748,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Toruńska","addr:housenumber":"95a"}],
+["w860442463",52.653419,19.047394,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","addr:street":"Kapitulna","addr:housenumber":"39b"}]
+]

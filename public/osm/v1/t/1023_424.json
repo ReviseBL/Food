@@ -1,0 +1,13 @@
+[
+["a63936720",51.164481,21.242805,{"name":"Restauracja Rycerska","amenity":"restaurant","addr:street":"Podzamcze","addr:housenumber":"46"}],
+["a933987958",51.158472,21.236743,{"name":"Hangar","amenity":"fast_food"}],
+["a934008594",51.163554,21.240329,{"name":"Ramzes","amenity":"restaurant","cuisine":"pizza;burger","phone":"+48 668 532 298","addr:street":"Podzamcze","addr:housenumber":"31"}],
+["n11042709585",51.158936,21.230746,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n11062015524",51.159471,21.235537,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Maksymiliana Jakubowskiego","addr:housenumber":"7"}],
+["n12197595832",51.162492,21.238238,{"name":"Mostowa","amenity":"cafe","cuisine":"coffee_shop;dessert"}],
+["n8420678694",51.15905,21.236774,{"name":"Pizzeria Klub Tropicana","amenity":"restaurant"}],
+["n9843937524",51.163141,21.239152,{"name":"Krówka i połówka","amenity":"fast_food","cuisine":"burger"}],
+["w31968360",51.164481,21.242805,{"name":"Restauracja Rycerska","amenity":"restaurant","addr:street":"Podzamcze","addr:housenumber":"46"}],
+["w466993979",51.158472,21.236743,{"name":"Hangar","amenity":"fast_food"}],
+["w467004297",51.163554,21.240329,{"name":"Ramzes","amenity":"restaurant","cuisine":"pizza;burger","phone":"+48 668 532 298","addr:street":"Podzamcze","addr:housenumber":"31"}]
+]

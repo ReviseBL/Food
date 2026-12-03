@@ -1,0 +1,21 @@
+[
+["a1656453294",52.142303,20.847182,{"name":"Karczma w Pęcicach","amenity":"restaurant","website":"https://karczmawpecicach.pl/","addr:street":"Parkowa","addr:housenumber":"69"}],
+["a2463872858",52.144573,20.848632,{"name":"AmAm Kebab","amenity":"fast_food","cuisine":"kebab","phone":"+48 453 633 722","website":"https://www.facebook.com/profile.php?id=61554238700351"}],
+["a3102632870",52.101305,20.804867,{"name":"NaBoo Kraft Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 12:00-21:00, Su 12:00-20:00","phone":"+48 664 500 512","website":"https://nadarzynkebab.pl","addr:street":"Pruszkowska","addr:housenumber":"38"}],
+["a591651484",52.107599,20.834615,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 07:00-24:00","phone":"+48 608 203 702","website":"https://mcdonalds.pl/restauracje/mazowieckie/nadarzyn/nadarzyn-al-katowicka-62-a","addr:street":"Aleja Katowicka","addr:housenumber":"62A"}],
+["a641066760",52.148125,20.811058,{"name":"Art Cafe Bistro & Bar","amenity":"restaurant","phone":"+48 519 792 009","website":"https://www.facebook.com/artcafekomorow/","addr:street":"Ceglana","addr:housenumber":"2"}],
+["a726634006",52.146091,20.811418,{"name":"Stara Cukiernia","amenity":"restaurant","addr:street":"Bankowa","addr:housenumber":"1"}],
+["n12031780648",52.112102,20.801065,{"name":"Vanillia","amenity":"restaurant","phone":"+48 789 090 964","website":"https://www.facebook.com/RestauracjaVanillia"}],
+["n12095976181",52.138923,20.818412,{"name":"Zapiekanki","amenity":"fast_food","opening_hours":"Mo-We off; Th-Sa 16:00-20:30; Su 15:00-20:00"}],
+["n12122901784",52.101391,20.805672,{"name":"Manufaktura Sushi & Ramen","amenity":"restaurant","cuisine":"sushi;ramen","opening_hours":"Mo-Th 12:00-21:00;Fr-Sa 12:00-21:30","phone":"+48 797 898 077","website":"https://www.sushiiramen.pl/"}],
+["n14178468888",52.144607,20.813858,{"name":"Dobre miejsce","amenity":"cafe","opening_hours":"Sa[2],Sa[4] open \"Po mszach o 9:30, 11:00, 12:30\""}],
+["n3956646762",52.148057,20.810301,{"name":"Drink","shop":"alcohol","opening_hours":"Mo-Fr 14:00-21:00; Sa 10:00-21:00; Su 12:00-18:00"}],
+["n8897006970",52.148172,20.811543,{"name":"Coffee Mania","amenity":"cafe","website":"https://www.facebook.com/CoffeeManiaCafe/"}],
+["n9604331456",52.145499,20.810877,{"name":"Komo","amenity":"restaurant"}],
+["w1231936429",52.144573,20.848632,{"name":"AmAm Kebab","amenity":"fast_food","cuisine":"kebab","phone":"+48 453 633 722","website":"https://www.facebook.com/profile.php?id=61554238700351"}],
+["w1551316435",52.101305,20.804867,{"name":"NaBoo Kraft Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 12:00-21:00, Su 12:00-20:00","phone":"+48 664 500 512","website":"https://nadarzynkebab.pl","addr:street":"Pruszkowska","addr:housenumber":"38"}],
+["w295825742",52.107599,20.834615,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 07:00-24:00","phone":"+48 608 203 702","website":"https://mcdonalds.pl/restauracje/mazowieckie/nadarzyn/nadarzyn-al-katowicka-62-a","addr:street":"Aleja Katowicka","addr:housenumber":"62A"}],
+["w320533380",52.148125,20.811058,{"name":"Art Cafe Bistro & Bar","amenity":"restaurant","phone":"+48 519 792 009","website":"https://www.facebook.com/artcafekomorow/","addr:street":"Ceglana","addr:housenumber":"2"}],
+["w363317003",52.146091,20.811418,{"name":"Stara Cukiernia","amenity":"restaurant","addr:street":"Bankowa","addr:housenumber":"1"}],
+["w828226647",52.142303,20.847182,{"name":"Karczma w Pęcicach","amenity":"restaurant","website":"https://karczmawpecicach.pl/","addr:street":"Parkowa","addr:housenumber":"69"}]
+]

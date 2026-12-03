@@ -1,0 +1,6 @@
+[
+["a776609682",49.900188,19.485635,{"name":"Krowa Mać","amenity":"fast_food","cuisine":"burger;fries;salad","opening_hours":"Mo-Th 12:00-21:00; Fr-Su 12:00-22:00","phone":"+48 787 904 414","website":"https://wadowice.krowamac.pl/","addr:street":"Wadowicka","addr:housenumber":"24"}],
+["n2486413127",49.918454,19.480605,{"name":"Bakos","amenity":"restaurant","addr:street":"Jana Pawła II","addr:housenumber":"31"}],
+["n5888727692",49.902731,19.483919,{"name":"Restauracja Cyprysek","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Su 09:00-21:00","phone":"+48 33 873 71 91","addr:street":"Wadowicka","addr:housenumber":"67","outdoor_seating":"yes"}],
+["w388304841",49.900188,19.485635,{"name":"Krowa Mać","amenity":"fast_food","cuisine":"burger;fries;salad","opening_hours":"Mo-Th 12:00-21:00; Fr-Su 12:00-22:00","phone":"+48 787 904 414","website":"https://wadowice.krowamac.pl/","addr:street":"Wadowicka","addr:housenumber":"24"}]
+]

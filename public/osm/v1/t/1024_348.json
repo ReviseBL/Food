@@ -1,0 +1,8 @@
+[
+["a2895124094",51.214899,17.405862,{"name":"Broaster Chicken","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Sa 10:00-21:00; Su 10:00-20:00","addr:street":"Oliwkowa","addr:housenumber":"1"}],
+["a793662664",51.216513,17.407961,{"name":"Kryształowy Dwór","amenity":"restaurant","phone":"+48 602 459 919","addr:street":"Warszawska","addr:housenumber":"9"}],
+["n7820937237",51.215269,17.406952,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Oliwkowa","addr:housenumber":"1"}],
+["n9897371723",51.210834,17.400932,{"name":"Ogródek piwny Garden","amenity":"biergarten"}],
+["w1447562047",51.214899,17.405862,{"name":"Broaster Chicken","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Sa 10:00-21:00; Su 10:00-20:00","addr:street":"Oliwkowa","addr:housenumber":"1"}],
+["w396831332",51.216513,17.407961,{"name":"Kryształowy Dwór","amenity":"restaurant","phone":"+48 602 459 919","addr:street":"Warszawska","addr:housenumber":"9"}]
+]

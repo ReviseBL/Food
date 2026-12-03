@@ -1,0 +1,17 @@
+[
+["a501598128",51.168089,21.649401,{"name":"Bistro Quatro","amenity":"restaurant"}],
+["a501598130",51.19413,21.62815,{"name":"Karczma Saganek","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 07:00-23:00","phone":"+48 48 378 04 81","addr:housenumber":"31","addr:place":"Gołębiów","outdoor_seating":"yes"}],
+["a501599190",51.194028,21.628488,{"name":"Zajazd Gołębiowski","amenity":"restaurant","addr:housenumber":"31","addr:place":"Gołębiów"}],
+["a502125728",51.159132,21.648219,{"name":"Złoty Róg","amenity":"fast_food","cuisine":"burger;pizza;chicken;kebab","addr:street":"Iłżecka","addr:housenumber":"3A"}],
+["a754274428",51.159633,21.6475,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0B843-lipsko-ul-ilzecka-8/","addr:street":"Iłżecka","addr:housenumber":"8"}],
+["a755225020",51.157434,21.649728,{"name":"Kłosek","shop":"alcohol","addr:street":"Sandomierska","addr:housenumber":"1"}],
+["n2574972309",51.159945,21.649839,{"name":"Pod Pretekstem","amenity":"restaurant","cuisine":"regional;pizza","addr:street":"Zwoleńska"}],
+["n2975043960",51.192091,21.627699,{"name":"Zajazd Orchidea","amenity":"restaurant"}],
+["n9624215404",51.159833,21.649373,{"name":"Fajna Babka","amenity":"cafe"}],
+["w250799064",51.168089,21.649401,{"name":"Bistro Quatro","amenity":"restaurant"}],
+["w250799065",51.19413,21.62815,{"name":"Karczma Saganek","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 07:00-23:00","phone":"+48 48 378 04 81","addr:housenumber":"31","addr:place":"Gołębiów","outdoor_seating":"yes"}],
+["w250799595",51.194028,21.628488,{"name":"Zajazd Gołębiowski","amenity":"restaurant","addr:housenumber":"31","addr:place":"Gołębiów"}],
+["w251062864",51.159132,21.648219,{"name":"Złoty Róg","amenity":"fast_food","cuisine":"burger;pizza;chicken;kebab","addr:street":"Iłżecka","addr:housenumber":"3A"}],
+["w377137214",51.159633,21.6475,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0B843-lipsko-ul-ilzecka-8/","addr:street":"Iłżecka","addr:housenumber":"8"}],
+["w377612510",51.157434,21.649728,{"name":"Kłosek","shop":"alcohol","addr:street":"Sandomierska","addr:housenumber":"1"}]
+]

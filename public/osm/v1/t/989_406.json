@@ -1,0 +1,10 @@
+[
+["a525433046",49.456758,20.318891,{"name":"Karczma Wdzor","amenity":"restaurant","cuisine":"regional"}],
+["a653833164",49.459848,20.321617,{"name":"Karczma Koliba","amenity":"restaurant","opening_hours":"Opened in high season."}],
+["n12194106069",49.450188,20.302442,{"name":"Restauracja Food Makerzy Kluszkowce","amenity":"restaurant","cuisine":"polish;pizza;burger;regional;coffee_shop;breakfast","opening_hours":"Mo-Su 08:00-22:00","phone":"+48 884 330 368","website":"https://foodmakerzy.pl/","addr:street":"Karmelicka","addr:housenumber":"3A","diet:vegan":"yes","diet:vegetarian":"yes","outdoor_seating":"yes"}],
+["n14014994955",49.450709,20.31761,{"name":"Zajazd Zima","amenity":"restaurant","opening_hours":"Mo-Su 13:00-22:00","contact:phone":"+48 503 821 861"}],
+["n4328252928",49.453305,20.302664,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/sklep/ID0A016,kluszkowce-ul-kluszkowianka-17","addr:street":"Kluszkowianka","addr:housenumber":"17"}],
+["n4328255020",49.46006,20.315762,{"name":"Gospoda Pod wulkanem","amenity":"restaurant"}],
+["w262716523",49.456758,20.318891,{"name":"Karczma Wdzor","amenity":"restaurant","cuisine":"regional"}],
+["w326916582",49.459848,20.321617,{"name":"Karczma Koliba","amenity":"restaurant","opening_hours":"Opened in high season."}]
+]

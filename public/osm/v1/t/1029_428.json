@@ -1,0 +1,15 @@
+[
+["a336711714",51.472986,21.445606,{"name":"Stop Cafe","brand":"Stop Cafe","amenity":"cafe","cuisine":"coffee_shop","addr:street":"Aleja Jana Pawła II","addr:housenumber":"9"}],
+["n10295088915",51.472046,21.44339,{"name":"Zapiekarnia","amenity":"fast_food","opening_hours":"Sa 12:00-20:30; Mo-Fr 10:00-20:30","phone":"+48 692 816 215"}],
+["n11029626724",51.47998,21.446645,{"name":"105","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 15:00-22:00","mobile":"+48 500 461 105","website":"https://105.pl/pizzeria-pionki/","addr:street":"Aleje Lipowe","addr:housenumber":"14/41"}],
+["n11951706575",51.479408,21.448846,{"name":"Pizzeria Duet","amenity":"fast_food","cuisine":"burger;kebab;pizza","opening_hours":"Mo-Th 12:00-21:00; Fr-Sa 12:00-22:00; Su 14:00-22:00","mobile":"+48 790 818 414"}],
+["n1794977173",51.47984,21.448928,{"name":"Pub-Restauracja Royal","amenity":"restaurant","addr:street":"Księdza Jerzego Popiełuszki","addr:housenumber":"6"}],
+["n1800677048",51.474299,21.443976,{"name":"Bar Smak","amenity":"bar","addr:street":"Kozienicka","addr:housenumber":"1"}],
+["n1818224920",51.475583,21.44025,{"name":"Restauracja Arbaka","operator":"Mika sp. z o.o.","amenity":"restaurant","cuisine":"italian","phone":"+48 516 192 651","website":"http://m.arbaka.pl/","addr:street":"Kozienicka","addr:housenumber":"38"}],
+["n2012980448",51.470131,21.439804,{"name":"Kawiarnia \"Mokka\"","amenity":"cafe","opening_hours":"Mo-Fr 13:00-20:00; Sa 10:00-17:00","website":"http://mokpionki.na14.pl/"}],
+["n2640716317",51.469643,21.440593,{"name":"Bar \"MAK\"","amenity":"bar"}],
+["n3453573808",51.471075,21.44416,{"name":"Restauracja Imperium","amenity":"restaurant","opening_hours":"Mo-Fr 08:00-20:00"}],
+["n4559151362",51.474429,21.439751,{"name":"Restauracja \"Kredens\"","amenity":"restaurant","cuisine":"pizza"}],
+["n9394533533",51.469997,21.43851,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["w168355857",51.472986,21.445606,{"name":"Stop Cafe","brand":"Stop Cafe","amenity":"cafe","cuisine":"coffee_shop","addr:street":"Aleja Jana Pawła II","addr:housenumber":"9"}]
+]

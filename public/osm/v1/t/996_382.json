@@ -1,0 +1,19 @@
+[
+["a207138958",49.844156,19.141333,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","addr:street":"Bielska","addr:housenumber":"11"}],
+["a207184458",49.847171,19.148607,{"name":"Pieprz i Wanilia Bistro","amenity":"restaurant","opening_hours":"Mo-Su 10:00-22:00","phone":"+48 669 790 900","addr:street":"Krakowska","addr:housenumber":"32"}],
+["a207593924",49.84425,19.140319,{"name":"Pizzeria Capra","amenity":"fast_food","addr:street":"Bielska","addr:housenumber":"26"}],
+["a207603482",49.849903,19.143801,{"name":"MG kebab","amenity":"fast_food","cuisine":"kebab","phone":"+48 608 260 109","addr:street":"Dworcowa","addr:housenumber":"61"}],
+["a207975728",49.845976,19.140327,{"name":"Herbowa","amenity":"cafe"}],
+["a221551604",49.84735,19.149326,{"name":"Piekarnia Cukiernia Kawiarnia u Brzęczka","amenity":"cafe","opening_hours":"Mo-Fr 07:00-17:00, Sa 07:00-13:30","phone":"+48 33 488 05 56","website":"http://www.brzeczek.com.pl","addr:street":"Krakowska","addr:housenumber":"38a"}],
+["n10799224022",49.817615,19.112266,{"name":"Kawiarenka Alpaki z Lipnika","amenity":"cafe","outdoor_seating":"yes"}],
+["n11889811994",49.845912,19.14498,{"name":"Fresco","amenity":"restaurant","cuisine":"pizza","addr:street":"Krakowska","addr:housenumber":"13"}],
+["n13860049578",49.847267,19.147569,{"name":"A Może Burgera?","amenity":"fast_food","cuisine":"burger;fries;zapiekanka;nuggets;churros","opening_hours":"Mo-Sa 11:00-19:00","phone":"+48 518 770 709","website":"https://www.facebook.com/amozeburgera","addr:street":"Przecznia","addr:housenumber":"2","diet:vegan":"yes","diet:vegetarian":"yes"}],
+["n5288640415",49.825449,19.106872,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n5288646226",49.827107,19.119824,{"name":"Wróblówka","amenity":"restaurant"}],
+["w103569479",49.844156,19.141333,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","addr:street":"Bielska","addr:housenumber":"11"}],
+["w103592229",49.847171,19.148607,{"name":"Pieprz i Wanilia Bistro","amenity":"restaurant","opening_hours":"Mo-Su 10:00-22:00","phone":"+48 669 790 900","addr:street":"Krakowska","addr:housenumber":"32"}],
+["w103796962",49.84425,19.140319,{"name":"Pizzeria Capra","amenity":"fast_food","addr:street":"Bielska","addr:housenumber":"26"}],
+["w103801741",49.849903,19.143801,{"name":"MG kebab","amenity":"fast_food","cuisine":"kebab","phone":"+48 608 260 109","addr:street":"Dworcowa","addr:housenumber":"61"}],
+["w103987864",49.845976,19.140327,{"name":"Herbowa","amenity":"cafe"}],
+["w110775802",49.84735,19.149326,{"name":"Piekarnia Cukiernia Kawiarnia u Brzęczka","amenity":"cafe","opening_hours":"Mo-Fr 07:00-17:00, Sa 07:00-13:30","phone":"+48 33 488 05 56","website":"http://www.brzeczek.com.pl","addr:street":"Krakowska","addr:housenumber":"38a"}]
+]

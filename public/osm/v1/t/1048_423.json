@@ -1,0 +1,22 @@
+[
+["a1668049796",52.428706,21.157749,{"name":"Obiady Radzymin","amenity":"restaurant","addr:street":"Weteranów","addr:housenumber":"159"}],
+["a727594602",52.41887,21.18054,{"name":"La Pasta","amenity":"restaurant","addr:street":"Stary Rynek","addr:housenumber":"8"}],
+["n11220759475",52.421155,21.18292,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID07607-radzymin-ul-wyszynskiego-1/","addr:street":"Kardynała Stefana Wyszyńskiego","addr:housenumber":"1"}],
+["n11220785360",52.416937,21.181748,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"Konstytucji 3 Maja","addr:housenumber":"12"}],
+["n11220785361",52.416623,21.179869,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID06172-radzymin-al-jana-pawla-ii-1c/","addr:street":"Aleja Jana Pawła II","addr:housenumber":"1c"}],
+["n11274449390",52.410787,21.177471,{"name":"Barfa Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 10:00-21:00; Su,PH 12:00-18:00"}],
+["n11286071260",52.415814,21.180021,{"name":"Włoska Lustracja Pizza & Pasta","amenity":"restaurant","cuisine":"italian","opening_hours":"Mo-Sa 11:00-22:00; Su,PH 12:00-22:00","phone":"+48 515 398 226"}],
+["n12588047995",52.409969,21.17628,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n13899652405",52.415541,21.186736,{"name":"Na Łogniu","amenity":"fast_food","cuisine":"burger;chicken;kebab","opening_hours":"Tu-Fr 09:00-22:00; Sa-Su 12:00-22:00","addr:street":"Konstytucji 3 Maja","addr:housenumber":"9"}],
+["n14232522808",52.41271,21.195547,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID0A423-radzymin-ul-slowackiego-9a/","addr:street":"Juliusza Słowackiego","addr:housenumber":"9A"}],
+["n14232522809",52.410565,21.199718,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID0B709-radzymin-ul-slowackiego-40-lok-2-i-3/","addr:street":"Juliusza Słowackiego","addr:housenumber":"40 lok. 2 i 3"}],
+["n1500346922",52.416463,21.174084,{"name":"Da Grasso","brand":"Da Grasso","amenity":"restaurant","cuisine":"pizza","addr:street":"Władysława Reymonta","addr:housenumber":"12","diet:vegetarian":"yes"}],
+["n390308174",52.414995,21.178107,{"name":"Meta","amenity":"restaurant","cuisine":"pizza","addr:street":"Aleja Jana Pawła II","addr:housenumber":"20"}],
+["n4345785567",52.416695,21.17659,{"name":"Żabka","name:en":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"Lecha Falandysza","addr:housenumber":"11"}],
+["n4366299495",52.416689,21.176744,{"name":"Batumi","amenity":"restaurant","addr:street":"Lecha Falandysza","addr:housenumber":"11"}],
+["n7266303988",52.420044,21.1769,{"name":"Piccolo","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 12:00-22:00"}],
+["n7266319452",52.414433,21.17628,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID08753-radzymin-armii-krajowej-4-lok-u8-u9-u10/","addr:street":"Aleja Armii Krajowej"}],
+["n9597794147",52.407782,21.174888,{"name":"Relax Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["w363797301",52.41887,21.18054,{"name":"La Pasta","amenity":"restaurant","addr:street":"Stary Rynek","addr:housenumber":"8"}],
+["w834024898",52.428706,21.157749,{"name":"Obiady Radzymin","amenity":"restaurant","addr:street":"Weteranów","addr:housenumber":"159"}]
+]

@@ -1,0 +1,7 @@
+[
+["n12458859701",50.626522,19.809428,{"name":"Zajazd Bingo","amenity":"restaurant","opening_hours":"Mo-Th 08:00-23:00; Fr 08:00-00:00; Sa 09:00-00:00; Su 11:00-00:00"}],
+["n12459082901",50.626214,19.814625,{"name":"Kebab Mido","amenity":"fast_food","cuisine":"kebab","opening_hours":"24/7","addr:street":"Śląska","addr:housenumber":"29"}],
+["n12459538201",50.628635,19.84371,{"name":"Zajazd Cypisek","amenity":"restaurant","phone":"+48343557193","addr:street":"Stefana Żeromskiego","addr:housenumber":"181"}],
+["n3406220438",50.625882,19.818707,{"name":"Pizza Ana","amenity":"restaurant","cuisine":"pizza","opening_hours":"Tu-Th 14:00-23:00, Fr,Sa 14:00-24:00, Su 16:00-23:00","phone":"+48 727 543 590"}],
+["n3406257574",50.626272,19.818545,{"name":"Sklep Spożywczo-Monopolowy","shop":"alcohol","opening_hours":"Mo-Sa 06:30-22:00; Su 08:00-22:00","addr:street":"Plac Tadeusza Kościuszki","addr:housenumber":"28"}]
+]

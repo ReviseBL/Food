@@ -1,0 +1,11 @@
+[
+["a743107632",50.026135,18.44759,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 10:00-21:00; PH closed","addr:street":"Bolesława Chrobrego","addr:housenumber":"247"}],
+["n11745084942",50.006814,18.447662,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:housenumber":"1b","addr:place":"Osiedle Dąbrówki"}],
+["n13071213662",50.012437,18.431661,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Pszowska","addr:housenumber":"186"}],
+["n1990041045",50.006793,18.447553,{"name":"Szuflada","amenity":"pub"}],
+["n2011458609",50.013918,18.438503,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00, Su 11:00-20:00","addr:street":"Górnicza","addr:housenumber":"18a"}],
+["n4338833488",50.007212,18.444765,{"name":"Stodoła","amenity":"pub"}],
+["n4390034606",50.000226,18.439339,{"name":"Contra","amenity":"restaurant","addr:street":"Rogowska","addr:housenumber":"1"}],
+["n4824686211",50.013618,18.416608,{"name":"Balkonowa","amenity":"restaurant","addr:street":"Pszowska","addr:housenumber":"267"}],
+["w371553816",50.026135,18.44759,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 10:00-21:00; PH closed","addr:street":"Bolesława Chrobrego","addr:housenumber":"247"}]
+]

@@ -1,0 +1,8 @@
+[
+["a411209928",54.323439,18.31309,{"name":"Gospoda u Szadego","amenity":"restaurant","cuisine":"polish;regional","phone":"+48 690 970 609","website":"https://uszadego.pl/","addr:street":"Kartuska","addr:housenumber":"82"}],
+["n12419679205",54.332202,18.330982,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00","website":"https://www.zabka.pl/znajdz-sklep/ID0F123-borkowo-ul-szeroka-2/","addr:street":"Szeroka","addr:housenumber":"2"}],
+["n12962377028",54.300158,18.309701,{"name":"Schabowy Raz","amenity":"restaurant","cuisine":"polish;regional"}],
+["n14292953091",54.317447,18.332936,{"name":"Wild Bean Cafe","brand":"Wild Bean Cafe","amenity":"cafe","cuisine":"coffee_shop"}],
+["n2208758775",54.33877,18.31954,{"name":"Czarny Kos","amenity":"restaurant","cuisine":"slow_food;regional","opening_hours":"Mo-Su 10:00-22:00","website":"https://czarnykos.pl/restauracja/","addr:street":"Letniskowa","addr:housenumber":"20","outdoor_seating":"yes"}],
+["w205604964",54.323439,18.31309,{"name":"Gospoda u Szadego","amenity":"restaurant","cuisine":"polish;regional","phone":"+48 690 970 609","website":"https://uszadego.pl/","addr:street":"Kartuska","addr:housenumber":"82"}]
+]

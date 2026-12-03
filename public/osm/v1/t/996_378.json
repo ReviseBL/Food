@@ -1,0 +1,11 @@
+[
+["a320175124",49.80146,18.921348,{"name":"Pizzeria Drzewiarz","amenity":"restaurant","sport":"multi"}],
+["a343527874",49.812789,18.920947,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","addr:street":"Strumieńska","addr:housenumber":"58"}],
+["a529055146",49.833297,18.904963,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Strumieńska","addr:housenumber":"254"}],
+["n12769869377",49.806047,18.947325,{"name":"Star Kebap & Pizza","amenity":"fast_food","cuisine":"kebab","addr:street":"Bielska","addr:housenumber":"33"}],
+["n3975779831",49.805119,18.921666,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Cieszyńska","addr:housenumber":"319"}],
+["n3976098378",49.813922,18.919097,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Strumieńska","addr:housenumber":"1322"}],
+["w160087562",49.80146,18.921348,{"name":"Pizzeria Drzewiarz","amenity":"restaurant","sport":"multi"}],
+["w171763937",49.812789,18.920947,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","addr:street":"Strumieńska","addr:housenumber":"58"}],
+["w264527573",49.833297,18.904963,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Strumieńska","addr:housenumber":"254"}]
+]

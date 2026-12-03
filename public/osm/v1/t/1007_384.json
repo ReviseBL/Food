@@ -1,0 +1,15 @@
+[
+["a1992258970",50.393496,19.231972,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/slaskie/dabrowa-gornicza/dabrowa-gornicza-ul-sw-jana-pawla-ii-22a","addr:street":"Świętego Jana Pawła II","addr:housenumber":"22A"}],
+["a364658186",50.361301,19.236882,{"name":"Rybaczówka","amenity":"restaurant","addr:street":"Pogoria","addr:housenumber":"30"}],
+["a364723190",50.354263,19.235984,{"name":"Shuma","amenity":"restaurant","phone":"+48 32 264 43 71","website":"https://www.hotelshuma.pl/"}],
+["a364723198",50.350658,19.239669,{"name":"Laguna","amenity":"restaurant","addr:street":"Żeglarska","addr:housenumber":"12"}],
+["a364723200",50.351301,19.241115,{"name":"Neptun","amenity":"restaurant"}],
+["a364723202",50.356898,19.232983,{"name":"Omega","amenity":"restaurant","addr:street":"Żeglarska","addr:housenumber":"26"}],
+["n6960318458",50.380766,19.239096,{"name":"Zajazd Na Talerzu","amenity":"restaurant"}],
+["w182329093",50.361301,19.236882,{"name":"Rybaczówka","amenity":"restaurant","addr:street":"Pogoria","addr:housenumber":"30"}],
+["w182361595",50.354263,19.235984,{"name":"Shuma","amenity":"restaurant","phone":"+48 32 264 43 71","website":"https://www.hotelshuma.pl/"}],
+["w182361599",50.350658,19.239669,{"name":"Laguna","amenity":"restaurant","addr:street":"Żeglarska","addr:housenumber":"12"}],
+["w182361600",50.351301,19.241115,{"name":"Neptun","amenity":"restaurant"}],
+["w182361601",50.356898,19.232983,{"name":"Omega","amenity":"restaurant","addr:street":"Żeglarska","addr:housenumber":"26"}],
+["w996129485",50.393496,19.231972,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/slaskie/dabrowa-gornicza/dabrowa-gornicza-ul-sw-jana-pawla-ii-22a","addr:street":"Świętego Jana Pawła II","addr:housenumber":"22A"}]
+]

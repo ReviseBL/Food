@@ -1,0 +1,8 @@
+[
+["a676695102",54.433195,17.73271,{"name":"Dobre Jedzenie","amenity":"restaurant","cuisine":"polish","opening_hours":"Tu-Su 12:00-18:00","phone":"+48 882 084 707","website":"https://www.facebook.com/people/Dobre-Jedzenie/100091364381928/","addr:street":"Wincentego Witosa","addr:housenumber":"33a"}],
+["a676695108",54.435252,17.734646,{"name":"Adaś Kebab","amenity":"fast_food","opening_hours":"Mo-Su 11:00-22:00","phone":"+48 570 049 172","addr:street":"Wincentego Witosa","addr:housenumber":"41a","outdoor_seating":"yes"}],
+["n7623631685",54.436597,17.735381,{"name":"Piwnica","amenity":"fast_food","opening_hours":"Mo-Su 12:00-22:00","phone":"+48 796 790 490","website":"https://m.facebook.com/pages/category/Pizza-Place/Piwnica-721251138211991/"}],
+["n7623631687",54.435391,17.734814,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-21:30"}],
+["w338347551",54.433195,17.73271,{"name":"Dobre Jedzenie","amenity":"restaurant","cuisine":"polish","opening_hours":"Tu-Su 12:00-18:00","phone":"+48 882 084 707","website":"https://www.facebook.com/people/Dobre-Jedzenie/100091364381928/","addr:street":"Wincentego Witosa","addr:housenumber":"33a"}],
+["w338347554",54.435252,17.734646,{"name":"Adaś Kebab","amenity":"fast_food","opening_hours":"Mo-Su 11:00-22:00","phone":"+48 570 049 172","addr:street":"Wincentego Witosa","addr:housenumber":"41a","outdoor_seating":"yes"}]
+]

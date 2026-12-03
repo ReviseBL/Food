@@ -1,0 +1,10 @@
+[
+["n10911374976",49.553901,21.688355,{"name":"Browar Dukla","craft":"brewery","contact:phone":"+48 692 483 914","website":"https://browardukla.pl/"}],
+["n11198023240",49.553432,21.682353,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 07:30-22:00","addr:street":"Trakt Węgierski","addr:housenumber":"32A"}],
+["n12108000450",49.555382,21.684194,{"name":"Kebab Friends","amenity":"fast_food","cuisine":"kebab"}],
+["n3798115857",49.554873,21.683606,{"name":"Browar DUKLA","amenity":"restaurant","cuisine":"pizza;fish;regional","phone":"+48 13 433 00 46","addr:street":"Rynek","addr:housenumber":"18"}],
+["n4021081665",49.566352,21.691872,{"name":"Zajazd pod akacjami","amenity":"restaurant","cuisine":"pizza;regional;polish","phone":"+48 576 789 392","addr:housenumber":"97","addr:place":"Zboiska","outdoor_seating":"yes"}],
+["n5022481645",49.557316,21.679069,{"name":"Ziko","amenity":"restaurant","cuisine":"polish;fast_food;kebab;fish","phone":"+48 519 392 932","website":"http://fhuziko.com/","addr:street":"Franciszka Żwirki i Stanisława Wigury","addr:housenumber":"7","outdoor_seating":"no"}],
+["n8049952195",49.55541,21.684032,{"name":"Ez Kebab House","amenity":"fast_food","cuisine":"kebab"}],
+["n9919735517",49.553912,21.689229,{"name":"Pizzeria Wymarzona","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 13:00-23:00","contact:phone":"+48 605 046 474"}]
+]

@@ -1,0 +1,21 @@
+[
+["a676745122",51.952621,16.333644,{"name":"Victory Garden","amenity":"restaurant","cuisine":"pizza","addr:street":"Dominicka","addr:housenumber":"16"}],
+["a713353064",51.952562,16.333242,{"name":"U Kasi","amenity":"restaurant","addr:street":"Dominicka","addr:housenumber":"18"}],
+["a713573792",51.958757,16.335067,{"name":"Restauracja hotelu Antonińska","amenity":"restaurant","addr:street":"Starkowska","addr:housenumber":"15"}],
+["a717766282",51.95119,16.331032,{"name":"Pizza z pieca \"Singh\"","amenity":"restaurant","cuisine":"pizza;oriental","outdoor_seating":"yes"}],
+["n2971599797",51.963131,16.308459,{"name":"Zatoka","amenity":"food_court"}],
+["n3637054381",51.950731,16.330605,{"name":"Dzidas","amenity":"bar"}],
+["n3637054382",51.952922,16.334419,{"name":"Klub Na Fali","amenity":"nightclub"}],
+["n9910141046",51.951973,16.332045,{"name":"Zapiekanka 55","amenity":"restaurant","cuisine":"fast_food"}],
+["n9910141047",51.951779,16.331855,{"name":"Coco Chicken","amenity":"restaurant"}],
+["n9910141049",51.950882,16.330409,{"name":"Bar Orientalny Pizza i Kebab","amenity":"restaurant","cuisine":"chinese;pizza"}],
+["n9910191221",51.95069,16.329347,{"name":"Smażalnia Ryb Złota Rybka","amenity":"restaurant"}],
+["n9910191230",51.952936,16.331059,{"name":"Bar pod Sokołem","amenity":"bar"}],
+["n9910191231",51.953138,16.331432,{"name":"Cocktail Bar & Food Truck","amenity":"fast_food","cuisine":"sandwich"}],
+["n9920622811",51.960004,16.335048,{"name":"Pirat Pizza","amenity":"fast_food"}],
+["n9920622827",51.960138,16.333656,{"name":"Bar u Matiego","amenity":"restaurant"}],
+["w338372561",51.952621,16.333644,{"name":"Victory Garden","amenity":"restaurant","cuisine":"pizza","addr:street":"Dominicka","addr:housenumber":"16"}],
+["w356676532",51.952562,16.333242,{"name":"U Kasi","amenity":"restaurant","addr:street":"Dominicka","addr:housenumber":"18"}],
+["w356786896",51.958757,16.335067,{"name":"Restauracja hotelu Antonińska","amenity":"restaurant","addr:street":"Starkowska","addr:housenumber":"15"}],
+["w358883141",51.95119,16.331032,{"name":"Pizza z pieca \"Singh\"","amenity":"restaurant","cuisine":"pizza;oriental","outdoor_seating":"yes"}]
+]

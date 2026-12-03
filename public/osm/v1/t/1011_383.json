@@ -1,0 +1,9 @@
+[
+["a508642068",50.590977,19.15881,{"name":"Wiejska Chata","amenity":"restaurant","phone":"+48 34 314 32 47","website":"http://wiejska-chata.info/","addr:street":"Warszawska","addr:housenumber":"50"}],
+["n12613229515",50.597775,19.16087,{"name":"Krowa i Kurczak","amenity":"fast_food","opening_hours":"Mo-Th 12:00-21:00; Fr,Sa 12:00-22:00; Su 12:00-21:00"}],
+["n2883364146",50.597409,19.162026,{"name":"Żabka","shop":"convenience","website":"https://www.zabka.pl/","addr:street":"Plac Stanisława Moniuszki","addr:housenumber":"5"}],
+["n442663055",50.578337,19.164172,{"name":"Jędrusiowa Izba","amenity":"restaurant"}],
+["n4865905285",50.597398,19.161338,{"name":"Chico Mexicano","amenity":"fast_food","cuisine":"burger;kebab","outdoor_seating":"no"}],
+["n6034364006",50.590532,19.157023,{"name":"ALF Koziegłowy","amenity":"restaurant","opening_hours":"Mo-Fr 08:00-22:00; Sa 08:00-20:00","phone":"+48 34 314 12 39","website":"https://stacjaalf.pl/","outdoor_seating":"yes"}],
+["w254321034",50.590977,19.15881,{"name":"Wiejska Chata","amenity":"restaurant","phone":"+48 34 314 32 47","website":"http://wiejska-chata.info/","addr:street":"Warszawska","addr:housenumber":"50"}]
+]

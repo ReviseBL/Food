@@ -1,0 +1,11 @@
+[
+["a808037088",49.635654,21.78619,{"name":"Fast Food Corner","amenity":"fast_food","outdoor_seating":"no"}],
+["n11078482091",49.639649,21.769438,{"name":"Winnice Czajkowski","craft":"winery","website":"https://winniceczajkowski.pl/"}],
+["n12291623074",49.635133,21.786387,{"name":"Lastoria","amenity":"restaurant","cuisine":"pizza","outdoor_seating":"no"}],
+["n13568307398",49.630978,21.790183,{"name":"Café Gargano","amenity":"cafe","outdoor_seating":"no"}],
+["n7191485525",49.646356,21.784235,{"name":"Terra Nostra","amenity":"restaurant","cuisine":"italian","addr:street":"Krośnieńska","outdoor_seating":"yes"}],
+["n7577798398",49.634869,21.786618,{"name":"Pub Novellus","amenity":"fast_food","opening_hours":"Mo-Fr 10:30-22:30; Sa 14:00-23:00; Su 13:00-22:30","diet:vegan":"no","diet:vegetarian":"yes","outdoor_seating":"no"}],
+["n8446646518",49.634942,21.786592,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"Krośnieńska","addr:housenumber":"1"}],
+["n9842446002",49.617039,21.756293,{"name":"Rogaty Gościniec","amenity":"restaurant","outdoor_seating":"yes"}],
+["w404018544",49.635654,21.78619,{"name":"Fast Food Corner","amenity":"fast_food","outdoor_seating":"no"}]
+]

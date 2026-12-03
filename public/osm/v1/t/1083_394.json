@@ -1,0 +1,6 @@
+[
+["n10867408417",54.186982,19.73029,{"name":"Shaik Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Su 09:00-00:00","phone":"+48 513 309 100","website":"513309100","addr:street":"Dworcowa","addr:housenumber":"25a"}],
+["n11329896554",54.187094,19.721882,{"name":"Borys Monopolowy","shop":"alcohol","addr:street":"Rynek","addr:housenumber":"2"}],
+["n11331807071",54.186809,19.722292,{"name":"Mini Bar","amenity":"restaurant","cuisine":"pizza;zapiekanka;ice_cream;fast_food","opening_hours":"Mo-Fr 10:00-16:00","addr:street":"Ludwika Mierosławskiego","addr:housenumber":"1"}],
+["n11331807072",54.188198,19.723829,{"name":"Restauracja Deja Vu Młynary","amenity":"restaurant","cuisine":"fast_food;pizza;polish;chicken","opening_hours":"Mo-Su 12:00-23:00","phone":"+48 780 006 903","addr:street":"1 Maja","addr:housenumber":"2"}]
+]

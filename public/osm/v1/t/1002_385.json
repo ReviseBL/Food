@@ -1,0 +1,14 @@
+[
+["a1493242322",50.147602,19.299398,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Th, Su 06:00-23:00; Fr, Sa 06:00-00:00","website":"https://mcdonalds.pl/restauracje/slaskie/jaworzno/jaworzno-laskowiec-49","addr:street":"Laskowiec","addr:housenumber":"49"}],
+["a416626776",50.137955,19.261352,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Dąb","addr:housenumber":"83"}],
+["n12065150215",50.108973,19.254155,{"name":"Fabry Kafka","amenity":"biergarten"}],
+["n2483594356",50.100165,19.264182,{"name":"Ciżemka","amenity":"restaurant","cuisine":"polish;pizza","opening_hours":"Mo-Th 11:00-22:00; Fr-Sa 11:00-23:00; Su 12:00-22:00","phone":"+48 518 748 878","website":"http://restauracja-cizemka.pl","addr:street":"Krakowska","addr:housenumber":"24"}],
+["n2483741863",50.100014,19.269649,{"name":"Zajazd Józstach","amenity":"restaurant","phone":"+48 33 846 40 79; +48 601 912 084","addr:street":"Krakowska","addr:housenumber":"15a"}],
+["n2483777412",50.10018,19.25179,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"Piastowska","addr:housenumber":"20"}],
+["n2491262825",50.104212,19.263357,{"name":"Żabka","brand":"Żabka","operator":"Żabka Polska","shop":"convenience","opening_hours":"Sa-Su 06:00-23:00","addr:street":"Brzozowa","addr:housenumber":"6"}],
+["n2491297227",50.100663,19.251853,{"name":"Ptyś Cafe","amenity":"cafe","cuisine":"pizza","opening_hours":"Mo-Th 10:00-21:00; Fr-Sa 10:00-22:00; Su 10:00-21:00","phone":"+48 33 846 60 00","website":"https://www.ptyscafe.pl/","addr:street":"Baty","addr:housenumber":"2"}],
+["n6201456785",50.149178,19.297974,{"name":"Burger King","name:en":"Burger King","brand":"Burger King","amenity":"fast_food","cuisine":"burger"}],
+["n8261383501",50.100607,19.256925,{"name":"SHEEBA DONER KEBAB","amenity":"fast_food","cuisine":"kebab;turkish","addr:street":"Aleja Parkowa","addr:housenumber":"9"}],
+["w208313388",50.137955,19.261352,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Dąb","addr:housenumber":"83"}],
+["w746621161",50.147602,19.299398,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Th, Su 06:00-23:00; Fr, Sa 06:00-00:00","website":"https://mcdonalds.pl/restauracje/slaskie/jaworzno/jaworzno-laskowiec-49","addr:street":"Laskowiec","addr:housenumber":"49"}]
+]

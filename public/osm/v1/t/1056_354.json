@@ -1,0 +1,20 @@
+[
+["n11133968169",52.847562,17.723685,{"name":"Żabka","shop":"convenience"}],
+["n11178824300",52.844233,17.727314,{"name":"Brzozówka","amenity":"restaurant","opening_hours":"Th 12:00-18:00; Fr-Su 12:00-20:00","outdoor_seating":"yes"}],
+["n11847824088",52.847774,17.733179,{"name":"Restora Kebab","amenity":"fast_food","cuisine":"kebab;fries;salad","phone":"+48792831130","addr:street":"700-lecia","addr:housenumber":"37a"}],
+["n11847849707",52.847174,17.723961,{"name":"Bistro Piwniczna","amenity":"restaurant","opening_hours":"Su-Th 12:00-21:00; Fr-Sa 12:00-22:00","phone":"+48 725 760 545","addr:street":"Plac Wolności","addr:housenumber":"8"}],
+["n12078795014",52.847497,17.732279,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n12705240131",52.846596,17.723208,{"name":"Jack BBQ","amenity":"fast_food","cuisine":"burger"}],
+["n12705243484",52.848427,17.723721,{"name":"Centrum","amenity":"restaurant","cuisine":"pizza"}],
+["n12705404852",52.849514,17.738245,{"name":"Turbinownia","amenity":"restaurant"}],
+["n12705404853",52.848846,17.738595,{"name":"Administracja","amenity":"restaurant"}],
+["n13807193510",52.846471,17.721328,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n13807193511",52.846468,17.721538,{"name":"Star Kebab","amenity":"fast_food","cuisine":"turkish","addr:street":"Podmurna","addr:housenumber":"1"}],
+["n13960598452",52.848979,17.722789,{"name":"Pizzeria Santana","amenity":"restaurant","cuisine":"pizza","addr:street":"Tadeusza Kościuszki","addr:housenumber":"3"}],
+["n5095075366",52.848307,17.736405,{"name":"U Leona","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo closed;Tu-Su 12:00-18:00","outdoor_seating":"yes"}],
+["n5490807074",52.849175,17.722499,{"name":"Pizzeria Venus","amenity":"restaurant","cuisine":"pizza;kebab"}],
+["n8364422517",52.849076,17.721152,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID09057-znin-ul-kosciuszki-17/","addr:street":"Tadeusza Kościuszki","addr:housenumber":"17"}],
+["n8365642511",52.849523,17.738566,{"name":"Melasa","amenity":"restaurant","addr:street":"Klemensa Janickiego","addr:housenumber":"1"}],
+["n8365642512",52.849293,17.738786,{"name":"Browar \"Stacja Filtracja\"","amenity":"pub","addr:street":"Klemensa Janickiego","addr:housenumber":"1"}],
+["n8933175704",52.843872,17.728023,{"name":"Restauracja Parkowa","amenity":"restaurant"}]
+]

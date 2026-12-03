@@ -1,0 +1,15 @@
+[
+["a1708606126",54.753733,18.385779,{"name":"Restauracja Zachodnia","amenity":"restaurant","addr:street":"Zachodnia","addr:housenumber":"17"}],
+["n12886877397",54.761258,18.399714,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n13116962690",54.786505,18.391076,{"name":"ORION KEBAB - kraftowe mięso","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Fr 12:00-22:00","phone":"+48 786 668 883","website":"https://kebabwladyslawowo.eatbu.com/","addr:street":"Droga Swarzewska","addr:housenumber":"1A"}],
+["n1366784618",54.799778,18.398218,{"name":"Club Czarny Koń","amenity":"pub","addr:street":"Sportowa","addr:housenumber":"18"}],
+["n1366784681",54.798802,18.39451,{"name":"Cafe Antylia","amenity":"cafe","addr:street":"Aleja Stefana Żeromskiego","addr:housenumber":"40"}],
+["n1366869875",54.799636,18.397129,{"name":"Żabka","shop":"convenience"}],
+["n13926618175",54.765676,18.399988,{"name":"Ristorante Mozaika Nadmorska","amenity":"restaurant","cuisine":"pizza","opening_hours":"Su-Th 12:00-21:00; Fr,Sa 12:00-22:00","phone":"+48 722 007 197","addr:street":"Władysławowska","addr:housenumber":"64"}],
+["n14062590770",54.799892,18.399832,{"name":"Bar Morski","amenity":"fast_food"}],
+["n14092443844",54.795591,18.397764,{"name":"Verde Pierogarnia","amenity":"restaurant","cuisine":"polish","opening_hours":"Tu-Su 12:00-19:00","phone":"+48 696 824 699","addr:street":"Błękitnej Armii","addr:housenumber":"13","outdoor_seating":"yes","microbrewery":"no"}],
+["n14092443845",54.795633,18.397972,{"name":"Byle Do Brzegu","amenity":"restaurant","cuisine":"pizza","addr:street":"Błękitnej Armii","addr:housenumber":"13","outdoor_seating":"yes"}],
+["n3037787087",54.793165,18.39395,{"name":"Obiady Domowe","amenity":"restaurant","opening_hours":"08:00-17:00"}],
+["n7674805251",54.797364,18.386873,{"name":"Shanghai","amenity":"restaurant","cuisine":"chinese"}],
+["w854303063",54.753733,18.385779,{"name":"Restauracja Zachodnia","amenity":"restaurant","addr:street":"Zachodnia","addr:housenumber":"17"}]
+]

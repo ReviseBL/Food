@@ -1,0 +1,9 @@
+[
+["a828739520",50.475358,21.557067,{"name":"Bagdad Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Su 11:00-23:00","phone":"+48 792 797 650","website":"https://www.facebook.com/BagdadKebabGrill","addr:street":"Jana Pawła II","addr:housenumber":"12"}],
+["a828740848",50.475547,21.55636,{"name":"Żabka","brand":"Żabka","operator":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 08:00-20:00","addr:street":"Jana Pawła II","addr:housenumber":"25"}],
+["n1842142366",50.487478,21.556462,{"name":"Zajazd \"Olszynka\"","amenity":"restaurant"}],
+["n1842142367",50.492047,21.551227,{"name":"Zajazd","amenity":"restaurant"}],
+["n9674367032",50.477497,21.554095,{"name":"Smakosz","amenity":"fast_food","cuisine":"polish","opening_hours":"Mo-Fr 11:00-16:00","phone":"+48 787 794 784","website":"https://www.facebook.com/Smakosz-439675969458324/about/?ref=page_internal","addr:street":"Mielecka","addr:housenumber":"3"}],
+["w414369760",50.475358,21.557067,{"name":"Bagdad Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Su 11:00-23:00","phone":"+48 792 797 650","website":"https://www.facebook.com/BagdadKebabGrill","addr:street":"Jana Pawła II","addr:housenumber":"12"}],
+["w414370424",50.475547,21.55636,{"name":"Żabka","brand":"Żabka","operator":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 08:00-20:00","addr:street":"Jana Pawła II","addr:housenumber":"25"}]
+]

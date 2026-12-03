@@ -1,0 +1,10 @@
+[
+["a2720949494",50.733829,16.066176,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Michała Willmanna","addr:housenumber":"1"}],
+["a272355502",50.733365,16.068479,{"name":"Stara Wozownia","amenity":"restaurant","phone":"+48 75 742 35 92","addr:street":"Plac Jana Pawła II","addr:housenumber":"3"}],
+["a272362834",50.732287,16.066188,{"name":"Bar Gilbert","amenity":"fast_food","cuisine":"hot_dog;burger","addr:street":"Maksymiliana Brokoffa","addr:housenumber":"18"}],
+["n3020596693",50.732791,16.065788,{"name":"Rustykalna","amenity":"restaurant","opening_hours":"Tu-Su 12:00-21:00"}],
+["n7804643961",50.73263,16.066963,{"name":"Willmannowy Ogródek","amenity":"cafe","outdoor_seating":"only"}],
+["w1360474747",50.733829,16.066176,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Michała Willmanna","addr:housenumber":"1"}],
+["w136177751",50.733365,16.068479,{"name":"Stara Wozownia","amenity":"restaurant","phone":"+48 75 742 35 92","addr:street":"Plac Jana Pawła II","addr:housenumber":"3"}],
+["w136181417",50.732287,16.066188,{"name":"Bar Gilbert","amenity":"fast_food","cuisine":"hot_dog;burger","addr:street":"Maksymiliana Brokoffa","addr:housenumber":"18"}]
+]

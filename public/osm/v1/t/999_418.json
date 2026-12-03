@@ -1,0 +1,16 @@
+[
+["a1313627098",49.971289,20.946988,{"name":"Bistro Koszyczek","amenity":"restaurant","phone":"+48 451 015 106","website":"https://www.facebook.com/bistro.koszyczek/","addr:street":"Główna","addr:housenumber":"15"}],
+["a2023838130",49.999108,20.939546,{"name":"Aurora Restauracja & Pokoje","amenity":"restaurant","phone":"+48 509 900 040","website":"https://auroratarnow.pl/","addr:street":"Czerwona","addr:housenumber":"49A"}],
+["a2660266132",49.987068,20.923652,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Sa 06:00-00:00","mobile":"+48728856264","website":"https://mcdonalds.pl/restauracje/malopolskie/tarnow/tarnow-ul-krakowska-309","addr:street":"Krakowska","addr:housenumber":"309"}],
+["a459020328",49.999555,20.915774,{"name":"Apetyt na Zdrowie","amenity":"restaurant","cuisine":"dietetyczna;catering;fit_restauracja","opening_hours":"Mo-Fr 07:00-18:00","phone":"+48 796 500 156","website":"https://apetytnazdrowie.com.pl/","addr:street":"Czarna Droga","addr:housenumber":"52D","diet:vegan":"yes","outdoor_seating":"yes"}],
+["n12305341802",49.985515,20.922642,{"name":"Al Capone","shop":"wine"}],
+["n12307037443",49.973349,20.905288,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00","website":"https://zabka.pl/","addr:street":"Zgłobicka","addr:housenumber":"33"}],
+["n12986232942",49.978546,20.945436,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Szkolna","addr:housenumber":"2B/1"}],
+["n4402820297",49.974748,20.902327,{"name":"Belle Epoque Restauracja","amenity":"restaurant","cuisine":"international","opening_hours":"Mo-Fr 12:00-21:00; Sa 14:00-21:00; Su 12:00-21:00","phone":"+48 14 652 76 50","contact:phone":"+48 781 666 676","website":"https://dwor-prezydencki.pl/restauracja/","addr:street":"Dworska","addr:housenumber":"1","outdoor_seating":"yes"}],
+["n4827001608",49.962782,20.929734,{"name":"Pizzeria Tabasco","amenity":"restaurant","phone":"+48 535 124 255","addr:street":"Wolska","addr:housenumber":"67a"}],
+["n6819783251",49.992339,20.920896,{"name":"Zaścianek","amenity":"restaurant","cuisine":"pizza"}],
+["w1011919065",49.999108,20.939546,{"name":"Aurora Restauracja & Pokoje","amenity":"restaurant","phone":"+48 509 900 040","website":"https://auroratarnow.pl/","addr:street":"Czerwona","addr:housenumber":"49A"}],
+["w1330133066",49.987068,20.923652,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Sa 06:00-00:00","mobile":"+48728856264","website":"https://mcdonalds.pl/restauracje/malopolskie/tarnow/tarnow-ul-krakowska-309","addr:street":"Krakowska","addr:housenumber":"309"}],
+["w229510164",49.999555,20.915774,{"name":"Apetyt na Zdrowie","amenity":"restaurant","cuisine":"dietetyczna;catering;fit_restauracja","opening_hours":"Mo-Fr 07:00-18:00","phone":"+48 796 500 156","website":"https://apetytnazdrowie.com.pl/","addr:street":"Czarna Droga","addr:housenumber":"52D","diet:vegan":"yes","outdoor_seating":"yes"}],
+["w656813549",49.971289,20.946988,{"name":"Bistro Koszyczek","amenity":"restaurant","phone":"+48 451 015 106","website":"https://www.facebook.com/bistro.koszyczek/","addr:street":"Główna","addr:housenumber":"15"}]
+]

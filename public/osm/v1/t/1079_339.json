@@ -1,0 +1,11 @@
+[
+["a1166510886",53.997992,16.962178,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID04391-miastko-palucka-5/","addr:street":"Pałucka","addr:housenumber":"5"}],
+["n10612727128",53.996797,16.96792,{"name":"Granss","amenity":"restaurant","addr:street":"Małopolska","addr:housenumber":"4"}],
+["n10766964353",53.999917,16.976716,{"name":"Bar Romano","amenity":"fast_food","addr:street":"Armii Krajowej","addr:housenumber":"19"}],
+["n10769879433",53.999802,16.977672,{"name":"Bistro Tajemniczy Staw","amenity":"restaurant","opening_hours":"Tu-Su 12:00-20:00","addr:street":"Kazimierza Wielkiego","addr:housenumber":"2"}],
+["n11004532606",53.998568,16.970808,{"name":"Ayoola Pizza & Coffee","amenity":"restaurant","cuisine":"pizza;regional;coffee_shop;italian;american","addr:street":"Dworcowa","addr:housenumber":"18"}],
+["n3669289865",53.997128,16.967681,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID00536-miastko-ul-dworcowa-7/","addr:street":"Dworcowa","addr:housenumber":"7"}],
+["n4421511070",53.996386,16.968122,{"name":"Daikon Sushi","amenity":"restaurant","cuisine":"sushi","addr:street":"Małopolska","addr:housenumber":"6a"}],
+["n6343863986",53.999086,16.972181,{"name":"Restauracja Romanova","amenity":"restaurant","cuisine":"pizza;regional;coffee_shop;italian","addr:street":"Dworcowa","addr:housenumber":"21"}],
+["w583255443",53.997992,16.962178,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID04391-miastko-palucka-5/","addr:street":"Pałucka","addr:housenumber":"5"}]
+]

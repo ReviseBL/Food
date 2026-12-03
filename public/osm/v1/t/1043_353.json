@@ -1,0 +1,15 @@
+[
+["a1227498882",52.164828,17.688852,{"name":"Bar \"Perkoz\"","amenity":"restaurant","addr:street":"Nadrzeczna","addr:housenumber":"5"}],
+["a1782605570",52.167023,17.688432,{"name":"Kuczora","amenity":"cafe"}],
+["a2894452374",52.173575,17.686839,{"name":"Bistro Przystanek 21","amenity":"restaurant"}],
+["a695805650",52.166174,17.688137,{"name":"Bajka","shop":"alcohol","addr:street":"Rynek","addr:housenumber":"23"}],
+["a740720914",52.167292,17.687898,{"name":"Tutto Bene","amenity":"restaurant","cuisine":"pizza","website":"https://www.pizzeriatuttobene.pl/","addr:street":"Rynek","addr:housenumber":"15"}],
+["a740739968",52.170285,17.689856,{"name":"Restauracja TIP-TOP","amenity":"restaurant","addr:street":"Niepodległości","addr:housenumber":"52"}],
+["n1436686912",52.167387,17.686091,{"name":"Naylah Kebab Pyzdry","amenity":"pub","addr:street":"Poznańska","addr:housenumber":"3"}],
+["w1447226187",52.173575,17.686839,{"name":"Bistro Przystanek 21","amenity":"restaurant"}],
+["w347902825",52.166174,17.688137,{"name":"Bajka","shop":"alcohol","addr:street":"Rynek","addr:housenumber":"23"}],
+["w370360457",52.167292,17.687898,{"name":"Tutto Bene","amenity":"restaurant","cuisine":"pizza","website":"https://www.pizzeriatuttobene.pl/","addr:street":"Rynek","addr:housenumber":"15"}],
+["w370369984",52.170285,17.689856,{"name":"Restauracja TIP-TOP","amenity":"restaurant","addr:street":"Niepodległości","addr:housenumber":"52"}],
+["w613749441",52.164828,17.688852,{"name":"Bar \"Perkoz\"","amenity":"restaurant","addr:street":"Nadrzeczna","addr:housenumber":"5"}],
+["w891302785",52.167023,17.688432,{"name":"Kuczora","amenity":"cafe"}]
+]

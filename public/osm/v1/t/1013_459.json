@@ -1,0 +1,12 @@
+[
+["n10889233809",50.69011,22.983204,{"name":"Bar Bażant","amenity":"restaurant"}],
+["n12919346171",50.696612,22.982717,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 08:00-22:00","addr:street":"Zamojska","addr:housenumber":"25"}],
+["n13245423381",50.696177,22.982187,{"name":"Istanbul","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Th 10:00-22:00; Fr-Sa 10:00-23:00; Su 12:00-22:00","phone":"+48 502 530 647"}],
+["n13828820994",50.691872,22.97527,{"name":"Kawiarnia na wzgórzu","amenity":"cafe","opening_hours":"Mo 13:30-19:00; Tu 11:00-18:00; We 11:00-16:00; Th-Fr 11:00-18:00; Sa 11:00-20:00; Su 11:00-19:30","phone":"+48 501 959 914"}],
+["n3001391538",50.69393,22.978564,{"name":"Piwnica","amenity":"restaurant","cuisine":"pizza;polish","opening_hours":"Su-Fr 11:00-22:00; Sa 11:00-23:00","outdoor_seating":"yes"}],
+["n5000241121",50.698242,22.9847,{"name":"Perła Roztocza","amenity":"restaurant","cuisine":"pizza;regional;international","opening_hours":"Mo-Su 11:00-22:00","phone":"+48845359603","website":"http://perlaroztocza.pl/index.php?lang=en","addr:street":"Zamojska","addr:housenumber":"35","outdoor_seating":"yes"}],
+["n9215140100",50.698527,22.980076,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-23:00"}],
+["n9215140101",50.698588,22.979929,{"name":"Piccante","amenity":"restaurant","cuisine":"pizza"}],
+["n9215140102",50.696849,22.982608,{"name":"Pizzeria Piccolo","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 11:00-22:00","phone":"+48 517 234 778","website":"http://pizzeriapiccolo.biz/"}],
+["n9429601422",50.695986,22.981676,{"name":"Al. Capone","shop":"alcohol","opening_hours":"Mo-Su 08:00-23:00"}]
+]

@@ -1,0 +1,10 @@
+[
+["n12128877161",49.989296,21.975606,{"name":"Al Metro","amenity":"restaurant","cuisine":"italian","contact:phone":"+48 537400744","contact:website":"http://almetro.pl/"}],
+["n2958447045",49.966563,21.978608,{"name":"Black Rabbit","amenity":"fast_food"}],
+["n2964977019",49.99639,21.989562,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-22:00;Su 08:00-22:00;PH off"}],
+["n2964977021",49.995435,21.989063,{"name":"Dwa Bratanki","amenity":"restaurant","cuisine":"regional","phone":"+48 17 230 25 50","website":"https://www.dwabratanki.pl/"}],
+["n2964977023",49.988622,21.989403,{"name":"Zajazd Dębina","amenity":"restaurant"}],
+["n3657970050",49.994753,21.957543,{"name":"Zajazd Garden","amenity":"restaurant","opening_hours":"24/7","phone":"+48 17 872 73 00","website":"https://zajazd-garden.pl/"}],
+["n3658014123",49.988897,21.952429,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00"}],
+["n4880190740",49.965871,21.976298,{"name":"Pod Wierzbami","amenity":"restaurant","cuisine":"regional","phone":"+48 796 532 052","website":"https://budziwojska.pl/","outdoor_seating":"yes"}]
+]

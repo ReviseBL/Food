@@ -1,0 +1,12 @@
+[
+["a289629278",50.587298,19.504489,{"name":"Pizzeria Toskania","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 13:00-23:00","addr:street":"Skalny Widok","addr:housenumber":"15","diet:vegetarian":"yes","outdoor_seating":"yes"}],
+["a305907686",50.567131,19.532986,{"name":"Zajazd Jurajski","amenity":"restaurant","contact:phone":"+48 343152175","contact:mobile":"+48 502073180","website":"https://zajazdjurajski.pl/","contact:website":"zajazdjurajski.pl"}],
+["a578592566",50.550385,19.52152,{"name":"Kawiarnia przy Zamku","amenity":"restaurant"}],
+["n11212102707",50.566543,19.535448,{"name":"Trafo basecamp","amenity":"restaurant"}],
+["n1657234848",50.56728,19.533076,{"name":"Pub - Zajazd Jurajski","amenity":"pub","website":"https://www.zajazdjurajski.pl/index1.php?go=pub"}],
+["n1657256409",50.567446,19.533096,{"name":"Berkowa Góra","amenity":"restaurant","website":"https://zajazdjurajski.pl/"}],
+["n1657380063",50.568059,19.533739,{"name":"Ostaniec","amenity":"restaurant"}],
+["w144814639",50.587298,19.504489,{"name":"Pizzeria Toskania","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 13:00-23:00","addr:street":"Skalny Widok","addr:housenumber":"15","diet:vegetarian":"yes","outdoor_seating":"yes"}],
+["w152953843",50.567131,19.532986,{"name":"Zajazd Jurajski","amenity":"restaurant","contact:phone":"+48 343152175","contact:mobile":"+48 502073180","website":"https://zajazdjurajski.pl/","contact:website":"zajazdjurajski.pl"}],
+["w289296283",50.550385,19.52152,{"name":"Kawiarnia przy Zamku","amenity":"restaurant"}]
+]

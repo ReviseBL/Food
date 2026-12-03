@@ -1,0 +1,23 @@
+[
+["a413336840",49.927007,18.608148,{"name":"Miedziany Piec","amenity":"restaurant","cuisine":"pizza","phone":"+48733791084","website":"https://pizzajastrzebie.pl/","addr:street":"Libowiec","addr:housenumber":"10"}],
+["a413338496",49.905311,18.608141,{"name":"Kaskada","amenity":"restaurant","cuisine":"italian;polish;pizza;burger;regional","addr:street":"Cieszyńska","addr:housenumber":"241"}],
+["a413340192",49.912942,18.610848,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00","addr:street":"Jana Długosza","addr:housenumber":"9"}],
+["a413457650",49.947453,18.60648,{"name":"Kawa & Bez","amenity":"cafe","opening_hours":"Mo,We-Fr 10:00-18:00; Sa-Su 12:00-20:00","website":"https://www.facebook.com/kawaibez","addr:street":"Arki Bożka","addr:housenumber":"14A","outdoor_seating":"yes"}],
+["a413458786",49.948629,18.60613,{"name":"Sahara Kebab","amenity":"fast_food","cuisine":"kebab","addr:street":"Arki Bożka","addr:housenumber":"26B"}],
+["a413462602",49.946721,18.610886,{"name":"Mioducha","amenity":"restaurant","phone":"+48 602 769 538","addr:street":"Zielona","addr:housenumber":"42a"}],
+["n10103061603",49.947627,18.610063,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00"}],
+["n12734277529",49.940708,18.601007,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n1650352548",49.943672,18.601952,{"name":"Saga","amenity":"pub"}],
+["n1650402462",49.947377,18.602903,{"name":"Wyrwigrosz","amenity":"restaurant","cuisine":"italian","website":"http://wyrwigrosz.com.pl/"}],
+["n1650402796",49.945845,18.604996,{"name":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID01458-jastrzebie-zdroj-warminska-2b/"}],
+["n1650402797",49.947506,18.600081,{"name":"Żywiecki Pub","amenity":"pub"}],
+["n1815132040",49.927301,18.600727,{"name":"Ruptawianka","amenity":"restaurant"}],
+["n5661059103",49.945903,18.607978,{"name":"QUEEN","amenity":"nightclub","addr:street":"Arki Bożka","addr:housenumber":"2"}],
+["n5661059105",49.947405,18.600364,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID00969-jastrzebie-zdroj-lowicka-35/"}],
+["w206668420",49.927007,18.608148,{"name":"Miedziany Piec","amenity":"restaurant","cuisine":"pizza","phone":"+48733791084","website":"https://pizzajastrzebie.pl/","addr:street":"Libowiec","addr:housenumber":"10"}],
+["w206669248",49.905311,18.608141,{"name":"Kaskada","amenity":"restaurant","cuisine":"italian;polish;pizza;burger;regional","addr:street":"Cieszyńska","addr:housenumber":"241"}],
+["w206670096",49.912942,18.610848,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00","addr:street":"Jana Długosza","addr:housenumber":"9"}],
+["w206728825",49.947453,18.60648,{"name":"Kawa & Bez","amenity":"cafe","opening_hours":"Mo,We-Fr 10:00-18:00; Sa-Su 12:00-20:00","website":"https://www.facebook.com/kawaibez","addr:street":"Arki Bożka","addr:housenumber":"14A","outdoor_seating":"yes"}],
+["w206729393",49.948629,18.60613,{"name":"Sahara Kebab","amenity":"fast_food","cuisine":"kebab","addr:street":"Arki Bożka","addr:housenumber":"26B"}],
+["w206731301",49.946721,18.610886,{"name":"Mioducha","amenity":"restaurant","phone":"+48 602 769 538","addr:street":"Zielona","addr:housenumber":"42a"}]
+]

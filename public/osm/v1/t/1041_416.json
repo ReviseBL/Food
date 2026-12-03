@@ -1,0 +1,10 @@
+[
+["a1522825452",52.099249,20.805096,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID08416-nadarzyn-pruszkowska-31/","addr:street":"Pruszkowska","addr:housenumber":"31"}],
+["a1805394242",52.099364,20.842521,{"name":"Karp i Karpik","amenity":"restaurant","cuisine":"fish","phone":"+48 22 729 86 68","website":"http://www.karpikarpik.pl","addr:street":"Nad Utratą","addr:housenumber":"4"}],
+["a2746167140",52.09192,20.803568,{"name":"Am Am Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n8561951852",52.096983,20.821847,{"name":"Restauracja Pod Ślimakiem","amenity":"restaurant","cuisine":"french;regional","opening_hours":"Mo-Su 07:00-22:00","phone":"+48 22 463 55 09","website":"https://restauracjapodslimakiem.pl/","addr:street":"Mokra","addr:housenumber":"7"}],
+["n9112128628",52.060221,20.846148,{"name":"Restauracja XingLong","amenity":"restaurant","cuisine":"chinese","addr:street":"Wesoła","addr:housenumber":"28"}],
+["w1373083570",52.09192,20.803568,{"name":"Am Am Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["w761412726",52.099249,20.805096,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID08416-nadarzyn-pruszkowska-31/","addr:street":"Pruszkowska","addr:housenumber":"31"}],
+["w902697121",52.099364,20.842521,{"name":"Karp i Karpik","amenity":"restaurant","cuisine":"fish","phone":"+48 22 729 86 68","website":"http://www.karpikarpik.pl","addr:street":"Nad Utratą","addr:housenumber":"4"}]
+]

@@ -1,0 +1,10 @@
+[
+["n10019038308",50.528153,22.185098,{"name":"Sydney","amenity":"nightclub","opening_hours":"Sa 20:00+","phone":"+48 510 934 284","website":"https://sydneyklub.pl/","addr:street":"Ługowa Boczna","addr:housenumber":"11"}],
+["n11259310560",50.513846,22.15251,{"name":"Złote Pióro","amenity":"restaurant","cuisine":"regional","phone":"+48 15 841 38 38","website":"https://zlotepioro.com/"}],
+["n11581955593",50.512953,22.165694,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00"}],
+["n12169936890",50.543439,22.182859,{"name":"Rybakówka","amenity":"fast_food","addr:street":"Błońska","addr:housenumber":"40"}],
+["n1635408734",50.516276,22.156161,{"name":"\"Opa\" Bar","amenity":"pub","opening_hours":"Mo-Fr 08:30-21:00"}],
+["n1802276843",50.528386,22.197464,{"name":"Zajazd & Pizzeria","amenity":"restaurant","cuisine":"pizza"}],
+["n622591492",50.516493,22.179711,{"name":"Zajazd Polonez","amenity":"fast_food","cuisine":"regional","opening_hours":"Mo-Sa 08:00-16:00","phone":"+48 730 138 368"}],
+["n793456085",50.517862,22.158084,{"name":"Zajazd \"Pod Jesionami\"","amenity":"restaurant","opening_hours":"PH,Mo-Su 06:00-22:00","addr:street":"Lubelska","addr:housenumber":"1c"}]
+]

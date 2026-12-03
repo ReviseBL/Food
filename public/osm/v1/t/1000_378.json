@@ -1,0 +1,10 @@
+[
+["a750576864",50.00675,18.949153,{"name":"Restauracja Samanta","amenity":"restaurant","cuisine":"regional","opening_hours":"12:00-18:00","phone":"+48 322114551","website":"https://samantarestauracja.business.site/","addr:street":"Katowicka","addr:housenumber":"44"}],
+["n14100717184",50.0131,18.931847,{"name":"Johnny Walker u Zibiego","amenity":"pub","opening_hours":"Mo off; Tu-Su 13:00-23:00","addr:street":"Juliusza Słowackiego","addr:housenumber":"30"}],
+["n3336391761",50.012733,18.908558,{"name":"Pub \"u Marksa\"","amenity":"pub","addr:street":"Powstańców Śląskich"}],
+["n3336393390",50.013145,18.908826,{"name":"Davos \"Drink-Bar\"","amenity":"restaurant","phone":"+48 32 448 45 09","addr:street":"Powstańców Śląskich","addr:housenumber":"24"}],
+["n7089652066",50.012805,18.939442,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-20:00"}],
+["n8355297584",50.016093,18.907308,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n9034276639",50.021201,18.927813,{"name":"Leśny Zakątek","amenity":"biergarten","contact:phone":"+48 602 803 079","contact:website":"https://www.facebook.com/LesnyZakatekPiasek/","addr:street":"Leśna","outdoor_seating":"yes","brewery":"yes;tucher"}],
+["w375288432",50.00675,18.949153,{"name":"Restauracja Samanta","amenity":"restaurant","cuisine":"regional","opening_hours":"12:00-18:00","phone":"+48 322114551","website":"https://samantarestauracja.business.site/","addr:street":"Katowicka","addr:housenumber":"44"}]
+]

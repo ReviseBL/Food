@@ -1,0 +1,14 @@
+[
+["a579886258",51.554859,22.508308,{"name":"Bar Tawerna","amenity":"fast_food","addr:street":"Nadjeziorna","addr:housenumber":"29"}],
+["a579887750",51.564245,22.502079,{"name":"Bar Duet - Obiady domowe","amenity":"cafe","opening_hours":"Mo-Fr 08:00-20:00; Sa 09:00-20:00"}],
+["a579890324",51.558842,22.521546,{"name":"Lumch Bar - Lawenda","amenity":"restaurant","addr:street":"Willowa","addr:housenumber":"7","outdoor_seating":"yes"}],
+["n3033296728",51.55176,22.506409,{"name":"Imperium","amenity":"restaurant"}],
+["n7626035429",51.563752,22.517503,{"name":"Zajazd Sosnowe Uroczysko","amenity":"restaurant","addr:street":"Serocka","addr:housenumber":"35"}],
+["n9019129160",51.557629,22.523613,{"name":"Hayati Kebab 3","amenity":"fast_food","cuisine":"kebab"}],
+["n9019129161",51.55225,22.524677,{"name":"Piknik Bar","amenity":"fast_food","cuisine":"pizza"}],
+["n9019129162",51.55217,22.524598,{"name":"Fregata","amenity":"fast_food"}],
+["n9019129187",51.557786,22.523491,{"name":"Pora na Barbecue","amenity":"fast_food"}],
+["w289943129",51.554859,22.508308,{"name":"Bar Tawerna","amenity":"fast_food","addr:street":"Nadjeziorna","addr:housenumber":"29"}],
+["w289943875",51.564245,22.502079,{"name":"Bar Duet - Obiady domowe","amenity":"cafe","opening_hours":"Mo-Fr 08:00-20:00; Sa 09:00-20:00"}],
+["w289945162",51.558842,22.521546,{"name":"Lumch Bar - Lawenda","amenity":"restaurant","addr:street":"Willowa","addr:housenumber":"7","outdoor_seating":"yes"}]
+]

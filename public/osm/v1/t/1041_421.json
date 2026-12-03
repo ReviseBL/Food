@@ -1,0 +1,15 @@
+[
+["a2180497548",52.084526,21.07746,{"name":"Zajazd Staropolski","amenity":"restaurant","website":"http://zajazdstaropolski.net","addr:street":"Kazimierza Pułaskiego","addr:housenumber":"4C"}],
+["a722499006",52.0998,21.061173,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID09514-jozefoslaw-ul-prowansji-12/","addr:street":"Prowansji","addr:housenumber":"12"}],
+["n10764651704",52.072023,21.075963,{"name":"Zajazd u Sąsiada - Bar","amenity":"restaurant"}],
+["n12276648413",52.088146,21.055675,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00","website":"https://www.zabka.pl/","outdoor_seating":"no"}],
+["n13649355433",52.091139,21.050079,{"name":"Am Am Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n13649564091",52.085155,21.074224,{"name":"M&P","shop":"alcohol","opening_hours":"Mo-Sa 10:00-21:00","addr:street":"Jana i Jędrzeja Śniadeckich","addr:housenumber":"1"}],
+["n13649564099",52.08458,21.075582,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","addr:street":"Kazimierza Pułaskiego","addr:housenumber":"2"}],
+["n13649592005",52.084795,21.074987,{"name":"Good Chicken","amenity":"fast_food","cuisine":"chicken"}],
+["n2152832066",52.077434,21.088102,{"name":"BAR i PIEROGI","amenity":"bar"}],
+["n311432154",52.052909,21.059497,{"name":"La Musica","amenity":"restaurant"}],
+["n3583973300",52.099436,21.052561,{"name":"Quchnia","amenity":"restaurant","cuisine":"polish;italian;italian_pizza;pizza","opening_hours":"Su-Th 12:00-21:00; Fr-Sa 12:00-22:00","phone":"+48 883873383","website":"https://www.facebook.com/pg/KOFIKO.CAFE/","addr:street":"Julianowska","addr:housenumber":"67A","outdoor_seating":"yes"}],
+["w1090248774",52.084526,21.07746,{"name":"Zajazd Staropolski","amenity":"restaurant","website":"http://zajazdstaropolski.net","addr:street":"Kazimierza Pułaskiego","addr:housenumber":"4C"}],
+["w361249503",52.0998,21.061173,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID09514-jozefoslaw-ul-prowansji-12/","addr:street":"Prowansji","addr:housenumber":"12"}]
+]

@@ -1,0 +1,13 @@
+[
+["a2255060830",49.780021,22.804974,{"name":"U Jana","amenity":"restaurant","addr:street":"Stefana Batorego","addr:housenumber":"5"}],
+["a2862504680",49.780905,22.807205,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["a744017102",49.767819,22.825252,{"name":"Dragon Kebab","amenity":"fast_food","cuisine":"kebab","addr:housenumber":"11a","addr:place":"Krówniki"}],
+["a883623982",49.783533,22.805054,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 08:00-23:00","website":"https://mcdonalds.pl/restauracje/podkarpackie/przemysl/przemysl-ul-heidi-wernerus-neumann-1","addr:street":"Heidi Wernerus-Neumann","addr:housenumber":"1","outdoor_seating":"yes"}],
+["n10825087275",49.783134,22.821419,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","addr:street":"Lwowska","addr:housenumber":"76A"}],
+["n3405358300",49.776352,22.80204,{"name":"Japa bowling club","amenity":"nightclub","opening_hours":"Mo-Th 14:00-24:00, Fr,Sa 14:00-03:00, Su 14:00-24:00","phone":"+48 16 675 14 06","website":"http://www.clubjapa.pl","addr:street":"Stefana Batorego","addr:housenumber":"55","sport":"bowling"}],
+["n3945324880",49.767427,22.828004,{"name":"Capri Service","shop":"beverages","phone":"+48 16 6 760 760","website":"https://essentia-vitae.pl/"}],
+["w1127530415",49.780021,22.804974,{"name":"U Jana","amenity":"restaurant","addr:street":"Stefana Batorego","addr:housenumber":"5"}],
+["w1431252340",49.780905,22.807205,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["w372008551",49.767819,22.825252,{"name":"Dragon Kebab","amenity":"fast_food","cuisine":"kebab","addr:housenumber":"11a","addr:place":"Krówniki"}],
+["w441811991",49.783533,22.805054,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 08:00-23:00","website":"https://mcdonalds.pl/restauracje/podkarpackie/przemysl/przemysl-ul-heidi-wernerus-neumann-1","addr:street":"Heidi Wernerus-Neumann","addr:housenumber":"1","outdoor_seating":"yes"}]
+]

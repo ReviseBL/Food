@@ -1,0 +1,16 @@
+[
+["n12487131201",50.351724,17.869918,{"name":"Promil","shop":"beverages"}],
+["n13014868215",50.357068,17.863324,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00"}],
+["n13017151360",50.351787,17.861752,{"name":"Żabka","shop":"convenience"}],
+["n13120629402",50.352131,17.862806,{"name":"Kurczak z Rożna","amenity":"fast_food"}],
+["n13120629501",50.35279,17.863668,{"name":"PKS Kebab","amenity":"fast_food"}],
+["n13168031502",50.350816,17.873085,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Dworcowa","addr:housenumber":"25c"}],
+["n13174738601",50.353127,17.861331,{"name":"Ambrozja","shop":"alcohol","addr:street":"Rynek","addr:housenumber":"10"}],
+["n8930327323",50.35363,17.861552,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n9681401949",50.353503,17.866371,{"name":"Żabka","shop":"convenience"}],
+["n9681401964",50.35313,17.866591,{"name":"Red Pepper","amenity":"restaurant","cuisine":"pizza","website":"https://pizzeria.redpepper.pl/"}],
+["n9681401990",50.353089,17.867374,{"name":"Atria","amenity":"restaurant"}],
+["n9686961058",50.352816,17.860886,{"name":"Starówka","amenity":"restaurant"}],
+["n9688736960",50.355367,17.862064,{"name":"Pizzeria Angelo","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo,Su 14:00-22:00; Tu-Sa 12:00-22:00","website":"https://pizzeria-angelo.pl/"}],
+["n9688736961",50.355238,17.862009,{"name":"Bar Uśmiech","amenity":"restaurant","website":"https://www.facebook.com/barusmiech/"}]
+]

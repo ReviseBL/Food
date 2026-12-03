@@ -1,0 +1,9 @@
+[
+["a362545332",49.659931,19.557009,{"name":"Cukiernia Beskidzka","amenity":"cafe"}],
+["n1744591270",49.660344,19.556903,{"name":"Pauza","amenity":"fast_food","cuisine":"pizza","opening_hours":"Mo - Su 12:00-22:00","contact:phone":"+48 602 627 390"}],
+["n1744591327",49.652961,19.550361,{"name":"Karczma u Kuby","amenity":"restaurant","opening_hours":"Mo-Su 11:00-19:00; Sa 11:00-21:00","phone":"+48 577510580","website":"https://karczma-u-kuby-zawoja.eatbu.com"}],
+["n1744591592",49.660263,19.557258,{"name":"Zawojanka","amenity":"restaurant"}],
+["n1864628400",49.660181,19.555826,{"name":"Smrek","amenity":"restaurant","cuisine":"regional"}],
+["n8755347841",49.661311,19.560813,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["w181272666",49.659931,19.557009,{"name":"Cukiernia Beskidzka","amenity":"cafe"}]
+]

@@ -1,0 +1,19 @@
+[
+["a529769888",51.644521,20.957181,{"name":"Zajazd Myśliwski","amenity":"restaurant","addr:street":"Krakowska","addr:housenumber":"82"}],
+["a545553576",51.620743,20.972761,{"name":"Naturalne Lody Białobrzeskie J.Z. Gruszczyńscy","amenity":"cafe","addr:street":"Radomska","addr:housenumber":"16"}],
+["a546478268",51.62313,20.974026,{"name":"Zajazd Jagielloński","operator":"Zjazd Jagielloński S.c.","amenity":"restaurant","opening_hours":"Mo-Sa 07:00-22:00; Sa 08:00-22:00","contact:phone":"+48486130324; +48602678785","contact:website":"http://www.zajazd.jagiellonski.eu","addr:street":"Radomska","addr:housenumber":"1"}],
+["n10002395693",51.646336,20.954066,{"name":"Jedzonko u Firasa","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 10:00-23:00; Su 12:00-22:00","phone":"+48 514 555 966","website":"https://jedzonkoufirasa.wixsite.com/jedzonkoufirasa","addr:street":"11 Listopada","addr:housenumber":"15","outdoor_seating":"no"}],
+["n10013920749",51.64899,20.954431,{"name":"Bar Vietnam","amenity":"restaurant","cuisine":"vietnamese","opening_hours":"Mo-Sa 10:00-22:00; Su 11:00-21:00","phone":"+48 514 367 703","website":"https://bar-wietnam.business.site","addr:street":"Krakowska","addr:housenumber":"34","outdoor_seating":"no"}],
+["n10014117651",51.649568,20.954589,{"name":"Kral Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 10:00-23:00; Su 12:00-22:00","phone":"+48 888 461 881","addr:street":"Krakowska","addr:housenumber":"41","outdoor_seating":"no"}],
+["n11101896868",51.644962,20.951199,{"name":"Winowajca","shop":"alcohol"}],
+["n11190625268",51.645544,20.95351,{"name":"Świat Alkoholi","shop":"alcohol"}],
+["n11190625270",51.645439,20.954806,{"name":"Mały Winowajca","shop":"alcohol"}],
+["n11204842000",51.64881,20.954559,{"name":"PROJEKTOWANA CAFÉ","amenity":"cafe","cuisine":"coffee_shop","phone":"+48 577 300 724","addr:street":"Krakowska","addr:housenumber":"36"}],
+["n11204850724",51.648466,20.954796,{"name":"Kieliszek","shop":"alcohol"}],
+["n11204920268",51.649835,20.954414,{"name":"Smyk","amenity":"fast_food","outdoor_seating":"no"}],
+["n11388435694",51.646454,20.953574,{"name":"Na Rogu","shop":"alcohol"}],
+["n11388435695",51.646467,20.953638,{"name":"Kropla","shop":"alcohol"}],
+["w264884944",51.644521,20.957181,{"name":"Zajazd Myśliwski","amenity":"restaurant","addr:street":"Krakowska","addr:housenumber":"82"}],
+["w272776788",51.620743,20.972761,{"name":"Naturalne Lody Białobrzeskie J.Z. Gruszczyńscy","amenity":"cafe","addr:street":"Radomska","addr:housenumber":"16"}],
+["w273239134",51.62313,20.974026,{"name":"Zajazd Jagielloński","operator":"Zjazd Jagielloński S.c.","amenity":"restaurant","opening_hours":"Mo-Sa 07:00-22:00; Sa 08:00-22:00","contact:phone":"+48486130324; +48602678785","contact:website":"http://www.zajazd.jagiellonski.eu","addr:street":"Radomska","addr:housenumber":"1"}]
+]

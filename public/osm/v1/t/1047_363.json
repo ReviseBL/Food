@@ -1,0 +1,10 @@
+[
+["a597197860",52.368984,18.177662,{"name":"Kleczewianka","amenity":"restaurant"}],
+["a806600390",52.369902,18.175615,{"name":"Vena","amenity":"restaurant","addr:street":"Poznańska","addr:housenumber":"1"}],
+["n11033959566",52.370737,18.177117,{"name":"Bajka","shop":"alcohol"}],
+["n11033993011",52.369422,18.175953,{"name":"Alkohole premium","shop":"alcohol"}],
+["n12959214830",52.365268,18.184788,{"name":"Planeta Sushi","amenity":"restaurant","cuisine":"sushi","opening_hours":"13:00-21:00","phone":"+48 789 277 366","website":"https://www.planetasushi.pl/"}],
+["n3024879258",52.371136,18.172003,{"name":"Bella Pizza","amenity":"restaurant","opening_hours":"Mo-Th 12:00-21:00; Fr,Sa 12:00-22:00; Su 15:00-21:00"}],
+["w298598930",52.368984,18.177662,{"name":"Kleczewianka","amenity":"restaurant"}],
+["w403300195",52.369902,18.175615,{"name":"Vena","amenity":"restaurant","addr:street":"Poznańska","addr:housenumber":"1"}]
+]

@@ -1,0 +1,13 @@
+[
+["a663523094",53.555513,16.229546,{"name":"Bar nad Jeziorem","amenity":"restaurant","addr:street":"Złocieniecka","addr:housenumber":"2a","outdoor_seating":"yes"}],
+["n13046635760",53.559158,16.232082,{"name":"Taj Mahal kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n1776948129",53.551859,16.239626,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID04755-czaplinek-walecka-56-lok-u1/"}],
+["n4250017089",53.560631,16.231267,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n4250017321",53.566905,16.229872,{"name":"Kebab Bar","amenity":"fast_food"}],
+["n4250039389",53.569126,16.228599,{"name":"Bar Ranczo","amenity":"restaurant"}],
+["n5279220246",53.561409,16.23022,{"name":"Restauracja Pomorska","amenity":"restaurant"}],
+["n5426025025",53.559685,16.23214,{"name":"Caffe Bar Trocki","amenity":"pub","cuisine":"regional"}],
+["n6277487246",53.557306,16.233025,{"name":"Paradise","amenity":"restaurant"}],
+["n9561351161",53.556756,16.222995,{"name":"Bistro Camper Camping","operator":"Kacper Szpakowski","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 13:00-21:00","phone":"+48 665 494 580","addr:street":"Komunalna","addr:housenumber":"2A"}],
+["w331761547",53.555513,16.229546,{"name":"Bar nad Jeziorem","amenity":"restaurant","addr:street":"Złocieniecka","addr:housenumber":"2a","outdoor_seating":"yes"}]
+]

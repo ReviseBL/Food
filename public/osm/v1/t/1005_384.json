@@ -1,0 +1,13 @@
+[
+["a1969978476",50.298526,19.239869,{"name":"Cookie Cafe","amenity":"cafe","opening_hours":"Mo-Su 12:00-19:00","addr:street":"Armii Krajowej","addr:housenumber":"86","outdoor_seating":"yes"}],
+["a3155066938",50.293852,19.241286,{"name":"AM AM Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Fr 11:00-21:00; Sa 11:00-22:00; Su 12:00-21:00","mobile":"+48 885 548 983"}],
+["a746163058",50.29794,19.241953,{"name":"Muszelka","amenity":"cafe","outdoor_seating":"yes"}],
+["n10595725563",50.294821,19.245091,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su,PH 09:00-21:00","addr:street":"Armii Krajowej","addr:housenumber":"79"}],
+["n13953283354",50.278138,19.222901,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Ignacego Łukasiewicza","addr:housenumber":"13"}],
+["n1557333679",50.299655,19.243129,{"name":"Leśna Park","amenity":"restaurant","opening_hours":"Tu-Su 11:00-20:00","phone":"+48 692 964 087","addr:street":"Anki Kowalskiej","addr:housenumber":"88"}],
+["n1557338367",50.292698,19.237305,{"name":"Żabka","brand":"Żabka","operator":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","website":"https://zabka.pl","addr:street":"Główna","addr:housenumber":"30"}],
+["n4975469191",50.293931,19.241326,{"name":"Stańczyk Galeria Alkoholi","shop":"alcohol","opening_hours":"Mo-Su 06:00-23:00; Fr,Sa 06:00-24:00","website":"https://www.facebook.com/Galeria-alkoholi-Sta%C5%84czyk-794470490593782/"}],
+["w1577533469",50.293852,19.241286,{"name":"AM AM Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Fr 11:00-21:00; Sa 11:00-22:00; Su 12:00-21:00","mobile":"+48 885 548 983"}],
+["w373081529",50.29794,19.241953,{"name":"Muszelka","amenity":"cafe","outdoor_seating":"yes"}],
+["w984989238",50.298526,19.239869,{"name":"Cookie Cafe","amenity":"cafe","opening_hours":"Mo-Su 12:00-19:00","addr:street":"Armii Krajowej","addr:housenumber":"86","outdoor_seating":"yes"}]
+]

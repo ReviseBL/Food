@@ -1,0 +1,16 @@
+[
+["a663615258",53.529444,15.815897,{"name":"Casino","amenity":"restaurant","addr:street":"Boczna","addr:housenumber":"1"}],
+["n11947386936",53.528846,15.816162,{"name":"Restauracja na Wyspie","amenity":"restaurant","opening_hours":"Mo-Tu off; We-Su 13:00-21:00","phone":"+48663400500","addr:street":"Kupiecka","addr:housenumber":"13"}],
+["n13084346794",53.52962,15.81342,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00"}],
+["n13084375927",53.529297,15.813627,{"name":"Karola Gotuje","amenity":"restaurant","opening_hours":"Mo-Fr 09:00-17:00","phone":"+48 574 136 011"}],
+["n13977465893",53.52919,15.815189,{"name":"AE - Wok Asian Food","amenity":"restaurant","cuisine":"asian","opening_hours":"Mo-Sa 10:30-21:00; Su 12:00-20:00"}],
+["n1744085338",53.530217,15.81198,{"name":"Bistro na deptaku","amenity":"fast_food"}],
+["n264153520",53.528344,15.814199,{"name":"Ptys","amenity":"pub"}],
+["n327928496",53.530971,15.810945,{"name":"Pizzeria Vendetta","amenity":"restaurant","cuisine":"italian;international;pizza;local;coffee_shop"}],
+["n3282444816",53.530729,15.813047,{"name":"Bar u Iwony","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Fr 07:30-17:00; Sa 08:00-16:00"}],
+["n4212530889",53.528099,15.809589,{"name":"Słoneczko","amenity":"cafe","outdoor_seating":"yes"}],
+["n5268339725",53.525536,15.817954,{"name":"Kinowa","amenity":"cafe"}],
+["n6490084411",53.530634,15.807783,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID02290-drawsko-pomorskie-ul-basztowa-1b/"}],
+["n8422935818",53.531102,15.812898,{"name":"Siwy dym","amenity":"restaurant","cuisine":"italian_pizza"}],
+["w331807629",53.529444,15.815897,{"name":"Casino","amenity":"restaurant","addr:street":"Boczna","addr:housenumber":"1"}]
+]

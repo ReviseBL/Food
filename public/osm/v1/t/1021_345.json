@@ -1,0 +1,8 @@
+[
+["a791457558",51.082031,17.282629,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 07:00-21:00; Su 10:00-19:00"}],
+["a791457594",51.084027,17.284272,{"name":"Gospoda pod Czarnym Kurem","amenity":"restaurant","opening_hours":"Tu-Su 12:00-22:00","addr:street":"Wrocławska","addr:housenumber":"97"}],
+["n1809743056",51.085483,17.286343,{"name":"Pizzeria Karczma Wiejska","amenity":"restaurant","cuisine":"pizza","opening_hours":"Tu-Th 12:00-22:00;Fr-Su 12:00-24:00","contact:phone":"+48 713189014"}],
+["n4320247200",51.084062,17.284352,{"name":"Browar Widawa","craft":"brewery"}],
+["w395728779",51.082031,17.282629,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 07:00-21:00; Su 10:00-19:00"}],
+["w395728797",51.084027,17.284272,{"name":"Gospoda pod Czarnym Kurem","amenity":"restaurant","opening_hours":"Tu-Su 12:00-22:00","addr:street":"Wrocławska","addr:housenumber":"97"}]
+]

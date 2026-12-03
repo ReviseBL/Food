@@ -1,0 +1,11 @@
+[
+["a464767078",53.730173,22.695059,{"name":"Smakosz","amenity":"restaurant","cuisine":"regional;domowa","addr:street":"Warszawska","addr:housenumber":"39A"}],
+["n1342059158",53.708935,22.671006,{"name":"Bar Smakosz","amenity":"bar","cuisine":"fish;fish_and_chips","opening_hours":"Mo-Su 10:00-19:00","addr:street":"Podchoinki","addr:housenumber":"12"}],
+["n13634551284",53.729523,22.691081,{"name":"Kebab Safa","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Su 10:00-23:00","phone":"+48 602 378 599","addr:street":"Warszawska","addr:housenumber":"36"}],
+["n13641797811",53.72985,22.694462,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n14014340558",53.732259,22.688644,{"name":"Tawerna Gruba Ryba","amenity":"restaurant","cuisine":"fish","opening_hours":"Mo-Su 12:00-20:00","addr:street":"Szkolna","addr:housenumber":"13b"}],
+["n14102701157",53.732293,22.690706,{"name":"Restauracja w Sieci Smaku","amenity":"restaurant","cuisine":"regional;domowa","phone":"+48 661 415 751","website":"https://umrajgrod.pl/w-sieci-smaku/","addr:street":"Szkolna","addr:housenumber":"24"}],
+["n2515586877",53.730219,22.689623,{"name":"Anamkebab Rajgrod","amenity":"fast_food","cuisine":"kebab","addr:street":"Plac 1000-lecia","addr:housenumber":"7A"}],
+["n7987030971",53.735433,22.669495,{"name":"Pizza Opartowo","amenity":"restaurant","contact:website":"http://www.pizzaopartowo.pl/"}],
+["w232383539",53.730173,22.695059,{"name":"Smakosz","amenity":"restaurant","cuisine":"regional;domowa","addr:street":"Warszawska","addr:housenumber":"39A"}]
+]

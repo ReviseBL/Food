@@ -1,0 +1,17 @@
+[
+["a686179844",49.962616,18.711121,{"name":"Pizzeria Peperoncino","amenity":"restaurant","cuisine":"pizza","website":"https://www.peperoncino.pl/","addr:street":"Szkolna","addr:housenumber":"22"}],
+["a689691608",49.95468,18.718366,{"name":"Koniczynka","amenity":"restaurant","phone":"+48 32 472 21 22; +48 602 691 472","website":"https://hotel-koniczynka.pl/asp/pl_start.asp?typ=","addr:street":"Zjednoczenia","addr:housenumber":"16b"}],
+["a689706434",49.958063,18.724554,{"name":"Smak Regionu","amenity":"restaurant","cuisine":"regional","opening_hours":"Su-Th 10:00-21:00; Fr-Sa 10:00-22:00","website":"https://smakregionu.com/","addr:street":"Katowicka","addr:housenumber":"15"}],
+["a692192324",49.992251,18.702972,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00 - 23:00, Su 00:00 - 23:00","addr:street":"Boryńska","addr:housenumber":"36"}],
+["n10877305636",49.960589,18.715545,{"name":"Bistro OK","amenity":"restaurant"}],
+["n10925681571",49.961338,18.716476,{"name":"SportCafe","amenity":"cafe","cuisine":"ice_cream","opening_hours":"Mo-Th,Sa-Su 12:00-20:00; Fr 12:00-21:00","phone":"+48 510 204 266","website":"https://www.sport-cafe.pl/","addr:street":"Adama Mickiewicza","addr:housenumber":"17b","outdoor_seating":"yes"}],
+["n13835634555",49.959276,18.717632,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Zjednoczenia","addr:housenumber":"55"}],
+["n1641068562",49.989218,18.711816,{"name":"Bar \"U Hawla\"","amenity":"bar"}],
+["n1641176064",49.991774,18.717934,{"name":"Pizzeria \"Coco\"","amenity":"fast_food"}],
+["n1803806878",49.960561,18.716071,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n3437646827",49.963736,18.717965,{"name":"Targ","amenity":"fast_food"}],
+["w343089922",49.962616,18.711121,{"name":"Pizzeria Peperoncino","amenity":"restaurant","cuisine":"pizza","website":"https://www.peperoncino.pl/","addr:street":"Szkolna","addr:housenumber":"22"}],
+["w344845804",49.95468,18.718366,{"name":"Koniczynka","amenity":"restaurant","phone":"+48 32 472 21 22; +48 602 691 472","website":"https://hotel-koniczynka.pl/asp/pl_start.asp?typ=","addr:street":"Zjednoczenia","addr:housenumber":"16b"}],
+["w344853217",49.958063,18.724554,{"name":"Smak Regionu","amenity":"restaurant","cuisine":"regional","opening_hours":"Su-Th 10:00-21:00; Fr-Sa 10:00-22:00","website":"https://smakregionu.com/","addr:street":"Katowicka","addr:housenumber":"15"}],
+["w346096162",49.992251,18.702972,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00 - 23:00, Su 00:00 - 23:00","addr:street":"Boryńska","addr:housenumber":"36"}]
+]

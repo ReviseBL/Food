@@ -1,0 +1,15 @@
+[
+["a356642332",53.211303,14.372528,{"name":"Getränkeland","brand":"Getränkeland","shop":"beverages","addr:street":"Kastanienallee","addr:housenumber":"82B"}],
+["a356652990",53.212011,14.392734,{"name":"Kanonenschuppen","amenity":"nightclub","addr:street":"Alter Sportplatz","addr:housenumber":"6"}],
+["a356700422",53.211348,14.375184,{"name":"Onkel Zülos Hütte","amenity":"fast_food","cuisine":"burger;german;hot_dog;kebab;pizza;turkish","addr:street":"Kastanienallee","addr:housenumber":"65"}],
+["a367100344",53.20923,14.393707,{"name":"PIN UP Café","amenity":"cafe","opening_hours":"We-Fr 09:00-17:00; Sa-Su 10:00-18:00","phone":"+4917614628671","addr:street":"Zingelstraße","addr:housenumber":"19","outdoor_seating":"no"}],
+["a461449208",53.208361,14.393325,{"name":"Athen","amenity":"restaurant","cuisine":"greek","addr:street":"Pommernstraße","addr:housenumber":"20","outdoor_seating":"yes"}],
+["n11847041859",53.207393,14.38256,{"name":"zum Mühlenteich","operator":"Sven Müller","amenity":"cafe","opening_hours":"Apr-Oct: We-Su 11:00-22:00; Oct-Mar: We-Fr 11:00-14:00, 17:00-22:00; Sa-Su 10:00-20:00; Mo-Tu off","phone":"+49 33332 272","mobile":"+49 172 3230750","website":"https://www.pensionzummuehlenteich.de/","addr:street":"Kastanienallee","addr:housenumber":"8","outdoor_seating":"yes"}],
+["n11847041860",53.207408,14.382604,{"name":"Cafe & Pension zum Mühlenteich","amenity":"cafe","opening_hours":"Apr-Oct: Mo-Su 11:00-22:00; Oct-Mar: Mo-Fr 11:00-14:00, 17:00-22:00; Sa-Su 10:00-20:00; Mo-Tu off","phone":"+49 33332 272","mobile":"+49 172 3230750","website":"https://www.pensionzummuehlenteich.de/","addr:street":"Kastanienallee","addr:housenumber":"8","outdoor_seating":"yes"}],
+["n5786257032",53.206447,14.39416,{"name":"Eiscafé Villa Oderblick","amenity":"cafe","cuisine":"ice_cream","diet:vegetarian":"yes"}],
+["w178321166",53.211303,14.372528,{"name":"Getränkeland","brand":"Getränkeland","shop":"beverages","addr:street":"Kastanienallee","addr:housenumber":"82B"}],
+["w178326495",53.212011,14.392734,{"name":"Kanonenschuppen","amenity":"nightclub","addr:street":"Alter Sportplatz","addr:housenumber":"6"}],
+["w178350211",53.211348,14.375184,{"name":"Onkel Zülos Hütte","amenity":"fast_food","cuisine":"burger;german;hot_dog;kebab;pizza;turkish","addr:street":"Kastanienallee","addr:housenumber":"65"}],
+["w183550172",53.20923,14.393707,{"name":"PIN UP Café","amenity":"cafe","opening_hours":"We-Fr 09:00-17:00; Sa-Su 10:00-18:00","phone":"+4917614628671","addr:street":"Zingelstraße","addr:housenumber":"19","outdoor_seating":"no"}],
+["w230724604",53.208361,14.393325,{"name":"Athen","amenity":"restaurant","cuisine":"greek","addr:street":"Pommernstraße","addr:housenumber":"20","outdoor_seating":"yes"}]
+]

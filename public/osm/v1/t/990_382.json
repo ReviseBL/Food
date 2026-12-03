@@ -1,0 +1,14 @@
+[
+["a476957790",49.504332,19.100931,{"name":"Jadłodajnia-Noclegi u Biety","amenity":"restaurant","phone":"+48 604 594 404; +48 33 864 30 54","website":"https://ubiety.beskidy.info.pl/","addr:street":"Do Soły","addr:housenumber":"4"}],
+["a480416642",49.530394,19.11113,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n11935354323",49.504175,19.104879,{"name":"Burgerownia Ski Park","amenity":"fast_food"}],
+["n11937490748",49.503876,19.101149,{"name":"Vinillia Cafe","amenity":"cafe","cuisine":"coffee_shop;dessert"}],
+["n12222510951",49.542313,19.104913,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 05:00-23:00; Su,PH 09:00-21:00","addr:street":"Jagiellońska","addr:housenumber":"164"}],
+["n2335222765",49.541351,19.106438,{"name":"Gospoda u Wandzi i Jędusia","amenity":"restaurant","opening_hours":"Mo 13:00-21:00; Tu-Su 11:00-21:00","addr:street":"Graniczna","addr:housenumber":"1"}],
+["n2470195762",49.503664,19.101064,{"name":"Restauracja 4 pory roku","amenity":"restaurant","cuisine":"regional"}],
+["n3758376378",49.50886,19.11588,{"name":"Gościniec Rajec","amenity":"restaurant","cuisine":"armenian;regional","addr:housenumber":"298b","addr:place":"Rajcza"}],
+["n4185059902",49.504238,19.10119,{"name":"Jokeba Kebab","amenity":"fast_food","cuisine":"burger","addr:street":"Do Soły","addr:housenumber":"1"}],
+["n4185062549",49.50378,19.101178,{"name":"Pizzeria Tre-Monti","amenity":"restaurant","cuisine":"pizza"}],
+["w238478895",49.504332,19.100931,{"name":"Jadłodajnia-Noclegi u Biety","amenity":"restaurant","phone":"+48 604 594 404; +48 33 864 30 54","website":"https://ubiety.beskidy.info.pl/","addr:street":"Do Soły","addr:housenumber":"4"}],
+["w240208321",49.530394,19.11113,{"name":"Żabka","brand":"Żabka","shop":"convenience"}]
+]

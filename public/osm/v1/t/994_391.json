@@ -1,0 +1,13 @@
+[
+["a750118728",49.740683,19.58803,{"name":"Restauracja Pełna Chata","amenity":"restaurant"}],
+["n11062196233",49.742067,19.593493,{"name":"Rezzo","amenity":"restaurant","opening_hours":"Mo-Th 11:00-22:00, Fr,Sa 11:00-24:00, Su 12:00-22:00"}],
+["n13016123015",49.740423,19.586366,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-22:00","website":"https://www.zabka.pl/znajdz-sklep/ID09044-sucha-beskidzka-os-beskidzkie-14-lok-27/","addr:housenumber":"14","addr:place":"Osiedle Beskidzkie"}],
+["n13952033435",49.738905,19.577023,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n13952033436",49.738921,19.57664,{"name":"Sushi Vibes","amenity":"restaurant","cuisine":"sushi"}],
+["n13952033438",49.739146,19.577873,{"name":"Kebab Barbados","amenity":"fast_food","cuisine":"kebab"}],
+["n2777486325",49.742021,19.599815,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"Adama Mickiewicza","addr:housenumber":"7"}],
+["n3988638725",49.739846,19.580898,{"name":"Kebab Ahmed","amenity":"fast_food"}],
+["n3988687680",49.740178,19.582133,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","addr:street":"Adama Mickiewicza","addr:housenumber":"29a"}],
+["n8972548681",49.738267,19.574744,{"name":"Restauracja Szafran","amenity":"restaurant"}],
+["w375059364",49.740683,19.58803,{"name":"Restauracja Pełna Chata","amenity":"restaurant"}]
+]

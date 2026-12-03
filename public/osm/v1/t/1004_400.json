@@ -1,0 +1,12 @@
+[
+["a2662208870",50.227728,20.014839,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-24:00","phone":"+48 539 063 969","addr:street":"Warszawska","addr:housenumber":"191F"}],
+["a2691995314",50.225864,20.011689,{"name":"KFC","brand":"KFC","operator":"AmRest Sp. z o.o.","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 07:00-23:00","addr:street":"Warszawska","addr:housenumber":"189D"}],
+["a371621464",50.218187,20.031832,{"name":"Cichy Gaik","amenity":"restaurant","cuisine":"polish","addr:housenumber":"124","addr:place":"Ratajów","outdoor_seating":"yes"}],
+["n10307673309",50.219631,20.03321,{"name":"Leśnicówka","amenity":"restaurant"}],
+["n12315863532",50.227546,20.011647,{"name":"Wild Bean Cafe","brand":"Wild Bean Cafe","amenity":"cafe","cuisine":"coffee_shop","opening_hours":"24/7"}],
+["n12315863533",50.226074,20.014638,{"name":"Wild Bean Cafe","brand":"Wild Bean Cafe","amenity":"cafe","cuisine":"coffee_shop","opening_hours":"24/7"}],
+["n13516252512",50.204588,20.013219,{"name":"Zajazd Zagłoba","amenity":"restaurant"}],
+["w1331104435",50.227728,20.014839,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-24:00","phone":"+48 539 063 969","addr:street":"Warszawska","addr:housenumber":"191F"}],
+["w1345997657",50.225864,20.011689,{"name":"KFC","brand":"KFC","operator":"AmRest Sp. z o.o.","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 07:00-23:00","addr:street":"Warszawska","addr:housenumber":"189D"}],
+["w185810732",50.218187,20.031832,{"name":"Cichy Gaik","amenity":"restaurant","cuisine":"polish","addr:housenumber":"124","addr:place":"Ratajów","outdoor_seating":"yes"}]
+]

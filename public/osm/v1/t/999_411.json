@@ -1,0 +1,11 @@
+[
+["a2480312072",49.971334,20.593652,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 08:00-23:00","phone":"+48 797 088 504","addr:street":"Leśna","addr:housenumber":"2"}],
+["a340049458",49.966676,20.599085,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 07:00-00:00","addr:street":"Biznesowa","addr:housenumber":"5"}],
+["n12117493868",49.974747,20.588551,{"name":"Zdrowo i Kolorowo","amenity":"fast_food","website":"https://www.zdrowoikolorowo.com.pl/"}],
+["n2880287233",49.962895,20.59857,{"name":"Restauracja Planeta","amenity":"restaurant"}],
+["n581903294",49.960216,20.596647,{"name":"August","amenity":"restaurant","phone":"+48146631083","addr:street":"Adama Mickiewicza","addr:housenumber":"66"}],
+["n581904229",49.971751,20.585983,{"name":"Restauracja i Bar Jaga","amenity":"pub","phone":"+48146849402","website":"https://www.hoteljaga.pl/index3447-2.html?page=10883","addr:street":"Tadeusza Kościuszki","addr:housenumber":"90"}],
+["n581904675",49.970146,20.599391,{"name":"Galicyjska","amenity":"restaurant","opening_hours":"Mo-Su 11:00-20:00","phone":"+48 14 66 35 505","mobile":"+48 500 550 080","website":"https://www.galicyjska.com.pl/","addr:street":"Tadeusza Kościuszki","addr:housenumber":"61"}],
+["w1240156036",49.971334,20.593652,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 08:00-23:00","phone":"+48 797 088 504","addr:street":"Leśna","addr:housenumber":"2"}],
+["w170024729",49.966676,20.599085,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 07:00-00:00","addr:street":"Biznesowa","addr:housenumber":"5"}]
+]

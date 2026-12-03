@@ -1,0 +1,19 @@
+[
+["a725831586",54.364238,16.678805,{"name":"Napoleon Alkohole Świata","shop":"alcohol","addr:street":"Marii Curie-Skłodowskiej","addr:housenumber":"7a"}],
+["a725831606",54.363847,16.676192,{"name":"Chicken Drive","amenity":"fast_food","opening_hours":"Mo-Sa 09:00-21:00","phone":"+48730140888","website":"https://chickendrive.pl/","addr:street":"Adama Mickiewicza","addr:housenumber":"8a"}],
+["n10202486937",54.359501,16.678346,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-22:00; Su 10:00-21:00"}],
+["n1077326605",54.365746,16.679026,{"name":"Barokowa","amenity":"restaurant"}],
+["n11485469712",54.364969,16.6794,{"name":"Bistro u Sylwii","amenity":"restaurant"}],
+["n1644166894",54.360593,16.67792,{"name":"Stare Kino","amenity":"restaurant"}],
+["n2640286409",54.36498,16.68115,{"name":"Kebab 10","amenity":"fast_food","opening_hours":"Mo-Fr 12:00-20:30 Su 11:00-21:00","addr:street":"Gdańska","addr:housenumber":"10"}],
+["n3581927757",54.354837,16.676138,{"name":"Venezia","amenity":"restaurant","cuisine":"pizza"}],
+["n3581976700",54.364092,16.678751,{"name":"Bistro","amenity":"fast_food","cuisine":"regional"}],
+["n3581976701",54.363057,16.678397,{"name":"Gofry Lody","amenity":"cafe","cuisine":"ice_cream"}],
+["n3581976702",54.363532,16.678961,{"name":"Restauracja Morska","amenity":"restaurant"}],
+["n3581976703",54.365204,16.676294,{"name":"Winners","amenity":"pub"}],
+["n5078342423",54.360107,16.678244,{"name":"Dolce Vita","amenity":"restaurant","cuisine":"italian_pizza;pizza"}],
+["n6037067903",54.36689,16.67606,{"name":"Caspartino","amenity":"restaurant","cuisine":"pizza","addr:street":"Fryderyka Chopina","addr:housenumber":"24"}],
+["n6326045553",54.359513,16.678355,{"name":"Kebab Center","amenity":"fast_food","cuisine":"turkish","addr:street":"Jedności Narodowej","addr:housenumber":"19"}],
+["w362915793",54.364238,16.678805,{"name":"Napoleon Alkohole Świata","shop":"alcohol","addr:street":"Marii Curie-Skłodowskiej","addr:housenumber":"7a"}],
+["w362915803",54.363847,16.676192,{"name":"Chicken Drive","amenity":"fast_food","opening_hours":"Mo-Sa 09:00-21:00","phone":"+48730140888","website":"https://chickendrive.pl/","addr:street":"Adama Mickiewicza","addr:housenumber":"8a"}]
+]

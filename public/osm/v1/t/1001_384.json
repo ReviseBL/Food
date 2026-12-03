@@ -1,0 +1,11 @@
+[
+["a2034922802",50.082962,19.231585,{"name":"Zakątek","amenity":"restaurant","opening_hours":"Mo-Fr off; Sa 12:00-21:00; Su 12:00-20:00","phone":"+48 601 280 627","addr:street":"Oświęcimska","addr:housenumber":"175"}],
+["a703261624",50.055967,19.224988,{"name":"Zajazd Artur","amenity":"restaurant","cuisine":"regional","phone":"+48 603 691 719","website":"http://www.restauracja.oswiecim.pl/index.php/pl/","addr:street":"Zgodna","addr:housenumber":"1G"}],
+["a770443244",50.082765,19.227465,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Gorzowska","addr:housenumber":"89"}],
+["a775404012",50.053165,19.220701,{"name":"Zajazd Skorpion","amenity":"restaurant","cuisine":"chinese","opening_hours":"24/7","phone":"+48 33 842 01 52","website":"https://www.restauracja-skorpion.com/","addr:street":"Krakowska","addr:housenumber":"4A"}],
+["n12081723211",50.065212,19.2388,{"name":"King Lion Food","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo Off; Tu 12:00-20:00; We 12:00-21:00; Tu-Sa 12:00-20:00; Su 13:00-20:30","phone":"+48 502 221 914","website":"https://kinglionfood.pl/","addr:street":"Krakowska","addr:housenumber":"2"}],
+["w1017461401",50.082962,19.231585,{"name":"Zakątek","amenity":"restaurant","opening_hours":"Mo-Fr off; Sa 12:00-21:00; Su 12:00-20:00","phone":"+48 601 280 627","addr:street":"Oświęcimska","addr:housenumber":"175"}],
+["w351630812",50.055967,19.224988,{"name":"Zajazd Artur","amenity":"restaurant","cuisine":"regional","phone":"+48 603 691 719","website":"http://www.restauracja.oswiecim.pl/index.php/pl/","addr:street":"Zgodna","addr:housenumber":"1G"}],
+["w385221622",50.082765,19.227465,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Gorzowska","addr:housenumber":"89"}],
+["w387702006",50.053165,19.220701,{"name":"Zajazd Skorpion","amenity":"restaurant","cuisine":"chinese","opening_hours":"24/7","phone":"+48 33 842 01 52","website":"https://www.restauracja-skorpion.com/","addr:street":"Krakowska","addr:housenumber":"4A"}]
+]

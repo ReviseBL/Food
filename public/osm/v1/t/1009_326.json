@@ -1,0 +1,19 @@
+[
+["a1427190656",50.476932,16.339837,{"name":"Miód Malina","amenity":"fast_food","addr:housenumber":"2D","addr:place":"Karłów"}],
+["a1821875388",50.47519,16.337413,{"name":"Restauracja Dworek Karłów","amenity":"fast_food"}],
+["a225405022",50.475129,16.340807,{"name":"Made in Sudety","amenity":"restaurant","cuisine":"regional;polish","addr:housenumber":"6a","addr:place":"Karłów"}],
+["a483166396",50.475623,16.338139,{"name":"Zajazd Karłów - Carlsberg","amenity":"restaurant","phone":"+48 74 87 33 805","website":"https://zajazdkarlow.pl/","addr:housenumber":"8b","addr:place":"Karłów","outdoor_seating":"balcony"}],
+["n1281969777",50.49136,16.327701,{"name":"Szczelinka","amenity":"cafe","mobile":"+48 574940166","website":"https://szczelinka.pl"}],
+["n1286024398",50.476636,16.339795,{"name":"Perełka","amenity":"fast_food","addr:housenumber":"4a","addr:place":"Karłów"}],
+["n4371766269",50.485367,16.339369,{"name":"Na Szczelincu","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Su 08:00-20:00","website":"https://naszczelincu.pl/","outdoor_seating":"yes"}],
+["n5645296221",50.491479,16.327622,{"name":"Pasterkowa","name:en":"Pasterkowa Restaurant","amenity":"restaurant"}],
+["n6709358356",50.475319,16.33904,{"name":"Stolove","amenity":"restaurant","website":"https://restauracjastolove.pl"}],
+["n6709358360",50.476428,16.339587,{"name":"Hejszowina","amenity":"restaurant","cuisine":"polish"}],
+["n6709358366",50.478284,16.340133,{"name":"Dinuś","amenity":"fast_food"}],
+["n6709401641",50.477335,16.340287,{"name":"Kebab bar","amenity":"fast_food"}],
+["n8458534095",50.474867,16.337075,{"name":"Restauracja Dworek Karłów","amenity":"restaurant","addr:housenumber":"10","addr:place":"Karłów"}],
+["w112702511",50.475129,16.340807,{"name":"Made in Sudety","amenity":"restaurant","cuisine":"regional;polish","addr:housenumber":"6a","addr:place":"Karłów"}],
+["w241583198",50.475623,16.338139,{"name":"Zajazd Karłów - Carlsberg","amenity":"restaurant","phone":"+48 74 87 33 805","website":"https://zajazdkarlow.pl/","addr:housenumber":"8b","addr:place":"Karłów","outdoor_seating":"balcony"}],
+["w713595328",50.476932,16.339837,{"name":"Miód Malina","amenity":"fast_food","addr:housenumber":"2D","addr:place":"Karłów"}],
+["w910937694",50.47519,16.337413,{"name":"Restauracja Dworek Karłów","amenity":"fast_food"}]
+]

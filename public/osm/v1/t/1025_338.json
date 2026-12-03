@@ -1,0 +1,12 @@
+[
+["a377821636",51.299256,16.91129,{"name":"Monopolowy","shop":"alcohol","addr:street":"Władysława Łokietka","addr:housenumber":"2"}],
+["a384586250",51.298535,16.923268,{"name":"DeguStacja","amenity":"restaurant","cuisine":"polish","opening_hours":"Su 12:00-18:00; Mo-Fr 10:00-20:00; Sa 12:00-20:00","contact:phone":"+48 603 291 301","contact:website":"https://facebook.com/DeguStacjaObornikiSlaskie/","addr:street":"Trzebnicka","addr:housenumber":"44","diet:vegetarian":"yes","outdoor_seating":"yes"}],
+["a576100506",51.299861,16.913605,{"name":"Mozzarella","amenity":"restaurant","cuisine":"pizza","opening_hours":"12:00-22:00","addr:street":"Trzebnicka","addr:housenumber":"2","outdoor_seating":"yes"}],
+["n12212555793",51.275895,16.938911,{"name":"Wilczy Głód&Pizzeria Muzyczna","amenity":"restaurant","website":"https://www.facebook.com/wilczy.glod.wilczyn/","outdoor_seating":"yes"}],
+["n1995347550",51.297833,16.909068,{"name":"Klub Bajka","amenity":"pub","contact:phone":"+48 71 3101855","contact:website":"http://www.bajka.biz"}],
+["n2518925702",51.299979,16.9217,{"name":"Kebab Orient","amenity":"fast_food","cuisine":"kebab","contact:phone":"+48 792032522","contact:website":"http://www.pizzeriapauza.pl","outdoor_seating":"yes"}],
+["n8909882354",51.299647,16.910076,{"name":"Bar Promyk","amenity":"restaurant"}],
+["w188910818",51.299256,16.91129,{"name":"Monopolowy","shop":"alcohol","addr:street":"Władysława Łokietka","addr:housenumber":"2"}],
+["w192293125",51.298535,16.923268,{"name":"DeguStacja","amenity":"restaurant","cuisine":"polish","opening_hours":"Su 12:00-18:00; Mo-Fr 10:00-20:00; Sa 12:00-20:00","contact:phone":"+48 603 291 301","contact:website":"https://facebook.com/DeguStacjaObornikiSlaskie/","addr:street":"Trzebnicka","addr:housenumber":"44","diet:vegetarian":"yes","outdoor_seating":"yes"}],
+["w288050253",51.299861,16.913605,{"name":"Mozzarella","amenity":"restaurant","cuisine":"pizza","opening_hours":"12:00-22:00","addr:street":"Trzebnicka","addr:housenumber":"2","outdoor_seating":"yes"}]
+]

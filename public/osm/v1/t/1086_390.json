@@ -1,0 +1,13 @@
+[
+["a1493715438",54.32537,19.524719,{"name":"Fregata","amenity":"restaurant","cuisine":"regional","website":"https://fregata-tolkmicko.pl/","addr:street":"Parkowa","addr:housenumber":"4"}],
+["a2215878934",54.320921,19.5257,{"name":"World Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 09:00-22:00; Su 09:00-17:00"}],
+["a2215899866",54.319199,19.523938,{"name":"Smażalnia Ryb \"Ryneczek\"","amenity":"restaurant"}],
+["a2216560954",54.322115,19.524681,{"name":"Sami Swoi","amenity":"restaurant","opening_hours":"Tu-Su 13:00-20:00","addr:street":"Świętojańska","addr:housenumber":"46"}],
+["a473810812",54.320459,19.525258,{"name":"Aspazja","amenity":"restaurant","addr:street":"Ceramiczna","addr:housenumber":"4"}],
+["n12960031166",54.321918,19.526073,{"name":"Sklep Monopolowy Borys","shop":"alcohol"}],
+["w1107939467",54.320921,19.5257,{"name":"World Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 09:00-22:00; Su 09:00-17:00"}],
+["w1107949933",54.319199,19.523938,{"name":"Smażalnia Ryb \"Ryneczek\"","amenity":"restaurant"}],
+["w1108280477",54.322115,19.524681,{"name":"Sami Swoi","amenity":"restaurant","opening_hours":"Tu-Su 13:00-20:00","addr:street":"Świętojańska","addr:housenumber":"46"}],
+["w236905406",54.320459,19.525258,{"name":"Aspazja","amenity":"restaurant","addr:street":"Ceramiczna","addr:housenumber":"4"}],
+["w746857719",54.32537,19.524719,{"name":"Fregata","amenity":"restaurant","cuisine":"regional","website":"https://fregata-tolkmicko.pl/","addr:street":"Parkowa","addr:housenumber":"4"}]
+]

@@ -1,0 +1,15 @@
+[
+["a1565506750",52.431399,21.44054,{"name":"Miodzio Bar","amenity":"restaurant","cuisine":"polish","website":"https://www.facebook.com/profile.php?id=100063499814968","addr:street":"Warszawska","addr:housenumber":"9","outdoor_seating":"yes"}],
+["a588600122",52.427597,21.437486,{"name":"Superjedzonko","amenity":"restaurant","cuisine":"kebab;pasta;asian","addr:street":"Tadeusza Kościuszki","addr:housenumber":"28","outdoor_seating":"patio"}],
+["n10856444384",52.428474,21.437271,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n12474072668",52.433134,21.445544,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0C803-tluszcz-ul-przemyslowa-22/"}],
+["n12493952778",52.430259,21.435008,{"name":"Gold EA King Doner","amenity":"fast_food","cuisine":"kebab"}],
+["n12493952781",52.429998,21.434516,{"name":"Mirchi Grill & Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n12601940949",52.430215,21.437489,{"name":"Saf","amenity":"restaurant","cuisine":"kebab"}],
+["n12601940950",52.430166,21.43736,{"name":"Bambus","amenity":"restaurant","cuisine":"chinese"}],
+["n12621047572",52.415204,21.400748,{"name":"Same Dobre Rzeczy","amenity":"fast_food","website":"https://www.facebook.com/profile.php?id=61554863591985"}],
+["n12840464937",52.430613,21.435376,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0E570-tluszcz-ul-warszawska-6b-lok-0-20/"}],
+["n9104516689",52.430894,21.441594,{"name":"Pychotka","amenity":"cafe","cuisine":"coffee_shop;cake","addr:street":"Ratuszowa","addr:housenumber":"2"}],
+["w294300061",52.427597,21.437486,{"name":"Superjedzonko","amenity":"restaurant","cuisine":"kebab;pasta;asian","addr:street":"Tadeusza Kościuszki","addr:housenumber":"28","outdoor_seating":"patio"}],
+["w782753375",52.431399,21.44054,{"name":"Miodzio Bar","amenity":"restaurant","cuisine":"polish","website":"https://www.facebook.com/profile.php?id=100063499814968","addr:street":"Warszawska","addr:housenumber":"9","outdoor_seating":"yes"}]
+]

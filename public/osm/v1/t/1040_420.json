@@ -1,0 +1,15 @@
+[
+["a1523607792",52.027647,21.034576,{"name":"Zaleśnik","amenity":"restaurant","cuisine":"crepe;italian_pizza;pizza","opening_hours":"Mo-Su 12:00-21:00","phone":"+48 531 640 640","website":"http://www.zalesnik.pl","addr:street":"Pionierów","addr:housenumber":"16"}],
+["a1523608274",52.02372,21.045407,{"name":"Cucina Povera","amenity":"restaurant","cuisine":"italian;pizza;dessert","website":"https://cucinapovera.pl/","addr:street":"Jesionowa","addr:housenumber":"16"}],
+["a1523610428",52.014601,21.046846,{"name":"La Provincia","amenity":"restaurant","cuisine":"italian","addr:street":"Piękna","addr:housenumber":"42"}],
+["a1698867046",52.023408,21.039521,{"name":"Stara Chata","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 13:00-22:00","phone":"+48 22 756 51 19","website":"https://starachata.com.pl/","addr:street":"Wiekowej Sosny","addr:housenumber":"50"}],
+["n10988995307",52.00244,21.038401,{"name":"Lokalburger","amenity":"fast_food","cuisine":"burger;american;italian","opening_hours":"Mo-Sa 12:00-19:00 Su 12:00-18:00","mobile":"+48 790 723 400","outdoor_seating":"yes"}],
+["n14120390901",52.012153,21.039698,{"name":"manufaktura sushi & ramen","amenity":"restaurant","cuisine":"japanese;ramen;sushi","opening_hours":"Su-Th 12:00-21:00; Fr-Sa 12:00-22:00","phone":"+48786886571","addr:street":"Świerkowa","addr:housenumber":"1"}],
+["n1707838282",52.028824,21.028691,{"name":"Pizza z pieca","amenity":"fast_food","cuisine":"pizza;kebab"}],
+["n7563909981",52.002142,21.038413,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID07221-ustanow-ul-glowna-43h/"}],
+["n9911960841",52.027625,21.038107,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID07798-zalesie-gorne-ul-pionierow-4/"}],
+["w761803896",52.027647,21.034576,{"name":"Zaleśnik","amenity":"restaurant","cuisine":"crepe;italian_pizza;pizza","opening_hours":"Mo-Su 12:00-21:00","phone":"+48 531 640 640","website":"http://www.zalesnik.pl","addr:street":"Pionierów","addr:housenumber":"16"}],
+["w761804137",52.02372,21.045407,{"name":"Cucina Povera","amenity":"restaurant","cuisine":"italian;pizza;dessert","website":"https://cucinapovera.pl/","addr:street":"Jesionowa","addr:housenumber":"16"}],
+["w761805214",52.014601,21.046846,{"name":"La Provincia","amenity":"restaurant","cuisine":"italian","addr:street":"Piękna","addr:housenumber":"42"}],
+["w849433523",52.023408,21.039521,{"name":"Stara Chata","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 13:00-22:00","phone":"+48 22 756 51 19","website":"https://starachata.com.pl/","addr:street":"Wiekowej Sosny","addr:housenumber":"50"}]
+]

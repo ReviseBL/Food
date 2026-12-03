@@ -1,0 +1,17 @@
+[
+["a2143531590",49.951632,18.604095,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Sa 07:00-00:00","phone":"+48801464646","website":"https://kfc.pl/main/home/news","addr:street":"Aleja Józefa Piłsudskiego","addr:housenumber":"50"}],
+["a2905588302",49.951875,18.606274,{"name":"Smakowity Przystanek","amenity":"fast_food","cuisine":"dumplings"}],
+["a2910149718",49.952349,18.606044,{"name":"Kebab u Pajdy","amenity":"fast_food","cuisine":"kebab"}],
+["a413459384",49.952141,18.600982,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"PH,Mo-Su 06:00-24:00","website":"https://mcdonalds.pl/restauracje/slaskie/jastrzebie-zdroj/jastrzebie-zdroj-ul-pilsudskiego-37","addr:street":"Aleja Józefa Piłsudskiego","addr:housenumber":"37","outdoor_seating":"yes"}],
+["n10103061609",49.95744,18.607584,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/sklep/ID02447,jastrzebie-zdroj-ul-polnocna-28"}],
+["n12229826587",49.951969,18.606967,{"name":"DB King Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n1981529337",49.953221,18.60521,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID01409-jastrzebie-zdroj-katowicka-24/"}],
+["n3061744469",49.96581,18.602925,{"name":"Dom Przyjęć \"Dworek Zielone Wzgórze\"","amenity":"restaurant","phone":"+48 32 471 84 87","website":"http://www.dworek-zielone-wzgorze.pl/"}],
+["n4065558535",49.992568,18.622595,{"name":"Caffe Szeroka :)","amenity":"cafe","cuisine":"pizza","addr:place":"Osiedle 1000-lecia"}],
+["n6015248286",49.950708,18.606494,{"name":"Żabka","name:en":"\"Żabka\" Shop","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID00168-jastrzebie-zdroj-harcerska-2a/"}],
+["n8042101868",49.951386,18.617656,{"name":"Pizzeria Chili","amenity":"restaurant","cuisine":"pizza","phone":"+48 32 470 65 56","website":"https://pizzeriachili-jz.pl/","addr:street":"Turystyczna","addr:housenumber":"5e"}],
+["w1071765795",49.951632,18.604095,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Sa 07:00-00:00","phone":"+48801464646","website":"https://kfc.pl/main/home/news","addr:street":"Aleja Józefa Piłsudskiego","addr:housenumber":"50"}],
+["w1452794151",49.951875,18.606274,{"name":"Smakowity Przystanek","amenity":"fast_food","cuisine":"dumplings"}],
+["w1455074859",49.952349,18.606044,{"name":"Kebab u Pajdy","amenity":"fast_food","cuisine":"kebab"}],
+["w206729692",49.952141,18.600982,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"PH,Mo-Su 06:00-24:00","website":"https://mcdonalds.pl/restauracje/slaskie/jastrzebie-zdroj/jastrzebie-zdroj-ul-pilsudskiego-37","addr:street":"Aleja Józefa Piłsudskiego","addr:housenumber":"37","outdoor_seating":"yes"}]
+]

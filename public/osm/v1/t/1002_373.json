@@ -1,0 +1,18 @@
+[
+["a1798502968",50.130947,18.689376,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","addr:street":"Główna","addr:housenumber":"1C"}],
+["a623909718",50.128327,18.653003,{"name":"Eden","amenity":"restaurant","cuisine":"regional"}],
+["a628751552",50.125675,18.659292,{"name":"Capitol","amenity":"restaurant","addr:street":"Zwycięstwa","addr:housenumber":"85"}],
+["a712208468",50.147066,18.680266,{"name":"Biały Dom","amenity":"restaurant","opening_hours":"24/7","addr:street":"Parkowa","addr:housenumber":"11"}],
+["a712208472",50.147208,18.680825,{"name":"Zodiak","amenity":"restaurant","opening_hours":"24/7","addr:street":"Parkowa","addr:housenumber":"11B"}],
+["n10029840394",50.127599,18.666036,{"name":"Żabka","shop":"convenience"}],
+["n13343516690",50.148911,18.677777,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n13393168824",50.147516,18.676922,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n13624117613",50.14504,18.669745,{"name":"Obiady Domowe Gucio","amenity":"restaurant","cuisine":"regional;polish","opening_hours":"Mo-Fr 11:00-17:00; Sa 11:00-16:30; Su 11:00-16:00"}],
+["n3586845493",50.14898,18.676975,{"name":"Pizzeria Na Pięterku","amenity":"restaurant","cuisine":"pizza","addr:street":"Rynek"}],
+["n3614313834",50.147648,18.676014,{"name":"Panda bar","amenity":"bar"}],
+["w311954859",50.128327,18.653003,{"name":"Eden","amenity":"restaurant","cuisine":"regional"}],
+["w314375776",50.125675,18.659292,{"name":"Capitol","amenity":"restaurant","addr:street":"Zwycięstwa","addr:housenumber":"85"}],
+["w356104234",50.147066,18.680266,{"name":"Biały Dom","amenity":"restaurant","opening_hours":"24/7","addr:street":"Parkowa","addr:housenumber":"11"}],
+["w356104236",50.147208,18.680825,{"name":"Zodiak","amenity":"restaurant","opening_hours":"24/7","addr:street":"Parkowa","addr:housenumber":"11B"}],
+["w899251484",50.130947,18.689376,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","addr:street":"Główna","addr:housenumber":"1C"}]
+]

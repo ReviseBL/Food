@@ -1,0 +1,11 @@
+[
+["a2690285132",53.012172,18.733559,{"name":"Bar Taurus","amenity":"restaurant","addr:street":"Lampusz","addr:housenumber":"3"}],
+["a718694168",53.039845,18.743146,{"name":"Zajazd Retro","amenity":"restaurant"}],
+["n10765910724",53.027919,18.70101,{"name":"Sawena","amenity":"pub"}],
+["n11234643636",53.031717,18.701781,{"name":"Obiady Domowe","amenity":"restaurant"}],
+["n11242267650",53.002743,18.700519,{"name":"Obiadowa","amenity":"restaurant"}],
+["n11486444607",53.032455,18.703561,{"name":"Stop Cafe","brand":"Stop Cafe","amenity":"cafe","cuisine":"coffee_shop"}],
+["n13447055779",53.034453,18.716147,{"name":"Zajazd Pieprz i Wanilia","amenity":"restaurant"}],
+["w1345142566",53.012172,18.733559,{"name":"Bar Taurus","amenity":"restaurant","addr:street":"Lampusz","addr:housenumber":"3"}],
+["w359347084",53.039845,18.743146,{"name":"Zajazd Retro","amenity":"restaurant"}]
+]

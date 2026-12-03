@@ -1,0 +1,16 @@
+[
+["a2409460624",50.446793,16.878466,{"name":"Banderoza","amenity":"biergarten"}],
+["a351811122",50.44666,16.878662,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"Chemików","addr:housenumber":"1a"}],
+["a353768064",50.445427,16.883387,{"name":"Bar Chochoł","amenity":"bar"}],
+["n11989935995",50.442877,16.873927,{"name":"Diabli Nadali","amenity":"cafe","addr:street":"Rynek","addr:housenumber":"21","outdoor_seating":"yes"}],
+["n13970694468",50.443129,16.881245,{"name":"Leśna Dolina","amenity":"fast_food","cuisine":"fish_and_chips","opening_hours":"Mo-Fr 13:00-20:00; Sa, Su 12:00-20:00","phone":"+48885019340","website":"https://lesnadolinazlotystok.pl/"}],
+["n13970696179",50.448558,16.895962,{"name":"Zajazd Darz Bór","amenity":"restaurant"}],
+["n2408245306",50.43655,16.872844,{"name":"Złoty Potok","amenity":"restaurant"}],
+["n680435393",50.445257,16.874591,{"name":"Bar Apetit","amenity":"restaurant","opening_hours":"Mo 12:00-19:00; Tu-Fr 08:00-19:00; Sa,Su 12:00-18:00"}],
+["n689348466",50.439539,16.874524,{"name":"Kuźnia Smaków","amenity":"fast_food","opening_hours":"11:00-20:00","contact:website":"http://www.kopalniazlota.pl/pl/karczma/restauracja"}],
+["n790628449",50.448556,16.895961,{"name":"Zajazd Darz Bór","amenity":"restaurant","phone":"+48 660 331 096","website":"https://www.facebook.com/profile.php?id=100088086829184","addr:place":"Błotnica"}],
+["n8975552789",50.440785,16.875481,{"name":"Stara Kruszarnia","operator":"Moonshine Małgorzata Szumska","amenity":"restaurant"}],
+["w1204730312",50.446793,16.878466,{"name":"Banderoza","amenity":"biergarten"}],
+["w175905561",50.44666,16.878662,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"Chemików","addr:housenumber":"1a"}],
+["w176884032",50.445427,16.883387,{"name":"Bar Chochoł","amenity":"bar"}]
+]

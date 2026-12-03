@@ -1,0 +1,19 @@
+[
+["a341463544",54.754413,17.514725,{"name":"Karczma Słowińska Wydma","amenity":"restaurant","cuisine":"polish","phone":"+48 724 724 708","website":"http://www.slowinskawydma.pl","addr:street":"Rąbka","addr:housenumber":"8","outdoor_seating":"yes"}],
+["a703011604",54.761111,17.548969,{"name":"Bar Chinka","amenity":"restaurant"}],
+["a703011606",54.76089,17.548785,{"name":"Gruba Ryba","amenity":"fast_food","cuisine":"fish_and_chips"}],
+["a704247230",54.757486,17.547366,{"name":"Smazalnia Stawros","amenity":"restaurant","addr:street":"Turystyczna","addr:housenumber":"16"}],
+["n11135070022",54.763829,17.52939,{"name":"Windy Bar","amenity":"fast_food","outdoor_seating":"yes"}],
+["n11137201171",54.760163,17.542065,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID0C570-leba-ul-turystyczna-5b/"}],
+["n11973828235",54.758752,17.544936,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n1388275957",54.761173,17.538906,{"name":"Żak","amenity":"restaurant","cuisine":"pizza;regional"}],
+["n13975288702",54.757861,17.548406,{"name":"DaVinci","amenity":"restaurant","cuisine":"pizza"}],
+["n7681134322",54.761473,17.545261,{"name":"Otvarta Restaurant & Lounge","amenity":"restaurant","cuisine":"regional;pizza","addr:street":"Jachtowa","addr:housenumber":"13"}],
+["n8942223804",54.758414,17.547561,{"name":"Wędzarnia U Braci","amenity":"fast_food","cuisine":"fish_and_chips"}],
+["n8942450794",54.764634,17.548814,{"name":"Przystań","amenity":"restaurant"}],
+["n9937313965",54.760398,17.541463,{"name":"Villa Sobolski","amenity":"restaurant","cuisine":"polish"}],
+["w170731772",54.754413,17.514725,{"name":"Karczma Słowińska Wydma","amenity":"restaurant","cuisine":"polish","phone":"+48 724 724 708","website":"http://www.slowinskawydma.pl","addr:street":"Rąbka","addr:housenumber":"8","outdoor_seating":"yes"}],
+["w351505802",54.761111,17.548969,{"name":"Bar Chinka","amenity":"restaurant"}],
+["w351505803",54.76089,17.548785,{"name":"Gruba Ryba","amenity":"fast_food","cuisine":"fish_and_chips"}],
+["w352123615",54.757486,17.547366,{"name":"Smazalnia Stawros","amenity":"restaurant","addr:street":"Turystyczna","addr:housenumber":"16"}]
+]

@@ -1,0 +1,10 @@
+[
+["a376474300",50.908285,15.947793,{"name":"Night Club Riviera","amenity":"nightclub","addr:street":"Jeleniogórska","addr:housenumber":"20"}],
+["a376474308",50.908119,15.949624,{"name":"Nad Potokiem","amenity":"restaurant","addr:street":"Jeleniogórska","addr:housenumber":"17"}],
+["a673972962",50.910639,15.930154,{"name":"Gościniec","amenity":"restaurant","outdoor_seating":"yes"}],
+["a795898526",50.947685,15.924137,{"name":"Pizzomania","amenity":"restaurant","cuisine":"pizza","opening_hours":"We-Su 14:00-21:00","phone":"+48 510 865 444","addr:street":"Bolesława Chrobrego","addr:housenumber":"75A","outdoor_seating":"yes"}],
+["w188237150",50.908285,15.947793,{"name":"Night Club Riviera","amenity":"nightclub","addr:street":"Jeleniogórska","addr:housenumber":"20"}],
+["w188237154",50.908119,15.949624,{"name":"Nad Potokiem","amenity":"restaurant","addr:street":"Jeleniogórska","addr:housenumber":"17"}],
+["w336986481",50.910639,15.930154,{"name":"Gościniec","amenity":"restaurant","outdoor_seating":"yes"}],
+["w397949263",50.947685,15.924137,{"name":"Pizzomania","amenity":"restaurant","cuisine":"pizza","opening_hours":"We-Su 14:00-21:00","phone":"+48 510 865 444","addr:street":"Bolesława Chrobrego","addr:housenumber":"75A","outdoor_seating":"yes"}]
+]

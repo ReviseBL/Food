@@ -1,0 +1,17 @@
+[
+["a636939518",51.6428,22.904282,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00","website":"https://www.zabka.pl/znajdz-sklep/ID09315-parczew-ul-11-listopada-54a-lok-1/","addr:street":"11 Listopada","addr:housenumber":"54a"}],
+["n12085315670",51.642109,22.90808,{"name":"Little Filipina Bistro","amenity":"restaurant","cuisine":"asian;polish","opening_hours":"Mo-Sa 10:00-22:00"}],
+["n12373523606",51.641184,22.90074,{"name":"Alif Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Su 10:00-22:00","phone":"+48 739 672 423"}],
+["n13500785101",51.641618,22.911707,{"name":"Olive Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 10:00-22:00; Su 12:00-21:00","phone":"+48781255612"}],
+["n3225014745",51.643053,22.901679,{"name":"Stara Szwalnia ***","amenity":"restaurant","cuisine":"pizza;italian;burger","opening_hours":"https://www.facebook.com/photo/?fbid=692675836865120&set=ecnf.100083681303970","phone":"+48 793 588 897","website":"https://www.facebook.com/staraszwalniaparczew/","addr:street":"Piwonia","addr:housenumber":"3","outdoor_seating":"yes","brewery":"perła"}],
+["n8957008976",51.640739,22.900636,{"name":"Alkohole 24h","amenity":"bar"}],
+["n8957008980",51.64096,22.901534,{"name":"F.H.T.U Dako","amenity":"pub"}],
+["n8957008991",51.642679,22.902526,{"name":"Galeria Smaków","operator":"Galeria Smaków","amenity":"fast_food","cuisine":"regional","opening_hours":"Mo-Su 11:00-22:00","phone":"+48 83 355 09 09","website":"https://www.facebook.com/GaleriaSmakowParczew"}],
+["n8957310902",51.640019,22.901721,{"name":"Pizzeria \"Imperial\"","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Fr 16:00-22:00","phone":"+48 83 355 07 53","addr:street":"Nadwalna","diet:vegetarian":"yes"}],
+["n8958080595",51.64164,22.90373,{"name":"Don CastelVetrano","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Fr 17:00-23:00"}],
+["n8958080599",51.641383,22.903605,{"name":"Dahab Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n8980216645",51.649507,22.906656,{"name":"Wyjazd \"Bistro\"","amenity":"restaurant","cuisine":"regional","phone":"+48833543660","addr:street":"Lipowa"}],
+["n9028722130",51.640549,22.900489,{"name":"Szulecki Wiktor Bar Gastronomiczny \"Viktor\"","amenity":"bar"}],
+["n9028722134",51.639806,22.900907,{"name":"Pizzeria Ristorante O SOLE MIO","amenity":"restaurant","cuisine":"pizza","opening_hours":"Tu-Sa 10:00-19:00","phone":"+48511507807","website":"https://osolemio.dodomu.online/","diet:vegetarian":"yes"}],
+["w318469759",51.6428,22.904282,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00","website":"https://www.zabka.pl/znajdz-sklep/ID09315-parczew-ul-11-listopada-54a-lok-1/","addr:street":"11 Listopada","addr:housenumber":"54a"}]
+]

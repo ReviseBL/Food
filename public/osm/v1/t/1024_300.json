@@ -1,0 +1,10 @@
+[
+["a123770580",51.202062,15.000862,{"name":"Biergarten Kunstmühle","amenity":"biergarten","cuisine":"imbiss","opening_hours":"sunrise-sunset","phone":"+49 3581 314261","website":"https://kunst-muehle.de","addr:street":"Neißetalstraße","addr:housenumber":"33","outdoor_seating":"yes"}],
+["a1369533238",51.248549,15.044583,{"name":"U Miriam","amenity":"pub","addr:street":"Hutnicza","addr:housenumber":"31b"}],
+["n11037287294",51.23782,15.015455,{"name":"Kleine Kaffeepause","amenity":"cafe","opening_hours":"Tu-Sa 13:00-17:00","phone":"+49 35820 629055","website":"http://www.lebensart-landladen.de/","addr:street":"Dorfstraße","addr:housenumber":"57d"}],
+["n4425642591",51.249213,15.044284,{"name":"HUBOLA BURGER","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Th 12:00-20:00; Fr,Sa 12:00-21:00","phone":"+48668388039"}],
+["n4425647589",51.247951,15.045292,{"name":"Fiamp","shop":"alcohol"}],
+["n5650350203",51.247855,15.045035,{"name":"Maestro","amenity":"fast_food"}],
+["w61885290",51.202062,15.000862,{"name":"Biergarten Kunstmühle","amenity":"biergarten","cuisine":"imbiss","opening_hours":"sunrise-sunset","phone":"+49 3581 314261","website":"https://kunst-muehle.de","addr:street":"Neißetalstraße","addr:housenumber":"33","outdoor_seating":"yes"}],
+["w684766619",51.248549,15.044583,{"name":"U Miriam","amenity":"pub","addr:street":"Hutnicza","addr:housenumber":"31b"}]
+]

@@ -1,0 +1,10 @@
+[
+["a529264926",51.849916,17.932,{"name":"Eden","amenity":"restaurant","addr:street":"Jana Pawła II","addr:housenumber":"2a"}],
+["a529264934",51.849382,17.93361,{"name":"Izabella","amenity":"cafe","cuisine":"pizza","addr:street":"Jana Kopczyńskiego","addr:housenumber":"4"}],
+["a529264984",51.849387,17.934074,{"name":"Zamkowa","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Su 10:00-22:00","phone":"+48 62 761 70 76","website":"http://www.zamkowa-goluchow.pl/","addr:street":"Jana Kopczyńskiego","addr:housenumber":"1","diet:vegan":"no","diet:vegetarian":"yes","outdoor_seating":"yes"}],
+["n11994800562",51.84967,17.933577,{"name":"Cafe Park","amenity":"cafe","opening_hours":"Mo-Su 12:00-20:00","phone":"+48602802580","addr:street":"Jana Kopczyńskiego","addr:housenumber":"2"}],
+["n3405220451",51.849653,17.932946,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00","website":"https://www.zabka.pl/znajdz-sklep/ID0E711-goluchow-ul-czartoryskich-1a/","addr:street":"Czartoryskich","addr:housenumber":"1A"}],
+["w264632463",51.849916,17.932,{"name":"Eden","amenity":"restaurant","addr:street":"Jana Pawła II","addr:housenumber":"2a"}],
+["w264632467",51.849382,17.93361,{"name":"Izabella","amenity":"cafe","cuisine":"pizza","addr:street":"Jana Kopczyńskiego","addr:housenumber":"4"}],
+["w264632492",51.849387,17.934074,{"name":"Zamkowa","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Su 10:00-22:00","phone":"+48 62 761 70 76","website":"http://www.zamkowa-goluchow.pl/","addr:street":"Jana Kopczyńskiego","addr:housenumber":"1","diet:vegan":"no","diet:vegetarian":"yes","outdoor_seating":"yes"}]
+]

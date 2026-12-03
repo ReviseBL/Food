@@ -1,0 +1,19 @@
+[
+["a1051899346",52.571314,17.008424,{"name":"Cukiernia Kawiarnia Piętka","amenity":"cafe","shop":"pastry","opening_hours":"10:00-18:00"}],
+["a969216276",52.560707,17.012528,{"name":"Karczma RZYM","amenity":"restaurant","cuisine":"polish","outdoor_seating":"no"}],
+["n10945091737",52.575052,17.009555,{"name":"Montownia Pizzy","amenity":"fast_food","opening_hours":"12:00-22:00","phone":"+48 796 090 588","diet:vegan":"no","diet:vegetarian":"yes"}],
+["n12173820827",52.575097,17.009456,{"name":"Kawiarenka w Bramie","amenity":"cafe","opening_hours":"Mo off; Tu-Th 12:00-20:00; Fr-Su 14:00-22:00"}],
+["n13515929720",52.565919,17.004078,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID0F473-murowana-goslina-ul-morelowa-2/"}],
+["n1748535779",52.568603,17.006788,{"name":"Pieprz & Wanilia","amenity":"restaurant","opening_hours":"Mo-Th 10:00-20:00 ; Fr-Sa 10:00-22:00 ; Su 10:00-20:00","phone":"+48 690 360 630","website":"https://restauracjapieprziwanilia.pl/"}],
+["n1748543110",52.574032,17.00897,{"name":"Pizzeria Italia","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo off; Tu-Sa 15:00-22:00; Su 15:00-21:00","phone":"+48 61 811 29 35","website":"https://pizza-italia.pl/","diet:vegan":"no","diet:vegetarian":"yes"}],
+["n3675300232",52.576706,17.009336,{"name":"Gościniec Kasztel u Gostla","amenity":"restaurant","phone":"+48 61 624 14 91","addr:street":"Podgórna","addr:housenumber":"4"}],
+["n3821745248",52.577528,17.010605,{"name":"Restauracyjka u Estery","amenity":"restaurant"}],
+["n5115638960",52.570934,17.007965,{"name":"Rybny Raj","amenity":"fast_food","shop":"seafood","opening_hours":"Mo-Th 09:00-17:00 ; Fr 09:00-18:00 ; Sa-Su off","phone":"+48 790 837 769"}],
+["n5193094408",52.576332,17.009994,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID01427-murowana-goslina-pl-powstancow-wielkopolskich-1/"}],
+["n5247303410",52.578593,17.019519,{"name":"Bar Na Polnej","amenity":"fast_food","opening_hours":"Mo-Fr 09:00-18:00; Sa-Su 10:00-18:00","phone":"+48 513 020 287; +48 664 055 299","website":"http://www.barnapolnej.pl/","addr:street":"Polna","addr:housenumber":"5"}],
+["n5290440475",52.575599,17.008402,{"name":"Kawiarenka u Jakuba","amenity":"cafe"}],
+["n5322933391",52.573989,17.008832,{"name":"Żabka","name:en":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID08107-murowana-goslina-poznanska-10a/"}],
+["n8623617172",52.566497,17.001373,{"name":"Bistro na Tarasie","amenity":"restaurant","opening_hours":"Mo-We 12:00-18:00; Th 12:00-18:30; Fr 12:00-18:00; Sa 12:00-17:00","phone":"+48 796 175 717","addr:street":"Modrzewiowa","addr:housenumber":"2/2"}],
+["w484608138",52.560707,17.012528,{"name":"Karczma RZYM","amenity":"restaurant","cuisine":"polish","outdoor_seating":"no"}],
+["w525949673",52.571314,17.008424,{"name":"Cukiernia Kawiarnia Piętka","amenity":"cafe","shop":"pastry","opening_hours":"10:00-18:00"}]
+]

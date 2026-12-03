@@ -1,0 +1,14 @@
+[
+["n11152760539",54.076319,14.991756,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n11152760540",54.07631,14.991635,{"name":"Con Amore","amenity":"restaurant","cuisine":"pizza","website":"https://conamoretrzesacz.com/"}],
+["n12165520480",54.07182,14.971139,{"name":"Pasadera Beach Bar Pustkowo","amenity":"restaurant","opening_hours":"Mo-Su 10:00-23:00","phone":"+48504439404","addr:street":"Nadmorska","addr:housenumber":"1"}],
+["n13041280616",54.06738,14.952466,{"name":"Bianco Bar Pobierowo","amenity":"bar","opening_hours":"Mo-Sa 10:00 - 22:00","addr:street":"Graniczna"}],
+["n13081419903",54.076861,14.992447,{"name":"15. Południk","amenity":"restaurant"}],
+["n2174084058",54.07739,14.992709,{"name":"Klifowa","amenity":"restaurant","cuisine":"italian"}],
+["n487769454",54.076053,14.989461,{"name":"Gruszki na Wierzbie","amenity":"cafe"}],
+["n4980758844",54.076926,14.992943,{"name":"Ice & Cafe","amenity":"cafe"}],
+["n6450700184",54.077293,14.992699,{"name":"Tiramisu","amenity":"cafe","cuisine":"ice_cream"}],
+["n6584742087",54.076933,14.991587,{"name":"Wielosmakowa Bistro Bar","amenity":"restaurant"}],
+["n8985097459",54.075166,14.987752,{"name":"Bar Stara Kuźnia","amenity":"restaurant","access":"customers","outdoor_seating":"yes","microbrewery":"yes"}],
+["n9048309639",54.069435,14.970162,{"name":"Bar Alex","amenity":"fast_food"}]
+]

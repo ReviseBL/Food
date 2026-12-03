@@ -1,0 +1,18 @@
+[
+["a257600516",50.060995,18.152761,{"name":"Pałac Wojnowice","amenity":"restaurant","phone":"+48509 205 554","website":"https://www.palacwojnowice.pl/","addr:street":"Pałacowa","addr:housenumber":"1"}],
+["a430922410",50.081509,18.193942,{"name":"Restauracja Dzika Róża","amenity":"restaurant","cuisine":"polish;regional;pizza;italian;international","opening_hours":"12:00-22:00","phone":"+48 32 415 7719","website":"www.fb.com/restauracjadzikaroza/","addr:street":"Jana Pawła II","addr:housenumber":"14","outdoor_seating":"yes"}],
+["a430922626",50.079912,18.193827,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","phone":"+4832 307 30 20","website":"https://kfc.pl/main/home/restaurant/1148","addr:street":"Opawska","addr:housenumber":"155"}],
+["a430924452",50.082984,18.197797,{"name":"SKAT","amenity":"biergarten","phone":"+48503 138 972","addr:street":"Żorska","addr:housenumber":"3c"}],
+["a430935406",50.084256,18.199216,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Ocicka","addr:housenumber":"51c"}],
+["a430938218",50.084271,18.193563,{"name":"Zajazd Malibu","amenity":"restaurant","cuisine":"italian;regional","phone":"+48 602 259 603","website":"https://www.zajazdmalibu.pl/index.html"}],
+["n11108049744",50.067355,18.194701,{"name":"Bukiet i kawa","amenity":"cafe"}],
+["n2294646528",50.086354,18.191334,{"name":"Dom Przyjęć","amenity":"restaurant","cuisine":"regional","phone":"+48324199101"}],
+["n2883173447",50.066294,18.194054,{"name":"Bar Smaczek","amenity":"fast_food"}],
+["n3067700313",50.087175,18.198951,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["w128800258",50.060995,18.152761,{"name":"Pałac Wojnowice","amenity":"restaurant","phone":"+48509 205 554","website":"https://www.palacwojnowice.pl/","addr:street":"Pałacowa","addr:housenumber":"1"}],
+["w215461205",50.081509,18.193942,{"name":"Restauracja Dzika Róża","amenity":"restaurant","cuisine":"polish;regional;pizza;italian;international","opening_hours":"12:00-22:00","phone":"+48 32 415 7719","website":"www.fb.com/restauracjadzikaroza/","addr:street":"Jana Pawła II","addr:housenumber":"14","outdoor_seating":"yes"}],
+["w215461313",50.079912,18.193827,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","phone":"+4832 307 30 20","website":"https://kfc.pl/main/home/restaurant/1148","addr:street":"Opawska","addr:housenumber":"155"}],
+["w215462226",50.082984,18.197797,{"name":"SKAT","amenity":"biergarten","phone":"+48503 138 972","addr:street":"Żorska","addr:housenumber":"3c"}],
+["w215467703",50.084256,18.199216,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Ocicka","addr:housenumber":"51c"}],
+["w215469109",50.084271,18.193563,{"name":"Zajazd Malibu","amenity":"restaurant","cuisine":"italian;regional","phone":"+48 602 259 603","website":"https://www.zajazdmalibu.pl/index.html"}]
+]

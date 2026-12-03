@@ -1,0 +1,19 @@
+[
+["n12863010869",51.742271,19.824962,{"name":"Sao Mai","amenity":"restaurant","cuisine":"chinese","opening_hours":"Mo-Sa 10:00-21:00; Su 11:00-20:00","website":"http://saomai.pl/"}],
+["n1311393558",51.743458,19.816431,{"name":"Vegas 24","amenity":"bar"}],
+["n1311393675",51.745703,19.816147,{"name":"Pizzeria Intorno","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Tu 12:00-22:30; Fr-Sa 12:00-24:00; Su 12:00-23:00","phone":"+48447143434"}],
+["n1312314273",51.745785,19.815858,{"name":"Bar Kriada","amenity":"fast_food"}],
+["n1312803715",51.745035,19.817757,{"name":"Bar \"Duet Bis\"","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Fr 08:00-17:00; Sa 09:00-16:00","phone":"+48 792319593"}],
+["n1314109613",51.722423,19.840962,{"name":"Dom Weselny \"Batory\"","amenity":"restaurant"}],
+["n1314128670",51.724899,19.836229,{"name":"Obiady domowe, wesela, bankiety","amenity":"restaurant"}],
+["n1315660755",51.743334,19.826849,{"name":"Am am kebab","amenity":"fast_food"}],
+["n1315660857",51.743629,19.823526,{"name":"Klub Laguna","amenity":"nightclub","addr:street":"Tadeusza Kościuszki","addr:housenumber":"33"}],
+["n14132979323",51.739989,19.823408,{"name":"MM King Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 09:00-24:00; Su 09:00-23:00"}],
+["n14133010161",51.742954,19.819698,{"name":"Zahir Kebab","brand":"Zahir Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 10:00-24:00, Su 12:00-24:00"}],
+["n2586035099",51.742333,19.834228,{"name":"VOY","amenity":"restaurant","website":"https://www.facebook.com/RestauracjaVOY","addr:street":"Generała Stanisława Maczka","addr:housenumber":"1-3"}],
+["n2586036975",51.736449,19.821416,{"name":"Nowa Zachęta","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Fr 09:00-17:30; Sa,PH off","phone":"+48 572 675 534","outdoor_seating":"yes"}],
+["n4267015758",51.744061,19.819898,{"name":"Poczekalnia","amenity":"cafe","cuisine":"international"}],
+["n5681708201",51.740207,19.822021,{"name":"Kawy Malowane","amenity":"cafe"}],
+["n6104267608",51.739192,19.823086,{"name":"Biesiadowo","brand":"Biesiadowo","amenity":"restaurant","cuisine":"pizza"}],
+["n7703012885",51.745728,19.814244,{"name":"Płonące Źródełko","name:en":"Burning spring Alkohol shop","shop":"alcohol","opening_hours":"Mo-Th 10:00-22:00; Fr 10:00-23:00; Sa 09:00-23:00; Su 11:00-21:00","phone":"+48 603 500 541","addr:street":"Brzezińska","addr:housenumber":"22"}]
+]

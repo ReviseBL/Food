@@ -1,0 +1,23 @@
+[
+["a315140458",53.867575,20.953261,{"name":"Łasuch. Obiady Domowe","operator":"Joanna Deptuła","amenity":"fast_food","cuisine":"regional;polish;soup","opening_hours":"Mo-Fr 09:00-16:00; Sa-Su off","phone":"+48 730 340 660","addr:street":"Aleja Niepodległości","addr:housenumber":"6"}],
+["n11557820998",53.862769,20.9558,{"name":"Kebab Amigo","operator":"Kamila Domian","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Th 10:00-22:00; Fr-Sa 10:00-02:00; Su 12:00-22:00","phone":"+48 572 338 332"}],
+["n12200915286",53.862474,20.957389,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 10:00-22:00","website":"https://www.zabka.pl/znajdz-sklep/ID09928-biskupiec-ul-mickiewicza-13/"}],
+["n13095970508",53.865343,20.953841,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 08:00-20:00","website":"https://www.zabka.pl/znajdz-sklep/ID0D987-biskupiec-ul-1-maja-6b/"}],
+["n13095973229",53.86755,20.952367,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00","website":"https://www.zabka.pl/znajdz-sklep/ID0F078-biskupiec-ul-niepodleglosci-15-lok-1/"}],
+["n13097037130",53.861818,20.953452,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-22:00","website":"https://www.zabka.pl/znajdz-sklep/ID0E652-biskupiec-ul-warszawska-15-lok-3/"}],
+["n13097100793",53.865245,20.952847,{"name":"United Chicken","amenity":"fast_food","cuisine":"chicken"}],
+["n13097742699",53.866124,20.954525,{"name":"Stołówka Warmianka","amenity":"restaurant","cuisine":"polish;regional","opening_hours":"Mo-Sa 10:00-17:00; Su 11:00-17:00","mobile":"+48 517 673 855"}],
+["n13099992522",53.864109,20.953829,{"name":"Ali Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n13103195341",53.865496,20.953546,{"name":"Lays Kebab","amenity":"fast_food","cuisine":"kebab","phone":"+48 579 367 545"}],
+["n13103244975",53.863913,20.955511,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 11:30-21:30","website":"https://www.zabka.pl/znajdz-sklep/ID02604-biskupiec-pl-wolnosci-5-b/"}],
+["n13103247946",53.864485,20.954092,{"name":"Alkohole Świata","shop":"alcohol"}],
+["n13103273033",53.863503,20.956178,{"name":"Shaik Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"24/7"}],
+["n13103276672",53.863119,20.955365,{"name":"Między Ustami. Herbaciarnia i pijalnia ziół","amenity":"cafe"}],
+["n13103373001",53.864334,20.956757,{"name":"Festina","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th,Su 12:00-21:00; Fr-Sa 12:00-22:00"}],
+["n13411460028",53.863775,20.958,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0D171-biskupiec-ul-kryniczna-13a/"}],
+["n1718503225",53.864669,20.953752,{"name":"Piccola Bari","amenity":"restaurant"}],
+["n1718503235",53.863784,20.955785,{"name":"Na Rynku","amenity":"restaurant","cuisine":"pizza;regional;pasta","phone":"+48 785 516 450"}],
+["n1718541127",53.862447,20.954682,{"name":"Bar Obiadek","amenity":"fast_food"}],
+["n8928914117",53.863755,20.95436,{"name":"Steakownia","amenity":"restaurant","opening_hours":"Mo-Th,Su 12:00-22:00; Fr-Sa 12:00-23:00"}],
+["w157570229",53.867575,20.953261,{"name":"Łasuch. Obiady Domowe","operator":"Joanna Deptuła","amenity":"fast_food","cuisine":"regional;polish;soup","opening_hours":"Mo-Fr 09:00-16:00; Sa-Su off","phone":"+48 730 340 660","addr:street":"Aleja Niepodległości","addr:housenumber":"6"}]
+]

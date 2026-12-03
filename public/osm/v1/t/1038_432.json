@@ -1,0 +1,12 @@
+[
+["a2491318714",51.902305,21.609091,{"name":"Subway","brand":"Subway","amenity":"fast_food","cuisine":"sandwich","addr:street":"Księdza doktora Antoniego Święcickiego","addr:housenumber":"13"}],
+["n10253080359",51.903432,21.610171,{"name":"Pijalnia Wódki i Piwa","brand":"Pijalnia Wódki i Piwa","amenity":"bar"}],
+["n12628159499",51.900039,21.611204,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID0D628-garwolin-ul-mazowiecka-9/","addr:street":"Mazowiecka","addr:housenumber":"9"}],
+["n12994915137",51.902327,21.605252,{"name":"Fratelli Polacchi","amenity":"fast_food","cuisine":"pizza"}],
+["n13204711480",51.906293,21.606803,{"name":"Brodacz Gotuje","amenity":"fast_food","cuisine":"burger","contact:phone":"+48 731 129 124","outdoor_seating":"yes"}],
+["n8259503876",51.901046,21.611124,{"name":"Trattoria Primavera","amenity":"restaurant","cuisine":"italian;pizza","addr:street":"Tadeusza Kościuszki","addr:housenumber":"49B","outdoor_seating":"yes"}],
+["n8806253674",51.901139,21.611026,{"name":"Restauracja Diavolla","amenity":"restaurant","cuisine":"italian;pizza","addr:street":"Tadeusza Kościuszki","addr:housenumber":"49C","outdoor_seating":"yes"}],
+["n8806253677",51.901115,21.610941,{"name":"Sushi49&Thai","amenity":"restaurant","cuisine":"sushi;thai","opening_hours":"Mo-Th 11:00-22:00; Fr 11:00-23:00; Sa 12:00-23:00; Su 11:00-22:00","addr:street":"Tadeusza Kościuszki","addr:housenumber":"49C"}],
+["n9223462217",51.905079,21.603434,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID06391-garwolin-ul-korczaka-46-lok-3lu/"}],
+["w1245659357",51.902305,21.609091,{"name":"Subway","brand":"Subway","amenity":"fast_food","cuisine":"sandwich","addr:street":"Księdza doktora Antoniego Święcickiego","addr:housenumber":"13"}]
+]

@@ -1,0 +1,11 @@
+[
+["a1401181308",52.573184,21.449039,{"name":"Leśny Dworek","amenity":"restaurant","phone":"+48 29 742 57 55","addr:street":"Aleja Wolności","addr:housenumber":"42"}],
+["n10707676033",52.597294,21.440327,{"name":"Al.Capone","shop":"alcohol"}],
+["n11051034600",52.597444,21.44625,{"name":"Rolnik","shop":"alcohol"}],
+["n11415335416",52.587899,21.443535,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0B700-wyszkow-ul-ken-5-lok-u2-i-u3/","addr:street":"Komisji Edukacji Narodowej","addr:housenumber":"5"}],
+["n12351920203",52.586358,21.44599,{"name":"Project Pizza","amenity":"restaurant","cuisine":"pizza"}],
+["n13208869171",52.598392,21.449629,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n13834279708",52.59398,21.43679,{"name":"Mia Napoli","amenity":"restaurant","cuisine":"pizza","opening_hours":"Tu-Su 12:00-21:00","website":"https://mianapoli.pl","diet:vegetarian":"yes","outdoor_seating":"yes"}],
+["n14420021313",52.590823,21.442542,{"name":"UMAMỲ RAMEN","amenity":"restaurant","cuisine":"ramen"}],
+["w700590654",52.573184,21.449039,{"name":"Leśny Dworek","amenity":"restaurant","phone":"+48 29 742 57 55","addr:street":"Aleja Wolności","addr:housenumber":"42"}]
+]

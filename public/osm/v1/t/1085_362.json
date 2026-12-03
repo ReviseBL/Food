@@ -1,0 +1,11 @@
+[
+["a1860011340",54.256977,18.106564,{"name":"Jezioranka","amenity":"restaurant","opening_hours":"Mo 12:00-19:00; Sa-Su 12:00-20:00; PH off","phone":"+48 722 075 557","website":"https://www.jezioranka.com/","addr:street":"Droga Kaszubska","addr:housenumber":"47"}],
+["a347063760",54.255156,18.114271,{"name":"Rybaczówka","amenity":"restaurant","cuisine":"seafood"}],
+["a347068130",54.255907,18.112207,{"name":"Lodziarnia kaszubska Patrona","amenity":"fast_food","cuisine":"pizza;waffle;ice_cream;fries;hot_dog;burger;coffee_shop","outdoor_seating":"yes"}],
+["n12178293694",54.25716,18.102937,{"name":"Tawerna Kaszubska","amenity":"restaurant","cuisine":"regional;fish;chicken;polish;cake;pasta;salad;dessert;coffee_shop","opening_hours":"12:00-20:00","phone":"+48 726 726 162","website":"https://tawernakaszubska.com/","addr:street":"Droga Kaszubska","addr:housenumber":"40","diet:vegetarian":"yes","outdoor_seating":"yes","microbrewery":"no"}],
+["n3378754663",54.293578,18.12361,{"name":"Wiatrakcje","amenity":"cafe","opening_hours":"Mo-Su 12:00-20:00","outdoor_seating":"patio"}],
+["n6456591966",54.25542,18.114794,{"name":"Smażalnia ryb \"u Edzia\"","amenity":"fast_food","cuisine":"fish","phone":"+48693978038","website":"http://www.smazalniauedzia.pl/"}],
+["w173531880",54.255156,18.114271,{"name":"Rybaczówka","amenity":"restaurant","cuisine":"seafood"}],
+["w173534065",54.255907,18.112207,{"name":"Lodziarnia kaszubska Patrona","amenity":"fast_food","cuisine":"pizza;waffle;ice_cream;fries;hot_dog;burger;coffee_shop","outdoor_seating":"yes"}],
+["w930005670",54.256977,18.106564,{"name":"Jezioranka","amenity":"restaurant","opening_hours":"Mo 12:00-19:00; Sa-Su 12:00-20:00; PH off","phone":"+48 722 075 557","website":"https://www.jezioranka.com/","addr:street":"Droga Kaszubska","addr:housenumber":"47"}]
+]

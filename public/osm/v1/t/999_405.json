@@ -1,0 +1,7 @@
+[
+["n12367614054",49.993952,20.298862,{"name":"Cukiernio-Lodziarnia Janek","amenity":"cafe","cuisine":"ice_cream;coffee_shop;gofry;cake","opening_hours":"Mo-Su 10:00-20:00","website":"https://tramwajklaj.pl/"}],
+["n13230202445",49.993727,20.297284,{"name":"Pizzeria Szamek","amenity":"fast_food","cuisine":"pizza","phone":"+48 692 320 514","website":"https://www.facebook.com/profile.php?id=61558766595642","addr:street":"Wiśniowa","addr:housenumber":"653A"}],
+["n2572157013",49.977164,20.277344,{"name":"Pizza","amenity":"fast_food","cuisine":"italian"}],
+["n3600571994",49.9739,20.285328,{"name":"Hotel Graal","amenity":"restaurant","url":"http://www.hotelgraal.pl/","addr:housenumber":"499","addr:place":"Targowisko"}],
+["n9431181972",49.97813,20.279965,{"name":"Bafra Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 11:00-20:00","phone":"+48 535 878 799","website":"https://www.bafrakebabtargowisko.pl/","addr:street":"Krakowska","addr:housenumber":"511"}]
+]

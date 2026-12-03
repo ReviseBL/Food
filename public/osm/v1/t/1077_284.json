@@ -1,0 +1,7 @@
+[
+["n11960728972",53.867918,14.20488,{"name":"Kleine Auszeit","amenity":"cafe","addr:street":"Ortsstraße","addr:housenumber":"10","outdoor_seating":"yes"}],
+["n277439080",53.866867,14.205566,{"name":"Räucherei \"Klönsnack\"","amenity":"fast_food","outdoor_seating":"yes"}],
+["n612463175",53.878995,14.209648,{"name":"Zum Kellerberg","operator":"Mario Schlender","amenity":"restaurant","cuisine":"fish;german","opening_hours":"We-Mo 12:00+","contact:phone":"+49 38376 20465","contact:website":"https://kellerberg-kamminke.de/index.html","addr:street":"Dorfstraße","addr:housenumber":"18"}],
+["n618791932",53.868758,14.209206,{"name":"Gasthaus Haffblick","amenity":"restaurant","opening_hours":"We-Mo,PH 17:30+","addr:street":"Wieckstraße","addr:housenumber":"12"}],
+["n9696339721",53.898144,14.227852,{"name":"Żabka","brand":"Żabka","operator":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00"}]
+]

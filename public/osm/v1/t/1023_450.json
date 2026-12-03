@@ -1,0 +1,23 @@
+[
+["a1024482584",51.197251,22.539905,{"name":"Schabowy Bar & Catering","amenity":"restaurant","phone":"+48 668 802 662","website":"https://schabowy.com.pl","addr:street":"Wacława i Zofii Nałkowskich","addr:housenumber":"323"}],
+["a16412711",51.192642,22.531931,{"name":"Na Fali","amenity":"restaurant","addr:street":"Krężnicka","addr:housenumber":"6"}],
+["a1869854278",51.194451,22.502472,{"name":"Pizza pod Starym Lasem","amenity":"fast_food","cuisine":"pizza","phone":"+48 516 323 326","addr:housenumber":"50A","addr:place":"Zemborzyce Podleśne"}],
+["a2558844222",51.193377,22.539554,{"name":"Chisza","amenity":"restaurant","cuisine":"georgian"}],
+["a349769310",51.190075,22.527771,{"name":"Tawerna La Traviata","amenity":"restaurant"}],
+["a356717470",51.190123,22.54154,{"name":"Beatch please it's UBOAT","amenity":"pub"}],
+["n11025246455",51.194105,22.526228,{"name":"Stop Cafe","amenity":"cafe","cuisine":"coffee_shop"}],
+["n12508862909",51.190123,22.53173,{"name":"Dobra Rybka, Smażalnia Ryb","amenity":"restaurant","cuisine":"fish;fish_and_chips","opening_hours":"Mo-We off; Th-Su 12:00-21:00","phone":"+48515571194","website":"https://dobrarybka.pl/","addr:street":"Krężnicka","addr:housenumber":"6G"}],
+["n1908468614",51.198805,22.513583,{"name":"Zajazd pod Gwiazdami","amenity":"restaurant","website":"https://zajazd-lublin.pl/","addr:street":"Lipska","addr:housenumber":"37"}],
+["n3045120144",51.175368,22.517253,{"name":"Portofino","amenity":"restaurant","cuisine":"regional","addr:street":"Krężnicka","addr:housenumber":"94"}],
+["n4339022837",51.180851,22.519154,{"name":"Tequila","amenity":"bar"}],
+["n5832436254",51.169637,22.501919,{"name":"Al lago by Ivo","amenity":"fast_food","cuisine":"pizza","website":"https://www.facebook.com/allagobyivo"}],
+["n7738202148",51.185771,22.524647,{"name":"Widok","amenity":"restaurant","cuisine":"pizza","phone":"+48 533 560 061","addr:street":"Krężnicka","addr:housenumber":"14a"}],
+["n797800354",51.190698,22.542204,{"name":"Bar pod fokiem","amenity":"pub"}],
+["n797866159",51.189392,22.543566,{"name":"Szyk Szaszłyk","amenity":"fast_food"}],
+["n798215030",51.191912,22.54039,{"name":"MOŻE","amenity":"restaurant","cuisine":"pizza;burger;fish_and_chips","phone":"+48 881 252 825","website":"https://mozelublin.pl/"}],
+["w1279422111",51.193377,22.539554,{"name":"Chisza","amenity":"restaurant","cuisine":"georgian"}],
+["w174884655",51.190075,22.527771,{"name":"Tawerna La Traviata","amenity":"restaurant"}],
+["w178358735",51.190123,22.54154,{"name":"Beatch please it's UBOAT","amenity":"pub"}],
+["w512241292",51.197251,22.539905,{"name":"Schabowy Bar & Catering","amenity":"restaurant","phone":"+48 668 802 662","website":"https://schabowy.com.pl","addr:street":"Wacława i Zofii Nałkowskich","addr:housenumber":"323"}],
+["w934927139",51.194451,22.502472,{"name":"Pizza pod Starym Lasem","amenity":"fast_food","cuisine":"pizza","phone":"+48 516 323 326","addr:housenumber":"50A","addr:place":"Zemborzyce Podleśne"}]
+]

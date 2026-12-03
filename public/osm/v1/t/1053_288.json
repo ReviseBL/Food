@@ -1,0 +1,10 @@
+[
+["a296183216",52.697645,14.40976,{"name":"Birkenquelle","operator":"Ilona Steinberger","amenity":"pub","addr:street":"Birkenring","addr:housenumber":"23"}],
+["a322804408",52.677807,14.435903,{"name":"Hafenmühle Kienitz","amenity":"cafe","opening_hours":"Mo-Th off; Fr-Su 12:00-18:00","phone":"+49 152 279 76673","website":"http://www.hafenmuehle-kienitz.de","addr:street":"Deichweg","addr:housenumber":"7","outdoor_seating":"yes"}],
+["a322838392",52.674769,14.435977,{"name":"Vier Jahreszeiten","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Fr 08:00-12:00,15:00-17:00; Sa 08:00-12:00","phone":"+49 33478 420","website":"https://www.kienitz-ferienwohnung-pension.de/","addr:street":"Straße der Befreiung","addr:housenumber":"44"}],
+["n2440382454",52.672418,14.443484,{"name":"Himmel Und Erde","amenity":"cafe","cuisine":"cake;coffee_shop;ice_cream","opening_hours":"We-Su 12:00-18:00","phone":"+49 173 6025086","website":"http://www.kirchencafe-kienitz.de","outdoor_seating":"yes"}],
+["n2470876930",52.674431,14.442571,{"name":"Zum Hafen","amenity":"restaurant","cuisine":"german","opening_hours":"Mo, Tu 10:00-16:00; We, Th off; May-Sep Mo-Su 08:00-18:00","phone":"+49 33478 440","website":"https://www.gasthof-zum-hafen-kienitz.de","addr:street":"Deichweg","addr:housenumber":"20","outdoor_seating":"yes"}],
+["w148091608",52.697645,14.40976,{"name":"Birkenquelle","operator":"Ilona Steinberger","amenity":"pub","addr:street":"Birkenring","addr:housenumber":"23"}],
+["w161402204",52.677807,14.435903,{"name":"Hafenmühle Kienitz","amenity":"cafe","opening_hours":"Mo-Th off; Fr-Su 12:00-18:00","phone":"+49 152 279 76673","website":"http://www.hafenmuehle-kienitz.de","addr:street":"Deichweg","addr:housenumber":"7","outdoor_seating":"yes"}],
+["w161419196",52.674769,14.435977,{"name":"Vier Jahreszeiten","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Fr 08:00-12:00,15:00-17:00; Sa 08:00-12:00","phone":"+49 33478 420","website":"https://www.kienitz-ferienwohnung-pension.de/","addr:street":"Straße der Befreiung","addr:housenumber":"44"}]
+]

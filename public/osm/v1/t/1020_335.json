@@ -1,0 +1,21 @@
+[
+["a1691556352",51.023398,16.760711,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-00:00","phone":"+48 601 746 255","website":"https://mcdonalds.pl/restauracje/dolnoslaskie/katy-wroclawskie/katy-wroclawskie-ul-handlowa-6","addr:street":"Handlowa","addr:housenumber":"6","outdoor_seating":"yes"}],
+["a2227685692",51.02428,16.761085,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","addr:street":"Handlowa","addr:housenumber":"3"}],
+["a792699114",51.030877,16.766577,{"name":"Browar Caminus","craft":"brewery","addr:street":"1 Maja","addr:housenumber":"11"}],
+["a792699574",51.030609,16.767941,{"name":"Restauracja Sielanka","amenity":"restaurant","addr:street":"Wrocławska","addr:housenumber":"1a"}],
+["n10816452826",51.030268,16.771591,{"name":"NO MASH","amenity":"fast_food","cuisine":"pizza;kebab","opening_hours":"Tu-Sa 11:00-21:00; Su 13:00-21:00","addr:street":"Rynek","addr:housenumber":"12"}],
+["n13938840611",51.038238,16.751327,{"name":"Lokomotywa Bistro","amenity":"fast_food"}],
+["n14080668549",51.030828,16.769385,{"name":"5 ciastek","operator":"Ewa Piątkowska cake designer pracownia wypieków","amenity":"cafe","opening_hours":"Tu-Fr 10:00-18:00; Sa,Su 08:30-18:00; Mo off","outdoor_seating":"yes"}],
+["n14080827132",51.006599,16.798113,{"name":"Pałacowy grill","operator":"P.H.U. antyki MSV sp. z o.o.","amenity":"cafe","cuisine":"bar_and_grill"}],
+["n14356674901",51.016871,16.753843,{"name":"Restauracja Lolo","amenity":"restaurant","cuisine":"polish;pizza","opening_hours":"Mo-Su 05:00-23:00","phone":"+48 605 366 281","addr:street":"Księdza Jerzego Popiełuszki","addr:housenumber":"21","outdoor_seating":"yes"}],
+["n2275960741",51.024902,16.758263,{"name":"azyl","amenity":"restaurant"}],
+["n2434493521",51.032976,16.784051,{"name":"Jonetsu Sushi","amenity":"restaurant","cuisine":"sushi","opening_hours":"Tu-Su 12:00-21:00","phone":"+48 579 518 479","website":"http://jonetsusushi.pl/"}],
+["n2452491684",51.033012,16.761754,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"1 Maja"}],
+["n2452491693",51.03297,16.761846,{"name":"Roberto. Pizzeria","amenity":"restaurant","cuisine":"pizza","addr:street":"1 Maja","addr:housenumber":"42"}],
+["n2452502129",51.030093,16.772108,{"name":"Bar","operator":"Czajkowka Zofia (Bar bez nazwy)","amenity":"restaurant"}],
+["n7021588443",51.02278,16.760959,{"name":"Picaro","amenity":"restaurant","opening_hours":"24/7"}],
+["w1113842846",51.02428,16.761085,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","addr:street":"Handlowa","addr:housenumber":"3"}],
+["w396349557",51.030877,16.766577,{"name":"Browar Caminus","craft":"brewery","addr:street":"1 Maja","addr:housenumber":"11"}],
+["w396349787",51.030609,16.767941,{"name":"Restauracja Sielanka","amenity":"restaurant","addr:street":"Wrocławska","addr:housenumber":"1a"}],
+["w845778176",51.023398,16.760711,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-00:00","phone":"+48 601 746 255","website":"https://mcdonalds.pl/restauracje/dolnoslaskie/katy-wroclawskie/katy-wroclawskie-ul-handlowa-6","addr:street":"Handlowa","addr:housenumber":"6","outdoor_seating":"yes"}]
+]

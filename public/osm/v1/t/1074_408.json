@@ -1,0 +1,10 @@
+[
+["a1844493182",53.725598,20.440542,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","addr:street":"Pszczela","addr:housenumber":"1"}],
+["a1844493184",53.725431,20.437607,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","phone":"+48 694 496 050","website":"https://mcdonalds.pl/restauracje/warminsko-mazurskie/tomaszkowo/tomaszkowo-ul-rozwojowa-1","addr:street":"Rozwojowa","addr:housenumber":"1"}],
+["a485660328",53.718441,20.408512,{"name":"Karczma w Stodole","amenity":"restaurant","addr:street":"Wulpińska","addr:housenumber":"27"}],
+["n7156940668",53.724966,20.440843,{"name":"Wild Bean Cafe","brand":"Wild Bean Cafe","amenity":"cafe","cuisine":"coffee_shop","opening_hours":"24/7"}],
+["n9972380116",53.707979,20.41302,{"name":"Miedzy Deskami","amenity":"restaurant","opening_hours":"Mo-Th, Su 12:00-20:00; Fr, Sa 12:00-21:00","website":"https://miedzydeskami.eatbu.com","addr:street":"Wodnika","addr:housenumber":"3"}],
+["w242830164",53.718441,20.408512,{"name":"Karczma w Stodole","amenity":"restaurant","addr:street":"Wulpińska","addr:housenumber":"27"}],
+["w922246591",53.725598,20.440542,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","addr:street":"Pszczela","addr:housenumber":"1"}],
+["w922246592",53.725431,20.437607,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","phone":"+48 694 496 050","website":"https://mcdonalds.pl/restauracje/warminsko-mazurskie/tomaszkowo/tomaszkowo-ul-rozwojowa-1","addr:street":"Rozwojowa","addr:housenumber":"1"}]
+]

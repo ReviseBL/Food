@@ -1,0 +1,21 @@
+[
+["a459280986",50.462739,18.161485,{"name":"Autostop","amenity":"fast_food","opening_hours":"PH,Mo-Su 09:00-19:00"}],
+["a459281022",50.461282,18.16146,{"name":"KFC","brand":"KFC","operator":"AmRest","amenity":"fast_food","cuisine":"chicken","opening_hours":"PH,Mo-Su 00:00-24:00"}],
+["a463803632",50.451968,18.165813,{"name":"Zajazd Góra św. Anny","amenity":"restaurant","website":"https://zajazd-goraswanny.pl/","addr:street":"Leśnicka","addr:housenumber":"26A"}],
+["a485395620",50.457202,18.167608,{"name":"Alba","amenity":"restaurant","addr:street":"Rynek","addr:housenumber":"4"}],
+["a485395644",50.457563,18.168856,{"name":"Pod Jeleniem","amenity":"restaurant","addr:street":"Strzelecka","addr:housenumber":"1"}],
+["a485395654",50.457324,18.168144,{"name":"Anna","amenity":"restaurant","addr:street":"Rynek","addr:housenumber":"2"}],
+["a485395694",50.457373,18.168456,{"name":"Aleksandra","amenity":"restaurant","addr:street":"Rynek","addr:housenumber":"2a"}],
+["n10053506856",50.456471,18.167191,{"name":"Al Monte","amenity":"restaurant","cuisine":"pizza"}],
+["n11814392533",50.452828,18.16296,{"name":"Harcówka","amenity":"restaurant","opening_hours":"We-Fr 12:00-18:00; Sa,Su,PH 11:30-18:00"}],
+["n2260664398",50.454187,18.171478,{"name":"Jadalnia","amenity":"restaurant","opening_hours":"Mo-Sa 07:00-10:00,11:30-19:00; Su,PH 08:00-10:00,11:30-19:00","website":"https://dompielgrzyma.pl/posilki/","outdoor_seating":"yes"}],
+["n2502461573",50.457611,18.168655,{"name":"Pub","amenity":"pub"}],
+["n6764581808",50.462981,18.161011,{"name":"Stop Cafe","brand":"Stop Cafe","amenity":"cafe","shop":"convenience","cuisine":"coffee_shop","opening_hours":"24/7","contact:phone":"+48 24 256 4380"}],
+["w229640493",50.462739,18.161485,{"name":"Autostop","amenity":"fast_food","opening_hours":"PH,Mo-Su 09:00-19:00"}],
+["w229640511",50.461282,18.16146,{"name":"KFC","brand":"KFC","operator":"AmRest","amenity":"fast_food","cuisine":"chicken","opening_hours":"PH,Mo-Su 00:00-24:00"}],
+["w231901816",50.451968,18.165813,{"name":"Zajazd Góra św. Anny","amenity":"restaurant","website":"https://zajazd-goraswanny.pl/","addr:street":"Leśnicka","addr:housenumber":"26A"}],
+["w242697810",50.457202,18.167608,{"name":"Alba","amenity":"restaurant","addr:street":"Rynek","addr:housenumber":"4"}],
+["w242697822",50.457563,18.168856,{"name":"Pod Jeleniem","amenity":"restaurant","addr:street":"Strzelecka","addr:housenumber":"1"}],
+["w242697827",50.457324,18.168144,{"name":"Anna","amenity":"restaurant","addr:street":"Rynek","addr:housenumber":"2"}],
+["w242697847",50.457373,18.168456,{"name":"Aleksandra","amenity":"restaurant","addr:street":"Rynek","addr:housenumber":"2a"}]
+]

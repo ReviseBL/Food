@@ -1,0 +1,6 @@
+[
+["a1415104846",49.549513,20.587936,{"name":"Restauracja Szklarnia","amenity":"restaurant","opening_hours":"Mo-Su 11:00-23:00","phone":"+48 18 440 03 94","addr:housenumber":"257","addr:place":"Gołkowice Dolne","outdoor_seating":"yes"}],
+["a2774726504",49.53549,20.576601,{"name":"Pizzeria KOKO","operator":"Pizzeria KOKO","amenity":"fast_food","cuisine":"pizza","opening_hours":"Mo-Th 11:00-21:00; Fr-Sa 12:00-22:00; Su 14:00-21:00","contact:phone":"+4818 446 31 55","contact:mobile":"+48787 193 562","contact:website":"http://pizzakoko.pl/"}],
+["w1387363252",49.53549,20.576601,{"name":"Pizzeria KOKO","operator":"Pizzeria KOKO","amenity":"fast_food","cuisine":"pizza","opening_hours":"Mo-Th 11:00-21:00; Fr-Sa 12:00-22:00; Su 14:00-21:00","contact:phone":"+4818 446 31 55","contact:mobile":"+48787 193 562","contact:website":"http://pizzakoko.pl/"}],
+["w707552423",49.549513,20.587936,{"name":"Restauracja Szklarnia","amenity":"restaurant","opening_hours":"Mo-Su 11:00-23:00","phone":"+48 18 440 03 94","addr:housenumber":"257","addr:place":"Gołkowice Dolne","outdoor_seating":"yes"}]
+]

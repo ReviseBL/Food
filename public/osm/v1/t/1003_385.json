@@ -1,0 +1,17 @@
+[
+["a416598378",50.184642,19.25512,{"name":"Spichlerz Pyszności","amenity":"restaurant","addr:street":"Księdza Jana Sulińskiego","addr:housenumber":"13D"}],
+["a416599888",50.187234,19.269016,{"name":"Mega Pizza","amenity":"restaurant","addr:street":"Stanisława Staszica","addr:housenumber":"15"}],
+["a416604130",50.195711,19.281797,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su,PH 06:00-23:00","addr:street":"Sportowa","addr:housenumber":"2"}],
+["a416635676",50.196627,19.268839,{"name":"Kurcze pieczone","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Sa 10:00-20:00","phone":"+48 606 537 442","website":"https://kurczepieczone.pl/","addr:street":"Jana Matejki","addr:housenumber":"27","outdoor_seating":"yes"}],
+["n12108734226",50.19709,19.268416,{"name":"Kebab 2 Malik (nieczynne)","amenity":"fast_food","cuisine":"kebab;turkish","opening_hours":"Mo-Su,PH 11:00-22:30"}],
+["n13036900600",50.193019,19.260623,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n1394993524",50.199798,19.27389,{"name":"Jadłodajnia","amenity":"restaurant","cuisine":"regional"}],
+["n1556751878",50.182291,19.27676,{"name":"Borowa Chata","amenity":"restaurant","cuisine":"regional"}],
+["n4674294824",50.197415,19.26856,{"name":"Żabka","brand":"Żabka","operator":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","addr:street":"Jana Matejki","addr:housenumber":"25"}],
+["n7671868184",50.197379,19.2796,{"name":"SHOT","shop":"alcohol","opening_hours":"24/7","addr:street":"Grunwaldzka","addr:housenumber":"59"}],
+["n9178478841",50.187247,19.269039,{"name":"Mega Pizza","amenity":"restaurant","addr:street":"Stanisława Staszica","addr:housenumber":"17"}],
+["w208299189",50.184642,19.25512,{"name":"Spichlerz Pyszności","amenity":"restaurant","addr:street":"Księdza Jana Sulińskiego","addr:housenumber":"13D"}],
+["w208299944",50.187234,19.269016,{"name":"Mega Pizza","amenity":"restaurant","addr:street":"Stanisława Staszica","addr:housenumber":"15"}],
+["w208302065",50.195711,19.281797,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su,PH 06:00-23:00","addr:street":"Sportowa","addr:housenumber":"2"}],
+["w208317838",50.196627,19.268839,{"name":"Kurcze pieczone","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Sa 10:00-20:00","phone":"+48 606 537 442","website":"https://kurczepieczone.pl/","addr:street":"Jana Matejki","addr:housenumber":"27","outdoor_seating":"yes"}]
+]

@@ -1,0 +1,10 @@
+[
+["a738684828",50.038658,18.502744,{"name":"Leśna Perła","amenity":"restaurant","website":"https://www.lesna-perla.pl/"}],
+["n11179028496",50.045802,18.500662,{"name":"Żabka","shop":"convenience"}],
+["n1868941495",50.017121,18.516716,{"name":"Po Byku","amenity":"fast_food","cuisine":"pizza"}],
+["n2989871551",50.044732,18.541307,{"name":"Zajazd u Danusi","amenity":"restaurant","cuisine":"regional;polish;silesian","phone":"+48 32 430 51 49","website":"http://www.udanusi.com.pl/","addr:street":"Nowa","addr:housenumber":"111B"}],
+["n2990805379",50.045669,18.542211,{"name":"Restauracja u Danusi","amenity":"restaurant","cuisine":"polish;regional","phone":"+48 32 430 51 49","addr:street":"Pawła Wowry","addr:housenumber":"21"}],
+["n5001620722",50.01831,18.513229,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Wyzwolenia","addr:housenumber":"67"}],
+["n9464396248",50.017991,18.505088,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 11:00-20:00; PH off","addr:street":"Wyzwolenia","addr:housenumber":"182"}],
+["w369342414",50.038658,18.502744,{"name":"Leśna Perła","amenity":"restaurant","website":"https://www.lesna-perla.pl/"}]
+]

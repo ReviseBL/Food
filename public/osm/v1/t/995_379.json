@@ -1,0 +1,9 @@
+[
+["a320163924",49.792228,18.981938,{"name":"Czarna pantera","amenity":"nightclub","addr:street":"Storczyków","addr:housenumber":"93"}],
+["n11946253285",49.772109,18.973128,{"name":"Krzywa Chata nad Zaporą","amenity":"restaurant","cuisine":"polish;meat;baguette","opening_hours":"Mo 12:00-19:00; Tu-Su 10:00-19:00","contact:phone":"+48 33 822 82 30;+48 503 462 301","website":"https://krzywachata.pl/","outdoor_seating":"yes"}],
+["n13271682727",49.795722,18.976965,{"name":"Żabka","shop":"convenience"}],
+["n1937403453",49.784595,18.982706,{"name":"Karczma pod Zaporą","amenity":"pub","phone":"+48 502 636 069","outdoor_seating":"yes"}],
+["n1937403457",49.785485,18.983179,{"name":"Ulubiona Caffe","amenity":"cafe","contact:phone":"+48 512 689 610"}],
+["n9355191164",49.788831,18.981496,{"name":"Kawiarnia Klimczokówka","amenity":"cafe","phone":"+48 726 030 122","website":"https://www.facebook.com/KawiarniaKlimczokowka/","addr:street":"Zapora","outdoor_seating":"yes"}],
+["w160081962",49.792228,18.981938,{"name":"Czarna pantera","amenity":"nightclub","addr:street":"Storczyków","addr:housenumber":"93"}]
+]

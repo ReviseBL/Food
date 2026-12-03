@@ -1,0 +1,13 @@
+[
+["a658404464",53.448604,14.393783,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/zachodniopomorskie/lubieszyn/lubieszyn-lubieszyn-1a","addr:housenumber":"23a","addr:place":"Lubieszyn","outdoor_seating":"yes"}],
+["n10139316187",53.447892,14.392131,{"name":"Bonanza","amenity":"restaurant","cuisine":"regional"}],
+["n12229242752",53.447632,14.391464,{"name":"Mario's Cafe & Konditorei","amenity":"cafe"}],
+["n12709450895",53.449013,14.391135,{"name":"Lubieszyn 21","shop":"beverages","opening_hours":"Mo-Su 08:00-21:00"}],
+["n12709450900",53.449238,14.390341,{"name":"Pizzeria Dobra","amenity":"restaurant","cuisine":"italian","opening_hours":"Mo-Th 11:00-19:00; Fr 11:00-21:00; Sa 10:00-21:00; Su 11:00-20:00","phone":"+48 883 099 088"}],
+["n12709501901",53.449307,14.390039,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID0C199-lubieszyn-ul-lubieszyn-21a/"}],
+["n1991136701",53.446942,14.395205,{"name":"przekaska 1+","amenity":"fast_food"}],
+["n5462019795",53.421907,14.355856,{"name":"Zum Bauernhof","amenity":"restaurant","addr:street":"Neu-Grambower Ring","addr:housenumber":"2"}],
+["n6313227470",53.421648,14.375894,{"name":"Lila Park - Centrum bankietowe","amenity":"restaurant"}],
+["n7960492449",53.448915,14.391488,{"name":"U Urbana","amenity":"restaurant"}],
+["w329202232",53.448604,14.393783,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/zachodniopomorskie/lubieszyn/lubieszyn-lubieszyn-1a","addr:housenumber":"23a","addr:place":"Lubieszyn","outdoor_seating":"yes"}]
+]

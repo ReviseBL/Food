@@ -1,0 +1,15 @@
+[
+["a838981264",51.563581,15.529845,{"name":"Figaro's Pizza","brand":"Figaro's Pizza","amenity":"fast_food","cuisine":"pizza","addr:street":"Marii Konopnickiej","addr:housenumber":"31"}],
+["n10068710617",51.56075,15.535205,{"name":"Stodoła","amenity":"restaurant"}],
+["n11382437727",51.5728,15.527812,{"name":"Regina","amenity":"restaurant","opening_hours":"Mo-Sa 08:00-21:00","addr:street":"Przejazdowa","addr:housenumber":"6"}],
+["n13046367832",51.565752,15.537869,{"name":"No i ładnie","amenity":"restaurant","addr:street":"Rynek","addr:housenumber":"33"}],
+["n13424160719",51.563122,15.520608,{"name":"Bafra","amenity":"fast_food","cuisine":"kebab","addr:street":"Jana Sobieskiego"}],
+["n3813568790",51.565418,15.540431,{"name":"Zagłoba","amenity":"nightclub"}],
+["n3813570123",51.565547,15.539942,{"name":"Dobra Kuchnia","amenity":"restaurant","cuisine":"polish"}],
+["n3928854252",51.566485,15.537848,{"name":"Procent","shop":"alcohol","addr:street":"Rynek","addr:housenumber":"19"}],
+["n3928857065",51.564078,15.536322,{"name":"Fiamp","shop":"alcohol","addr:street":"Muzealna"}],
+["n5777569932",51.565952,15.539285,{"name":"Olin","shop":"alcohol"}],
+["n5794556206",51.564244,15.548283,{"name":"Sicario","amenity":"restaurant","cuisine":"pizza;noodle","phone":"+48 68 3763300","website":"https://sicarioszprotawa.pl","addr:street":"Tadeusza Kościuszki","addr:housenumber":"37"}],
+["n5794556638",51.563055,15.529368,{"name":"Pasjami","amenity":"restaurant"}],
+["w419490632",51.563581,15.529845,{"name":"Figaro's Pizza","brand":"Figaro's Pizza","amenity":"fast_food","cuisine":"pizza","addr:street":"Marii Konopnickiej","addr:housenumber":"31"}]
+]

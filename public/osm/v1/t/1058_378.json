@@ -1,0 +1,11 @@
+[
+["a1110545152",52.941938,18.936393,{"name":"Sofa","amenity":"restaurant"}],
+["a1110545224",52.945901,18.937251,{"name":"Słoneczna","amenity":"restaurant"}],
+["n12056725331",52.944456,18.936888,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n2040757829",52.945538,18.94228,{"name":"Restauracja Kogel Mogel","amenity":"restaurant","website":"https://zajazdkogelmogel.pl/restauracja"}],
+["n3805109770",52.945647,18.937573,{"name":"Bar \"Na Rogu\"","amenity":"restaurant","opening_hours":"Mo-Th 09:00-22:00; Fr-Sa 09:00-24:00; Su 12:00-21:30","contact:phone":"+48 661 314 250"}],
+["n5357564343",52.939735,18.936788,{"name":"Pizzeria Mariano","amenity":"restaurant"}],
+["n5357598873",52.947738,18.937699,{"name":"Cztery Sery","amenity":"restaurant","opening_hours":"Mo-Sa 11:00-22:00; Su 12:00-22:00","phone":"+48 607 960 790"}],
+["w555272576",52.941938,18.936393,{"name":"Sofa","amenity":"restaurant"}],
+["w555272612",52.945901,18.937251,{"name":"Słoneczna","amenity":"restaurant"}]
+]

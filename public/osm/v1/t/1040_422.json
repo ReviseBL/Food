@@ -1,0 +1,15 @@
+[
+["a1442347894",52.021647,21.127702,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID0A519-baniocha-ul-pulawska-16/","addr:street":"Puławska","addr:housenumber":"16"}],
+["a1442555116",52.022859,21.125163,{"name":"Hanoi","amenity":"fast_food","cuisine":"asian;chinese;vietnamese","opening_hours":"Mo-Su 11:00-21:00","phone":"+48 668 283 174","addr:street":"Puławska","addr:housenumber":"14C"}],
+["a1443674858",52.024765,21.120338,{"name":"Resturacja Bravo","amenity":"restaurant","addr:street":"Puławska","addr:housenumber":"1a"}],
+["a2658854192",52.026632,21.121414,{"name":"Sphinx","amenity":"restaurant","opening_hours":"Mo-Th 12:00-21:00; Fr,Sa 12:00-22:00; Su 12:00-20:00"}],
+["a823591020",52.007014,21.105513,{"name":"Winny Garaż","amenity":"restaurant","cuisine":"regional","opening_hours":"Tu-Su 12:00-21:00","website":"https://winnygaraz.com/","addr:street":"Mazowiecka","addr:housenumber":"8"}],
+["n11952358382",52.029872,21.108424,{"name":"Rodzinka","amenity":"restaurant","cuisine":"regional;polish;pasta","opening_hours":"11:00-20:00"}],
+["n3039488040",52.027103,21.117581,{"name":"Stop Cafe","operator":"Orlen","amenity":"cafe"}],
+["n6771061047",52.022041,21.125767,{"name":"American Pizza","amenity":"restaurant","cuisine":"pizza","phone":"+48668856485","addr:street":"Puławska","addr:housenumber":"14"}],
+["w1329427096",52.026632,21.121414,{"name":"Sphinx","amenity":"restaurant","opening_hours":"Mo-Th 12:00-21:00; Fr,Sa 12:00-22:00; Su 12:00-20:00"}],
+["w411795510",52.007014,21.105513,{"name":"Winny Garaż","amenity":"restaurant","cuisine":"regional","opening_hours":"Tu-Su 12:00-21:00","website":"https://winnygaraz.com/","addr:street":"Mazowiecka","addr:housenumber":"8"}],
+["w721173947",52.021647,21.127702,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID0A519-baniocha-ul-pulawska-16/","addr:street":"Puławska","addr:housenumber":"16"}],
+["w721277558",52.022859,21.125163,{"name":"Hanoi","amenity":"fast_food","cuisine":"asian;chinese;vietnamese","opening_hours":"Mo-Su 11:00-21:00","phone":"+48 668 283 174","addr:street":"Puławska","addr:housenumber":"14C"}],
+["w721837429",52.024765,21.120338,{"name":"Resturacja Bravo","amenity":"restaurant","addr:street":"Puławska","addr:housenumber":"1a"}]
+]

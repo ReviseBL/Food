@@ -1,0 +1,12 @@
+[
+["a2692252280",52.440486,15.117889,{"name":"Kawiarnia Parkowa","amenity":"cafe","cuisine":"coffee_shop","outdoor_seating":"yes"}],
+["n14005144140",52.444292,15.116843,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n14099658729",52.432712,15.116671,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n4754273023",52.439346,15.112625,{"name":"Kamrat","shop":"alcohol","addr:street":"Tadeusza Kościuszki","addr:housenumber":"13"}],
+["n4823926121",52.436805,15.108741,{"name":"U Bulka","name:en":"U Bulka","amenity":"nightclub"}],
+["n5296174724",52.440352,15.122239,{"name":"Kebab Turecki","amenity":"fast_food","cuisine":"turkish"}],
+["n5827132909",52.441935,15.113767,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Jana Kilińskiego","addr:housenumber":"1"}],
+["n5827132917",52.440408,15.113257,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n5827132944",52.438661,15.115537,{"name":"Pizzeria Torino","amenity":"restaurant","addr:street":"Wincentego Witosa","addr:housenumber":"2F"}],
+["w1346126140",52.440486,15.117889,{"name":"Kawiarnia Parkowa","amenity":"cafe","cuisine":"coffee_shop","outdoor_seating":"yes"}]
+]

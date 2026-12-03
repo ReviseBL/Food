@@ -1,0 +1,19 @@
+[
+["a2047475054",52.497929,16.756392,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/wielkopolskie/kiekrz/kiekrz-ul-dojazd-11","addr:street":"Dojazd","addr:housenumber":"11"}],
+["a333625234",52.479397,16.77888,{"name":"Dokku Sushi Bar","amenity":"restaurant","addr:street":"Chojnicka","addr:housenumber":"98"}],
+["n11113011290",52.487575,16.776826,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00"}],
+["n11114237849",52.497145,16.768657,{"name":"Pizza Capri","amenity":"restaurant","cuisine":"pizza;pasta","opening_hours":"Mo-Su 12:00-21:00","phone":"+48 517 553 820","website":"https://www.pizzacapri.pl"}],
+["n2522085036",52.46832,16.792477,{"name":"Trattoria O.M.G.","amenity":"restaurant","cuisine":"pizza","opening_hours":"Tu-Su 14:00-21:00; Sa 12:00-21:00; Su  12:00-20:00","phone":"+48 535 132 123","website":"https://trattoriaomg.pl/","addr:street":"Nad Jeziorem","addr:housenumber":"122"}],
+["n5073549921",52.477487,16.784697,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00, Sa 11:00-19:00","website":"https://www.zabka.pl/znajdz-sklep/ID02480-poznan-ul-chojnicka-58/"}],
+["n5073797424",52.477546,16.78274,{"name":"Blue Marina","operator":"Regatta Hotel Restauracja Spa","amenity":"restaurant","phone":"+48 502 78 78 10","website":"https://www.regattahotel.pl/Restauracje/BlueMarina"}],
+["n5073798021",52.477554,16.782097,{"name":"Faktoria Win","shop":"wine","opening_hours":"Mo-Sa 06:00-22:00; Su 09:00-20:00"}],
+["n5073798122",52.47808,16.781339,{"name":"Kebab Saffran","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Su 11:00-22:00","phone":"+48 576 621 268","website":"https://www.facebook.com/profile.php?id=61556720012467","addr:street":"Chojnicka","addr:housenumber":"78","outdoor_seating":"yes"}],
+["n5176057792",52.453015,16.771093,{"name":"Nobovino","shop":"alcohol","opening_hours":"Mo off;Tu-Fr 12:00-20:00; Sa 12:00-22:00; Su 12:00-18:00","addr:street":"Cedrowa","addr:housenumber":"1","drink:wine":"yes"}],
+["n7685745344",52.45764,16.764733,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 11:00-21:00","website":"https://www.zabka.pl/znajdz-sklep/ID02381-chyby-ul-szamotulska-45/"}],
+["n7894206223",52.457717,16.764436,{"name":"So Sushi","amenity":"restaurant","cuisine":"sushi","phone":"+48724229928","website":"https://sosushi.pl/","addr:street":"Szamotulska","addr:housenumber":"47"}],
+["n875377578",52.477939,16.782404,{"name":"Bumerang","amenity":"restaurant","cuisine":"cafe;cake","opening_hours":"12:00-20:00","phone":"+48 61 848 28 49","website":"http://bumerang.net.pl/"}],
+["n875382552",52.477385,16.78505,{"name":"Czekoladowa Chwila","amenity":"cafe","cuisine":"coffee;ice_cream;cake","outdoor_seating":"yes"}],
+["n9557755667",52.474748,16.783001,{"name":"Natura Bar","amenity":"bar","website":"https://www.facebook.com/Natura-Bar-110916573843968/"}],
+["w1023737527",52.497929,16.756392,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/wielkopolskie/kiekrz/kiekrz-ul-dojazd-11","addr:street":"Dojazd","addr:housenumber":"11"}],
+["w166812617",52.479397,16.77888,{"name":"Dokku Sushi Bar","amenity":"restaurant","addr:street":"Chojnicka","addr:housenumber":"98"}]
+]

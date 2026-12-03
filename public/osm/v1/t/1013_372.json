@@ -1,0 +1,7 @@
+[
+["a509023962",50.674706,18.648106,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"24/7","addr:street":"Lubliniecka","addr:housenumber":"1B","outdoor_seating":"yes"}],
+["n1996049325",50.698124,18.648019,{"name":"Restauracja Na Górce","amenity":"restaurant","addr:street":"Lipska"}],
+["n2005268284",50.69899,18.647971,{"name":"Źródełko","shop":"alcohol"}],
+["n2012792413",50.673964,18.647775,{"name":"Uroczysko","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Th 08:00-23:00; Fr-Sa 08:00-00:00; Su 08:00-23:00","phone":"+48 34 351 10 77;+48 509 625 934","website":"http://www.gospoda-uroczysko.pl","addr:street":"Cegielniana","addr:housenumber":"1A"}],
+["w254511981",50.674706,18.648106,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"24/7","addr:street":"Lubliniecka","addr:housenumber":"1B","outdoor_seating":"yes"}]
+]

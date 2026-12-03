@@ -1,0 +1,13 @@
+[
+["a628307184",51.357412,21.578837,{"name":"Rozmaryn","amenity":"restaurant","cuisine":"italian;italian_pizza;polish","website":"https://www.facebook.com/RozmarynZwolen/","addr:street":"Wojska Polskiego","addr:housenumber":"37"}],
+["a628307268",51.357579,21.576601,{"name":"Kebab Center","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Th,Su 09:00-01:00, Fr-Sa 09:00-03:00","contact:phone":"+48 513 335 844","addr:street":"Wojska Polskiego","addr:housenumber":"51","outdoor_seating":"no"}],
+["n11964259221",51.357509,21.577894,{"name":"Azja Bistro","amenity":"fast_food","cuisine":"asian","opening_hours":"Fr 15:00-21:00; Sa 12:00-21:00; Su 12:00-20:00","contact:phone":"+48 530 586 565","addr:street":"Wojska Polskiego","addr:housenumber":"43"}],
+["n13666885189",51.355894,21.582939,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n2801876504",51.355996,21.58071,{"name":"Fox","amenity":"restaurant","cuisine":"burger","addr:street":"Tadeusza Kościuszki","addr:housenumber":"14"}],
+["n719042749",51.357026,21.582733,{"name":"Quatro","amenity":"fast_food","opening_hours":"Mo-Th 10:00-22:00; Fr 10:00-23:00; Sa-Su 12:00-23:00","contact:phone":"+48 48 676 34 20","addr:street":"Plac Jana Kochanowskiego","addr:housenumber":"14"}],
+["n719223775",51.355974,21.593897,{"name":"Vanilla House","amenity":"restaurant"}],
+["n7530570126",51.372776,21.592408,{"name":"Browar Maryensztadt","craft":"brewery","website":"http://www.browarmaryensztadt.pl"}],
+["n9576303396",51.357347,21.581083,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["w314153592",51.357412,21.578837,{"name":"Rozmaryn","amenity":"restaurant","cuisine":"italian;italian_pizza;polish","website":"https://www.facebook.com/RozmarynZwolen/","addr:street":"Wojska Polskiego","addr:housenumber":"37"}],
+["w314153634",51.357579,21.576601,{"name":"Kebab Center","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Th,Su 09:00-01:00, Fr-Sa 09:00-03:00","contact:phone":"+48 513 335 844","addr:street":"Wojska Polskiego","addr:housenumber":"51","outdoor_seating":"no"}]
+]

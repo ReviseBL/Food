@@ -1,0 +1,7 @@
+[
+["a3109406452",53.690591,17.616501,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-00:00","phone":"+48 577 127 082","addr:street":"Podmiejska","addr:housenumber":"2J"}],
+["n11945844667",53.682499,17.637031,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0D160-pawlowo-ul-tucholska-10/"}],
+["n4396369243",53.693463,17.618925,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","addr:street":"Podmiejska","addr:housenumber":"2A"}],
+["n4396369244",53.69358,17.618922,{"name":"Gra Smaków","amenity":"restaurant","addr:street":"Podmiejska","addr:housenumber":"2A"}],
+["w1554703226",53.690591,17.616501,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-00:00","phone":"+48 577 127 082","addr:street":"Podmiejska","addr:housenumber":"2J"}]
+]

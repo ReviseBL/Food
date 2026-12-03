@@ -1,0 +1,9 @@
+[
+["a1975271280",51.560802,20.997529,{"name":"Rubin","amenity":"restaurant","phone":"+48 669 143 124","website":"https://hotel-rubin.pl/","addr:housenumber":"57","addr:place":"Stary Kiełbów"}],
+["a539704464",51.599981,20.987679,{"name":"Restauracja Jędruś","amenity":"restaurant","opening_hours":"Mo-Su 09:00-21:00","website":"http://www.restauracja-jedrus.eu","addr:street":"Radomska","addr:housenumber":"29"}],
+["a773865992",51.580158,20.964474,{"name":"Stara Gorzelnia","craft":"brewery"}],
+["n5931863418",51.588983,20.995258,{"name":"Pan Tadeusz","amenity":"restaurant"}],
+["w269852232",51.599981,20.987679,{"name":"Restauracja Jędruś","amenity":"restaurant","opening_hours":"Mo-Su 09:00-21:00","website":"http://www.restauracja-jedrus.eu","addr:street":"Radomska","addr:housenumber":"29"}],
+["w386932996",51.580158,20.964474,{"name":"Stara Gorzelnia","craft":"brewery"}],
+["w987635640",51.560802,20.997529,{"name":"Rubin","amenity":"restaurant","phone":"+48 669 143 124","website":"https://hotel-rubin.pl/","addr:housenumber":"57","addr:place":"Stary Kiełbów"}]
+]

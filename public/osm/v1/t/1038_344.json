@@ -1,0 +1,7 @@
+[
+["n12726449501",51.913623,17.237872,{"name":"Apetita","amenity":"restaurant","cuisine":"pizza;burger;noodle","addr:street":"Droga Lisia","addr:housenumber":"57"}],
+["n14302325750",51.915173,17.229873,{"name":"KebabPoint","amenity":"fast_food","cuisine":"kebab"}],
+["n14302325751",51.915392,17.229685,{"name":"Żabka","brand":"Żabka","operator":"Żabka","shop":"convenience","addr:street":"Marii Konopnickiej"}],
+["n2369452750",51.916487,17.215941,{"name":"Stajenka","amenity":"restaurant","website":"http://www.stajenkaborek.pl"}],
+["n3180545162",51.914456,17.229747,{"name":"Impresja","amenity":"restaurant","phone":"+48 65 571 60 75","website":"https://www.motelimpresja.pl/","addr:street":"Powstańców Wielkopolskich","addr:housenumber":"26a"}]
+]

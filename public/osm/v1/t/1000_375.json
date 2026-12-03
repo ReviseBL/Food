@@ -1,0 +1,9 @@
+[
+["a1798595926",50.036804,18.754647,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Pszczyńska","addr:housenumber":"11A"}],
+["n12101988606",50.028744,18.78221,{"name":"Piwiarnia \"U Pietra\"","amenity":"pub","opening_hours":"Mo-Fr 10:00-21:00, Sa-Su 09:00-23:00","addr:street":"Baranowicka","addr:housenumber":"12","brewery":"various"}],
+["n12101988607",50.036026,18.786303,{"name":"Kawiarnia Klubowa - \"Trupek\" Jan Mirowski","amenity":"pub","cuisine":"burger","addr:street":"Klubowa","addr:housenumber":"7","brewery":"various"}],
+["n12103981369",50.035996,18.787856,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 11:00-20:00","phone":"+48 508482957","addr:street":"Świętego Jana","addr:housenumber":"37"}],
+["n12546371083",50.030009,18.787533,{"name":"Capitol","amenity":"restaurant","opening_hours":"\"by appointment\"","phone":"+48 502674488","website":"https://www.facebook.com/RestauracjaCapitol"}],
+["n3394017333",50.03662,18.754935,{"name":"Classic Pub","amenity":"restaurant","opening_hours":"Mo-Su 12:00-23:00","website":"https://restauracja-bistro.ns48.pl/","addr:street":"Pszczyńska","addr:housenumber":"11"}],
+["w899297963",50.036804,18.754647,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Pszczyńska","addr:housenumber":"11A"}]
+]

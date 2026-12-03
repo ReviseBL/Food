@@ -1,0 +1,12 @@
+[
+["a1369323340",51.993727,20.545668,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 06:00-24:00","addr:street":"Mszczonowska","addr:housenumber":"15B","outdoor_seating":"yes"}],
+["a1621771016",51.972011,20.519508,{"name":"Toco. Bar. Dymecka M.","amenity":"bar","cuisine":"kebab","addr:street":"Henryka Sienkiewicza","addr:housenumber":"50"}],
+["a541508792",51.97531,20.503579,{"name":"Karczma \"U Wodnika\"","operator":"polish","amenity":"restaurant","phone":"+48609616060","website":"https://uwodnika.pl/","addr:street":"Józefpolska","addr:housenumber":"30"}],
+["n246857516",51.974579,20.51239,{"name":"Kaskada","amenity":"restaurant"}],
+["n4826653721",51.976774,20.527481,{"name":"Sultan kebab","amenity":"cafe"}],
+["n4828151921",51.977106,20.527431,{"name":"Appetito","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Su 12:00-21:00","phone":"+48 609 050 512","website":"http://www.mojeappetito.pl"}],
+["n4849602258",51.973733,20.513793,{"name":"Piekiełko","amenity":"fast_food","cuisine":"kebab"}],
+["w270754396",51.97531,20.503579,{"name":"Karczma \"U Wodnika\"","operator":"polish","amenity":"restaurant","phone":"+48609616060","website":"https://uwodnika.pl/","addr:street":"Józefpolska","addr:housenumber":"30"}],
+["w684661670",51.993727,20.545668,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 06:00-24:00","addr:street":"Mszczonowska","addr:housenumber":"15B","outdoor_seating":"yes"}],
+["w810885508",51.972011,20.519508,{"name":"Toco. Bar. Dymecka M.","amenity":"bar","cuisine":"kebab","addr:street":"Henryka Sienkiewicza","addr:housenumber":"50"}]
+]

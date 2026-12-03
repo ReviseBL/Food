@@ -1,0 +1,9 @@
+[
+["a403549390",50.193136,19.041794,{"name":"Pub Bali","amenity":"pub","opening_hours":"Mo-Su 15:00-18:00+","addr:street":"Bielska","addr:housenumber":"1 B","outdoor_seating":"yes"}],
+["a403549904",50.197119,19.040886,{"name":"Klonowe Latte","amenity":"fast_food","cuisine":"bistro;pastry;cake;sandwich;coffee_shop;ice_cream;breakfast;soup","outdoor_seating":"yes"}],
+["n13271919372",50.182669,19.000574,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n2117876660",50.196794,19.046121,{"name":"Mega Smak","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 11:00-18:00","phone":"+48885315885","website":"https://mega-smak.pl/?page_id=47","addr:street":"Bielska","addr:housenumber":"2","outdoor_seating":"yes"}],
+["n8260298952",50.198966,19.037307,{"name":"Dom Przyjęć HUBERTUS","amenity":"restaurant","opening_hours":"\"po uzgodnieniu\"","addr:street":"Jana Samsonowicza","addr:housenumber":"23AB"}],
+["w201774695",50.193136,19.041794,{"name":"Pub Bali","amenity":"pub","opening_hours":"Mo-Su 15:00-18:00+","addr:street":"Bielska","addr:housenumber":"1 B","outdoor_seating":"yes"}],
+["w201774952",50.197119,19.040886,{"name":"Klonowe Latte","amenity":"fast_food","cuisine":"bistro;pastry;cake;sandwich;coffee_shop;ice_cream;breakfast;soup","outdoor_seating":"yes"}]
+]

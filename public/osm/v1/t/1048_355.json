@@ -1,0 +1,11 @@
+[
+["a813364720",52.436829,17.773626,{"name":"Pizzeria Skarabeusz","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 12:00-22:00","addr:street":"Poznańska","addr:housenumber":"40"}],
+["n11166814636",52.439436,17.772872,{"name":"Enjoy 13 Doner Kebab","amenity":"fast_food","cuisine":"turkish","opening_hours":"Mo-Th 10:00-23:00; Fr, Sa 10:00-00:00; Su 11:00-22:30","phone":"+48729241947","website":"https://bongobrother.pl/","addr:street":"Poznańska","addr:housenumber":"1"}],
+["n11602490435",52.439054,17.773061,{"name":"Kebab house","amenity":"fast_food","phone":"+48 576 386 249","addr:street":"Poznańska","addr:housenumber":"7"}],
+["n12149794115",52.444787,17.760065,{"name":"Borówka","amenity":"restaurant"}],
+["n2508232352",52.439647,17.771946,{"name":"Pizzeria Milano","amenity":"restaurant"}],
+["n2508234618",52.441682,17.774201,{"name":"Pizzeria Torttuga","amenity":"restaurant"}],
+["n5447333969",52.439702,17.767516,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 07:00-22:00","website":"https://www.zabka.pl/","addr:street":"Czerniejewska","addr:housenumber":"5"}],
+["n5464086246",52.438218,17.773139,{"name":"Agrafka","amenity":"restaurant","addr:street":"Poznańska"}],
+["w406682360",52.436829,17.773626,{"name":"Pizzeria Skarabeusz","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 12:00-22:00","addr:street":"Poznańska","addr:housenumber":"40"}]
+]

@@ -1,0 +1,19 @@
+[
+["a886104718",52.543433,19.75108,{"name":"Cortez","shop":"alcohol","addr:street":"Aleja Armii Krajowej"}],
+["n10991849379",52.5377,19.756038,{"name":"Pizzeria 105","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th 12:00-22:00; Fr-Sa 12:00-23:00; Su 12:00-22:00","phone":"+48 501 328 105","website":"https://105.pl/pizzeria-plock-podolszyce/","addr:street":"Generała Władysława Sikorskiego","addr:housenumber":"12"}],
+["n10991849380",52.537889,19.755173,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n12770325895",52.549782,19.761288,{"name":"Fragola","amenity":"cafe"}],
+["n14271426350",52.537776,19.762373,{"name":"Alkofaza","shop":"alcohol"}],
+["n14316462744",52.537295,19.761983,{"name":"King Star","amenity":"fast_food","cuisine":"kebab","opening_hours":"10:00-22:00; Fr,Sa 10:00-00:00","phone":"+48453303751","addr:street":"Aleja Armii Krajowej","addr:housenumber":"8"}],
+["n14316462745",52.536958,19.761677,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"06:00-23:00; Su 08:00-20:00","addr:street":"Aleja Armii Krajowej","addr:housenumber":"6"}],
+["n14316462749",52.536152,19.761075,{"name":"Domino's","brand":"Domino's","amenity":"fast_food","cuisine":"pizza","opening_hours":"Mo-Fr 11:00-23:00; Su,Sa 11:00-24:00","phone":"+48222101010","addr:street":"Aleja Armii Krajowej","addr:housenumber":"2"}],
+["n14316519053",52.532092,19.752826,{"name":"Xin Chao","amenity":"restaurant","cuisine":"thai","opening_hours":"Mo-Su 10:00-22:00"}],
+["n4291061900",52.514496,19.766783,{"name":"Soplica","shop":"alcohol","opening_hours":"Su-Th 08:00-00:00; Fr-Sa 08:00-02:00","contact:phone":"+48 501 828 345"}],
+["n4524557790",52.544019,19.753181,{"name":"GastroBaza","amenity":"restaurant","cuisine":"pizza"}],
+["n5802413091",52.532246,19.752578,{"name":"Burrata","amenity":"restaurant","cuisine":"italian","phone":"+48 537 937 033","website":"www.burrata.pl","addr:street":"Aleja Jana Pawła II","addr:housenumber":"21"}],
+["n7415556915",52.526704,19.795451,{"name":"Halka","amenity":"restaurant"}],
+["n8593138631",52.544495,19.760544,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 10:00-19:00; PH 10:00-19:00"}],
+["n8595107375",52.541458,19.762891,{"name":"Okonomi Sushi","amenity":"restaurant","cuisine":"japanese;sushi","opening_hours":"Tu-Su 12:00-20:00","contact:phone":"+48 784 500 505","contact:website":"https://okonomisushi.pl/","outdoor_seating":"yes"}],
+["n8595107377",52.541873,19.762973,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 11:00-21:00; PH 11:00-21:00"}],
+["w443052359",52.543433,19.75108,{"name":"Cortez","shop":"alcohol","addr:street":"Aleja Armii Krajowej"}]
+]

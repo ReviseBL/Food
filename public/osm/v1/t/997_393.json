@@ -1,0 +1,16 @@
+[
+["n10951894439",49.873454,19.679902,{"name":"Shot","shop":"alcohol","opening_hours":"Mo-Th 06:00-24:00; Fr 06:00-01:00; Sa 08:00-01:00; Su 08:00-24:00","addr:street":"Rólki","addr:housenumber":"57"}],
+["n11914017497",49.866239,19.695529,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su,PH 06:00-23:00"}],
+["n12037765528",49.864857,19.675973,{"name":"Cukiernia Sisters Cake","amenity":"cafe","cuisine":"coffee_shop;regional;ice_cream;juice;cake;dessert","opening_hours":"Mo-Su 08:00-18:00","phone":"+48794570456","website":"https://sisterscake.pl/","addr:street":"3 Maja","addr:housenumber":"17","outdoor_seating":"yes"}],
+["n13046177828",49.864582,19.67601,{"name":"Restauracja premium","amenity":"restaurant","cuisine":"pizza"}],
+["n2530441994",49.867911,19.67826,{"name":"Restauracja \"Pod Kasztanami\"","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Su 08:00-22:00","phone":"+48 604 618 412"}],
+["n2641081820",49.867442,19.67745,{"name":"Tesone","amenity":"cafe"}],
+["n2641132283",49.867592,19.67579,{"name":"Cukiernia Pysia","amenity":"cafe","phone":"+48 606 824 960","addr:street":"Rynek","addr:housenumber":"38"}],
+["n2641138293",49.868248,19.67444,{"name":"Pizzeria U Jacka","amenity":"fast_food","cuisine":"pizza","phone":"+48 33 876 40 35","addr:street":"Jagiellońska","addr:housenumber":"7"}],
+["n3378214697",49.867073,19.65488,{"name":"Hotel Barka","amenity":"restaurant","phone":"+48 33 876 5555","website":"https://www.hotel-barka.pl/","addr:street":"Partyzantów","addr:housenumber":"6A"}],
+["n4045524872",49.868014,19.679588,{"name":"Bar u Heleny","amenity":"fast_food","cuisine":"burger","addr:street":"Aleja Jana Pawła II"}],
+["n4740748763",49.869297,19.672998,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","addr:street":"Kolejowa","addr:housenumber":"1"}],
+["n5643836252",49.866799,19.6796,{"name":"Dziewiętnastka","amenity":"restaurant","opening_hours":"Mo 11:00-18:00; Tu-Su 11:00-22:00","addr:street":"Krakowska","addr:housenumber":"19","outdoor_seating":"yes"}],
+["n8888023518",49.864961,19.675972,{"name":"Tam Gdzie Pieprz Rośnie","amenity":"cafe"}],
+["n9489874726",49.869813,19.676911,{"name":"Wypas Burger","amenity":"fast_food","cuisine":"burger","phone":"+48 730 925 570"}]
+]

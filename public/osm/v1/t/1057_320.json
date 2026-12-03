@@ -1,0 +1,14 @@
+[
+["n12471386816",52.881082,16.01556,{"name":"Garnek","amenity":"restaurant"}],
+["n12471386823",52.880027,16.01888,{"name":"Domowe Smaki","amenity":"restaurant"}],
+["n12471386825",52.879005,16.016275,{"name":"Alibi Bar","amenity":"restaurant"}],
+["n12471386833",52.878548,16.01517,{"name":"CTG Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n12471386842",52.878532,16.01556,{"name":"Irys","amenity":"cafe","cuisine":"ice_cream;waffle;coffee_shop;dessert"}],
+["n12471386844",52.878457,16.015087,{"name":"Kamrat","shop":"alcohol"}],
+["n12471386862",52.880481,16.010443,{"name":"K.O. Pub","amenity":"restaurant","cuisine":"pizza"}],
+["n12471386863",52.880247,16.008163,{"name":"Pasja","amenity":"restaurant"}],
+["n12471965875",52.881039,16.013498,{"name":"U Mariana","shop":"alcohol"}],
+["n5043436950",52.881308,16.009694,{"name":"U Klemensa","amenity":"restaurant"}],
+["n5043436952",52.879874,16.013792,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID00912-krzyz-wielkopolski-plac-zwyciestwa-9/"}],
+["n5064471421",52.88125,16.013542,{"name":"Domowe Smaki","operator":"Edyta Pierzchata","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Su 12:00-18:00","phone":"+48509817144"}]
+]

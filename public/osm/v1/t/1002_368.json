@@ -1,0 +1,10 @@
+[
+["a1665132452",50.100753,18.429375,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Rydułtowska","addr:housenumber":"82b"}],
+["a1665134074",50.116022,18.436934,{"name":"Baśniowa","amenity":"restaurant","addr:street":"Sumińska","addr:housenumber":"6"}],
+["a608708322",50.123531,18.419834,{"name":"Taaka Ryba","amenity":"restaurant","cuisine":"regional","phone":"+48327576956","website":"https://www.taakaryba.eu/"}],
+["a692349404",50.107847,18.429956,{"name":"Dom Przyjęć - Pod Trojokiem","amenity":"restaurant","phone":"+4832 4305742","addr:street":"Rydułtowska","addr:housenumber":"4"}],
+["w304354161",50.123531,18.419834,{"name":"Taaka Ryba","amenity":"restaurant","cuisine":"regional","phone":"+48327576956","website":"https://www.taakaryba.eu/"}],
+["w346174702",50.107847,18.429956,{"name":"Dom Przyjęć - Pod Trojokiem","amenity":"restaurant","phone":"+4832 4305742","addr:street":"Rydułtowska","addr:housenumber":"4"}],
+["w832566226",50.100753,18.429375,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Rydułtowska","addr:housenumber":"82b"}],
+["w832567037",50.116022,18.436934,{"name":"Baśniowa","amenity":"restaurant","addr:street":"Sumińska","addr:housenumber":"6"}]
+]

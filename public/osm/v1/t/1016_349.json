@@ -1,0 +1,13 @@
+[
+["a2494217542",50.846261,17.456985,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-24:00","website":"https://mcdonalds.pl/restauracje/opolskie/brzeg/brzeg-ksiedza-kazimierza-makarskiego","addr:street":"Księdza Kazimierza Makarskiego","addr:housenumber":"20","outdoor_seating":"yes"}],
+["a467117396",50.842481,17.471956,{"name":"Zajazd u Rybiorza","amenity":"restaurant"}],
+["a524812892",50.848313,17.473961,{"name":"Stodoła","amenity":"bar","addr:street":"Starobrzeska","addr:housenumber":"24"}],
+["a527995992",50.842755,17.481961,{"name":"Restauracja Mario","amenity":"restaurant","cuisine":"polish","addr:street":"Elektryczna","addr:housenumber":"8A"}],
+["n12618673446",50.837168,17.48252,{"name":"Lawendowy Ogród","amenity":"restaurant","opening_hours":"Mo-Su 13:00-20:00","phone":"+48 602 662 427","website":"https://lawendowy-ogrod.com/"}],
+["n8511122148",50.848755,17.460629,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00"}],
+["n9609351819",50.849464,17.463633,{"name":"Da Antonio","amenity":"restaurant","cuisine":"italian;pasta;pizza","opening_hours":"Mo off; Tu-Su 14:00-22:00","outdoor_seating":"yes"}],
+["w1247108771",50.846261,17.456985,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-24:00","website":"https://mcdonalds.pl/restauracje/opolskie/brzeg/brzeg-ksiedza-kazimierza-makarskiego","addr:street":"Księdza Kazimierza Makarskiego","addr:housenumber":"20","outdoor_seating":"yes"}],
+["w233558698",50.842481,17.471956,{"name":"Zajazd u Rybiorza","amenity":"restaurant"}],
+["w262406446",50.848313,17.473961,{"name":"Stodoła","amenity":"bar","addr:street":"Starobrzeska","addr:housenumber":"24"}],
+["w263997996",50.842755,17.481961,{"name":"Restauracja Mario","amenity":"restaurant","cuisine":"polish","addr:street":"Elektryczna","addr:housenumber":"8A"}]
+]

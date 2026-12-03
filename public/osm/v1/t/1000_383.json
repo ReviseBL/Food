@@ -1,0 +1,7 @@
+[
+["n2167233355",50.028019,19.199591,{"name":"Art Deco","amenity":"restaurant","cuisine":"regional","opening_hours":"08:00-20:00","website":"http://www.artdeco-auschwitz.pl/","addr:street":"Stanisławy Leszczyńskiej","addr:housenumber":"12"}],
+["n2167234404",50.027846,19.19965,{"name":"Art Burger","amenity":"fast_food","cuisine":"burger","opening_hours":"08:00-20:00","website":"http://www.artdeco-auschwitz.pl","addr:street":"Stanisławy Leszczyńskiej","addr:housenumber":"12"}],
+["n2269287859",50.027603,19.199019,{"name":"Ristorante del Papa","amenity":"restaurant","cuisine":"pizza","addr:street":"Stanisławy Leszczyńskiej"}],
+["n2275124402",50.010888,19.194304,{"name":"Casablanca","amenity":"restaurant","addr:street":"Pszczyńska","addr:housenumber":"23"}],
+["n3096387006",50.035765,19.185031,{"name":"Bazylia 4U","amenity":"fast_food","addr:street":"Męczeństwa Narodów","addr:housenumber":"1A"}]
+]

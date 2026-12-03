@@ -1,0 +1,18 @@
+[
+["a1666230282",51.532055,23.016325,{"name":"Medium My Street Food Bar","amenity":"fast_food","cuisine":"burger;fish;coffee_shop","addr:street":"Słoneczna","addr:housenumber":"45"}],
+["a1666230528",51.531756,23.016111,{"name":"Bar Pod Dębami","amenity":"fast_food","cuisine":"burger;pizza;fries","addr:street":"Słoneczna","addr:housenumber":"40"}],
+["a1666230726",51.533095,23.011484,{"name":"Elbar","amenity":"bar","addr:street":"Słoneczna","addr:housenumber":"32"}],
+["a1666230848",51.533669,23.019086,{"name":"Fish Bar","amenity":"bar"}],
+["a1666230946",51.532967,23.011724,{"name":"Bar Szfagrów","amenity":"bar","addr:street":"Słoneczna","addr:housenumber":"34"}],
+["a1811656980",51.532309,23.016117,{"name":"Patelnia","amenity":"bar"}],
+["a2182680806",51.532927,23.012699,{"name":"Langosz Bar","amenity":"bar"}],
+["a2242966860",51.532176,23.015786,{"name":"Bar Leśniczanka","amenity":"fast_food","addr:street":"Słoneczna","addr:housenumber":"37A"}],
+["w1091340403",51.532927,23.012699,{"name":"Langosz Bar","amenity":"bar"}],
+["w1121483430",51.532176,23.015786,{"name":"Bar Leśniczanka","amenity":"fast_food","addr:street":"Słoneczna","addr:housenumber":"37A"}],
+["w833115141",51.532055,23.016325,{"name":"Medium My Street Food Bar","amenity":"fast_food","cuisine":"burger;fish;coffee_shop","addr:street":"Słoneczna","addr:housenumber":"45"}],
+["w833115264",51.531756,23.016111,{"name":"Bar Pod Dębami","amenity":"fast_food","cuisine":"burger;pizza;fries","addr:street":"Słoneczna","addr:housenumber":"40"}],
+["w833115363",51.533095,23.011484,{"name":"Elbar","amenity":"bar","addr:street":"Słoneczna","addr:housenumber":"32"}],
+["w833115424",51.533669,23.019086,{"name":"Fish Bar","amenity":"bar"}],
+["w833115473",51.532967,23.011724,{"name":"Bar Szfagrów","amenity":"bar","addr:street":"Słoneczna","addr:housenumber":"34"}],
+["w905828490",51.532309,23.016117,{"name":"Patelnia","amenity":"bar"}]
+]

@@ -1,0 +1,21 @@
+[
+["a2094982186",50.802541,20.46358,{"name":"Pierogarnia & Bistro","amenity":"restaurant","cuisine":"polish;regional","opening_hours":"Mo-Su 10:00-18:00","phone":"+48 505 174 486","website":"https://www.facebook.com/pierogarnia.bistro.ze.smakiem","addr:street":"Armii Krajowej","addr:housenumber":"12"}],
+["a2473688936",50.841595,20.482342,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 07:00-00:00","phone":"+48 572 508 748","addr:street":"Dewońska","addr:housenumber":"66A"}],
+["a2866224276",50.800564,20.458162,{"name":"Resursa Chęcina","amenity":"restaurant"}],
+["a703495194",50.802746,20.462393,{"name":"Pizza House","amenity":"restaurant","cuisine":"pizza","addr:street":"Armii Krajowej","addr:housenumber":"16"}],
+["n11064381117",50.800095,20.462884,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-22:00; Su 11:00-20:00"}],
+["n12451389607",50.801159,20.459511,{"name":"Bao Yaga","amenity":"restaurant","cuisine":"sushi","opening_hours":"We-Th 12:00-20:00; Fr-Sa 12:00-21:00; Su 13:00-20:00"}],
+["n12502228881",50.801517,20.464096,{"name":"Karczma","amenity":"restaurant","opening_hours":"11:00-21:00","mobile":"+48 663 252 131"}],
+["n12505098375",50.800404,20.462444,{"name":"Sami Swoi","amenity":"fast_food"}],
+["n13111170095",50.800113,20.461482,{"name":"Jest Mocarella","amenity":"restaurant","cuisine":"italian","opening_hours":"Tu-Su 12:00-21:00; Fr,Sa 12:00-22:00","website":"https://www.facebook.com/jestmocarella"}],
+["n13176467730",50.802852,20.460589,{"name":"Sacrum et Profanum","amenity":"cafe"}],
+["n13180362090",50.800354,20.463082,{"name":"Ramiączek","amenity":"cafe"}],
+["n1841541332",50.801153,20.460292,{"name":"U Dominika","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th 12:00-22:00; Fr-Sa 12:00-24:00; Su 14:00-22:00","phone":"+48 41 242 97 15","mobile":"+48 600 650 207"}],
+["n417927847",50.802485,20.46234,{"name":"Pod Zamkiem","amenity":"restaurant","phone":"+48 41 315 10 33","addr:street":"Armii Krajowej"}],
+["n4421014220",50.825348,20.499109,{"name":"Bistro Raj","amenity":"cafe"}],
+["n5920426801",50.800237,20.461414,{"name":"Bar Smakuś","amenity":"fast_food"}],
+["w1047491093",50.802541,20.46358,{"name":"Pierogarnia & Bistro","amenity":"restaurant","cuisine":"polish;regional","opening_hours":"Mo-Su 10:00-18:00","phone":"+48 505 174 486","website":"https://www.facebook.com/pierogarnia.bistro.ze.smakiem","addr:street":"Armii Krajowej","addr:housenumber":"12"}],
+["w1236844468",50.841595,20.482342,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 07:00-00:00","phone":"+48 572 508 748","addr:street":"Dewońska","addr:housenumber":"66A"}],
+["w1433112138",50.800564,20.458162,{"name":"Resursa Chęcina","amenity":"restaurant"}],
+["w351747597",50.802746,20.462393,{"name":"Pizza House","amenity":"restaurant","cuisine":"pizza","addr:street":"Armii Krajowej","addr:housenumber":"16"}]
+]

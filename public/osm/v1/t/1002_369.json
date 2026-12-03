@@ -1,0 +1,14 @@
+[
+["a533564214",50.101414,18.493457,{"name":"Sklep Żabka","shop":"supermarket","addr:street":"Zebrzydowicka","addr:housenumber":"180A"}],
+["a909054336",50.13981,18.481119,{"name":"Restauracja Tarasowa","amenity":"restaurant","phone":"+48 32 421 07 71","website":"https://www.tarasowa.com/","addr:street":"Dworska","addr:housenumber":"30"}],
+["a909064714",50.103791,18.478572,{"name":"Karczma Strzelec","amenity":"restaurant","addr:street":"Główna","addr:housenumber":"11"}],
+["a971670786",50.145543,18.479725,{"name":"Przynęta - grill&bar","amenity":"fast_food","outdoor_seating":"yes"}],
+["n11964852013",50.102214,18.487611,{"name":"Exotic","amenity":"nightclub","website":"https://klubexotic.pl/","addr:street":"Zebrzydowicka","addr:housenumber":"202"}],
+["n12041261358",50.104377,18.476885,{"name":"Bistro Wymarzona","amenity":"restaurant"}],
+["n12151170175",50.136104,18.476179,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n4292657589",50.10499,18.476433,{"name":"RED PUB","amenity":"nightclub"}],
+["w266782107",50.101414,18.493457,{"name":"Sklep Żabka","shop":"supermarket","addr:street":"Zebrzydowicka","addr:housenumber":"180A"}],
+["w454527168",50.13981,18.481119,{"name":"Restauracja Tarasowa","amenity":"restaurant","phone":"+48 32 421 07 71","website":"https://www.tarasowa.com/","addr:street":"Dworska","addr:housenumber":"30"}],
+["w454532357",50.103791,18.478572,{"name":"Karczma Strzelec","amenity":"restaurant","addr:street":"Główna","addr:housenumber":"11"}],
+["w485835393",50.145543,18.479725,{"name":"Przynęta - grill&bar","amenity":"fast_food","outdoor_seating":"yes"}]
+]

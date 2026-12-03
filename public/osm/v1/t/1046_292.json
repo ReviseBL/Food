@@ -1,0 +1,9 @@
+[
+["n3864201865",52.310622,14.646552,{"name":"Karczma","amenity":"restaurant"}],
+["n4753953723",52.332808,14.619512,{"name":"Autoport","amenity":"pub"}],
+["n5924701059",52.334035,14.611903,{"name":"Port Strefa","amenity":"restaurant","cuisine":"regional","opening_hours":"24/7","phone":"+48501159910","addr:street":"Osiedle Przemysłowe","addr:housenumber":"4g"}],
+["n8390316674",52.308693,14.649095,{"name":"Mr Hamburger","amenity":"fast_food"}],
+["n9535855883",52.349651,14.601543,{"name":"Villa Dudziak","amenity":"restaurant","phone":"+48 609 296 626","website":"https://hotelvilladudziak.pl/"}],
+["n9823681274",52.332888,14.614126,{"name":"Bistro Tabaco Real","amenity":"restaurant","phone":"+48797353301"}],
+["n991509995",52.313754,14.640381,{"name":"Picaro","amenity":"restaurant"}]
+]

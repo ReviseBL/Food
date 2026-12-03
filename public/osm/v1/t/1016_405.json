@@ -1,0 +1,8 @@
+[
+["a993270096",50.812487,20.265763,{"name":"Salam Kebab","amenity":"fast_food","cuisine":"kebab","addr:street":"Plac Tadeusza Kościuszki","addr:housenumber":"30"}],
+["n12982448573",50.808189,20.262686,{"name":"Stara Fabryka","amenity":"restaurant"}],
+["n2840548342",50.809964,20.267582,{"name":"U Agenta","amenity":"bar","cuisine":"burger;sandwich;hot_dog;ice_cream;grill;coffee_shop;steak_house;buschenschank","opening_hours":"Mo-Su 10:00-22:00","addr:street":"11 Listopada","addr:housenumber":"5"}],
+["n4953188121",50.807544,20.269262,{"name":"Pizzeria Napoli","amenity":"fast_food","cuisine":"pizza","opening_hours":"Sa-Su 14:00-22:00","addr:street":"11 Listopada","addr:housenumber":"17"}],
+["n9367858345",50.812975,20.264313,{"name":"Telepizzeria","amenity":"fast_food","mobile":"+48 666 889 998"}],
+["w496635048",50.812487,20.265763,{"name":"Salam Kebab","amenity":"fast_food","cuisine":"kebab","addr:street":"Plac Tadeusza Kościuszki","addr:housenumber":"30"}]
+]

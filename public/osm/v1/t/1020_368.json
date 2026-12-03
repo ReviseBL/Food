@@ -1,0 +1,8 @@
+[
+["a1062633010",51.027832,18.415568,{"name":"W starej kuźni","amenity":"restaurant","addr:street":"Kluczborska","addr:housenumber":"33"}],
+["a804279330",51.025107,18.423288,{"name":"Pod Lipą","operator":"Wicher Mariusz","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 12:00-22:00","contact:phone":"+48 34 3594 502;+48 34 35 05 835","website":"https://www.restauracjapodlipa.pl/index.html","addr:street":"Wojska Polskiego","addr:housenumber":"27","outdoor_seating":"yes"}],
+["n13092626343",51.027875,18.422194,{"name":"Śpioch","amenity":"cafe"}],
+["n8931337590",51.027818,18.422824,{"name":"Zorza","amenity":"pub","opening_hours":"Tu-Th,Su 16:00-22:00; Fr-Sa 16:00-24:00"}],
+["w402139665",51.025107,18.423288,{"name":"Pod Lipą","operator":"Wicher Mariusz","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 12:00-22:00","contact:phone":"+48 34 3594 502;+48 34 35 05 835","website":"https://www.restauracjapodlipa.pl/index.html","addr:street":"Wojska Polskiego","addr:housenumber":"27","outdoor_seating":"yes"}],
+["w531316505",51.027832,18.415568,{"name":"W starej kuźni","amenity":"restaurant","addr:street":"Kluczborska","addr:housenumber":"33"}]
+]

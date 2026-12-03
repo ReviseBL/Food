@@ -1,0 +1,9 @@
+[
+["a2659915204",54.478681,18.276899,{"name":"McDonald's","brand":"McDonald's","operator":"AmRest Sp. z o.o.","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-24:00","phone":"+48692424995","website":"https://mcdonalds.pl/restauracje/pomorskie/kamien/kamien-ul-pod-lasem-20","addr:street":"Pod Lasem","addr:housenumber":"20"}],
+["a2664923892",54.475167,18.277341,{"name":"KFC","brand":"KFC","operator":"AmRest Sp. z o.o.","amenity":"fast_food","cuisine":"chicken","addr:street":"Henryka Sienkiewicza","addr:housenumber":"3"}],
+["n12448013931",54.476015,18.275925,{"name":"Wild Bean Cafe","brand":"Wild Bean Cafe","amenity":"cafe","cuisine":"coffee_shop"}],
+["n12448013932",54.477964,18.278127,{"name":"Wild Bean Cafe","brand":"Wild Bean Cafe","amenity":"cafe","cuisine":"coffee_shop"}],
+["n4362882911",54.478201,18.267726,{"name":"ZapieKamień","amenity":"fast_food","opening_hours":"Mo-Su 11:00-20:00","contact:phone":"+48 58 554 69 60"}],
+["w1329957602",54.478681,18.276899,{"name":"McDonald's","brand":"McDonald's","operator":"AmRest Sp. z o.o.","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-24:00","phone":"+48692424995","website":"https://mcdonalds.pl/restauracje/pomorskie/kamien/kamien-ul-pod-lasem-20","addr:street":"Pod Lasem","addr:housenumber":"20"}],
+["w1332461946",54.475167,18.277341,{"name":"KFC","brand":"KFC","operator":"AmRest Sp. z o.o.","amenity":"fast_food","cuisine":"chicken","addr:street":"Henryka Sienkiewicza","addr:housenumber":"3"}]
+]

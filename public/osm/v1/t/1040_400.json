@@ -1,0 +1,9 @@
+[
+["a1780351018",52.025699,20.029804,{"name":"Maid cafe","amenity":"cafe"}],
+["a896108826",52.026882,20.005021,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"24/7","website":"https://mcdonalds.pl/restauracje/lodzkie/belchow/belchow-polesie-129","addr:housenumber":"129","addr:place":"Polesie","outdoor_seating":"yes"}],
+["a982394100",52.029289,20.001979,{"name":"McDonald's","brand":"McDonald's","operator":"McDonald's Polska Sp. z o. o.","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-24:00","website":"https://mcdonalds.pl/restauracje/lodzkie/belchow/belchow-polesie-131-a","addr:housenumber":"131A","addr:place":"Polesie","outdoor_seating":"yes"}],
+["n6218165199",52.029895,20.003432,{"name":"Wild Been Cafe","amenity":"restaurant"}],
+["w448054413",52.026882,20.005021,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"24/7","website":"https://mcdonalds.pl/restauracje/lodzkie/belchow/belchow-polesie-129","addr:housenumber":"129","addr:place":"Polesie","outdoor_seating":"yes"}],
+["w491197050",52.029289,20.001979,{"name":"McDonald's","brand":"McDonald's","operator":"McDonald's Polska Sp. z o. o.","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-24:00","website":"https://mcdonalds.pl/restauracje/lodzkie/belchow/belchow-polesie-131-a","addr:housenumber":"131A","addr:place":"Polesie","outdoor_seating":"yes"}],
+["w890175509",52.025699,20.029804,{"name":"Maid cafe","amenity":"cafe"}]
+]

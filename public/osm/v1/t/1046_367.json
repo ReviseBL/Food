@@ -1,0 +1,16 @@
+[
+["a834524128",52.31795,18.357278,{"name":"Mamma Mia","amenity":"restaurant","cuisine":"pizza","phone":"+48785828251","addr:street":"Konińska","addr:housenumber":"60"}],
+["n11829233475",52.322322,18.359362,{"name":"Libri","amenity":"cafe","opening_hours":"Mo-Sa 09:00-16:00; Su 09:00-17:00"}],
+["n12067794630",52.320591,18.355269,{"name":"Rawiania","amenity":"cafe","opening_hours":"09:00-21:00"}],
+["n3792648113",52.317828,18.35697,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 10:00-20:00","website":"https://www.zabka.pl/znajdz-sklep/ID09921-lichen-stary-ul-koninska-58a/","addr:street":"Konińska","addr:housenumber":"58a"}],
+["n3907796252",52.316665,18.352844,{"name":"Stara Gorzelnia","amenity":"restaurant"}],
+["n4416814645",52.322729,18.353672,{"name":"Arka","amenity":"restaurant","cuisine":"regional"}],
+["n4416849333",52.316617,18.353687,{"name":"Alak Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n5030019738",52.322142,18.3619,{"name":"Restauracja \"Licheń\"","amenity":"restaurant"}],
+["n5200977860",52.320236,18.355238,{"name":"Betlejem","amenity":"restaurant","opening_hours":"Mo-Sa 07:00-20:00; Su 07:00-18:00"}],
+["n5201866693",52.322346,18.361319,{"name":"Restauracja \"Dla Każdego\"","amenity":"restaurant"}],
+["n8007831014",52.329439,18.364681,{"name":"Yesiotr","amenity":"restaurant"}],
+["n8905316754",52.322823,18.359966,{"name":"Bar \"Pod Arkadami\"","amenity":"fast_food"}],
+["n8905336063",52.315702,18.353594,{"name":"Karczma pod tęczą","amenity":"restaurant"}],
+["w417262064",52.31795,18.357278,{"name":"Mamma Mia","amenity":"restaurant","cuisine":"pizza","phone":"+48785828251","addr:street":"Konińska","addr:housenumber":"60"}]
+]

@@ -1,0 +1,6 @@
+[
+["n1794796397",51.62374,19.514363,{"name":"Scarabeus","amenity":"restaurant","cuisine":"kebab","website":"https://scarabeus.pl/","addr:street":"Aleja Jana Pawła II","addr:housenumber":"113"}],
+["n5809832553",51.604256,19.545394,{"name":"Asjan - Bar orientalny","name:en":"Asjan - Oriental Food","amenity":"restaurant","cuisine":"oriental;seafood;asian;pasta;diner;fish_and_chips;vietnamese","opening_hours":"Mo-Sa 10:00-22:00; Su 11:00-22:00","website":"http://asjan.pl","addr:street":"Łowicka","addr:housenumber":"14"}],
+["n8452218132",51.608051,19.525468,{"name":"Pizzeria Fantazja","amenity":"restaurant","opening_hours":"Mo-Sa 12:00-22:00; Su 12:00-21:00","phone":"+48 883 224 130","website":"https://pizzeria-fantazja-pizza-restaurant.business.site/"}],
+["n9711760817",51.617766,19.533245,{"name":"Bar Wyspa Tuszyn","amenity":"bar","website":"http://mlynektuszyn.pl/","addr:street":"Sportowa","addr:housenumber":"3/5"}]
+]

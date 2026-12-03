@@ -1,0 +1,11 @@
+[
+["a881204066",52.86612,19.357694,{"name":"Dobrawa","amenity":"restaurant"}],
+["n1342979523",52.88225,19.383546,{"name":"Kama Kowalski","amenity":"restaurant"}],
+["n1342979526",52.8747,19.357179,{"name":"Sielawa","amenity":"restaurant","cuisine":"fish_and_chips","addr:street":"Warszawska","addr:housenumber":"9"}],
+["n3049742405",52.86666,19.35924,{"name":"Porto","shop":"alcohol","addr:street":"Sierpecka","addr:housenumber":"10"}],
+["n3049744042",52.87513,19.36422,{"name":"Bistro U Dąbka","amenity":"restaurant","cuisine":"regional","addr:street":"Warszawska","addr:housenumber":"3"}],
+["n3757099811",52.866414,19.355707,{"name":"Bar Cyprys","amenity":"restaurant"}],
+["n4917345146",52.888604,19.355656,{"name":"Bar \"U Danki\"","amenity":"bar"}],
+["n9805918766",52.867023,19.35768,{"name":"Źródełko","shop":"alcohol","addr:street":"Aleja 1 Maja"}],
+["w440602033",52.86612,19.357694,{"name":"Dobrawa","amenity":"restaurant"}]
+]

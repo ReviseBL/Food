@@ -1,0 +1,18 @@
+[
+["a1840355304",52.092849,20.616844,{"name":"Zielona Restauracja","amenity":"restaurant","cuisine":"polish","mobile":"+48 512 535 548","website":"http://zielonarestauracja.com.pl/","addr:street":"Daleka","addr:housenumber":"3E","outdoor_seating":"yes"}],
+["n10311604035",52.09733,20.621144,{"name":"Emcztery","amenity":"bar","addr:street":"Aleja Mokronoskich","sport":"billiards"}],
+["n12487988864",52.098778,20.608031,{"name":"Fish & Chips by Orka","amenity":"fast_food","cuisine":"seafood;fish_and_chips","opening_hours":"Mo-Sa 10:00-21:00","phone":"+48696262384","website":"https://skleprybnyorka.pl/","addr:street":"Żyrardowska","addr:housenumber":"14"}],
+["n13129415993",52.077649,20.628021,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00","website":"https://www.zabka.pl/znajdz-sklep/ID0E884-adamowizna-ul-niedzwiedzia-1/","addr:street":"Niedźwiedzia","addr:housenumber":"1"}],
+["n13235362527",52.096179,20.633683,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0D842-grodzisk-mazowiecki-ul-zwirowa-7a-lok-1/"}],
+["n13376260811",52.062724,20.638846,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0E260-osowiec-ul-mazowiecka-81/"}],
+["n1867496517",52.088259,20.643419,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0C937-odrano-wola-ul-lazurowa-10/"}],
+["n2085843552",52.096931,20.601578,{"name":"Da Grasso","brand":"Da Grasso","amenity":"restaurant","cuisine":"pizza","phone":"+48 504 915 178","website":"https://www.dagrasso.pl/grodzisk-mazowiecki","addr:street":"Generała Gustawa Orlicz-Dreszera","addr:housenumber":"3","diet:vegetarian":"yes"}],
+["n2516476925",52.098136,20.62361,{"name":"Goodfellas Bistro","amenity":"restaurant","cuisine":"polish;burger;steak_house;american","phone":"+48 696 032 721","addr:street":"Józefa Montwiłła"}],
+["n4318716595",52.09451,20.647185,{"name":"Bistro Bawarka","amenity":"restaurant","cuisine":"pizza;burger;regional","phone":"+48 512 480 190","website":"https://m.facebook.com/BistroBawarka/","addr:street":"Szczęsna","addr:housenumber":"1B"}],
+["n5071745670",52.099736,20.637229,{"name":"Winogrono","amenity":"restaurant","opening_hours":"Mo-Th 11:00-22:00; Fr-Sa 11:00-23:00; Su 11:00-21:00","phone":"+48 575 222 765","website":"http://restauracjawinogrono.pl/","addr:street":"Mieszka I","addr:housenumber":"1","outdoor_seating":"yes"}],
+["n8017181325",52.067679,20.613308,{"name":"Smażalnia ryb \"U STASIA'","amenity":"restaurant"}],
+["n8543963126",52.097472,20.637599,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID09171-grodzisk-mazowiecki-ul-warszawska-2h-lok-11/"}],
+["n8554925062",52.077985,20.628616,{"name":"Fantastyczne Miejsce","amenity":"cafe"}],
+["n8679127432",52.097851,20.622806,{"name":"Przystań Aloha","amenity":"restaurant","cuisine":"crepe;coffee_shop;fries;tea;pasta","opening_hours":"Mo-Fr 12:00-21:00; Sa-Su 09:00-21:00","phone":"+48 728 408 686"}],
+["w920177652",52.092849,20.616844,{"name":"Zielona Restauracja","amenity":"restaurant","cuisine":"polish","mobile":"+48 512 535 548","website":"http://zielonarestauracja.com.pl/","addr:street":"Daleka","addr:housenumber":"3E","outdoor_seating":"yes"}]
+]

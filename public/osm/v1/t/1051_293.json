@@ -1,0 +1,20 @@
+[
+["a2042461788",52.589245,14.651712,{"name":"Artisan","amenity":"cafe","url":"https://fotopolska.eu/436989,obiekt.html?map_z=18","addr:street":"Mikołaja Kopernika","addr:housenumber":"2C"}],
+["a460066234",52.590339,14.664975,{"name":"Kredens","amenity":"restaurant","addr:street":"Wojska Polskiego","addr:housenumber":"4"}],
+["n10064271076",52.589151,14.655266,{"name":"Capitto","amenity":"restaurant","cuisine":"pizza","addr:street":"Mikołaja Kopernika","addr:housenumber":"15"}],
+["n11040339889",52.591233,14.658504,{"name":"Holy Kebab & Gril","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 10:00-24:00; Su 11:00-24:00","phone":"+48 739 684 000"}],
+["n12946199687",52.588389,14.660629,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0D206-kostrzyn-nad-odra-ul-wyszynskiego-25a/"}],
+["n3542222143",52.587359,14.654834,{"name":"Bar Duet","amenity":"restaurant"}],
+["n3736817579",52.588956,14.655747,{"name":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID02280-kostrzyn-nad-odra-ul-kopernika-17/","addr:street":"Mikołaja Kopernika"}],
+["n3955900113",52.586666,14.650185,{"name":"Obiady domowe","amenity":"restaurant","opening_hours":"Mo-Fr 10:00-17:00; Sa-Su 11:00-15:00"}],
+["n4010043655",52.592085,14.652845,{"name":"Prima","amenity":"restaurant","cuisine":"pizza","phone":"+48 502 414 816","website":"http://pizzeriaprima.pl/"}],
+["n4010043659",52.591971,14.65686,{"name":"Maxim","shop":"alcohol"}],
+["n4010043664",52.590443,14.658743,{"name":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID03828-kostrzyn-nad-odra-gorzowska-22a/"}],
+["n4820946488",52.587533,14.657151,{"name":"U Kanarka","amenity":"pub","website":"https://www.facebook.com/pubukanarka/","outdoor_seating":"yes"}],
+["n4934368428",52.586686,14.652104,{"name":"Point Kebab","amenity":"fast_food","cuisine":"kebab","addr:street":"Żeglarska","addr:housenumber":"2"}],
+["n4934404424",52.589778,14.652246,{"name":"Centrum Smaku","amenity":"restaurant","opening_hours":"Mo-Fr 11:00-18:00; Sa 11:00-18:00; Su 11:00-16:00","phone":"+48 95 7278738","website":"http://www.centrumsmaku.com","addr:street":"Mikołaja Kopernika","addr:housenumber":"1","outdoor_seating":"yes"}],
+["n5768898347",52.592149,14.65631,{"name":"Ciao Italia","amenity":"restaurant"}],
+["n5768898349",52.591626,14.657898,{"name":"Irys","amenity":"pub"}],
+["w1021230894",52.589245,14.651712,{"name":"Artisan","amenity":"cafe","url":"https://fotopolska.eu/436989,obiekt.html?map_z=18","addr:street":"Mikołaja Kopernika","addr:housenumber":"2C"}],
+["w230033117",52.590339,14.664975,{"name":"Kredens","amenity":"restaurant","addr:street":"Wojska Polskiego","addr:housenumber":"4"}]
+]

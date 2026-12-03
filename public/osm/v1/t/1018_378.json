@@ -1,0 +1,19 @@
+[
+["a851517978",50.904729,18.939346,{"name":"Texas","amenity":"fast_food","cuisine":"pizza","addr:street":"Targowa","addr:housenumber":"6"}],
+["a852132842",50.922917,18.922085,{"name":"Złoty Bażant","amenity":"restaurant","cuisine":"regional","phone":"+48 697 715 333","website":"https://www.zlotybazant.net.pl/index.html","addr:street":"Wrzosowa","addr:housenumber":"1"}],
+["n1104460501",50.908885,18.937226,{"name":"Pizzeria LUZ","amenity":"fast_food","cuisine":"pizza"}],
+["n12569475710",50.900633,18.936266,{"name":"Grillove Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n12569475714",50.900512,18.936346,{"name":"U Koziołka Matołka","shop":"alcohol"}],
+["n12569475894",50.902024,18.937317,{"name":"Kraina Alkoholi","shop":"alcohol"}],
+["n12569475913",50.904952,18.937707,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n12863233969",50.903,18.930802,{"name":"Bafra Kebab","brand":"Bafra Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n12863233974",50.908879,18.939359,{"name":"Shot Market","shop":"alcohol"}],
+["n12863233979",50.908891,18.939744,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00"}],
+["n12925717714",50.901066,18.935408,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n12925717715",50.900975,18.935682,{"name":"Tu Się Kręci Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n13037144444",50.909118,18.939117,{"name":"Cho Do Nas","amenity":"restaurant","phone":"+48 571890235"}],
+["n13404354102",50.905669,18.940244,{"name":"Słoneczna Kalifornia","amenity":"restaurant","opening_hours":"Mo-Fr 10:00-17:00; Su 10:00-17:00; Sa 10:00-16:00","addr:street":"Bohaterów Bitwy pod Mokrą","addr:housenumber":"2B"}],
+["n2567928194",50.90337,18.93881,{"name":"Bolat Kebab","amenity":"fast_food","cuisine":"kebab","phone":"+48781 349 555","addr:street":"Powstańców Śląskich","addr:housenumber":"44"}],
+["w425758989",50.904729,18.939346,{"name":"Texas","amenity":"fast_food","cuisine":"pizza","addr:street":"Targowa","addr:housenumber":"6"}],
+["w426066421",50.922917,18.922085,{"name":"Złoty Bażant","amenity":"restaurant","cuisine":"regional","phone":"+48 697 715 333","website":"https://www.zlotybazant.net.pl/index.html","addr:street":"Wrzosowa","addr:housenumber":"1"}]
+]

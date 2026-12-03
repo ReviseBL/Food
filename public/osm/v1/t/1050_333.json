@@ -1,0 +1,10 @@
+[
+["a401153834",52.514191,16.696852,{"name":"Bazylia Pizza & Bistro","amenity":"restaurant","opening_hours":"Mo-Sa 12:00-21:00; Su 12:00-19:00","phone":"+48501468766","addr:street":"Poznańska","addr:housenumber":"4"}],
+["a615068222",52.515217,16.696754,{"name":"Restauracja Przystań","amenity":"restaurant","cuisine":"regional","opening_hours":"Tu-Su 10:00-18:00","phone":"+48 61 814 48 66","website":"https://www.restauracja-przystan.com.pl/","addr:street":"Poznańska","addr:housenumber":"3","outdoor_seating":"yes"}],
+["n12951688083",52.545481,16.689236,{"name":"Beach Bar","amenity":"bar","outdoor_seating":"yes"}],
+["n4594384398",52.515602,16.695049,{"name":"Biesiadna","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Su 10:00-19:30","phone":"+48605030174","website":"https://biesiadna.com/","addr:street":"Szamotulska","addr:housenumber":"9"}],
+["n4594389195",52.515501,16.695151,{"name":"Żabka","brand":"Żabka","operator":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID02781-cerekwica-ul-szamotulska-9/","addr:street":"Szamotulska","addr:housenumber":"9"}],
+["n4594470989",52.515768,16.694553,{"name":"Stop Cafe","brand":"Stop Cafe","operator":"Orlen","amenity":"cafe","cuisine":"coffee_shop","opening_hours":"Mo-Su 06:00-22:00"}],
+["w200576917",52.514191,16.696852,{"name":"Bazylia Pizza & Bistro","amenity":"restaurant","opening_hours":"Mo-Sa 12:00-21:00; Su 12:00-19:00","phone":"+48501468766","addr:street":"Poznańska","addr:housenumber":"4"}],
+["w307534111",52.515217,16.696754,{"name":"Restauracja Przystań","amenity":"restaurant","cuisine":"regional","opening_hours":"Tu-Su 10:00-18:00","phone":"+48 61 814 48 66","website":"https://www.restauracja-przystan.com.pl/","addr:street":"Poznańska","addr:housenumber":"3","outdoor_seating":"yes"}]
+]

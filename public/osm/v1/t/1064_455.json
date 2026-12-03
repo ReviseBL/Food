@@ -1,0 +1,20 @@
+[
+["a548909366",53.208111,22.774033,{"name":"Alumnat","amenity":"restaurant","opening_hours":"Su-Th 12:00-19:00; Fr,Sa 12:00-20:00","addr:street":"Poświętna","addr:housenumber":"2"}],
+["a602195494",53.206503,22.768647,{"name":"Royal Max Kebab","amenity":"fast_food","cuisine":"kebab","addr:street":"Stary Rynek","addr:housenumber":"8"}],
+["a602195502",53.207023,22.76856,{"name":"Diana","amenity":"fast_food","cuisine":"kebab","addr:street":"Stary Rynek"}],
+["n11097538058",53.206914,22.768037,{"name":"Villa Regent","amenity":"restaurant","cuisine":"jewish","opening_hours":"Mo-Sa 12:00-19:30; Su 12:00-19:00","addr:street":"Sokołowska","addr:housenumber":"3","outdoor_seating":"yes"}],
+["n11097560621",53.208386,22.766441,{"name":"Narwianka - Bar na Wodzie","amenity":"bar","addr:street":"Browarna","addr:housenumber":"17"}],
+["n11097566047",53.207203,22.772602,{"name":"Grill Bar","amenity":"fast_food","cuisine":"barbecue","addr:street":"Plac Stefana Czarnieckiego","addr:housenumber":"7A"}],
+["n12290233037",53.207234,22.772075,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-20:00","website":"https://www.zabka.pl/znajdz-sklep/ID0C943-tykocin-pl-czarnieckiego-3a/","addr:street":"Plac Stefana Czarnieckiego","addr:housenumber":"3A"}],
+["n13243248877",53.207215,22.771953,{"name":"Królewskie Kawałki","amenity":"fast_food","opening_hours":"Mo-Su 10:00-22:00","addr:street":"Plac Stefana Czarnieckiego","addr:housenumber":"3A"}],
+["n13972682982",53.20715,22.77006,{"name":"Chebureki i kartacze z Tykocina","amenity":"fast_food","addr:street":"Złota","addr:housenumber":"12"}],
+["n14111031423",53.208078,22.76757,{"name":"Zapieksy","amenity":"fast_food","cuisine":"sandwich","addr:street":"Browarna","addr:housenumber":"11"}],
+["n2294606347",53.213104,22.770529,{"name":"Restauracja Zamek","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 12:00-20:00","phone":"+48857187372","website":"https://www.zamekwtykocinie.pl/","addr:street":"Włodzimierza Puchalskiego","addr:housenumber":"3"}],
+["n3054111142",53.206585,22.766735,{"name":"Tejsza","amenity":"restaurant","cuisine":"jewish","opening_hours":"Mo-Sa 11:00-18:00","addr:street":"Kozia","addr:housenumber":"3"}],
+["n5908178087",53.207313,22.773197,{"name":"Opowieści z Narwi","amenity":"restaurant","addr:street":"Plac Stefana Czarnieckiego","addr:housenumber":"9"}],
+["n5908182185",53.207331,22.773364,{"name":"Pierogarnia Tykocińska","amenity":"restaurant","addr:street":"Plac Stefana Czarnieckiego","addr:housenumber":"11"}],
+["n8692928283",53.20733,22.769468,{"name":"Złota Kawiarenka","amenity":"cafe","opening_hours":"Mo-Fr 10:00-18:00; Sa-Su 10:00-19:00","website":"https://facebook.com/zlotakawiarenka/","addr:street":"Złota","addr:housenumber":"11"}],
+["w274454683",53.208111,22.774033,{"name":"Alumnat","amenity":"restaurant","opening_hours":"Su-Th 12:00-19:00; Fr,Sa 12:00-20:00","addr:street":"Poświętna","addr:housenumber":"2"}],
+["w301097747",53.206503,22.768647,{"name":"Royal Max Kebab","amenity":"fast_food","cuisine":"kebab","addr:street":"Stary Rynek","addr:housenumber":"8"}],
+["w301097751",53.207023,22.76856,{"name":"Diana","amenity":"fast_food","cuisine":"kebab","addr:street":"Stary Rynek"}]
+]

@@ -1,0 +1,14 @@
+[
+["a238454246",54.545233,18.444219,{"name":"McDonald's","brand":"McDonald's","operator":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:30-23:00","phone":"+48508356838","website":"https://mcdonalds.pl/restauracje/pomorskie/gdynia/gdynia-morska-409","addr:street":"Morska","addr:housenumber":"409"}],
+["n10043740166",54.548609,18.441103,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID09709-gdynia-ul-chylonska-240a/"}],
+["n10922041064",54.501694,18.429812,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0C360-gdynia-ul-wladyslawa-wagnera-16-lok-24/"}],
+["n11030075821",54.546464,18.44203,{"name":"Pizzeria 105","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th 12:00-22:00; Fr-Sa 12:00-23:00; Su 12:00-22:00","phone":"+48 500 105 353","website":"https://105.pl/pizzeria-gdynia/","addr:street":"Morska","addr:housenumber":"230H"}],
+["n11422414170",54.501104,18.430691,{"name":"Malowana Polana","name:en":"Painted Glade","amenity":"cafe","opening_hours":"Su-Th 10:00-19:00","phone":"+48 535 169 431","website":"https://www.instagram.com/malowanapolana/","addr:street":"Władysława Wagnera 4/32, 81-578 Gdynia","addr:housenumber":"2/32"}],
+["n12633828134",54.500177,18.431991,{"name":"Resto Haus & Przyjaciele","amenity":"restaurant"}],
+["n13017299606",54.500989,18.430819,{"name":"Kebab Club","amenity":"fast_food","cuisine":"kebab"}],
+["n2624697524",54.547787,18.44313,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID0E404-gdynia-ul-chylonska-251a/"}],
+["n4343019751",54.536388,18.448006,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n9405239189",54.500032,18.432182,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID09555-gdynia-wladyslawa-grabowskiego-7-lok-20/"}],
+["n9752076109",54.537803,18.438776,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID02145-gdynia-ul-chabrowa-57/"}],
+["w119227123",54.545233,18.444219,{"name":"McDonald's","brand":"McDonald's","operator":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:30-23:00","phone":"+48508356838","website":"https://mcdonalds.pl/restauracje/pomorskie/gdynia/gdynia-morska-409","addr:street":"Morska","addr:housenumber":"409"}]
+]

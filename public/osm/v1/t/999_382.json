@@ -1,0 +1,12 @@
+[
+["n10300541100",49.97053,19.13417,{"name":"Placek i Skórka","amenity":"restaurant","cuisine":"pizza;regional","phone":"+48 516 582 888","website":"https://www.facebook.com/Placek-i-Sk%C3%B3rka-1759703644062256/","addr:street":"Adama Mickiewicza","addr:housenumber":"8"}],
+["n10313115463",49.971617,19.134266,{"name":"Pierożkarnia Targowa","amenity":"fast_food","cuisine":"polish","opening_hours":"Mo-Su 11:00-18:00","phone":"+48 505 404 819","website":"https://pierozkarnia-targowa.business.site/","addr:street":"Adama Mickiewicza","addr:housenumber":"2"}],
+["n12163337847",49.972691,19.133467,{"name":"Byyk Street","amenity":"fast_food"}],
+["n12512498974",49.971242,19.131524,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00; Su 11:00-22:00","addr:street":"Władysława Łokietka","addr:housenumber":"39"}],
+["n12831002301",49.974143,19.145334,{"name":"Byyk Street - mobilny","amenity":"fast_food"}],
+["n14000774244",49.961635,19.139766,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-20:00","website":"https://www.zabka.pl/znajdz-sklep/ID0A028-jawiszowice-ul-lecka-2/"}],
+["n1431140134",49.970765,19.14017,{"name":"Restauracja Smakosfera","amenity":"restaurant","contact:phone":"+48 783 748 431","website":"https://smakosfera.com/"}],
+["n2507306841",49.971962,19.135122,{"name":"Kebap","amenity":"fast_food"}],
+["n2547339665",49.972926,19.10959,{"name":"Pizza","amenity":"fast_food","cuisine":"pizza"}],
+["n5188533478",49.971988,19.137224,{"name":"Antalya","amenity":"fast_food","cuisine":"kebab","addr:street":"Dworcowa","addr:housenumber":"1A"}]
+]

@@ -1,0 +1,18 @@
+[
+["a1773900848",51.982956,20.16932,{"brand":"YeszBrger","amenity":"fast_food"}],
+["a548027232",51.9561,20.150191,{"name":"Alibaba Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Th 10:00-21:00; Fr-Sa 10:00-22:00","addr:street":"Mszczonowska","addr:housenumber":"29"}],
+["a747155324",51.950256,20.184744,{"name":"Tawerna","amenity":"restaurant","addr:housenumber":"75D","addr:place":"Miedniewice"}],
+["a795415854",51.965096,20.15105,{"name":"Atmosfera","amenity":"food_court","opening_hours":"Fr,Sa 12:00-23:00; Su-Th 12:00-21:00","addr:street":"Joachima Lelewela"}],
+["n12094731198",51.975024,20.155124,{"name":"Pizzeria K-2","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 12:00-22:00","phone":"+48 577 022 500","website":"https://www.pizzeria-k2.pl/","addr:street":"Nowobielańska","addr:housenumber":"54"}],
+["n12098330459",51.965919,20.150463,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID03550-skierniewice-dworcowa-3-bud-1-lok-nr-d/"}],
+["n12855744920",51.967083,20.151421,{"name":"Peron 3/4","amenity":"bar"}],
+["n12880858320",51.977728,20.15405,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n1722644011",51.954825,20.156405,{"name":"Alkohole świata","shop":"alcohol"}],
+["n3535349552",51.954384,20.15664,{"name":"Metro","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th 11:00-22:00; Fr-Sa 11:00-23:00; Su 12:00-22:00"}],
+["n7869332298",51.963936,20.150222,{"name":"Muzyczna","amenity":"restaurant"}],
+["n8357021517",51.980343,20.154918,{"name":"Kiosk","shop":"beverages","opening_hours":"Mo-Sa 06:00-18:00","addr:street":"Nowobielańska"}],
+["w274013616",51.9561,20.150191,{"name":"Alibaba Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Th 10:00-21:00; Fr-Sa 10:00-22:00","addr:street":"Mszczonowska","addr:housenumber":"29"}],
+["w373577662",51.950256,20.184744,{"name":"Tawerna","amenity":"restaurant","addr:housenumber":"75D","addr:place":"Miedniewice"}],
+["w397707927",51.965096,20.15105,{"name":"Atmosfera","amenity":"food_court","opening_hours":"Fr,Sa 12:00-23:00; Su-Th 12:00-21:00","addr:street":"Joachima Lelewela"}],
+["w886950424",51.982956,20.16932,{"brand":"YeszBrger","amenity":"fast_food"}]
+]

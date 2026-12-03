@@ -1,0 +1,11 @@
+[
+["a720739476",54.135854,19.010598,{"name":"Borys","shop":"alcohol"}],
+["n10657323835",54.135486,19.007769,{"name":"STAR KEBAB","amenity":"fast_food","cuisine":"kebab","addr:street":"Rynek Tadeusza Kościuszki","addr:housenumber":"13"}],
+["n10660884382",54.136654,19.010171,{"name":"Pogotowie Procentowe","shop":"alcohol"}],
+["n10660884383",54.134514,19.011534,{"name":"Promil","shop":"alcohol","addr:street":"Zwycięstwa","addr:housenumber":"30"}],
+["n11092863142",54.135551,19.007852,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0C594-nowy-staw-ul-rynek-kosciuszki-14/","addr:street":"Rynek Tadeusza Kościuszki","addr:housenumber":"14"}],
+["n11394002499",54.135393,19.007599,{"name":"Sklep Monopolowy Małpka","shop":"alcohol"}],
+["n13627112539",54.134309,19.021177,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n2744637359",54.136042,19.008442,{"name":"Restauracja \"Nowy Staw\"","amenity":"restaurant","cuisine":"regional;pizza","phone":"+48 55 271 55 00","addr:street":"Rynek Tadeusza Kościuszki","addr:housenumber":"16"}],
+["w360369738",54.135854,19.010598,{"name":"Borys","shop":"alcohol"}]
+]

@@ -1,0 +1,16 @@
+[
+["a1200843630",52.098078,21.265699,{"name":"M Kwadrat","amenity":"biergarten","outdoor_seating":"yes"}],
+["a716595904",52.098329,21.269594,{"name":"Cukiernia \"Sosenka\"","amenity":"cafe","opening_hours":"Mo-Su 10:00-20:00","addr:street":"Michała Elwiro Andriollego","addr:housenumber":"75"}],
+["n12478774991",52.086699,21.258564,{"name":"Alkohole 24h","shop":"alcohol","opening_hours":"24/7"}],
+["n2129619369",52.097952,21.265717,{"name":"M-kwadrat","amenity":"bar","opening_hours":"Mo-Th 12:00-21:00, Fr,Sa 12:00-24:00, Su 12:00-21:00","addr:street":"Jana Matejki","addr:housenumber":"9"}],
+["n5396383881",52.099622,21.274568,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID04690-otwock-pulaskiego-3-lok-u2/"}],
+["n5613494521",52.097944,21.26558,{"name":"Florencja","amenity":"restaurant","cuisine":"pizza;italian","opening_hours":"Su-Th 12:00-22:00; Fr,Sa 12:00-24:00","website":"https://florencjaotwock.net/","addr:street":"Jana Matejki","addr:housenumber":"9","diet:vegetarian":"yes"}],
+["n5709379288",52.097767,21.265272,{"name":"Le Cher","amenity":"restaurant","opening_hours":"Mo-Su 10:00-22:00","addr:street":"Jana Matejki","addr:housenumber":"9"}],
+["n5743930632",52.097831,21.268076,{"name":"Plener Pizza","amenity":"restaurant","cuisine":"pizza","phone":"+48 534 247 370","website":"http://plenerpizza.pl/"}],
+["n6067230629",52.097145,21.268106,{"name":"Obiady Babci Lodzi","amenity":"restaurant","cuisine":"regional"}],
+["n8856309687",52.095389,21.271052,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID09929-otwock-ul-pulaskiego-11-lok-u-2-i-u-3/"}],
+["n9467290483",52.099562,21.274536,{"name":"Lovt","brand":"Da Grasso","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th 11:00-22:00; Fr,Sa 11:00-23:00; Su 12:00-22:00","diet:vegetarian":"yes"}],
+["n9874970820",52.085935,21.257369,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/sklep/ID09160,karczew-ul-bema-2a"}],
+["w358297952",52.098329,21.269594,{"name":"Cukiernia \"Sosenka\"","amenity":"cafe","opening_hours":"Mo-Su 10:00-20:00","addr:street":"Michała Elwiro Andriollego","addr:housenumber":"75"}],
+["w600421815",52.098078,21.265699,{"name":"M Kwadrat","amenity":"biergarten","outdoor_seating":"yes"}]
+]

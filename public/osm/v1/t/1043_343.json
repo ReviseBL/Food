@@ -1,0 +1,12 @@
+[
+["a750643582",52.155479,17.162619,{"name":"Restauracja Dwa Smaki","amenity":"restaurant","addr:street":"Średzka","addr:housenumber":"6"}],
+["a750643622",52.157089,17.15944,{"name":"Pizzeria Buźka","amenity":"restaurant","cuisine":"pizza","addr:street":"Poznańska","addr:housenumber":"29"}],
+["n13094770392",52.151155,17.164751,{"name":"Stajnia Zaniemyśl","amenity":"restaurant","opening_hours":"Tu-Th 12:00-20:00; Fr-Sa 12:00-21:00; Su 11:00-20:00"}],
+["n2655826543",52.155395,17.162182,{"name":"AlkoShop","shop":"alcohol","addr:street":"Średzka"}],
+["n2655826547",52.155929,17.162917,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID02140-zaniemysl-ul-sredzka-3/","addr:street":"Jana Kilińskiego","addr:housenumber":"3"}],
+["n3353678012",52.155046,17.158467,{"name":"Klub Na Plażowej","amenity":"restaurant","cuisine":"pizza","opening_hours":"08:00-23:00","phone":"+48 796 210 040","website":"http://na-plazowej.pl/","addr:street":"Plażowa","addr:housenumber":"40"}],
+["n5001914844",52.155675,17.162242,{"name":"Restauracja Kolorowe Tarasy","amenity":"restaurant","opening_hours":"Mo-Th 12:00-22:00; Fr-Su 12:00-24:00","phone":"+48 786 333 101","website":"https://www.facebook.com/profile.php?id=100086578578555"}],
+["n7603006760",52.152141,17.160917,{"name":"Chata Wuja Toma","amenity":"restaurant","cuisine":"fish","outdoor_seating":"yes"}],
+["w375321791",52.155479,17.162619,{"name":"Restauracja Dwa Smaki","amenity":"restaurant","addr:street":"Średzka","addr:housenumber":"6"}],
+["w375321811",52.157089,17.15944,{"name":"Pizzeria Buźka","amenity":"restaurant","cuisine":"pizza","addr:street":"Poznańska","addr:housenumber":"29"}]
+]

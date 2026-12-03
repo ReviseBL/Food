@@ -1,0 +1,22 @@
+[
+["a2160528362",52.245215,21.273285,{"name":"Bistro Otwarta Kuchnia","amenity":"restaurant","addr:street":"Stefana Żeromskiego","addr:housenumber":"16"}],
+["a2160612912",52.246925,21.278692,{"name":"Cong uoc asia food","amenity":"restaurant","addr:street":"Dworcowa","addr:housenumber":"20","outdoor_seating":"no"}],
+["a2160615166",52.244471,21.275268,{"name":"Burger Shop","amenity":"fast_food","cuisine":"burger","website":"https://www.burgershop.pl/","outdoor_seating":"yes"}],
+["n10725716605",52.247689,21.27924,{"name":"pizzeria szkolna","amenity":"restaurant","outdoor_seating":"yes"}],
+["n1128110061",52.245973,21.268959,{"name":"Pub Kubuś","amenity":"pub"}],
+["n1128110064",52.246082,21.268955,{"name":"Dom Restauracyjny „U Dziadka”","amenity":"restaurant"}],
+["n12054065692",52.221926,21.268439,{"name":"Zajazd do Gruzji 2700 km","amenity":"restaurant","cuisine":"georgian","phone":"+48 720 754 466","website":"www.sakartvelo.eatbu.com","addr:street":"Trakt Brzeski","addr:housenumber":"119","outdoor_seating":"yes"}],
+["n12073069269",52.241798,21.29938,{"name":"Malinka","shop":"alcohol"}],
+["n12836797133",52.242227,21.298901,{"name":"Trattoria Rzym","amenity":"restaurant","cuisine":"italian"}],
+["n12839472345",52.241355,21.297233,{"name":"Afghan kebab","amenity":"restaurant"}],
+["n13021817657",52.241683,21.297797,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00","website":"https://www.zabka.pl/znajdz-sklep/ID05573-sulejowek-bema-5/"}],
+["n13021863710",52.248621,21.267489,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Su"}],
+["n13021865955",52.248184,21.274863,{"name":"Żabka","brand":"Mo-Sa 6:00-23:00; Su 10:00-22:00","shop":"convenience"}],
+["n13021870473",52.226247,21.253095,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 10:00-21:00","website":"https://www.zabka.pl/znajdz-sklep/ID0A501-sulejowek-ul-kasztanowa-12a/"}],
+["n13021877927",52.247284,21.279189,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00","website":"https://www.zabka.pl/znajdz-sklep/ID09885-sulejowek-ul-kombatantow-65/"}],
+["n3202470661",52.245481,21.276464,{"name":"Słodka dziurka","amenity":"restaurant","cuisine":"lodziarnia","addr:street":"Szkolna","addr:housenumber":"3a","outdoor_seating":"yes"}],
+["n9901723901",52.24671,21.266141,{"name":"Adelcia","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo 09:00-17:00; We-Fr 09:00-18:00; Sa,Su 09:00-19:00","phone":"+48791363383","website":"https://www.adelcia.com/","addr:street":"Aleja Józefa Piłsudskiego","addr:housenumber":"29"}],
+["w1080264181",52.245215,21.273285,{"name":"Bistro Otwarta Kuchnia","amenity":"restaurant","addr:street":"Stefana Żeromskiego","addr:housenumber":"16"}],
+["w1080306456",52.246925,21.278692,{"name":"Cong uoc asia food","amenity":"restaurant","addr:street":"Dworcowa","addr:housenumber":"20","outdoor_seating":"no"}],
+["w1080307583",52.244471,21.275268,{"name":"Burger Shop","amenity":"fast_food","cuisine":"burger","website":"https://www.burgershop.pl/","outdoor_seating":"yes"}]
+]

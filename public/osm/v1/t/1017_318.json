@@ -1,0 +1,8 @@
+[
+["a583482910",50.878677,15.921501,{"name":"Karczma Mamarosa","amenity":"restaurant","cuisine":"polish","addr:street":"Kolejowa","addr:housenumber":"1"}],
+["a684516970",50.877888,15.939044,{"name":"Browar Miedzianka","amenity":"restaurant","craft":"brewery","cuisine":"international","opening_hours":"Fr-Mo 08:00-20:00; Tu-Th 12:00-20:00","phone":"+48 693 439 360","website":"https://browar-miedzianka.pl/"}],
+["n10739808252",50.874388,15.920203,{"name":"Głodomorek","amenity":"fast_food","phone":"+48 694 215 367","website":"https://www.facebook.com/GlodomorekJanowice"}],
+["n12895115898",50.87474,15.92006,{"name":"Głodomorek Pizzeria i Kebab","amenity":"restaurant","cuisine":"burger;pizza;regional","opening_hours":"Mo off; Tu-Fr 14:00-21:00; Sa-Su 13:00-21:00","phone":"+48694215367","website":"https://www.facebook.com/GlodomorekJanowice"}],
+["w291741455",50.878677,15.921501,{"name":"Karczma Mamarosa","amenity":"restaurant","cuisine":"polish","addr:street":"Kolejowa","addr:housenumber":"1"}],
+["w342258485",50.877888,15.939044,{"name":"Browar Miedzianka","amenity":"restaurant","craft":"brewery","cuisine":"international","opening_hours":"Fr-Mo 08:00-20:00; Tu-Th 12:00-20:00","phone":"+48 693 439 360","website":"https://browar-miedzianka.pl/"}]
+]

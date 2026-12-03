@@ -1,0 +1,18 @@
+[
+["a2903404886",50.808005,15.76596,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 07:00-00:00","phone":"+48 882 167 189","website":"https://mcdonalds.pl/restauracje/dolnoslaskie/milkow/milkow-ul-karpacka-31","addr:street":"Karpacka","addr:housenumber":"31"}],
+["a466084426",50.826065,15.794145,{"name":"Siedlisko Pstrąga","amenity":"restaurant","cuisine":"fish","contact:phone":"+48 75 617 13 14","contact:website":"www.siedliskopstraga.pl","addr:street":"Łąkowa","addr:housenumber":"4/1"}],
+["a583340422",50.844097,15.772274,{"name":"Zajazd pod Skarpą","amenity":"restaurant","website":"https://podskarpa.eu/","addr:street":"Górska","addr:housenumber":"2"}],
+["a675891586",50.809622,15.761905,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","website":"https://www.zabka.pl/","addr:street":"Nowowiejska","addr:housenumber":"49"}],
+["a725958814",50.806925,15.768696,{"name":"WIŚNIOWA POLANA Camping","amenity":"cafe"}],
+["n12180905311",50.808893,15.759828,{"name":"Pałacyk Karkonosze","amenity":"restaurant","cuisine":"polish","opening_hours":"Tu-Sa 13:00-20:00; Su 09:00-20:00","phone":"+48 726 772 225","website":"https://www.palacykarkonosze.pl","addr:street":"Sudecka","addr:housenumber":"4","outdoor_seating":"yes"}],
+["n13152279424",50.808857,15.76513,{"name":"So Coffee Park!","amenity":"cafe","cuisine":"coffee_shop","addr:street":"Karpacka","addr:housenumber":"33"}],
+["n13152279430",50.808422,15.764909,{"name":"Berlin Döner Kebap","brand":"Berlin Döner Kebap","amenity":"fast_food","cuisine":"kebab","addr:street":"Karpacka","addr:housenumber":"33"}],
+["n2430433448",50.826925,15.786673,{"name":"Żabka","shop":"convenience"}],
+["n3443817285",50.838486,15.771492,{"name":"Smażalnia ryb Wieloryb","amenity":"fast_food"}],
+["n3718379687",50.810283,15.761219,{"name":"Pałac Spiż","amenity":"restaurant","website":"https://palac.spiz.pl/","microbrewery":"yes"}],
+["w1451702443",50.808005,15.76596,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 07:00-00:00","phone":"+48 882 167 189","website":"https://mcdonalds.pl/restauracje/dolnoslaskie/milkow/milkow-ul-karpacka-31","addr:street":"Karpacka","addr:housenumber":"31"}],
+["w233042213",50.826065,15.794145,{"name":"Siedlisko Pstrąga","amenity":"restaurant","cuisine":"fish","contact:phone":"+48 75 617 13 14","contact:website":"www.siedliskopstraga.pl","addr:street":"Łąkowa","addr:housenumber":"4/1"}],
+["w291670211",50.844097,15.772274,{"name":"Zajazd pod Skarpą","amenity":"restaurant","website":"https://podskarpa.eu/","addr:street":"Górska","addr:housenumber":"2"}],
+["w337945793",50.809622,15.761905,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","website":"https://www.zabka.pl/","addr:street":"Nowowiejska","addr:housenumber":"49"}],
+["w362979407",50.806925,15.768696,{"name":"WIŚNIOWA POLANA Camping","amenity":"cafe"}]
+]

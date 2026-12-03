@@ -1,0 +1,19 @@
+[
+["a1689959364",50.388798,18.629203,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Romualda Traugutta","addr:housenumber":"38A"}],
+["a2278068234",50.398735,18.629995,{"name":"Kebabus","amenity":"fast_food","cuisine":"kebab","addr:street":"Księcia Józefa Poniatowskiego","addr:housenumber":"1A"}],
+["a54785742",50.398247,18.623157,{"name":"Warka","amenity":"pub","addr:street":"Armii Krajowej","addr:housenumber":"24"}],
+["a54785814",50.399606,18.62284,{"name":"Świat Alkoholi","shop":"alcohol"}],
+["n10616746001",50.398725,18.630958,{"name":"Kebab Nook","amenity":"fast_food","cuisine":"kebab"}],
+["n10616793045",50.398039,18.628488,{"name":"Selim Kebab Haus","amenity":"fast_food","cuisine":"kebab","addr:street":"Rynek","addr:housenumber":"14"}],
+["n11121189393",50.39824,18.62843,{"name":"Bistro Rynek","amenity":"restaurant"}],
+["n11293484840",50.388673,18.616775,{"name":"Kebab Zakręceni","amenity":"fast_food","cuisine":"kebab"}],
+["n14022654301",50.38946,18.617933,{"name":"Żabka","shop":"convenience","addr:street":"Generała Władysława Sikorskiego","addr:housenumber":"74"}],
+["n296064011",50.391263,18.622729,{"name":"Umami Piąty Smak","amenity":"restaurant"}],
+["n6946105324",50.398627,18.628899,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n6946111268",50.396619,18.646466,{"name":"Miraż","amenity":"restaurant"}],
+["n6946224887",50.397776,18.628349,{"name":"Verde","amenity":"fast_food","cuisine":"pizza"}],
+["w1139034117",50.398735,18.629995,{"name":"Kebabus","amenity":"fast_food","cuisine":"kebab","addr:street":"Księcia Józefa Poniatowskiego","addr:housenumber":"1A"}],
+["w27392871",50.398247,18.623157,{"name":"Warka","amenity":"pub","addr:street":"Armii Krajowej","addr:housenumber":"24"}],
+["w27392907",50.399606,18.62284,{"name":"Świat Alkoholi","shop":"alcohol"}],
+["w844979682",50.388798,18.629203,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Romualda Traugutta","addr:housenumber":"38A"}]
+]

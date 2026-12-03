@@ -1,0 +1,11 @@
+[
+["a2239236854",51.086164,17.16572,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Th 08:00-23:00; Fr-Su 08:00-24:00","addr:street":"Parkowa","addr:housenumber":"3"}],
+["n10007138410",51.085316,17.165906,{"name":"Antalya Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n11427223119",51.099618,17.158467,{"name":"Pysznie Zjem","amenity":"fast_food","cuisine":"burger;wings;polish","opening_hours":"We,Th,Su 12:00-20:00, Fr,Sa 12:00-02:00","website":"https://pyszniezjem.pl","addr:street":"Bagienna","addr:housenumber":"2/44"}],
+["n12670113695",51.085163,17.168624,{"name":"PGR - Punkt Gastronomiczny Rowerowy","amenity":"restaurant"}],
+["n4331098073",51.064705,17.19443,{"name":"Żabka","shop":"convenience"}],
+["n5108987623",51.069133,17.186125,{"name":"Pepperoni","amenity":"restaurant","cuisine":"pizza"}],
+["n6936143777",51.099081,17.160698,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su,PH 09:00-21:00"}],
+["n9733671951",51.085336,17.165255,{"name":"Wok&Spice","amenity":"fast_food","cuisine":"asian"}],
+["w1119618427",51.086164,17.16572,{"name":"KFC","brand":"KFC","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Th 08:00-23:00; Fr-Su 08:00-24:00","addr:street":"Parkowa","addr:housenumber":"3"}]
+]

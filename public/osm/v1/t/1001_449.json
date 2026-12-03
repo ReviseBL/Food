@@ -1,0 +1,21 @@
+[
+["a2380888992",50.060667,22.493036,{"name":"Friends Kebab Przeworsk","amenity":"fast_food","cuisine":"kebab"}],
+["a709044756",50.060823,22.497875,{"name":"Kebab Birinci","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Fr 10:00-21:00","phone":"+48 16 732 54 21","addr:street":"Ignacego Krasickiego","addr:housenumber":"26"}],
+["a709346404",50.059809,22.495022,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Ignacego Krasickiego","addr:housenumber":"2C"}],
+["n11150979137",50.058343,22.498882,{"name":"Rożat Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Th 10:00-23:00; Fr-Sa 10:00-00:00; Su 13:00-23:00"}],
+["n11150987784",50.059567,22.487219,{"name":"inventorBBQ","amenity":"fast_food","cuisine":"burger"}],
+["n11233681859",50.060117,22.482725,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Łańcucka","addr:housenumber":"1A"}],
+["n12181973965",50.056769,22.49431,{"name":"Restauracja Ratusz","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 13:00-22:00; Fr,Sa 13:00-24:00","contact:phone":"+48 796 811 277","contact:website":"http://restauracjaratusz.pl/","addr:street":"Rynek","addr:housenumber":"1"}],
+["n12221902064",50.056554,22.496742,{"name":"Terapia","operator":"reg","amenity":"restaurant","cuisine":"regional","contact:phone":"+48 16 648 26 26","contact:website":"https://www.terapia.przeworsk.pl/"}],
+["n12437602975",50.060884,22.498126,{"name":"Pierogarnia Przeworska","amenity":"fast_food"}],
+["n12437602976",50.06086,22.498145,{"name":"Chillout","amenity":"pub"}],
+["n12437746364",50.065754,22.4935,{"name":"Bar Cukrownia","amenity":"fast_food"}],
+["n14252747216",50.056371,22.493109,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00"}],
+["n1436746529",50.06071,22.482975,{"name":"Zajazd \"Pastewnik\"","amenity":"restaurant"}],
+["n6148383085",50.060784,22.481595,{"name":"U Teresy","amenity":"bar","opening_hours":"24/7","phone":"+48 16 648 32 72","website":"http://uteresy.pl"}],
+["n6454395299",50.056263,22.495702,{"name":"Baharat","amenity":"fast_food","cuisine":"kebab;pizza","opening_hours":"Tu-Th 12:00-23:00; Fr 12:00-24:00; Sa 00:00-01:00,15:00-24:00; Su 00:00-01:00,15:00-22:00"}],
+["n6456091357",50.056843,22.495244,{"name":"Friends Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Fr 10:00-24:00; Sa 00:00-01:00,10:00-24:00; Su 00:00-01:00,12:00-24:00"}],
+["w1190444496",50.060667,22.493036,{"name":"Friends Kebab Przeworsk","amenity":"fast_food","cuisine":"kebab"}],
+["w354522378",50.060823,22.497875,{"name":"Kebab Birinci","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Fr 10:00-21:00","phone":"+48 16 732 54 21","addr:street":"Ignacego Krasickiego","addr:housenumber":"26"}],
+["w354673202",50.059809,22.495022,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Ignacego Krasickiego","addr:housenumber":"2C"}]
+]

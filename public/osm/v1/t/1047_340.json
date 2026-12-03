@@ -1,0 +1,10 @@
+[
+["a604918500",52.399495,17.009577,{"name":"Wioska Afrykańska","amenity":"fast_food"}],
+["n1404109963",52.355439,17.029049,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID08087-poznan-ul-bobrownicka-2/"}],
+["n2706328479",52.368173,17.002959,{"name":"Żabka","operator":"PHU \"Tej\" Katarzyna Ptaszyk","shop":"convenience","opening_hours":"06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID03761-poznan-szczepankowo-61b/","addr:street":"Szczepankowo","addr:housenumber":"61b"}],
+["n6780001512",52.355544,17.029035,{"name":"Pizzeria i Restauracja Kuchnia Italia","amenity":"restaurant","cuisine":"pizza","opening_hours":"Su-Th 12:00-21:00; Fr-Sa 12:00-22:00","phone":"+48531506106","website":"https://www.kuchnia-italia.pl/","addr:street":"Bobrownicka","addr:housenumber":"2"}],
+["n9431926153",52.389544,17.002402,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n9503525611",52.392736,17.015561,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID05678-poznan-dymka-304/"}],
+["n9503525612",52.392714,17.015463,{"name":"Spaghetti Bar Piccolo","amenity":"restaurant","cuisine":"italian","opening_hours":"Mo-Sa 09:00-20:00; Su 12:00-19:00","website":"https://www.piccolo.poznan.pl/menu/dymka-304","addr:street":"Arcybiskupa Walentego Dymka","addr:housenumber":"304"}],
+["w302459250",52.399495,17.009577,{"name":"Wioska Afrykańska","amenity":"fast_food"}]
+]

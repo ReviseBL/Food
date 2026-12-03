@@ -1,0 +1,12 @@
+[
+["a1165281082",50.562972,19.5658,{"name":"Szlachecki Dwór","amenity":"restaurant","addr:street":"Żarecka","addr:housenumber":"2C"}],
+["a2149663794",50.592212,19.569691,{"name":"Bar","brand":"Bar Sport","amenity":"cafe","cuisine":"coffee_shop"}],
+["a363013996",50.561521,19.572012,{"name":"Alkohole na Jurze","shop":"alcohol","opening_hours":"Mo-Sa 07:00-23:00; Su 08:00-23:00","addr:street":"Wieczorka i Surowca","addr:housenumber":"1"}],
+["n12844117783",50.561845,19.573088,{"name":"Juras Burgers","amenity":"restaurant","cuisine":"burger","opening_hours":"Tu-Th 16:00-20:00; Fr-Su 14:00-21:00","phone":"+48 518 850 011","outdoor_seating":"yes"}],
+["n2887927592",50.562464,19.569876,{"name":"Jura","amenity":"restaurant","addr:street":"Batalionów Chłopskich","addr:housenumber":"8"}],
+["n3043731950",50.561937,19.570852,{"name":"Justa Bar","amenity":"bar"}],
+["n7507599035",50.562091,19.570629,{"name":"Kebab Przy Fontannie","amenity":"fast_food","cuisine":"kebab","opening_hours":"Tu-Fr 12:00-21:00; Sa 12:00-22:00; Su 13:00-21:30","addr:street":"Batalionów Chłopskich","addr:housenumber":"4"}],
+["w1074831897",50.592212,19.569691,{"name":"Bar","brand":"Bar Sport","amenity":"cafe","cuisine":"coffee_shop"}],
+["w181506998",50.561521,19.572012,{"name":"Alkohole na Jurze","shop":"alcohol","opening_hours":"Mo-Sa 07:00-23:00; Su 08:00-23:00","addr:street":"Wieczorka i Surowca","addr:housenumber":"1"}],
+["w582640541",50.562972,19.5658,{"name":"Szlachecki Dwór","amenity":"restaurant","addr:street":"Żarecka","addr:housenumber":"2C"}]
+]

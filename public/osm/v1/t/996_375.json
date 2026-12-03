@@ -1,0 +1,16 @@
+[
+["a261317756",49.800614,18.789216,{"name":"Maja","amenity":"restaurant","addr:street":"Rynek","addr:housenumber":"15"}],
+["a261317980",49.800917,18.788856,{"name":"Caffe Okno","amenity":"cafe","shop":"bakery","addr:street":"Rynek","addr:housenumber":"11"}],
+["a337530286",49.801017,18.788233,{"name":"Bistro Szara Reneta","amenity":"restaurant","cuisine":"sandwich;ice_cream;international;crepe;polish;beef_bowl;fish;friture;soup","phone":"+48 537 777 577","website":"https://www.szarareneta.pl/","addr:street":"Rynek","addr:housenumber":"7"}],
+["n10282769851",49.801131,18.789409,{"name":"English Pub","amenity":"restaurant"}],
+["n12965805624",49.802554,18.787449,{"name":"Red Chili Kebab","amenity":"fast_food","outdoor_seating":"yes"}],
+["n1348900119",49.84238,18.768171,{"name":"Zajazd na Kamieńcu","amenity":"restaurant","cuisine":"regional","addr:street":"Dębowiecka","addr:housenumber":"2"}],
+["n1439322245",49.832863,18.785548,{"name":"Zajazd Pod Delfinem","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Su 11:00-20:00","phone":"+48 33 853 56 43","website":"https://zajazdpoddelfinem.pl/","outdoor_seating":"yes"}],
+["n1768796337",49.841336,18.770448,{"name":"Skansen Bar","amenity":"fast_food","cuisine":"burger","addr:street":"Główna","addr:housenumber":"80"}],
+["n1920450787",49.83465,18.780145,{"name":"Zajazd Pod Delfinem","amenity":"restaurant"}],
+["n2810409935",49.841743,18.769107,{"name":"Mr hamburger","amenity":"fast_food","cuisine":"burger","addr:street":"Główna","addr:housenumber":"97"}],
+["n5168740837",49.801585,18.786378,{"name":"Kawiarnia 2 piętro","amenity":"cafe","opening_hours":"Mo-Su 10:00-21:00","phone":"+48 724543695","website":"https://www.kawiarnia2pietro.pl/","addr:street":"Adama Mickiewicza","addr:housenumber":"3"}],
+["w130658878",49.800614,18.789216,{"name":"Maja","amenity":"restaurant","addr:street":"Rynek","addr:housenumber":"15"}],
+["w130658990",49.800917,18.788856,{"name":"Caffe Okno","amenity":"cafe","shop":"bakery","addr:street":"Rynek","addr:housenumber":"11"}],
+["w168765143",49.801017,18.788233,{"name":"Bistro Szara Reneta","amenity":"restaurant","cuisine":"sandwich;ice_cream;international;crepe;polish;beef_bowl;fish;friture;soup","phone":"+48 537 777 577","website":"https://www.szarareneta.pl/","addr:street":"Rynek","addr:housenumber":"7"}]
+]
