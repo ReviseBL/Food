@@ -99,3 +99,35 @@ export function openState(raw: string | undefined | null, now = new Date()): Ope
   if (later) return { open: false, label: `otwarcie o ${hhmm(later[0])}` };
   return { open: false, label: "teraz zamknięte" };
 }
+
+const PL_DAYS = ["pn", "wt", "śr", "czw", "pt", "sob", "nd"];
+
+function rangeText([start, end]: Range) {
+  if (end - start >= 1440) return "całą dobę";
+  return `${hhmm(start)}–${end === 1440 ? "24:00" : hhmm(end)}`;
+}
+
+/** Today's opening hours as text ("11:00–22:00", "zamknięte"), or null when unknown. */
+export function todayHours(raw: string | undefined | null, now = new Date()) {
+  const week = parseOpeningHours(raw);
+  if (!week) return null;
+  const today = week[(now.getDay() + 6) % 7];
+  return today.length ? today.map(rangeText).join(", ") : "zamknięte";
+}
+
+/** Whole week grouped into runs of days with equal hours: "pn–pt 11:00–22:00 · sob–nd 12:00–23:00". */
+export function weekSummary(raw: string | undefined | null) {
+  const week = parseOpeningHours(raw);
+  if (!week) return null;
+  const texts = week.map((ranges) => (ranges.length ? ranges.map(rangeText).join(", ") : "zamknięte"));
+  if (texts.every((text) => text === texts[0])) return texts[0] === "całą dobę" ? "codziennie, całą dobę" : `codziennie ${texts[0]}`;
+  const runs: string[] = [];
+  for (let day = 0; day < 7;) {
+    let end = day;
+    while (end + 1 < 7 && texts[end + 1] === texts[day]) end += 1;
+    const days = end === day ? PL_DAYS[day] : `${PL_DAYS[day]}–${PL_DAYS[end]}`;
+    runs.push(`${days} ${texts[day]}`);
+    day = end + 1;
+  }
+  return runs.join(" · ");
+}

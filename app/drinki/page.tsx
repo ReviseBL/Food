@@ -32,7 +32,7 @@ export default function DrinksPage() {
   const current = selected ? findCategory(DRINK_CATEGORIES, selected) : null;
 
   return (
-    <main className="page theme-night" aria-busy={status === "loading"}>
+    <main className="page" aria-busy={status === "loading"}>
       <SiteHeader active="drinks" />
 
       <section className="hero hero-split hero-search" aria-labelledby="drinks-title">
@@ -76,7 +76,6 @@ export default function DrinksPage() {
         idleTitle="Wybierz klimat"
         idleText="Lista miejsc i mapa pojawią się tutaj."
         emptyText="Zwiększ promień albo wpisz inny adres."
-        mapVariant="dark"
       />
 
       <SiteFooter note="Treści wyłącznie dla osób pełnoletnich." />

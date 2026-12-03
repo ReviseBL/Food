@@ -4,6 +4,7 @@ import {
   USER_AGENT, addressFrom, bboxAround, cacheKeyPoint, cached, deduplicate, distanceKm, elementPoint,
   geocode, isUnavailable, overpass, phoneFrom, readPoint, websiteFrom, type Point,
 } from "../../lib/server/osm";
+import { OVERTURE_CODES, mergeOverture, overturePlaces, type OverturePlace } from "../../lib/server/overture";
 
 type SearchRequest = {
   location?: string;
@@ -116,6 +117,24 @@ async function searchOverpass(point: Point, radiusKm: number, category: DrinkCat
   });
 }
 
+function fromOverture(place: OverturePlace, category: DrinkCategoryId): DrinkPlace {
+  return {
+    id: `ovt-${place.id}`,
+    name: place.name,
+    cuisine: category,
+    cuisineLabel: LABELS[category],
+    distanceKm: Number(place.distanceKm.toFixed(2)),
+    address: place.address ?? "",
+    score: 54 + (place.website ? 8 : 0) + (place.phone ? 6 : 0),
+    latitude: place.lat,
+    longitude: place.lon,
+    phone: place.phone,
+    website: place.website,
+    ...priceFrom({}, category),
+    source: "Overture",
+  };
+}
+
 async function searchNominatim(point: Point, radiusKm: number, category: DrinkCategoryId) {
   const terms: Record<DrinkCategoryId, string> = { pubs: "pub", cocktails: "bar", wine: "winiarnia", "alcohol-shops": "sklep alkoholowy" };
   const box = bboxAround(point, radiusKm * 1.1);
@@ -161,8 +180,12 @@ export async function POST(request: Request) {
   let results: DrinkPlace[] = [];
   let source = "overpass";
   let failed = false;
+  const extraPromise = overturePlaces(point, radiusKm, [OVERTURE_CODES[category]]).catch(() => [] as OverturePlace[]);
   try {
-    const { value, hit } = await cached(`drinks/v4/${category}/${cacheKeyPoint(point)}/${radiusKm}`, CACHE_TTL, () => searchOverpass(point, radiusKm, category));
+    const { value, hit } = await cached(`drinks/v5/${category}/${cacheKeyPoint(point)}/${radiusKm}`, CACHE_TTL, async () => {
+      const [osm, extra] = await Promise.all([searchOverpass(point, radiusKm, category), extraPromise]);
+      return mergeOverture(osm, extra, (place) => fromOverture(place, category));
+    });
     results = value;
     if (hit) source = "overpass-cache";
   } catch {
@@ -172,6 +195,8 @@ export async function POST(request: Request) {
     } catch {
       failed = true;
     }
+    results = mergeOverture(results, await extraPromise, (place) => fromOverture(place, category));
+    if (results.length) failed = false;
   }
 
   const sorted = deduplicate(results).sort((a, b) => {

@@ -5,6 +5,7 @@ import {
   USER_AGENT, addressFrom, bboxAround, cacheKeyPoint, cached, deduplicate, delay, distanceKm, elementPoint,
   geocode, isUnavailable, overpass, phoneFrom, readPoint, websiteFrom, type Point,
 } from "../../lib/server/osm";
+import { OVERTURE_CODES, mergeOverture, overturePlaces, type OverturePlace } from "../../lib/server/overture";
 
 type SearchRequest = {
   location?: string;
@@ -115,6 +116,32 @@ async function searchOverpass(point: Point, radiusKm: number, cuisines: CuisineI
   });
 }
 
+function fromOverture(place: OverturePlace, wanted: CuisineId[]): Restaurant | null {
+  const served = CUISINES.filter((cuisine) => place.codes.includes(OVERTURE_CODES[cuisine]));
+  const match = wanted.find((cuisine) => served.includes(cuisine));
+  if (!match) return null;
+  const others = served.filter((cuisine) => cuisine !== match).map((cuisine) => LABELS[cuisine].toLowerCase());
+  return {
+    id: `ovt-${place.id}`,
+    name: place.name,
+    cuisine: match,
+    cuisineLabel: [LABELS[match], ...others].join(", "),
+    distanceKm: Number(place.distanceKm.toFixed(2)),
+    address: place.address ?? "",
+    score: 54 + (place.website ? 8 : 0) + (place.phone ? 6 : 0) + (place.address ? 6 : 0),
+    latitude: place.lat,
+    longitude: place.lon,
+    phone: place.phone,
+    website: place.website,
+    ...priceFrom({ amenity: "restaurant", cuisine: match, name: place.name }),
+    source: "Overture",
+  };
+}
+
+function overtureFor(point: Point, radiusKm: number, cuisines: CuisineId[]) {
+  return overturePlaces(point, radiusKm, cuisines.map((cuisine) => OVERTURE_CODES[cuisine])).catch(() => [] as OverturePlace[]);
+}
+
 async function searchNominatim(point: Point, radiusKm: number, cuisines: CuisineId[]) {
   const box = bboxAround(point, radiusKm * 1.1);
   const results: Restaurant[] = [];
@@ -191,18 +218,29 @@ export async function POST(request: Request) {
     return NextResponse.json({ results: [], demoMode: true, sources: [] });
   }
 
-  const key = `restaurants/v4/${[...cuisines].sort().join("+")}/${cacheKeyPoint(point)}/${radiusKm}`;
+  const key = `restaurants/v5/${[...cuisines].sort().join("+")}/${cacheKeyPoint(point)}/${radiusKm}`;
   try {
-    const { value, hit } = await cached(key, CACHE_TTL, () => searchOverpass(point, radiusKm, cuisines));
+    const { value, hit } = await cached(key, CACHE_TTL, async () => {
+      const [osm, extra] = await Promise.all([searchOverpass(point, radiusKm, cuisines), overtureFor(point, radiusKm, cuisines)]);
+      return mergeOverture(osm, extra, (place) => fromOverture(place, cuisines));
+    });
     const results = deduplicate(value);
-    console.info(JSON.stringify({ event: "restaurant-search", cuisines, radiusKm, source: "overpass", cacheHit: hit, resultCount: results.length, ms: Date.now() - started }));
-    return NextResponse.json({ results, demoMode: false, sources: ["OpenStreetMap"] });
+    const overtureCount = results.filter((place) => place.source === "Overture").length;
+    console.info(JSON.stringify({ event: "restaurant-search", cuisines, radiusKm, source: "overpass", cacheHit: hit, overtureCount, resultCount: results.length, ms: Date.now() - started }));
+    return NextResponse.json({ results, demoMode: false, sources: overtureCount ? ["OpenStreetMap", "Overture"] : ["OpenStreetMap"] });
   } catch (error) {
     // Overpass is down: fall back to slower, less complete sources.
-    const fallbacks = await Promise.allSettled([searchNominatim(point, radiusKm, cuisines), searchWikidata(point, radiusKm, cuisines)]);
-    const results = deduplicate(fallbacks.flatMap((result) => (result.status === "fulfilled" ? result.value : [])));
-    const sources = fallbacks.flatMap((result, index) => (result.status === "fulfilled" ? [["Nominatim", "Wikidata"][index]] : []));
+    const [extra, ...fallbacks] = await Promise.all([
+      overtureFor(point, radiusKm, cuisines),
+      ...[searchNominatim(point, radiusKm, cuisines), searchWikidata(point, radiusKm, cuisines)].map((search) => search.then(
+        (value) => ({ status: "fulfilled" as const, value }),
+        () => ({ status: "rejected" as const, value: [] as Restaurant[] }),
+      )),
+    ]);
+    const base = deduplicate(fallbacks.flatMap((result) => result.value));
+    const results = deduplicate(mergeOverture(base, extra, (place) => fromOverture(place, cuisines)));
+    const sources = [...fallbacks.flatMap((result, index) => (result.status === "fulfilled" ? [["Nominatim", "Wikidata"][index]] : [])), ...(extra.length ? ["Overture"] : [])];
     console.info(JSON.stringify({ event: "restaurant-search", cuisines, radiusKm, source: "fallback", overpassError: error instanceof Error ? error.message : String(error), sources, resultCount: results.length, ms: Date.now() - started }));
-    return NextResponse.json({ results, demoMode: fallbacks.every((result) => result.status === "rejected"), sources });
+    return NextResponse.json({ results, demoMode: !results.length && fallbacks.every((result) => result.status === "rejected"), sources });
   }
 }

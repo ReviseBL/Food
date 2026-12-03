@@ -1,0 +1,47 @@
+name: Import Overture places
+
+# Monthly refresh of food & drink places in Poland from Overture Maps.
+# Run by hand: Actions → "Import Overture places" → Run workflow.
+on:
+  schedule:
+    - cron: "23 4 22 * *" # day 22 of each month; Overture usually releases mid-month
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: overture-import
+  cancel-in-progress: false
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install DuckDB
+        run: pip install "duckdb>=1.1,<2"
+
+      - name: Build tiles
+        run: python scripts/overture/build_tiles.py --out public/overture/v1
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/overture
+          if git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          release=$(python -c "import json;print(json.load(open('public/overture/v1/meta.json'))['release'])")
+          git commit -m "Overture: dane miejsc z wydania ${release}"
+          git push origin HEAD:main

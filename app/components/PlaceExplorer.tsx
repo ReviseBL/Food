@@ -3,6 +3,8 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import InteractiveMap from "./InteractiveMap";
 import CategoryIcon from "./CategoryIcon";
+import PlaceCard from "./PlaceCard";
+import Icon from "./Icon";
 import { formatKm, pluralPlaces } from "../lib/categories";
 import { openState, type OpenState } from "../lib/openingHours";
 import type { Place } from "../lib/types";
@@ -19,14 +21,13 @@ type Props = {
   idleTitle: string;
   idleText: string;
   emptyText: string;
-  mapVariant?: "light" | "dark";
 };
 
 function directionsUrl(place: Place) {
   return `https://www.google.com/maps/search/?api=1&query=${place.latitude},${place.longitude}`;
 }
 
-export default function PlaceExplorer({ results, status, heading, radius, loadingIcon, loadingCopy, loadingDetail, onCancel, idleTitle, idleText, emptyText, mapVariant = "light" }: Props) {
+export default function PlaceExplorer({ results, status, heading, radius, loadingIcon, loadingCopy, loadingDetail, onCancel, idleTitle, idleText, emptyText }: Props) {
   const [focusedId, setFocusedId] = useState<string | null>(null);
   const [tick, setTick] = useState(0);
   const listRef = useRef<HTMLOListElement | null>(null);
@@ -139,7 +140,11 @@ export default function PlaceExplorer({ results, status, heading, radius, loadin
                 <button type="button" className="place-main" onClick={() => setFocusedId(place.id)} aria-label={`Pokaż ${place.name} na mapie`}>
                   <span className="place-num">{index + 1}</span>
                   <span className="place-text">
-                    <strong>{place.name}</strong>
+                    <strong>
+                      <span className="place-name">{place.name}</span>
+                      {place.website && <Icon name="globe" size={14} className="place-has" />}
+                      {place.phone && <Icon name="phone" size={14} className="place-has" />}
+                    </strong>
                     <small>
                       {states.get(place.id) && <span className={`open-state${states.get(place.id)?.open ? " is-open" : ""}`}>{states.get(place.id)?.label} · </span>}
                       {place.cuisineLabel}{place.address ? ` · ${place.address}` : ""}
@@ -161,27 +166,10 @@ export default function PlaceExplorer({ results, status, heading, radius, loadin
 
       <aside className="explorer-map" aria-label="Mapa lokali">
         <div className="map-frame">
-          <InteractiveMap results={visible} focusedId={focused?.id ?? null} onSelect={selectFromMap} variant={mapVariant} />
+          <InteractiveMap results={visible} focusedId={focused?.id ?? null} onSelect={selectFromMap} />
           {!visible.length && <div className="map-hint" aria-hidden="true">{loading ? "Szukamy punktów…" : "Punkty pojawią się po wyborze kategorii"}</div>}
-          {focused && (
-            <div className="map-card">
-              <CategoryIcon name={focused.cuisine} className="map-card-icon" />
-              <div className="map-card-body">
-                <small>{focused.cuisineLabel} · {formatKm(focused.distanceKm)}</small>
-                {focused.website
-                  ? <a className="map-card-name" href={focused.website} target="_blank" rel="noreferrer">{focused.name} ↗</a>
-                  : <strong className="map-card-name">{focused.name}</strong>}
-                {focused.address && <span className="map-card-address">{focused.address}</span>}
-                <div className="map-card-chips">
-                  {states.get(focused.id) && <span className={`open-state${states.get(focused.id)?.open ? " is-open" : ""}`}>{states.get(focused.id)?.label}</span>}
-                  {focused.openingHours && <span title="Godziny otwarcia z OpenStreetMap">{focused.openingHours}</span>}
-                  {focused.phone && <a href={`tel:${focused.phone.replace(/[^\d+]/g, "")}`}>{focused.phone}</a>}
-                  <a href={directionsUrl(focused)} target="_blank" rel="noreferrer">Prowadź ↗</a>
-                </div>
-              </div>
-            </div>
-          )}
         </div>
+        {focused && <PlaceCard key={focused.id} place={focused} state={states.get(focused.id) ?? null} now={now} directionsUrl={directionsUrl(focused)} />}
       </aside>
     </section>
   );
