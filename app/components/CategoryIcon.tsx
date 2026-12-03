@@ -18,7 +18,9 @@ const CATEGORY_ICON_PATHS: Record<string, string> = {
 
 export default function CategoryIcon({ name, className = "" }: { name: string; className?: string }) {
   const source = CATEGORY_ICON_PATHS[name] ?? CATEGORY_ICON_PATHS.pizza;
-  return <span className={`food-icon illustrated-icon ${className}`.trim()} aria-hidden="true">
-    <img src={source} alt="" width={80} height={80} loading="eager" />
-  </span>;
+  return (
+    <span className={`food-icon ${className}`.trim()} aria-hidden="true">
+      <img src={source} alt="" width={96} height={96} decoding="async" draggable={false} />
+    </span>
+  );
 }
