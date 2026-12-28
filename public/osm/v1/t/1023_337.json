@@ -6,6 +6,7 @@
 ["n13427591517",51.150447,16.858525,{"name":"Smashy My","amenity":"fast_food","cuisine":"burger","website":"https://www.smashymy.pl","addr:street":"Junacka","addr:housenumber":"7a"}],
 ["n13580692719",51.167125,16.89877,{"name":"Pizza Drive","amenity":"fast_food","cuisine":"pizza","opening_hours":"Mo-Su 12:00-21:00","phone":"+48 504 177 522","addr:street":"Stabłowicka","addr:housenumber":"118","diet:vegetarian":"yes","outdoor_seating":"yes"}],
 ["n14358505187",51.183666,16.870661,{"name":"Kredens","amenity":"restaurant"}],
+["n14443898701",51.191392,16.862392,{"name":"Przystanek Smaków","amenity":"restaurant","cuisine":"pizza","addr:street":"Wilkszyńska","addr:housenumber":"11A"}],
 ["n4849582091",51.155101,16.898875,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 11:00-20:00","addr:street":"Arbuzowa"}],
 ["n5498796541",51.150905,16.865235,{"name":"ToMa","shop":"alcohol","addr:street":"Dolnobrzeska","addr:housenumber":"36a/1"}],
 ["n5552634889",51.163156,16.895412,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/"}],

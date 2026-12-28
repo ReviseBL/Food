@@ -1,5 +1,8 @@
 [
+["n14427282871",50.653429,18.385237,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 08:00-22:00","website":"https://www.zabka.pl/znajdz-sklep/ID0G505-kolonowskie-ul-ksiedza-czerwionki-8/"}],
+["n14525396154",50.654671,18.385044,{"name":"Słodki Kącik u Pati","amenity":"cafe","shop":"pastry","cuisine":"cake","website":"https://slodkikacikupati.pl/"}],
+["n14525396157",50.654498,18.385043,{"name":"Tibesti 2.0","amenity":"restaurant","cuisine":"pizza","opening_hours":"Tu-Th 13:00-21:00; Fr-Sa 13:00-22:00; Su 15:00-21:00","phone":"+48 576 013 133","website":"https://www.tibesti2go.com.pl/"}],
 ["n5188048283",50.657071,18.391148,{"name":"Markus","amenity":"restaurant"}],
-["n8397831613",50.653016,18.383812,{"name":"Lavaro","amenity":"restaurant","cuisine":"pizza;burger;kebab;fries","opening_hours":"Mo OFF; Tu 16:00-21:30; We-Th 16:00-21:30; Fr-Sa 16:00-22:00; Su 16:00-21:30","phone":"+48601491026","website":"https://pizzeria-lavoro-kolonowskie.manifo.com","addr:street":"1 Maja","addr:housenumber":"2"}],
+["n8397831613",50.653016,18.383812,{"name":"Lavaro","amenity":"restaurant","cuisine":"pizza;burger;kebab;fries","opening_hours":"Mo off; Tu 16:00-21:30; We-Th 16:00-21:30; Fr-Sa 16:00-22:00; Su 16:00-21:30","phone":"+48601491026","website":"https://pizzeria-lavoro-kolonowskie.manifo.com","addr:street":"1 Maja","addr:housenumber":"2"}],
 ["n8397961475",50.65559,18.384491,{"name":"Sensei Alkohole Świata","shop":"alcohol","opening_hours":"Mo-Sa 09:00-23:00; Su 13:00-21:00","phone":"+48723133225","website":"https://www.facebook.com/Sensei-Alkohole-%C5%9Awiata-108138951121209/","addr:street":"Leśna","addr:housenumber":"11 b 2/3"}]
 ]

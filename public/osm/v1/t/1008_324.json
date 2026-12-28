@@ -33,7 +33,7 @@
 ["n2970371319",50.448392,16.23288,{"name":"Bistro \"U Hranic\"","amenity":"fast_food"}],
 ["n2970371322",50.448455,16.23348,{"name":"Restaurace u Olda","amenity":"fast_food"}],
 ["n3609815740",50.40032,16.22941,{"name":"U Javora","amenity":"pub","opening_hours":"Mo-Su 15:00-22:00","phone":"+420724253196","website":"www.ujavora.cz"}],
-["n3658566108",50.442607,16.242939,{"name":"RestaurANKA - Bar Ania","amenity":"restaurant","opening_hours":"Mo-Su 0900-19:00","phone":"+48 748 661 228","website":"https://www.restauranka.pl/","addr:street":"Zdrojowa","addr:housenumber":"42"}],
+["n3658566108",50.442607,16.242939,{"name":"RestaurANKA - Bar Ania","amenity":"restaurant","opening_hours":"Mo-Su 09:00-19:00","phone":"+48 748 661 228","website":"https://www.restauranka.pl/","addr:street":"Zdrojowa","addr:housenumber":"42"}],
 ["n4358400989",50.441864,16.245977,{"name":"Restauracja Merkury","amenity":"restaurant","website":"https://merkuryrestauracja.pl/","outdoor_seating":"yes"}],
 ["n4691021183",50.442277,16.245341,{"name":"Caffe Gieraccy","amenity":"cafe","opening_hours":"Mo-Su,PH 10:00-21:00","addr:street":"Stanisława Moniuszki","addr:housenumber":"2","outdoor_seating":"yes"}],
 ["n4691026943",50.44237,16.24375,{"name":"Cudova bistro","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 10:00-22:00","website":"https://cudovabistro.pl/","addr:street":"Zdrojowa","addr:housenumber":"44","outdoor_seating":"yes"}],

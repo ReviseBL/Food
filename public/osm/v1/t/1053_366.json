@@ -19,7 +19,7 @@
 ["n6055125087",52.674256,18.32245,{"name":"Marina","amenity":"cafe","cuisine":"coffee_shop;cake;tea","addr:street":"Rynek"}],
 ["n6055130985",52.673038,18.322515,{"name":"Pod Malwami","amenity":"restaurant","addr:street":"Zamkowa"}],
 ["n7475647320",52.675986,18.331548,{"name":"Paradiso","amenity":"restaurant","cuisine":"pizza"}],
-["w1078048231",52.669061,18.321032,{"name":"Bistro Bianco","amenity":"restaurant"}],
+["w1078048231",52.669057,18.321051,{"name":"Bistro Bianco","amenity":"restaurant"}],
 ["w1087115231",52.67629,18.331092,{"name":"Zamil","amenity":"fast_food","cuisine":"kebab"}],
 ["w363592401",52.673018,18.323446,{"name":"Al Capone","amenity":"restaurant","cuisine":"pizza;kebab;noodle;polish","addr:street":"Zamkowa"}],
 ["w479667366",52.666744,18.329417,{"name":"Bar na Cyplu","amenity":"bar"}],

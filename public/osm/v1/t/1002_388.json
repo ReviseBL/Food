@@ -39,7 +39,7 @@
 ["n3880715069",50.141837,19.412621,{"name":"A Nóż Widelec","amenity":"restaurant","cuisine":"international","opening_hours":"Mo-Sa 09:00-20:00,Su 10:00-20:00","phone":"+48 32 307 77 07","website":"http://www.anozwidelec.info/","addr:street":"Trzebińska","addr:housenumber":"40"}],
 ["n3938171264",50.136228,19.404077,{"name":"Stop Cafe","amenity":"cafe"}],
 ["n4045790540",50.142781,19.40514,{"name":"Smaki Świata","shop":"wine","opening_hours":"Mo-Fr 09:00-17:00; Sa 09:00-15:00","addr:street":"Rynek","addr:housenumber":"1"}],
-["n4059771753",50.140257,19.403615,{"name":"Kurczak z rożna","amenity":"fast_food","opening_hours":"Mo-Fr 09:00-18:00; Sa 09:00-15:00","addr:street":"Świętokrzyska","addr:housenumber":"28"}],
+["n4059771753",50.140284,19.403578,{"name":"Kurczak z rożna","amenity":"fast_food","opening_hours":"Mo-Fr 09:00-18:00; Sa 09:00-15:00","addr:street":"Świętokrzyska","addr:housenumber":"28"}],
 ["n4190101216",50.142092,19.4139,{"name":"Da Grasso","brand":"Da Grasso","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Sa 09:00-22:00; Su 10:00-20:00","phone":"+48 32 754 08 06; +48 791 144 575","website":"https://www.dagrasso.pl/chrzanow","addr:street":"Trzebińska","addr:housenumber":"40","diet:vegetarian":"yes"}],
 ["n4461264398",50.145851,19.421187,{"name":"McCafé","brand":"McCafé","amenity":"cafe","cuisine":"coffee_shop","website":"https://mcdonalds.pl/restauracje/malopolskie/chrzanow/chrzanow-ul-trzebinska-71","addr:street":"Trzebińska","addr:housenumber":"71"}],
 ["n4496922304",50.142259,19.408165,{"name":"Żabka","brand":"Żabka","operator":"Żabka Polska sp. z o.o.","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"Krakowska","addr:housenumber":"21"}],

@@ -9,7 +9,6 @@
 ["a606693396",54.546139,17.729588,{"name":"AleBrowar Sp. z o.o.","craft":"brewery","phone":"+48 535 207 067","website":"https://alebrowar.pl/","addr:street":"Pionierów","addr:housenumber":"13"}],
 ["a772384808",54.524299,17.709748,{"name":"Betlejem","amenity":"restaurant","cuisine":"regional","addr:housenumber":"28","addr:place":"Leśnice"}],
 ["a780396524",54.537442,17.741239,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID04573-lebork-mireckiego-lok-1/"}],
-["a780396592",54.534254,17.739949,{"name":"Klub Cafe-Del-Mar","amenity":"nightclub","addr:street":"Legionów Polskich","addr:housenumber":"27"}],
 ["a862774496",54.545194,17.749853,{"name":"Karczma","amenity":"restaurant","cuisine":"regional","addr:street":"Aleja Wolności","addr:housenumber":"9"}],
 ["n10539234382",54.541887,17.746453,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID02783-lebork-ul-batalionow-chlopskich-4-u4/"}],
 ["n10770590550",54.534762,17.749231,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID02815-lebork-ul-bohaterow-monte-cassino-14-2/"}],
@@ -39,6 +38,5 @@
 ["w303346698",54.546139,17.729588,{"name":"AleBrowar Sp. z o.o.","craft":"brewery","phone":"+48 535 207 067","website":"https://alebrowar.pl/","addr:street":"Pionierów","addr:housenumber":"13"}],
 ["w386192404",54.524299,17.709748,{"name":"Betlejem","amenity":"restaurant","cuisine":"regional","addr:housenumber":"28","addr:place":"Leśnice"}],
 ["w390198262",54.537442,17.741239,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID04573-lebork-mireckiego-lok-1/"}],
-["w390198296",54.534254,17.739949,{"name":"Klub Cafe-Del-Mar","amenity":"nightclub","addr:street":"Legionów Polskich","addr:housenumber":"27"}],
 ["w431387248",54.545194,17.749853,{"name":"Karczma","amenity":"restaurant","cuisine":"regional","addr:street":"Aleja Wolności","addr:housenumber":"9"}]
 ]

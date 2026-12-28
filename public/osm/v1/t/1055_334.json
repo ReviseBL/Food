@@ -1,6 +1,7 @@
 [
 ["n12368432323",52.798469,16.73625,{"name":"Ale Dobre","amenity":"fast_food","cuisine":"burger;hot_dog;coffee_shop;kebab;chicken;pizza","opening_hours":"Mo-Th,Su 12:00-20:00; Fr-Sa 12:00-21:00; PH closed"}],
 ["n12368466127",52.79885,16.735465,{"name":"Strefa Chillout","amenity":"fast_food","cuisine":"hot_dog;chicken","outdoor_seating":"yes"}],
+["n14525951993",52.799325,16.732683,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; PH closed"}],
 ["n2421709892",52.799051,16.731229,{"name":"Bar","amenity":"bar"}],
 ["n2421709906",52.799056,16.731129,{"name":"Kawiarnia","amenity":"cafe"}],
 ["n2421709913",52.798564,16.734485,{"name":"Karczma Gę gę gę","amenity":"restaurant","cuisine":"burger;hot_dog;coffee_shop;kebab;chicken;pasta;crepe;pizza;polish;regional;fish_and_chips;fish","opening_hours":"Tu-Th,Su 12:00-20:00; Fr-Sa 12:00-21:00","addr:street":"Rynek","addr:housenumber":"18","outdoor_seating":"yes"}],

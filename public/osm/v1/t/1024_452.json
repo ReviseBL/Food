@@ -1,4 +1,5 @@
 [
+["a3167628130",51.24628,22.610962,{"name":"Home Plate","amenity":"restaurant","cuisine":"pizza;burger;sandwich;coffee_shop;breakfast;tea;dessert;soup;obiady;regional;noodle;cake;salad;crepe;polish","addr:street":"Frezerów","addr:housenumber":"2"}],
 ["a357941266",51.219359,22.629538,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID06553-lublin-ul-zygmunta-augusta-8/","addr:street":"Zygmunta Augusta","addr:housenumber":"8"}],
 ["a367767204",51.216546,22.630803,{"name":"Zajazd Hajduk","amenity":"restaurant","cuisine":"regional","addr:street":"Józefa Franczaka \"Lalka\"","addr:housenumber":"41"}],
 ["a888249748",51.232491,22.605395,{"name":"Grill Bar","amenity":"fast_food","cuisine":"chicken","addr:street":"Rolna Osada","addr:housenumber":"15a"}],
@@ -20,6 +21,7 @@
 ["n5712123875",51.216488,22.635974,{"name":"Kopalnia Smaków","amenity":"fast_food","cuisine":"regional","addr:street":"Zygmunta Starego","addr:housenumber":"31","outdoor_seating":"yes"}],
 ["n8400812072",51.210982,22.648485,{"name":"Stop Cafe","amenity":"cafe","cuisine":"coffee_shop"}],
 ["n9420219260",51.233046,22.60381,{"name":"Bistro Slowiańskie","amenity":"fast_food","opening_hours":"Mo-Fr 10:00-19:00; Sa 11:00-17:00","phone":"+48690553800"}],
+["w1583814065",51.24628,22.610962,{"name":"Home Plate","amenity":"restaurant","cuisine":"pizza;burger;sandwich;coffee_shop;breakfast;tea;dessert;soup;obiady;regional;noodle;cake;salad;crepe;polish","addr:street":"Frezerów","addr:housenumber":"2"}],
 ["w178970633",51.219359,22.629538,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID06553-lublin-ul-zygmunta-augusta-8/","addr:street":"Zygmunta Augusta","addr:housenumber":"8"}],
 ["w183883602",51.216546,22.630803,{"name":"Zajazd Hajduk","amenity":"restaurant","cuisine":"regional","addr:street":"Józefa Franczaka \"Lalka\"","addr:housenumber":"41"}],
 ["w444124874",51.232491,22.605395,{"name":"Grill Bar","amenity":"fast_food","cuisine":"chicken","addr:street":"Rolna Osada","addr:housenumber":"15a"}]

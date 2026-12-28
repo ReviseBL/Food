@@ -7,7 +7,6 @@
 ["n14433843702",52.112557,16.1077,{"name":"Frytki","amenity":"food_court"}],
 ["n14433930401",52.118106,16.129996,{"name":"Żabka","shop":"convenience"}],
 ["n14433933001",52.115674,16.125702,{"name":"Żabka","shop":"convenience","addr:street":"Garbarska","addr:housenumber":"9A"}],
-["n2833298836",52.114322,16.108686,{"name":"Cengiz Baba","amenity":"fast_food","cuisine":"turkish","opening_hours":"Mo-Th 11:00-21:00; Fr,Sa 11:00-22:00; Su 12:00-21:00","phone":"+48683473966","website":"http://www.cengizbaba.pl/"}],
 ["n2861120857",52.11719,16.11562,{"name":"Pico Bello","amenity":"restaurant","cuisine":"fish;burger;grill;friture;coffee_shop;local;pasta;pizza;fish_and_chips;polish;chicken","opening_hours":"Mo-Su 11:00-23:00","phone":"+48 68 347 25 30","website":"http://www.picobello-wolsztyn.eu","addr:street":"Poznańska","addr:housenumber":"33"}],
 ["n5081347321",52.117939,16.110099,{"name":"Pirat Pizza","amenity":"restaurant","cuisine":"chicken;burger;kebab;pizza","opening_hours":"Mo-Su 12:00-23:00","phone":"+48 68 347 22 55","website":"https://www.piratpizza.pl/","addr:street":"Poznańska","addr:housenumber":"1"}],
 ["n5874440411",52.117419,16.110657,{"name":"Locomotiva","amenity":"restaurant","addr:street":"5 Stycznia","addr:housenumber":"33"}],

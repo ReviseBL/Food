@@ -5,7 +5,7 @@
 ["n10226106926",53.158402,16.756419,{"name":"Śnieżynka","amenity":"cafe"}],
 ["n10964256436",53.151122,16.770579,{"name":"Drink Hala","shop":"alcohol"}],
 ["n10964256438",53.151164,16.769806,{"name":"Subway","brand":"Subway","amenity":"fast_food","cuisine":"sandwich"}],
-["n10964256462",53.152454,16.755568,{"name":"Fast kebab & Grill","amenity":"fast_food","cuisine":"kebab","opening_hours":"Su-Th 10:00-24:00; Fr-Sa 10:00-2:00","phone":"+48577477355"}],
+["n10964256462",53.152454,16.755568,{"name":"Fast kebab & Grill","amenity":"fast_food","cuisine":"kebab","opening_hours":"Su-Th 10:00-24:00; Fr-Sa 10:00-02:00","phone":"+48577477355"}],
 ["n10966401438",53.151115,16.750212,{"name":"Karmnik","amenity":"cafe"}],
 ["n10966401439",53.15095,16.750464,{"name":"Multus","shop":"alcohol"}],
 ["n12077513417",53.165205,16.785433,{"name":"Resturacja Stolarnia","amenity":"restaurant","cuisine":"regional","phone":"+48 882 138 555","website":"https://www.facebook.com/stolarniapila","addr:street":"Wojciecha Kossaka","addr:housenumber":"195","outdoor_seating":"yes"}],

@@ -6,7 +6,7 @@
 ["a166186778",50.080188,20.026024,{"name":"Happy","shop":"alcohol","opening_hours":"Mo-Su 06:00-24:00"}],
 ["a166187118",50.082241,20.024648,{"name":"Kurczak z Grilla","amenity":"fast_food","addr:housenumber":"3","addr:place":"Osiedle Przy Arce"}],
 ["a166231530",50.073553,20.029089,{"name":"Rato kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Su 12:00-21:00; Mo-Fr 10:00-21:00; Sa 11:00-21:00","diet:vegan":"yes","diet:vegetarian":"yes","outdoor_seating":"no"}],
-["a1741153246",50.08415,20.020415,{"name":"Zohaib","amenity":"fast_food","cuisine":"kebab","outdoor_seating":"yes"}],
+["a1741153246",50.084155,20.020412,{"name":"Zohaib","amenity":"fast_food","cuisine":"kebab","outdoor_seating":"yes"}],
 ["a2052348920",50.080663,20.026516,{"name":"Kebab u Pajdy","amenity":"fast_food","opening_hours":"Mo-Sa 12:00-22:00; Su 14:00-21:00","diet:vegetarian":"yes","outdoor_seating":"yes"}],
 ["a2178808896",50.064702,20.001774,{"name":"Asia Mama","amenity":"fast_food","cuisine":"asian;chinese","addr:street":"Aleja Pokoju","addr:housenumber":"67","diet:vegan":"yes","diet:vegetarian":"yes","outdoor_seating":"sidewalk"}],
 ["a2178808904",50.064559,20.001337,{"name":"Wagożercy","amenity":"restaurant","addr:street":"Aleja Pokoju","addr:housenumber":"67"}],
@@ -254,5 +254,5 @@
 ["w83093389",50.080188,20.026024,{"name":"Happy","shop":"alcohol","opening_hours":"Mo-Su 06:00-24:00"}],
 ["w83093559",50.082241,20.024648,{"name":"Kurczak z Grilla","amenity":"fast_food","addr:housenumber":"3","addr:place":"Osiedle Przy Arce"}],
 ["w83115765",50.073553,20.029089,{"name":"Rato kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Su 12:00-21:00; Mo-Fr 10:00-21:00; Sa 11:00-21:00","diet:vegan":"yes","diet:vegetarian":"yes","outdoor_seating":"no"}],
-["w870576623",50.08415,20.020415,{"name":"Zohaib","amenity":"fast_food","cuisine":"kebab","outdoor_seating":"yes"}]
+["w870576623",50.084155,20.020412,{"name":"Zohaib","amenity":"fast_food","cuisine":"kebab","outdoor_seating":"yes"}]
 ]

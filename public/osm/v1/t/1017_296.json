@@ -8,6 +8,7 @@
 ["n12109304929",50.895013,14.808547,{"name":"Mama Mia","amenity":"fast_food","cuisine":"pizza","opening_hours":"Mo-Su 15:30-20:30","addr:street":"Reichenberger Straße","addr:housenumber":"16","outdoor_seating":"no"}],
 ["n1315637297",50.858481,14.838641,{"name":"Lidový dům","amenity":"restaurant","opening_hours":"Mo-Su 11:00-22:00"}],
 ["n13532788116",50.870642,14.828827,{"name":"Teo's Bistro","amenity":"cafe","outdoor_seating":"yes"}],
+["n14487335927",50.894188,14.809961,{"name":"Pizzeria Napoli","operator":"Mehmood Feisal","amenity":"fast_food","cuisine":"pizza;pasta;salad;kebab;burger","website":"https://www.pizzanapoli-zittau-zittau.de/","addr:street":"Franz-Könitzer-Straße","addr:housenumber":"27","outdoor_seating":"no"}],
 ["n1663756014",50.892576,14.810786,{"name":"Jiyan KEBAB HAUS","amenity":"fast_food","cuisine":"kebab;pizza","opening_hours":"Mo-Th,Su 11:00-22:30, Fr,Sa 12:00-23:00","phone":"+49 3583 681205","addr:street":"Friedensstraße","addr:housenumber":"7","outdoor_seating":"no"}],
 ["n2508376650",50.860588,14.828169,{"name":"Bar Panorama","amenity":"fast_food","outdoor_seating":"yes"}],
 ["n2508376652",50.862013,14.825752,{"name":"U Sumce","amenity":"fast_food"}],

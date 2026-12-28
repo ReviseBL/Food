@@ -27,7 +27,7 @@
 ["n2830407111",53.167061,22.052871,{"name":"Perła","amenity":"restaurant"}],
 ["n2839222124",53.177495,22.071571,{"name":"Telepizza","amenity":"fast_food","cuisine":"pizza","phone":"+48862167070","website":"http://www.telepizza.pl/miasto/łomża.html"}],
 ["n2839258197",53.175233,22.063755,{"name":"Kormoran","amenity":"bar"}],
-["n2861445112",53.16333,22.058566,{"name":"Diavolo Pizzeria","operator":"Diavolo-perfetto","amenity":"restaurant","cuisine":"american;pizza","phone":"+48797863861","website":"http://www.diavolo-perfetto.pl","addr:street":"Aleja Legionów","addr:housenumber":"94A","diet:vegetarian":"yes"}],
+["n2861445112",53.16333,22.058566,{"name":"Diavolo Pizzeria","operator":"Diavolo-perfetto","amenity":"restaurant","cuisine":"american;pizza","phone":"+48797863861","addr:street":"Aleja Legionów","addr:housenumber":"94A","diet:vegetarian":"yes"}],
 ["n2870150632",53.18692,22.070766,{"name":"Aroma","amenity":"restaurant"}],
 ["n2881433132",53.176139,22.092644,{"name":"Grzybek","amenity":"pub"}],
 ["n2887449247",53.181838,22.082113,{"name":"Kuchnia Polska na Skarpie","amenity":"restaurant"}],

@@ -43,7 +43,7 @@
 ["n4270526619",50.294715,21.438527,{"name":"Japońskie Sushi","amenity":"restaurant","cuisine":"japanese"}],
 ["n4321657681",50.298303,21.423106,{"name":"Da Grasso","brand":"Da Grasso","amenity":"restaurant","cuisine":"pizza","outdoor_seating":"yes"}],
 ["n4323134619",50.286377,21.419044,{"name":"Cairo","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 10:00-22:00; Su 16:00-22:00","addr:street":"Rynek","addr:housenumber":"18"}],
-["n4639478299",50.293414,21.431783,{"name":"Fanaberia","amenity":"nightclub"}],
+["n4639478299",50.293414,21.431783,{"name":"Restauracja Kraftowa","amenity":"restaurant","opening_hours":"Tu-Th,Su 13:00-22:00; Fr,Sa 13:00-24:00","website":"https://www.restauracjakraftowa.pl"}],
 ["n4659158653",50.28645,21.4217,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
 ["n4659207211",50.286828,21.422189,{"name":"Pod 13","amenity":"nightclub"}],
 ["n4659238432",50.287109,21.423441,{"name":"Papillon","amenity":"nightclub"}],

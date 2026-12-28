@@ -1,5 +1,6 @@
 [
 ["a117337022",53.450568,14.505644,{"name":"Chilli Kebab Grill","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Tu 10:00-24:00; Fr-Su 10:00-03:00; Sa 12:00-24:00","mobile":"+48729674154"}],
+["a118876020",53.459217,14.530253,{"name":"Bistro Najedzeni","amenity":"fast_food"}],
 ["a118876254",53.456506,14.535863,{"name":"Verona","amenity":"restaurant","addr:street":"Zakole","addr:housenumber":"3a"}],
 ["a118876860",53.452337,14.538458,{"name":"Kubuś","amenity":"restaurant","website":"http://www.kubus.szczecin.pl/","addr:street":"Fryderyka Chopina","addr:housenumber":"53"}],
 ["a2275637556",53.461766,14.510339,{"name":"ORRO","amenity":"restaurant","cuisine":"mediterranean","phone":"+48 796 990 599","addr:street":"Arkońska","addr:housenumber":"28","outdoor_seating":"yes"}],
@@ -41,6 +42,7 @@
 ["w1363566711",53.451121,14.500904,{"name":"Kebab Smak","amenity":"fast_food","cuisine":"kebab"}],
 ["w349889217",53.461485,14.502655,{"name":"Szyszka Bistro & Cafe","amenity":"restaurant","addr:street":"Arkońska","addr:housenumber":"30b"}],
 ["w58668511",53.450568,14.505644,{"name":"Chilli Kebab Grill","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Tu 10:00-24:00; Fr-Su 10:00-03:00; Sa 12:00-24:00","mobile":"+48729674154"}],
+["w59438010",53.459217,14.530253,{"name":"Bistro Najedzeni","amenity":"fast_food"}],
 ["w59438127",53.456506,14.535863,{"name":"Verona","amenity":"restaurant","addr:street":"Zakole","addr:housenumber":"3a"}],
 ["w59438430",53.452337,14.538458,{"name":"Kubuś","amenity":"restaurant","website":"http://www.kubus.szczecin.pl/","addr:street":"Fryderyka Chopina","addr:housenumber":"53"}]
 ]

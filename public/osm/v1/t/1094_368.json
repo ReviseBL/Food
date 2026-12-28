@@ -24,7 +24,7 @@
 ["n13946141850",54.718565,18.413722,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
 ["n14020022465",54.722383,18.415518,{"name":"Browar Puck","amenity":"bar","outdoor_seating":"yes"}],
 ["n14098656194",54.722409,18.418693,{"name":"Restaurant Marina","amenity":"restaurant","addr:street":"Aleja Lipowa","addr:housenumber":"1"}],
-["n14421804301",54.713023,18.413643,{"name":"Pizzeria NAP New Authentic Pizza Puck","amenity":"restaurant","cuisine":"pizza;italian","opening_hours":"Sun-Thu 12:00 - 22:00 Fri - Sat 12:00 - 23:00","phone":"+48 666 112 130","website":"https://www.nappizza.pl","addr:street":"Pomorska","addr:housenumber":"12","diet:vegetarian":"yes","outdoor_seating":"yes"}],
+["n14421804301",54.713023,18.413643,{"name":"Pizzeria NAP New Authentic Pizza Puck","amenity":"restaurant","cuisine":"pizza;italian","opening_hours":"Su-Th 12:00 - 22:00, Fr - Sa 12:00 - 23:00","phone":"+48 666 112 130","website":"https://www.nappizza.pl","addr:street":"Pomorska","addr:housenumber":"12","diet:vegetarian":"yes","outdoor_seating":"yes"}],
 ["n2520198998",54.722365,18.418717,{"name":"Café Marina","amenity":"cafe","cuisine":"breakfast;cake;coffee_shop;ice_cream","opening_hours":"Mo-Th 09:00-20:00; Fr-Sa 09:00-20:30","addr:street":"Aleja Lipowa","addr:housenumber":"1","outdoor_seating":"yes"}],
 ["n305066331",54.722082,18.415391,{"name":"Bistro Gacek","amenity":"restaurant","addr:street":"Aleja Kościuszki","addr:housenumber":"5"}],
 ["n3669659956",54.715334,18.428709,{"name":"Rosgard","amenity":"restaurant","phone":"+48 58 500 89 46"}],

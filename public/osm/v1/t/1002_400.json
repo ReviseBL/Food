@@ -6,7 +6,7 @@
 ["n1890197189",50.101608,20.012118,{"name":"Grześ","shop":"alcohol","opening_hours":"24/7","addr:housenumber":"76","addr:place":"Osiedle Bohaterów Września"}],
 ["n3718830988",50.101647,20.012112,{"name":"Omega","amenity":"bar","opening_hours":"Mo-Su 12:00-22:00"}],
 ["n3745434285",50.104122,20.011776,{"name":"Bufet Pod Urzędem","amenity":"restaurant","opening_hours":"Mo-Fr 08:00-15:00"}],
-["n5814596244",50.102391,20.016212,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00","website":"https://zabka.pl/","addr:housenumber":"56b","addr:place":"Osiedle Piastów"}],
+["n5814596244",50.102388,20.01625,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00","website":"https://zabka.pl/","addr:housenumber":"56b","addr:place":"Osiedle Piastów"}],
 ["n6773089045",50.10447,20.014093,{"name":"Nuova","amenity":"restaurant","cuisine":"italian;pizza","opening_hours":"Mo-Su 11:00-22:00","phone":"+48 500 844 811","website":"https://trattoria-nuova.pl/","diet:vegan":"no","diet:vegetarian":"yes"}],
 ["n8707517439",50.104903,20.008676,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"PH,Mo-Su 06:00-23:00"}],
 ["w335722052",50.118038,20.031283,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 10:00-23:00","addr:street":"Młyńska","addr:housenumber":"16"}],

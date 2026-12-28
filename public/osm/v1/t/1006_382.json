@@ -26,6 +26,7 @@
 ["n11516541811",50.321486,19.126932,{"name":"Restauracja Tre Amici","amenity":"restaurant","addr:street":"Sportowa","addr:housenumber":"4"}],
 ["n11982720434",50.305455,19.117716,{"name":"Armenia Grill","amenity":"restaurant","cuisine":"georgian","opening_hours":"11:00-21:00","phone":"+48 884 884 084","website":"https://www.armeniagrill.com/","addr:street":"Stefana Żeromskiego","addr:housenumber":"11"}],
 ["n12385259209",50.323782,19.148398,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n14518355842",50.309524,19.103869,{"name":"Marrona","amenity":"restaurant","cuisine":"italian","opening_hours":"Mo-Sa 13:00-21:00; Fr 13:00-22:00","phone":"+48 579 496 804","website":"https://marrona.pl/"}],
 ["n1581517852",50.317703,19.106161,{"name":"Cafe Chopin","amenity":"cafe","cuisine":"coffee_shop","addr:street":"Będzińska","addr:housenumber":"80"}],
 ["n1821604665",50.319322,19.104974,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/slaskie/czeladz/czeladz-ul-bedzinska-80-2","addr:street":"Będzińska","addr:housenumber":"80"}],
 ["n1821604667",50.320183,19.105093,{"name":"Jadłostrada","amenity":"restaurant","cuisine":"international","addr:street":"Będzińska","addr:housenumber":"80"}],

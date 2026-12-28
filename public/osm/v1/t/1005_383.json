@@ -1,5 +1,5 @@
 [
-["a1358565474",50.255496,19.187054,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 00:00-01:00,06:00-24:00","phone":"+48 532 756 576","addr:street":"Logistyczna","addr:housenumber":"2a","outdoor_seating":"yes"}],
+["a1358565474",50.255495,19.187055,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 00:00-01:00,06:00-24:00","phone":"+48 532 756 576","addr:street":"Logistyczna","addr:housenumber":"2a","outdoor_seating":"yes"}],
 ["a1558764158",50.288872,19.191858,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/sklep/ID05316,sosnowiec-lomzynska-12","addr:street":"Łomżyńska","addr:housenumber":"12"}],
 ["a1800518334",50.286031,19.172749,{"name":"Bucket's Story","amenity":"fast_food","cuisine":"american","phone":"+48 500 204 154","website":"https://buckets-story.pl/","addr:street":"Generała Mariusza Zaruskiego","addr:housenumber":"3B"}],
 ["a2307720520",50.269209,19.177405,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-22:00","website":"https://www.zabka.pl/znajdz-sklep/ID0A339-sosnowiec-ul-jednosci-4a/","addr:street":"Jedności","addr:housenumber":"4A"}],
@@ -11,6 +11,7 @@
 ["n11539301903",50.293997,19.194378,{"name":"Idziemy w Góry","amenity":"restaurant","phone":"+48 505012069","website":"https://www.iwgory.pl/"}],
 ["n13458888744",50.282888,19.175802,{"name":"Kebab u Pajdy","amenity":"fast_food","cuisine":"kebab","opening_hours":"11:00-21:00","addr:street":"11 Listopada","addr:housenumber":"122"}],
 ["n13458888745",50.275722,19.194322,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"06:00-23:00","addr:street":"Majora Henryka Hubala-Dobrzańskiego","addr:housenumber":"120"}],
+["n14512623300",50.270535,19.15895,{"name":"Restauracja Wiktoria","amenity":"restaurant","phone":"+48 32 266 28 32","mobile":"+48 502 687 545","addr:street":"Generała Władysława Andersa","addr:housenumber":"47"}],
 ["n1770241277",50.291585,19.166994,{"name":"PALMA CHILL OUT","amenity":"pub","phone":"+48 517 517 239","outdoor_seating":"yes"}],
 ["n1799496019",50.290585,19.153417,{"name":"Ha Long","amenity":"restaurant","cuisine":"chinese","opening_hours":"Mo-Sa 09:00-21:00; Su 10:00-20:00"}],
 ["n1799496040",50.290524,19.153528,{"name":"Lunch Station","amenity":"restaurant","opening_hours":"Mo-Sa 09:00-21:00; Su 10:00-20:00"}],
@@ -33,7 +34,7 @@
 ["w1467382841",50.264714,19.181602,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Romualda Traugutta","addr:housenumber":"42"}],
 ["w301620664",50.2928,19.158807,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Józefa Wybickiego","addr:housenumber":"21a"}],
 ["w490677447",50.27995,19.155017,{"name":"Pizzeria Perfetto","amenity":"fast_food","cuisine":"pizza","addr:street":"Kukułek","addr:housenumber":"20"}],
-["w679282737",50.255496,19.187054,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 00:00-01:00,06:00-24:00","phone":"+48 532 756 576","addr:street":"Logistyczna","addr:housenumber":"2a","outdoor_seating":"yes"}],
+["w679282737",50.255495,19.187055,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 00:00-01:00,06:00-24:00","phone":"+48 532 756 576","addr:street":"Logistyczna","addr:housenumber":"2a","outdoor_seating":"yes"}],
 ["w779382079",50.288872,19.191858,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/sklep/ID05316,sosnowiec-lomzynska-12","addr:street":"Łomżyńska","addr:housenumber":"12"}],
 ["w900259167",50.286031,19.172749,{"name":"Bucket's Story","amenity":"fast_food","cuisine":"american","phone":"+48 500 204 154","website":"https://buckets-story.pl/","addr:street":"Generała Mariusza Zaruskiego","addr:housenumber":"3B"}]
 ]

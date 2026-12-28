@@ -15,7 +15,7 @@
 ["n9900730484",50.246232,21.780415,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 11:00-20:00"}],
 ["n9902066014",50.248717,21.780752,{"name":"Al.Capone","shop":"alcohol","opening_hours":"Mo-Sa 07:00-24:00; Su 08:00-23:00","phone":"+48 517 864 835"}],
 ["n9910024606",50.244657,21.775141,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
-["n9910024609",50.244587,21.774858,{"name":"Nawabs Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["n9910024609",50.244587,21.774858,{"name":"Hamdan Kebab","amenity":"fast_food","cuisine":"kebab"}],
 ["n9910051218",50.244451,21.774289,{"name":"Kebab Heaven","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Th 09:00-22:00; Fr-Sa 09:00-00:00; Su 12:00-22:00","phone":"+48 537 170 190","website":"https://heavenkebab.pl/"}],
 ["n9910051230",50.243855,21.774214,{"name":"Da Grasso","brand":"Da Grasso","amenity":"restaurant","cuisine":"pizza","diet:vegetarian":"yes"}],
 ["n9910051237",50.243541,21.774367,{"name":"Lawasz Kraftowy","amenity":"fast_food","cuisine":"kebab"}],

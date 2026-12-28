@@ -25,6 +25,7 @@
 ["n13343128365",50.300041,18.681602,{"name":"Kuchnia Smaku","amenity":"fast_food","website":"https://forumgliwice.pl/sklepy/kuchnia-smaku/"}],
 ["n13343163571",50.303632,18.692378,{"name":"Kalimera","amenity":"restaurant","cuisine":"greek","opening_hours":"Mo-Fr 14:00-22:00; Sa, Su 12:00-22:00","website":"https://restauracja-grecka.pl/"}],
 ["n13396151296",50.305175,18.686726,{"name":"Blue Dog","amenity":"cafe","cuisine":"coffee_shop;sandwich;breakfast;pastry","opening_hours":"Mo-Fr 10:00-18:00; Sa 10:00-20:00; Su 10:00-19:00","phone":"+48 796 144 560","website":"https://bluedogcafe.eu/","addr:street":"Ignacego Sikory","addr:housenumber":"3"}],
+["n14506281659",50.300732,18.676192,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"none","addr:street":"Bohaterów Getta Warszawskiego","addr:housenumber":"12"}],
 ["n1679799179",50.320988,18.687665,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00"}],
 ["n1892310331",50.300055,18.672658,{"name":"Klub 80","amenity":"nightclub"}],
 ["n1895032558",50.300001,18.674234,{"name":"Chateau Pierre","shop":"wine","opening_hours":"Mo-Fr 14:00-19:00","website":"http://www.chateaupierre.com/"}],

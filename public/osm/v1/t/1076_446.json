@@ -30,6 +30,7 @@
 ["n2430772036",53.819944,22.347715,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Wojska Polskiego","addr:housenumber":"37"}],
 ["n2430772037",53.821808,22.345156,{"name":"Żądło","amenity":"pub","phone":"+48876210093"}],
 ["n2477121116",53.83179,22.340588,{"name":"Imperium Sp. J","shop":"alcohol","opening_hours":"Mo-Sa 09:00-22:00","addr:street":"Krzysztofa Kamila Baczyńskiego","addr:housenumber":"2"}],
+["n2489244452",53.828897,22.340404,{"name":"Żabka","shop":"convenience"}],
 ["n2532265726",53.822165,22.344956,{"name":"Sieciówka","amenity":"restaurant"}],
 ["n2532265744",53.821717,22.3452,{"name":"Ministerstwo Śledzia i Wódki","amenity":"pub"}],
 ["n2532720850",53.821826,22.345312,{"name":"American Chicken","amenity":"fast_food","phone":"+48876102030","website":"http://www.americanchicken.com.pl/"}],

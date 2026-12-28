@@ -19,6 +19,8 @@
 ["n11966508880",50.352236,18.876347,{"name":"Desperado","amenity":"restaurant"}],
 ["n13050292916",50.387275,18.89942,{"name":"Kebila","amenity":"fast_food","cuisine":"burger;kebab","opening_hours":"Mo-Su 12:00-22:00","website":"https://www.kebila.pl","addr:street":"Nieznanego Żołnierza","addr:housenumber":"2B"}],
 ["n13391377043",50.389683,18.881901,{"name":"Ósma Bila","amenity":"fast_food","cuisine":"burger","phone":"+48 881663893","website":"https://www.osmabilabytom.pl/","addr:street":"Generała Władysława Sikorskiego","addr:housenumber":"17"}],
+["n14461285463",50.396336,18.894898,{"name":"Kebila","amenity":"fast_food","cuisine":"kebab"}],
+["n14520986301",50.395755,18.87866,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Stanisława Wojciechowskiego","addr:housenumber":"2a"}],
 ["n1706248920",50.367283,18.850715,{"name":"Pizzeria Mefisto","amenity":"restaurant","cuisine":"pizza"}],
 ["n1793133181",50.351849,18.897923,{"name":"Fenix","amenity":"restaurant","cuisine":"pizza","addr:street":"Łużycka","addr:housenumber":"12"}],
 ["n2035400794",50.395889,18.86701,{"name":"Żabka","shop":"convenience","addr:street":"Tysiąclecia","addr:housenumber":"10e"}],

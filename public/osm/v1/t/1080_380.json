@@ -37,7 +37,7 @@
 ["n4425083689",54.035656,19.025071,{"name":"Baszta","amenity":"pub","addr:street":"Aleja Rodła"}],
 ["n4425083889",54.035903,19.032525,{"name":"Castello Pizzeria","amenity":"restaurant","cuisine":"pizza"}],
 ["n4916802350",54.03894,19.021722,{"name":"Edmar","amenity":"restaurant","opening_hours":"Mo-Su 13:00-21:00","addr:street":"Wałowa","addr:housenumber":"19","outdoor_seating":"yes"}],
-["n4916995891",54.036897,19.039262,{"name":"Bar Bis","amenity":"restaurant","opening_hours":"Mo-Fr 9:00-18:00; Sa 10:00-17:00; Su 12:00-17:00","addr:street":"Dworcowa","addr:housenumber":"24"}],
+["n4916995891",54.036897,19.039262,{"name":"Bar Bis","amenity":"restaurant","opening_hours":"Mo-Fr 09:00-18:00; Sa 10:00-17:00; Su 12:00-17:00","addr:street":"Dworcowa","addr:housenumber":"24"}],
 ["n4917213755",54.035445,19.032391,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID04712-malbork-mickiewicza-82-lok-2/","addr:street":"Adama Mickiewicza","addr:housenumber":"82"}],
 ["n4917213756",54.036299,19.034465,{"name":"City Club & Bowling","amenity":"nightclub","opening_hours":"We-Tu 18:00-22:00, Fr 18:00-02:00, Sa 18:00-04:00","phone":"+48 55 270 20 40","addr:street":"Tadeusza Kościuszki","addr:housenumber":"14"}],
 ["n4917213757",54.035046,19.023861,{"name":"Klub Dołek","amenity":"nightclub","opening_hours":"Fr 21:00-03:00, Sa 21:00-04:00, Su 17:00-21:00","addr:street":"Plac Słowiański","addr:housenumber":"5"}],

@@ -1,5 +1,4 @@
 [
-["a1055700554",54.352246,18.49867,{"name":"Ogień i Kura","amenity":"fast_food","cuisine":"fried_chicken","opening_hours":"Mo-Th 13:00-19:00; Fr-Su 13:00-20:00","phone":"+48 534 536 033","addr:street":"Kartuska","addr:housenumber":"482","outdoor_seating":"no"}],
 ["a221152064",54.351796,18.499141,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-24:00","phone":"+48 504 803 996","website":"https://mcdonalds.pl/restauracje/pomorskie/gdansk/gdansk-ul-kartuska","addr:street":"Kartuska","addr:housenumber":"480","outdoor_seating":"yes"}],
 ["n10832883434",54.356918,18.491336,{"name":"Żabka","brand":"Żabka","operator":"żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0C043-gdansk-ul-nowatorow-3-lok-19/"}],
 ["n12127595021",54.357299,18.491463,{"name":"Qui","amenity":"restaurant","cuisine":"italian"}],
@@ -27,6 +26,5 @@
 ["n9882459317",54.366665,18.489008,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0B329-gdansk-ul-nowatorow-23/"}],
 ["n9942589233",54.382785,18.462823,{"name":"1minute","amenity":"bar"}],
 ["n9942589234",54.38274,18.46301,{"name":"Smaczne go!","amenity":"restaurant"}],
-["w110576032",54.351796,18.499141,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-24:00","phone":"+48 504 803 996","website":"https://mcdonalds.pl/restauracje/pomorskie/gdansk/gdansk-ul-kartuska","addr:street":"Kartuska","addr:housenumber":"480","outdoor_seating":"yes"}],
-["w527850277",54.352246,18.49867,{"name":"Ogień i Kura","amenity":"fast_food","cuisine":"fried_chicken","opening_hours":"Mo-Th 13:00-19:00; Fr-Su 13:00-20:00","phone":"+48 534 536 033","addr:street":"Kartuska","addr:housenumber":"482","outdoor_seating":"no"}]
+["w110576032",54.351796,18.499141,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-24:00","phone":"+48 504 803 996","website":"https://mcdonalds.pl/restauracje/pomorskie/gdansk/gdansk-ul-kartuska","addr:street":"Kartuska","addr:housenumber":"480","outdoor_seating":"yes"}]
 ]

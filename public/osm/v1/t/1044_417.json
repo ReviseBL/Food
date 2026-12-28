@@ -86,7 +86,7 @@
 ["n8512091633",52.200519,20.872672,{"name":"Sushi Ursus","amenity":"restaurant","cuisine":"sushi","opening_hours":"Mo-Sa 11:00-22:00; Su 11:00-20:00","phone":"+48733483828","website":"https://www.sushiursus.pl/"}],
 ["n8600198453",52.204004,20.878336,{"name":"The Pizza","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th 11:00-23:00; Fr,Sa 11:00-24:00; Su 11:00-22:00; PH off","phone":"+48 577 037 927","website":"https://www.thepizza.pl/"}],
 ["n8646263208",52.204102,20.880167,{"name":"Indian Taste Food & Wine Ursus","amenity":"restaurant","cuisine":"indian"}],
-["n8708708674",52.203869,20.878332,{"name":"Kuma No Tèburu","amenity":"restaurant","cuisine":"sushi"}],
+["n8824160720",52.204035,20.879967,{"name":"Daiki Sushi & Wok","amenity":"restaurant","cuisine":"asian"}],
 ["n9004247466",52.231997,20.896098,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su,PH 09:00-21:00","website":"https://www.zabka.pl/znajdz-sklep/ID06932-warszawa-ul-batalionow-chlopskich-74/","addr:street":"Batalionów Chłopskich","addr:housenumber":"74"}],
 ["n9004445817",52.235594,20.89623,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su,PH 11:00-20:00","addr:street":"Lazurowa","addr:housenumber":"89"}],
 ["n9004445818",52.235308,20.896241,{"name":"Pizzeria 105","brand":"Pizzeria 105","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th 12:00-22:00; Fr-Sa 12:00-23:00; Su 12:00-22:00; PH off","phone":"+48 572 645 105","website":"https://105.pl/warszawa-bemowo/","addr:street":"Lazurowa","addr:housenumber":"89"}],

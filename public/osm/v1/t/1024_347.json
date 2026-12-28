@@ -25,7 +25,7 @@
 ["n1877739887",51.209352,17.379213,{"name":"Amaretto","amenity":"cafe","cuisine":"ice_cream","opening_hours":"09:00-21:00"}],
 ["n2056899268",51.210019,17.393112,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
 ["n2056899337",51.207428,17.377433,{"name":"Gramoffon bar","amenity":"pub","cuisine":"burger;hot_dog;sandwich","opening_hours":"Su-Mo 18:00-24:00; Tu-Th 17:00-24:30; Fr 17:30+; Sa 17:00+","website":"https://www.facebook.com/profile.php?id=61558384690704","addr:street":"Młynarska","addr:housenumber":"7b","outdoor_seating":"yes","sport":"billiards;darts;table_soccer"}],
-["n2056899358",51.209104,17.389521,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/","addr:street":"Lwowska","addr:housenumber":"31"}],
+["n2056899358",51.209131,17.389452,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/","addr:street":"Lwowska","addr:housenumber":"31"}],
 ["n2056899360",51.209975,17.392564,{"name":"Sputnik Cafe","amenity":"cafe"}],
 ["n2064526187",51.213254,17.382496,{"name":"Piwnica","amenity":"pub"}],
 ["n2475418601",51.207128,17.388376,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00"}],

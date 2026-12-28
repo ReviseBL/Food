@@ -1,6 +1,6 @@
 [
 ["a2015385380",51.810246,15.704746,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/lubuskie/nowa-sol/nowa-sol-przemyslowa-38"}],
-["a2946892910",51.811955,15.710001,{"name":"KFC","brand":"KFC","operator":"KFC","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 08:00-22:00","addr:street":"Marszałka Józefa Piłsudskiego","addr:housenumber":"46A"}],
+["a2946892910",51.811955,15.710004,{"name":"KFC","brand":"KFC","operator":"KFC","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 08:00-22:00","addr:street":"Marszałka Józefa Piłsudskiego","addr:housenumber":"46A"}],
 ["a714809100",51.800936,15.71565,{"name":"Pierino","amenity":"restaurant","cuisine":"italian","website":"http://www.pierino.com.pl","addr:street":"Muzealna","addr:housenumber":"12"}],
 ["a715954886",51.80913,15.721593,{"name":"13-tka","shop":"alcohol","addr:street":"Stanisława Wyspiańskiego","addr:housenumber":"33"}],
 ["a716456146",51.802482,15.721088,{"name":"Kurcze Pieczone przy porcie","amenity":"fast_food","phone":"+48 784 521 787"}],
@@ -48,7 +48,7 @@
 ["n7734048858",51.802415,15.725,{"name":"Pod Kotwicą","amenity":"restaurant","addr:street":"Aleja Wolności","addr:housenumber":"15"}],
 ["n7734544032",51.804427,15.703027,{"name":"Local Slow Food/Fast","amenity":"restaurant"}],
 ["w1007692690",51.810246,15.704746,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/lubuskie/nowa-sol/nowa-sol-przemyslowa-38"}],
-["w1473446455",51.811955,15.710001,{"name":"KFC","brand":"KFC","operator":"KFC","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 08:00-22:00","addr:street":"Marszałka Józefa Piłsudskiego","addr:housenumber":"46A"}],
+["w1473446455",51.811955,15.710004,{"name":"KFC","brand":"KFC","operator":"KFC","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 08:00-22:00","addr:street":"Marszałka Józefa Piłsudskiego","addr:housenumber":"46A"}],
 ["w357404550",51.800936,15.71565,{"name":"Pierino","amenity":"restaurant","cuisine":"italian","website":"http://www.pierino.com.pl","addr:street":"Muzealna","addr:housenumber":"12"}],
 ["w357977443",51.80913,15.721593,{"name":"13-tka","shop":"alcohol","addr:street":"Stanisława Wyspiańskiego","addr:housenumber":"33"}],
 ["w358228073",51.802482,15.721088,{"name":"Kurcze Pieczone przy porcie","amenity":"fast_food","phone":"+48 784 521 787"}],

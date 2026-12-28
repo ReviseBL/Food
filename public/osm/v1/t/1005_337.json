@@ -8,6 +8,7 @@
 ["n12817705357",50.286109,16.881602,{"name":"Lew Jaskiniowy","amenity":"restaurant"}],
 ["n13387253346",50.299599,16.873434,{"name":"Restauracja Orańska","amenity":"restaurant","opening_hours":"Mo-Su 13:00-20:30","phone":"+48 502 384 240","website":"https://www.hotelstronie.pl/restauracja-oranska-menu","diet:vegetarian":"yes","outdoor_seating":"yes"}],
 ["n14170761656",50.293574,16.87344,{"name":"U Prezesowej","amenity":"restaurant","cuisine":"pizza","addr:street":"Tadeusza Kościuszki","addr:housenumber":"47","outdoor_seating":"yes"}],
+["n14473884014",50.284749,16.855257,{"name":"Pizza Fica","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th 15:00-20:00; Fr 14:00-20:00; Sa 14:00-21:00; Su 14:30-20:00","phone":"+48 507 674 150","website":"https://pizzafica.pl/"}],
 ["n3355487545",50.299164,16.872863,{"name":"Jaskinia","amenity":"restaurant","cuisine":"international","phone":"+48 74 814 12 85","website":"www.restauracja.jaskinia.pl","addr:street":"Tadeusza Kościuszki","addr:housenumber":"26/12"}],
 ["n3477382624",50.296851,16.873448,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","addr:street":"Tadeusza Kościuszki","addr:housenumber":"33B"}],
 ["n3539976391",50.293113,16.872636,{"name":"Sklep Monopolowy","shop":"alcohol","opening_hours":"Mo-Sa 09:00-22:00; Su 11:00-22:00"}],

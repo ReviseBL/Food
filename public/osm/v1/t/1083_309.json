@@ -1,5 +1,4 @@
 [
-["a493276482",54.162395,15.492788,{"name":"Willa Opal","amenity":"restaurant"}],
 ["n11175530970",54.162786,15.494361,{"name":"Nadmorska Bistro","amenity":"restaurant"}],
 ["n11201751064",54.16503,15.484061,{"name":"Róża Wiatrów","amenity":"restaurant","opening_hours":"Mo-Th 12:00-19:00, Fr-Su12:00-20:00","phone":"+48 669039950","website":"https://rozawiatrowgrzybowo.pl/","diet:vegetarian":"yes","outdoor_seating":"yes"}],
 ["n11259791818",54.160767,15.492699,{"name":"Smaczna Flądra","amenity":"fast_food"}],
@@ -22,6 +21,5 @@
 ["n7802077384",54.163152,15.498411,{"name":"Stacja Schabowy","amenity":"restaurant","cuisine":"regional"}],
 ["n7802087385",54.162921,15.496283,{"name":"Smażalnia ryb Tu i Teraz","amenity":"restaurant","cuisine":"regional","outdoor_seating":"yes"}],
 ["n7810861831",54.162912,15.493286,{"name":"Bastylia","amenity":"restaurant","opening_hours":"12:00-20:00,11:00-23:00"}],
-["n9816546720",54.165242,15.484009,{"name":"PrawdziweKafe","amenity":"cafe","opening_hours":"Mo-Su 10:00-20:00","addr:street":"Bałtycka","addr:housenumber":"26","outdoor_seating":"yes"}],
-["w246638241",54.162395,15.492788,{"name":"Willa Opal","amenity":"restaurant"}]
+["n9816546720",54.165242,15.484009,{"name":"PrawdziweKafe","amenity":"cafe","opening_hours":"Mo-Su 10:00-20:00","addr:street":"Bałtycka","addr:housenumber":"26","outdoor_seating":"yes"}]
 ]

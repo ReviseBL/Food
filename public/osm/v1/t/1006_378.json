@@ -20,7 +20,7 @@
 ["n11111859428",50.345763,18.920573,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
 ["n11161386126",50.308497,18.94954,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 10:00-22:00","website":"https://www.zabka.pl/","addr:street":"Katowicka","addr:housenumber":"153"}],
 ["n1126998137",50.339167,18.903105,{"name":"Pizzeria Paula","amenity":"restaurant","cuisine":"pizza","opening_hours":"Su-Tu 11:00-23:00; Fr-Sa 11:00-24:00","phone":"+48 32 386 99 99","addr:street":"Zabrzańska","addr:housenumber":"30"}],
-["n11568768793",50.349349,18.922452,{"name":"Saint Karas","amenity":"fast_food","contact:phone":"+48798109725","website":"https://www.kebabsaintkaras.pl/"}],
+["n11568768793",50.349349,18.922452,{"name":"Saint Karas","amenity":"fast_food","contact:phone":"+48798109725"}],
 ["n11576366616",50.346687,18.918427,{"name":"Duży Ben","shop":"alcohol","website":"https://duzyben.pl/","addr:street":"Dworcowa","addr:housenumber":"2"}],
 ["n11813476289",50.306524,18.948798,{"brand":"Lavazza","amenity":"restaurant","opening_hours":"Mo-Su 09:00-22:00","phone":"+48 530 260 786","addr:street":"11 Listopada","addr:housenumber":"2"}],
 ["n11831290151",50.309283,18.934975,{"name":"Pub Angels","amenity":"restaurant","opening_hours":"Mo-Su 10:00-22:00","phone":"+48 501 518 626","addr:street":"Opolska","addr:housenumber":"16A"}],

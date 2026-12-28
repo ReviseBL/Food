@@ -25,7 +25,7 @@
 ["n6813784985",51.377085,20.288158,{"name":"Wilcza - Kawiarenka Ceramiczna","amenity":"cafe","opening_hours":"Tu-Th 12:00-18:00; Fr-Sa 12:00-20:00; Su 13:00-20:00","phone":"+48 787 535 287","website":"https://facebook.com/Wilcza-kawiarenka-ceramiczna-369695073784504","addr:street":"Kołomurna","addr:housenumber":"17"}],
 ["n6816556585",51.380491,20.271057,{"name":"Jadłodajnia Fundacji Ostoja","amenity":"restaurant","opening_hours":"Mo-Fr 12:00-20:00; Sa 13:00-18:00","phone":"+48 502 083 672","website":"https://www.fundacja-ostoja.pl/o-jadlodajni"}],
 ["n6817321785",51.375432,20.276466,{"name":"Zagłoba","shop":"alcohol","opening_hours":"24/7","addr:street":"Piotrkowska","addr:housenumber":"53"}],
-["n6856740553",51.376427,20.274061,{"name":"Burgery Zapiekanki","amenity":"fast_food","cuisine":"burger"}],
+["n6856740553",51.376406,20.274159,{"name":"Burgery Zapiekanki","amenity":"fast_food","cuisine":"burger"}],
 ["n6856740556",51.375427,20.275024,{"name":"Obiady Domowe","amenity":"restaurant","cuisine":"regional","addr:street":"Piotrkowska","addr:housenumber":"59b"}],
 ["n6942359437",51.380834,20.281772,{"name":"Alkoholowy","shop":"alcohol","opening_hours":"Mo-Fr 10:00-22:00; Sa 08:00-22:00; Su 10:00-20:00","addr:street":"Marii Skłodowskiej-Curie","addr:housenumber":"10a/1"}],
 ["n6942360434",51.379816,20.276655,{"name":"Jadłodajnia Smakosz","amenity":"restaurant","addr:street":"Westerplatte","addr:housenumber":"1d"}],

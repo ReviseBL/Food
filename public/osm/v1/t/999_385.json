@@ -1,3 +1,5 @@
 [
-["n11818428570",49.951404,19.264173,{"name":"a la Kawiarnia","amenity":"cafe","cuisine":"coffee_shop","opening_hours":"Mo-Su 10:00-21:00","phone":"+48690116337","addr:street":"Kościelna","addr:housenumber":"5","outdoor_seating":"yes"}]
+["a2036917692",49.950504,19.263259,{"name":"SIGMA","amenity":"fast_food","cuisine":"kebab"}],
+["n11818428570",49.951404,19.264173,{"name":"a la Kawiarnia","amenity":"cafe","cuisine":"coffee_shop","opening_hours":"Mo-Su 10:00-21:00","phone":"+48690116337","addr:street":"Kościelna","addr:housenumber":"5","outdoor_seating":"yes"}],
+["w1018458846",49.950504,19.263259,{"name":"SIGMA","amenity":"fast_food","cuisine":"kebab"}]
 ]

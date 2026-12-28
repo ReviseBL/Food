@@ -64,7 +64,7 @@
 ["n4115245389",54.467027,17.032829,{"name":"Cechowa","amenity":"restaurant"}],
 ["n4122606793",54.46759,17.028416,{"name":"Cafe Baccarat","amenity":"cafe","phone":"+48598420145","addr:street":"Henryka Sienkiewicza","addr:housenumber":"21"}],
 ["n4122630790",54.464608,17.033759,{"name":"Byblos Mezza House","amenity":"restaurant","cuisine":"lebanese","opening_hours":"We-Th 12:00-21:00; Fr-Sa 12:00-22:00; Su 12:00-19:00","phone":"+48 570 773 776","website":"https://byblosmezzahouse.pl/","addr:street":"Michała Mostnika","addr:housenumber":"7"}],
-["n4122641489",54.46598,17.028086,{"name":"Motor Pub","amenity":"pub","opening_hours":"Tu-Th 17:00-22:00; Fr-Sa 17:00-1:00","outdoor_seating":"yes","brewery":"various"}],
+["n4122641489",54.46598,17.028086,{"name":"Motor Pub","amenity":"pub","opening_hours":"Tu-Th 17:00-22:00; Fr-Sa 17:00-01:00","outdoor_seating":"yes","brewery":"various"}],
 ["n4122641490",54.464753,17.035539,{"name":"Herbaciarnia w Spichlerzu","amenity":"cafe"}],
 ["n4154375889",54.459383,17.001805,{"name":"Pizzeria \"Va Bene\"","amenity":"restaurant","cuisine":"italian;pizza","opening_hours":"Mo-Sa 12:00-23:00; Su 12:00-22:00","phone":"+48 59 843 43 00","website":"http://slupskvabene.pl","addr:street":"Braci Gierymskich","addr:housenumber":"2"}],
 ["n4357322252",54.4794,17.001559,{"name":"Żabka","brand":"Żabka","operator":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00"}],

@@ -7,6 +7,7 @@
 ["n12543433403",52.353155,21.039012,{"name":"The Curry's","amenity":"restaurant","cuisine":"indian","opening_hours":"Mo-Su 11:00-22:00","phone":"+48600123110","website":"https://thecurrys.pl/"}],
 ["n13618419760",52.350947,21.039433,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"06:00-23:00","addr:street":"Mochtyńska","addr:housenumber":"56"}],
 ["n14144329501",52.364003,21.027401,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 08:00-22:00","addr:street":"Płochocińska","addr:housenumber":"199A"}],
+["n14507195227",52.388349,21.013396,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
 ["n3193703172",52.365261,21.028637,{"name":"Złoty Dworek","amenity":"restaurant","cuisine":"regional","website":"https://zlotydworek.pl/"}],
 ["n6988894853",52.361205,21.039354,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
 ["n8710861260",52.355476,21.037918,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Mochtyńska","addr:housenumber":"96"}],

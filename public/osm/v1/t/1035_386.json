@@ -10,7 +10,7 @@
 ["n11862363346",51.761617,19.332134,{"name":"Kiełba-ska","amenity":"fast_food"}],
 ["n11936713262",51.75331,19.3282,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID0D373-konstantynow-lodzki-ul-zgierska-42/","addr:street":"Zgierska","addr:housenumber":"42"}],
 ["n12012610394",51.750663,19.308896,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID0D205-konstantynow-lodzki-pl-wolnosci-31a/","addr:street":"Plac Wolności","addr:housenumber":"31A"}],
-["n13398154880",51.763173,19.331283,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00 Su 11:00-20:00","website":"https://www.zabka.pl/znajdz-sklep/ID0E269-konstantynow-lodzki-ul-zgierska-72a/","addr:street":"Zgierska","addr:housenumber":"72A"}],
+["n13398154880",51.763173,19.331283,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00, Su 11:00-20:00","website":"https://www.zabka.pl/znajdz-sklep/ID0E269-konstantynow-lodzki-ul-zgierska-72a/","addr:street":"Zgierska","addr:housenumber":"72A"}],
 ["n14116990295",51.790358,19.332637,{"name":"Bistro Jabłko i Gruszka","amenity":"restaurant","cuisine":"regional","phone":"+48 509 454 450","website":"https://www.bistrojablkoigruszka.pl","addr:street":"Agrestowa","addr:housenumber":"1"}],
 ["n14116990296",51.790203,19.331297,{"name":"SANPI pizza & prosecco","amenity":"restaurant","cuisine":"pizza","phone":"+48 797 081 600","website":"https://www.sanpipizza.pl","addr:street":"Słowiańska","addr:housenumber":"47"}],
 ["n14135939083",51.789894,19.320132,{"name":"Kartagina Kebab","amenity":"fast_food","cuisine":"kebab"}],

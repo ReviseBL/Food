@@ -10,6 +10,8 @@
 ["n13233938983",50.68055,21.75755,{"name":"BAR VIETNAM „HANOI”","amenity":"fast_food","cuisine":"chinese"}],
 ["n13233938984",50.679388,21.758548,{"name":"Kontener Grill & Burger","amenity":"fast_food"}],
 ["n13858292481",50.694187,21.752748,{"name":"Kebab u Pajdy","amenity":"fast_food","cuisine":"kebab"}],
+["n14498766020",50.6609,21.765044,{"name":"Fenix","amenity":"fast_food"}],
+["n14498777168",50.661088,21.76508,{"name":"Minutka","amenity":"fast_food"}],
 ["n2838440929",50.680074,21.750239,{"name":"Cafe Mała","amenity":"cafe","website":"https://pl-pl.facebook.com/CafeMala","addr:street":"Generała Michała Sokolnickiego","addr:housenumber":"3"}],
 ["n2838440930",50.680156,21.75028,{"name":"Caffe No. 3","amenity":"cafe"}],
 ["n2838440931",50.679619,21.750273,{"name":"Cubanita","amenity":"restaurant","website":"https://www.facebook.com/pubcubanita","addr:street":"Rynek","addr:housenumber":"16"}],

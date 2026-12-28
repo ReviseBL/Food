@@ -20,7 +20,6 @@
 ["n12307757524",50.663782,17.940189,{"name":"Indian Curry","amenity":"restaurant","cuisine":"curry"}],
 ["n12358610004",50.666522,17.931569,{"name":"2taj","amenity":"restaurant","cuisine":"asian;ramen","phone":"+48 886 447 378","addr:street":"Tadeusza Kościuszki","addr:housenumber":"31/1B"}],
 ["n12603499055",50.672085,17.930438,{"name":"Czapla","amenity":"restaurant"}],
-["n12736337127",50.668989,17.935168,{"name":"Saddam King Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Th 10:00-01:00; Fr-Sa 10:00-02:00; Su 11:00-01:00","phone":"+48 452 919 367","website":"https://www.saddamkingkebab.pl/","addr:street":"Katowicka","addr:housenumber":"69"}],
 ["n13153899755",50.663225,17.929095,{"name":"Sofia Kebab","amenity":"fast_food","cuisine":"kebab"}],
 ["n13156812147",50.667763,17.934196,{"name":"Steak house","amenity":"restaurant","cuisine":"steak_house"}],
 ["n13753052501",50.661319,17.936404,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00","addr:street":"Armii Krajowej","addr:housenumber":"16"}],

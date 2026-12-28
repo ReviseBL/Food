@@ -24,7 +24,7 @@
 ["n5184091627",52.644833,16.810573,{"name":"Duży Ben","brand":"Duży Ben","shop":"alcohol"}],
 ["n5184092033",52.637331,16.809487,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 11:00-23:00","website":"https://www.zabka.pl/znajdz-sklep/ID05526-oborniki-ul-armii-poznan-52/","addr:street":"Armii Poznań","addr:housenumber":"52"}],
 ["n7313130355",52.644963,16.813505,{"name":"Doner Kebab","amenity":"fast_food","cuisine":"kebab"}],
-["n7879715182",52.646486,16.815737,{"name":"Kebab Point Oborniki","amenity":"fast_food","opening_hours":"Su-Th 9:00-2:00; Fr-Sa 9:00-4:00","phone":"+48668434707","website":"https://kebab-point.business.site/","addr:street":"Lipowa","addr:housenumber":"11A","diet:vegetarian":"yes"}],
+["n7879715182",52.646486,16.815737,{"name":"Kebab Point Oborniki","amenity":"fast_food","opening_hours":"Su-Th 09:00-02:00; Fr-Sa 09:00-04:00","phone":"+48668434707","website":"https://kebab-point.business.site/","addr:street":"Lipowa","addr:housenumber":"11A","diet:vegetarian":"yes"}],
 ["n7880361185",52.641942,16.808802,{"name":"Ghost Pizza","amenity":"restaurant","opening_hours":"Mo-Th 12:00-23:00; Fr-Sa 12:00-00:00; Su 12:00-23:00"}],
 ["n7880373885",52.637422,16.812865,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00"}],
 ["n7888332960",52.64625,16.812126,{"name":"BarBurger slow food","amenity":"fast_food","cuisine":"burger"}],

@@ -1,6 +1,6 @@
 [
 ["a2208053856",52.342407,20.882968,{"name":"Istambuł kebab","amenity":"fast_food","cuisine":"kebab"}],
-["a2208210418",52.338032,20.895457,{"name":"Maruda Cafe","amenity":"cafe","opening_hours":"Mo-Fr 07:00-19:00 Sa-Su 10:00-18:00","phone":"+48690092138","website":"https://www.facebook.com/people/Maruda-Cafe/61558711005526/","addr:street":"Warszawska","addr:housenumber":"138","outdoor_seating":"yes"}],
+["a2208210418",52.338032,20.895457,{"name":"Maruda Cafe","amenity":"cafe","opening_hours":"Mo-Fr 07:00-19:00, Sa-Su 10:00-18:00","phone":"+48690092138","website":"https://www.facebook.com/people/Maruda-Cafe/61558711005526/","addr:street":"Warszawska","addr:housenumber":"138","outdoor_seating":"yes"}],
 ["a2208276354",52.34174,20.883712,{"name":"Telepizza","brand":"Telepizza","amenity":"fast_food","cuisine":"pizza"}],
 ["n11238725942",52.349674,20.893514,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00, Sa-Su 09:00-21:00","phone":"+48618563700","addr:street":"Kościelna Droga","addr:housenumber":"33"}],
 ["n11358141519",52.340038,20.890304,{"name":"GarMarzenie","amenity":"restaurant"}],
@@ -30,6 +30,6 @@
 ["n9726510119",52.338233,20.89519,{"name":"Kuchnia Polska Obiady Domowe","amenity":"bar","phone":"+48 22 4903665","addr:street":"Generała Mikołaja Bołtucia"}],
 ["n9843598877",52.341516,20.873794,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID03734-lomianki-staszica-29/","addr:street":"Stanisława Staszica","addr:housenumber":"29"}],
 ["w1104026928",52.342407,20.882968,{"name":"Istambuł kebab","amenity":"fast_food","cuisine":"kebab"}],
-["w1104105209",52.338032,20.895457,{"name":"Maruda Cafe","amenity":"cafe","opening_hours":"Mo-Fr 07:00-19:00 Sa-Su 10:00-18:00","phone":"+48690092138","website":"https://www.facebook.com/people/Maruda-Cafe/61558711005526/","addr:street":"Warszawska","addr:housenumber":"138","outdoor_seating":"yes"}],
+["w1104105209",52.338032,20.895457,{"name":"Maruda Cafe","amenity":"cafe","opening_hours":"Mo-Fr 07:00-19:00, Sa-Su 10:00-18:00","phone":"+48690092138","website":"https://www.facebook.com/people/Maruda-Cafe/61558711005526/","addr:street":"Warszawska","addr:housenumber":"138","outdoor_seating":"yes"}],
 ["w1104138177",52.34174,20.883712,{"name":"Telepizza","brand":"Telepizza","amenity":"fast_food","cuisine":"pizza"}]
 ]

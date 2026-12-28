@@ -15,6 +15,7 @@
 ["n13909808853",52.41333,16.816315,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
 ["n14132996101",52.412747,16.848971,{"name":"Kebab Piri Piri Expres","amenity":"restaurant","cuisine":"kebab","opening_hours":"Mo-Su 12:00-22:00","addr:street":"Bukowska","addr:housenumber":"273","outdoor_seating":"yes"}],
 ["n1433401423",52.400432,16.80921,{"name":"U Mocnego","amenity":"restaurant","opening_hours":"12:00-21:00"}],
+["n14446796192",52.435325,16.82147,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
 ["n1695340947",52.412472,16.833942,{"name":"Kebab Ławica","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 11:00-21:00"}],
 ["n2106835550",52.410595,16.832665,{"name":"Raptorius","operator":"Raptorius","amenity":"fast_food","cuisine":"pizza","phone":"+48 61 828 03 08","website":"https://www.pizzeriaraptorius.pl/"}],
 ["n2523208004",52.408253,16.828036,{"name":"Primavera Pizza","amenity":"fast_food","cuisine":"pizza","opening_hours":"Mo-Su 12:00-22:00","phone":"661-05-31","mobile":"602-819-758","addr:street":"Wyszomierska","addr:housenumber":"4"}],

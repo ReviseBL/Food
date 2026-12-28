@@ -18,7 +18,7 @@
 ["n14138982070",50.740253,16.65067,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"Osiedle Różane","addr:housenumber":"19h"}],
 ["n14138982074",50.740335,16.650072,{"name":"Pierogarnia","amenity":"restaurant","cuisine":"pierogi;polish","addr:street":"Osiedle Różane","addr:housenumber":"21c"}],
 ["n14162891366",50.727985,16.650043,{"name":"Tościk","amenity":"fast_food","opening_hours":"Mo-Fr 10:00-17:00, Sa 10:00-14:00","addr:street":"Rynek","addr:housenumber":"32"}],
-["n14288891558",50.734604,16.651283,{"name":"Pierogarnia Magdalena Jagieła","amenity":"restaurant","cuisine":"pierogi","opening_hours":"Mo-Fr 09:99-17:00, Sa 09:00-15:00","phone":"+48 883 304 266","addr:street":"Przesmyk","addr:housenumber":"2"}],
+["n14288891558",50.734604,16.651283,{"name":"Pierogarnia Magdalena Jagieła","amenity":"restaurant","cuisine":"pierogi","opening_hours":"Mo-Fr 09:00-17:00, Sa 09:00-15:00","phone":"+48 883 304 266","addr:street":"Przesmyk","addr:housenumber":"2"}],
 ["n2919582474",50.733065,16.652507,{"name":"Faraon","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Su 10:00-00:00; Su 11:00-00:00","phone":"+48 739 544 211","website":"https://www.facebook.com/pages/Faraon-Kebab-Dzierzoniow/533120030404027","addr:street":"Piastowska","addr:housenumber":"14","diet:vegetarian":"no"}],
 ["n3801175180",50.729559,16.656786,{"name":"Delta In","amenity":"restaurant","phone":"+48 74 831 27 27","website":"https://deltain.pl/restauracja/","addr:street":"Bielawska","addr:housenumber":"14"}],
 ["n3801175184",50.732475,16.652805,{"name":"Świat Alkoholi","shop":"alcohol","addr:street":"Ignacego Daszyńskiego","addr:housenumber":"5"}],

@@ -1,4 +1,5 @@
 [
+["a2502658240",52.419018,20.738307,{"name":"KFC","brand":"KFC","operator":"AmRest","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 07:30-00:00","website":"http://kfc.pl","addr:street":"Leśna","addr:housenumber":"2C"}],
 ["a2762536072",52.443014,20.703452,{"name":"Quadrans","name:en":"Quadrans","amenity":"cafe","cuisine":"coffee_shop","opening_hours":"Mo-Su 08:00-22:00","website":"http://quadrans.co/"}],
 ["a282932922",52.427494,20.720543,{"name":"Technik","amenity":"restaurant","cuisine":"regional","addr:street":"Ignacego Paderewskiego","addr:housenumber":"6","microbrewery":"no"}],
 ["a408211328",52.418957,20.730535,{"name":"Byczy Burger","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Sa 11:00-20:00"}],
@@ -12,7 +13,6 @@
 ["n11041859899",52.42849,20.717204,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
 ["n11126140942",52.414609,20.7447,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0B814-nowy-dwor-mazowiecki-ul-pileckiego-92-lok-u1/"}],
 ["n11361651701",52.418599,20.735154,{"name":"Makaira Restauracja & Bar","amenity":"restaurant","phone":"+48 510 956 385","website":"https://www.facebook.com/restauracjamakaira","addr:street":"Wojska Polskiego","addr:housenumber":"43"}],
-["n11435689269",52.418999,20.738226,{"name":"KFC","brand":"KFC","operator":"AmRest","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 07:30-00:00","website":"http://kfc.pl","addr:street":"Leśna","addr:housenumber":"2c"}],
 ["n11828511179",52.429493,20.708684,{"name":"San Sushi","amenity":"restaurant","cuisine":"sushi"}],
 ["n12572270292",52.429871,20.709349,{"name":"Cortez","shop":"alcohol"}],
 ["n2163129346",52.418109,20.738138,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"06:00-23:00"}],
@@ -29,6 +29,7 @@
 ["n6158658410",52.430481,20.716493,{"name":"Inna cafe","amenity":"cafe","addr:street":"Bohaterów Modlina","addr:housenumber":"46"}],
 ["n6158658411",52.431933,20.712325,{"name":"Torty prawdziwe","amenity":"cafe","addr:street":"Ignacego Daszyńskiego","addr:housenumber":"16"}],
 ["n6490174129",52.416724,20.730508,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID06879-nowy-dwor-mazowiecki-ul-jasna-15-lok-u3/"}],
+["w1251329120",52.419018,20.738307,{"name":"KFC","brand":"KFC","operator":"AmRest","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 07:30-00:00","website":"http://kfc.pl","addr:street":"Leśna","addr:housenumber":"2C"}],
 ["w1381268036",52.443014,20.703452,{"name":"Quadrans","name:en":"Quadrans","amenity":"cafe","cuisine":"coffee_shop","opening_hours":"Mo-Su 08:00-22:00","website":"http://quadrans.co/"}],
 ["w141466461",52.427494,20.720543,{"name":"Technik","amenity":"restaurant","cuisine":"regional","addr:street":"Ignacego Paderewskiego","addr:housenumber":"6","microbrewery":"no"}],
 ["w204105664",52.418957,20.730535,{"name":"Byczy Burger","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Sa 11:00-20:00"}],

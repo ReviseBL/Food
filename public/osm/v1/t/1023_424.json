@@ -5,6 +5,7 @@
 ["n11042709585",51.158936,21.230746,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
 ["n11062015524",51.159471,21.235537,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Maksymiliana Jakubowskiego","addr:housenumber":"7"}],
 ["n12197595832",51.162492,21.238238,{"name":"Mostowa","amenity":"cafe","cuisine":"coffee_shop;dessert"}],
+["n14525500221",51.159417,21.235962,{"name":"LAHM KEBAB","amenity":"fast_food"}],
 ["n8420678694",51.15905,21.236774,{"name":"Pizzeria Klub Tropicana","amenity":"restaurant"}],
 ["n9843937524",51.163141,21.239152,{"name":"Krówka i połówka","amenity":"fast_food","cuisine":"burger"}],
 ["w31968360",51.164481,21.242805,{"name":"Restauracja Rycerska","amenity":"restaurant","addr:street":"Podzamcze","addr:housenumber":"46"}],

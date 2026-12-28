@@ -1,4 +1,6 @@
 [
-["n4058180128",51.137273,20.575677,{"name":"Zajazd Pod Lipą","amenity":"restaurant","addr:street":"Marszałka Józefa Piłsudskiego","addr:housenumber":"122"}],
+["n14482185856",51.137008,20.570511,{"name":"Bistro Bazarowe Smaczki","amenity":"restaurant"}],
+["n14482185859",51.137226,20.575771,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n4058180128",51.137245,20.575612,{"name":"Zajazd Pod Lipą","amenity":"restaurant","addr:street":"Marszałka Józefa Piłsudskiego","addr:housenumber":"122"}],
 ["n6770475884",51.137623,20.556211,{"name":"Paradise","amenity":"restaurant","cuisine":"pizza"}]
 ]

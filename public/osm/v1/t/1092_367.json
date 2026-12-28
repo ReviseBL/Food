@@ -1,5 +1,4 @@
 [
-["a2491661028",54.602716,18.357774,{"name":"Pizza i spółka","amenity":"fast_food","cuisine":"pizza","opening_hours":"Tu-Th,Su 12:00-21:00; Fr,Sa 12:00-22:00","addr:street":"Łąkowa","addr:housenumber":"56;54"}],
 ["a2492024116",54.611382,18.359421,{"name":"Casa di Paolo","amenity":"restaurant","cuisine":"pizza","phone":"+48 505 394 245","website":"https://casadipaolo.pl/","addr:street":"Topolowa","addr:housenumber":"55"}],
 ["a279685228",54.602749,18.357482,{"name":"Delta Kebab","amenity":"fast_food","cuisine":"kebab","addr:street":"Łąkowa","addr:housenumber":"42;44"}],
 ["n11622309748",54.609138,18.350113,{"name":"Verona","amenity":"restaurant","cuisine":"pizza","opening_hours":"Su-Th 11:00-21:00; Fr-Sa 11:00-22:00","phone":"+48 58 572 57 20","website":"https://pizzeria-verona.pl"}],
@@ -14,7 +13,6 @@
 ["n2971997539",54.647894,18.372317,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0E701-polchowo-ul-dworcowa-1/"}],
 ["n3506916312",54.603161,18.35484,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID02794-reda-ul-lakowa-35-2/"}],
 ["n5265559193",54.60238,18.352497,{"name":"Asia Hoanmy Reda","amenity":"restaurant","cuisine":"asian","opening_hours":"Mo-Su 11:00-21:00","phone":"+48 539 103 586","website":"https://reda.asia-hoanmy.pl","addr:housenumber":"6H"}],
-["w1245830514",54.602716,18.357774,{"name":"Pizza i spółka","amenity":"fast_food","cuisine":"pizza","opening_hours":"Tu-Th,Su 12:00-21:00; Fr,Sa 12:00-22:00","addr:street":"Łąkowa","addr:housenumber":"56;54"}],
 ["w1246012058",54.611382,18.359421,{"name":"Casa di Paolo","amenity":"restaurant","cuisine":"pizza","phone":"+48 505 394 245","website":"https://casadipaolo.pl/","addr:street":"Topolowa","addr:housenumber":"55"}],
 ["w139842614",54.602749,18.357482,{"name":"Delta Kebab","amenity":"fast_food","cuisine":"kebab","addr:street":"Łąkowa","addr:housenumber":"42;44"}]
 ]

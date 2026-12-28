@@ -25,6 +25,7 @@
 ["n13915502245",53.735363,18.924211,{"name":"Yakuza Sushi Bar","amenity":"restaurant","cuisine":"sushi","website":"https://yakuzasushibar.pl/","addr:street":"Braterstwa Narodów","addr:housenumber":"40E"}],
 ["n13915502253",53.735236,18.921882,{"name":"Elvis Burger Kwidzyn","amenity":"fast_food","cuisine":"burger","addr:street":"Braterstwa Narodów","addr:housenumber":"33"}],
 ["n13952701242",53.734916,18.929114,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
+["n14471306833",53.734281,18.927928,{"name":"Ósemka","amenity":"bar","opening_hours":"19:00-01:00","addr:street":"Marszałka Józefa Piłsudskiego","addr:housenumber":"17"}],
 ["n2286052514",53.735061,18.922146,{"name":"Borys Monopolowy","shop":"alcohol"}],
 ["n2324099166",53.73703,18.937694,{"name":"Borys","shop":"alcohol"}],
 ["n2324099168",53.735031,18.925366,{"name":"Restauracja Maxim","amenity":"restaurant"}],

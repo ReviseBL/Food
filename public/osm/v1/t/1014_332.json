@@ -1,6 +1,7 @@
 [
 ["a1313111160",50.735258,16.647522,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Th 07:00-23:00; Fr-Sa 07:00-00:00; Su 07:00-23:00","website":"https://mcdonalds.pl/restauracje/dolnoslaskie/dzierzoniow/dzierzoniow-ul-piastowska-19","addr:street":"Piastowska","addr:housenumber":"19","outdoor_seating":"yes"}],
 ["a2754442552",50.734931,16.640935,{"name":"Bafra Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["a3189750968",50.705975,16.646883,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"06:00-00:00","addr:street":"Batalionów Chłopskich","addr:housenumber":"97"}],
 ["a457724374",50.727848,16.644214,{"name":"Versant","amenity":"restaurant","opening_hours":"Mo-Su 16:00-22:00","phone":"+48 74 811 71 40","website":"https://hotelversant.pl/","addr:street":"Adama Mickiewicza","addr:housenumber":"16"}],
 ["a457889154",50.722374,16.645689,{"name":"Kardamon","amenity":"restaurant","phone":"+48 697 097 454","website":"https://www.centrum-kardamon.pl/","addr:street":"Generała Władysława Andersa","addr:housenumber":"41"}],
 ["a458414942",50.724906,16.643067,{"name":"Villa Bergera","amenity":"restaurant","phone":"+48 74 8310479","website":"http://villa-bergera.pl/","addr:street":"Henryka Sienkiewicza","addr:housenumber":"15"}],
@@ -15,6 +16,7 @@
 ["n12830433052",50.731854,16.649066,{"name":"Bistro Fast-Slow FOOD","amenity":"restaurant","opening_hours":"Mo-Fr 10:00-17:00","phone":"+48 508 123 254","website":"https://www.facebook.com/bistroczterysmaki/?locale=pl_PL","addr:street":"Marszałka Józefa Piłsudskiego","addr:housenumber":"17"}],
 ["n14110351309",50.738784,16.639832,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Osiedle Złote","addr:housenumber":"5F"}],
 ["n14158394100",50.729447,16.647589,{"name":"Pegaz. Bistro & Bar","amenity":"fast_food","opening_hours":"Tu-Su 14:00-22:00","phone":"+48 695 899 917","addr:street":"Świdnicka","addr:housenumber":"23"}],
+["n14492339099",50.74006,16.641157,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"06:00-23:00","addr:housenumber":"20A-3","addr:place":"Osiedle Tęczowe"}],
 ["n4380992962",50.734827,16.642599,{"name":"Dobre Smaki","amenity":"restaurant","opening_hours":"Mo-Fr 11:00-17:00; Sa 11:00-15:00","phone":"+48 792 533 414","website":"https://www.facebook.com/Dobre-Smaki-2034585150086447/","addr:street":"Osiedle Kolorowe","addr:housenumber":"20D"}],
 ["n4381037554",50.733863,16.641874,{"name":"Doro","amenity":"restaurant","cuisine":"italian","opening_hours":"Mo-Su 12:00-22:00","phone":"+48 690 395 727","website":"https://www.facebook.com/doro.restauracjawloska/","addr:street":"Świdnicka","addr:housenumber":"47"}],
 ["n6052324832",50.724726,16.640682,{"name":"Bistro Pociąg Do Smaku","amenity":"restaurant","opening_hours":"Mo-Fr 10:00-17:00","phone":"+48 500 322 688","website":"https://www.facebook.com/bistropociagdosmaku/","addr:street":"Henryka Sienkiewicza","addr:housenumber":"18"}],
@@ -22,6 +24,7 @@
 ["n7026245342",50.74083,16.638264,{"name":"Benek","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th 12:00-23:00; Fr-Sa 12:00-02:00; Su 15:00-23:00","phone":"+48 74 642 12 12","website":"http://www.benekddz.pl/","addr:housenumber":"10G","addr:place":"Osiedle Tęczowe"}],
 ["n7034114505",50.735851,16.649793,{"name":"Da Grasso","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th 11:00-22:00; Fr-Sa 11:00-01:00; Su 11:00-22:00","phone":"+48 74 645 00 55","addr:street":"Osiedle Jasne","addr:housenumber":"24","diet:vegan":"no","diet:vegetarian":"yes"}],
 ["w1377221276",50.734931,16.640935,{"name":"Bafra Kebab","amenity":"fast_food","cuisine":"kebab"}],
+["w1594875484",50.705975,16.646883,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"06:00-00:00","addr:street":"Batalionów Chłopskich","addr:housenumber":"97"}],
 ["w228862187",50.727848,16.644214,{"name":"Versant","amenity":"restaurant","opening_hours":"Mo-Su 16:00-22:00","phone":"+48 74 811 71 40","website":"https://hotelversant.pl/","addr:street":"Adama Mickiewicza","addr:housenumber":"16"}],
 ["w228944577",50.722374,16.645689,{"name":"Kardamon","amenity":"restaurant","phone":"+48 697 097 454","website":"https://www.centrum-kardamon.pl/","addr:street":"Generała Władysława Andersa","addr:housenumber":"41"}],
 ["w229207471",50.724906,16.643067,{"name":"Villa Bergera","amenity":"restaurant","phone":"+48 74 8310479","website":"http://villa-bergera.pl/","addr:street":"Henryka Sienkiewicza","addr:housenumber":"15"}],

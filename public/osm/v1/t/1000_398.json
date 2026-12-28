@@ -140,6 +140,7 @@
 ["n14265492174",50.049387,19.942242,{"name":"IMA","amenity":"restaurant","cuisine":"japanese;sushi;ramen;asian","phone":"+48 733 339 857","website":"https://imakrk.pl","addr:street":"Skałeczna","addr:housenumber":"5","diet:vegetarian":"yes"}],
 ["n14289683301",50.037909,19.9394,{"name":"Królestwo Pierożka","amenity":"restaurant","addr:street":"Marii Konopnickiej","addr:housenumber":"92A"}],
 ["n1436524894",50.028964,19.929064,{"name":"Pizza Polska","amenity":"fast_food","addr:street":"Borsucza"}],
+["n14506202602",50.047902,19.946252,{"name":"Przełom","amenity":"cafe","opening_hours":"Su-Th 09:00-23:00; Fr-Sa 09:00-01:00","addr:street":"Mostowa","addr:housenumber":"8"}],
 ["n1480577414",50.045406,19.947808,{"name":"Me Thai","amenity":"restaurant","cuisine":"asian;thai","opening_hours":"Mo-Fr 10:00-22:00; Sa-Su 11:00-22:00","phone":"+48 515 922 890","addr:street":"Kazimierza Brodzińskiego","addr:housenumber":"3"}],
 ["n1481013655",50.044528,19.948226,{"name":"Nad and Greg","amenity":"cafe","cuisine":"french","opening_hours":"Mo-Fr 07:30-20:00; Sa-Su 08:30-20:00","website":"https://cukiernia-nadgreg.pl/"}],
 ["n1481032671",50.044637,19.948428,{"name":"Luktung","amenity":"restaurant","cuisine":"asian","website":"https://www.facebook.com/LuktungKrk","addr:street":"Rynek Podgórski","addr:housenumber":"11"}],

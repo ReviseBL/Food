@@ -25,7 +25,7 @@
 ["n13231365456",52.325545,21.220235,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID0B473-kobylka-ul-krolewska-3/"}],
 ["n13240839329",52.335809,21.214515,{"name":"Bravo Kebab","amenity":"fast_food","cuisine":"kebab"}],
 ["n13344245080",52.345451,21.229355,{"name":"Alkohole Świata","shop":"alcohol"}],
-["n13566621036",52.341259,21.211525,{"name":"Komesushi Nomi","amenity":"restaurant","cuisine":"sushi","opening_hours":"Mo-Su 12:00-22:00","phone":"+48 536 060 047","addr:street":"Księdza Marcina Załuskiego","addr:housenumber":"76"}],
+["n13566621036",52.341233,21.211502,{"name":"Komesushi Nomi","amenity":"restaurant","cuisine":"sushi","opening_hours":"Mo-Su 12:00-22:00","phone":"+48 536 060 047","website":"https://komesushi.pl/","addr:street":"Księdza Marcina Załuskiego","addr:housenumber":"76"}],
 ["n13677525844",52.345094,21.242755,{"name":"Mała Huta","amenity":"restaurant","opening_hours":"Mo-Th 12:00-22:00; Fr-Sa 12:00-01:00; Su,PH 12:00-22:00","phone":"+48 453 340 459","website":"https://malahuta.com/"}],
 ["n13677525845",52.345336,21.242782,{"name":"Da Grasso","brand":"Da Grasso","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th 11:00-22:00; Fr-Sa 11:00-23:00; Su 12:00-22:00","phone":"+48 22 353 78 38","website":"https://www.dagrasso.pl/wolomin","outdoor_seating":"no"}],
 ["n14340453254",52.344938,21.242026,{"name":"Krispy King","amenity":"restaurant","cuisine":"kebab"}],

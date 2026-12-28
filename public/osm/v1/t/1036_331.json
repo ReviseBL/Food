@@ -11,7 +11,7 @@
 ["a907445966",51.843565,16.57531,{"name":"Pub Krewnego","amenity":"pub","addr:street":"Rynek","addr:housenumber":"23"}],
 ["a923769756",51.843884,16.578158,{"name":"Murphy's Irish Pub","amenity":"pub","addr:street":"Krótka","addr:housenumber":"2"}],
 ["a924774282",51.844808,16.576232,{"name":"Włoskie Smaki","amenity":"restaurant","cuisine":"pizza","addr:street":"Niepodległości","addr:housenumber":"2"}],
-["a924832532",51.840884,16.575363,{"name":"Żabka","shop":"convenience","addr:street":"Świętokrzyska","addr:housenumber":"5"}],
+["a924832532",51.840884,16.575363,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Świętokrzyska","addr:housenumber":"5"}],
 ["a925239318",51.837628,16.576105,{"name":"Drink Bar U Seby","amenity":"pub","addr:street":"Lipowa","addr:housenumber":"17"}],
 ["a955851624",51.842985,16.594449,{"name":"Olimp","amenity":"restaurant","cuisine":"regional","addr:street":"Węgierska","addr:housenumber":"2"}],
 ["n10300154114",51.844762,16.586926,{"name":"Pireus","amenity":"restaurant","cuisine":"regional"}],
@@ -117,7 +117,7 @@
 ["w453722983",51.843565,16.57531,{"name":"Pub Krewnego","amenity":"pub","addr:street":"Rynek","addr:housenumber":"23"}],
 ["w461884878",51.843884,16.578158,{"name":"Murphy's Irish Pub","amenity":"pub","addr:street":"Krótka","addr:housenumber":"2"}],
 ["w462387141",51.844808,16.576232,{"name":"Włoskie Smaki","amenity":"restaurant","cuisine":"pizza","addr:street":"Niepodległości","addr:housenumber":"2"}],
-["w462416266",51.840884,16.575363,{"name":"Żabka","shop":"convenience","addr:street":"Świętokrzyska","addr:housenumber":"5"}],
+["w462416266",51.840884,16.575363,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Świętokrzyska","addr:housenumber":"5"}],
 ["w462619659",51.837628,16.576105,{"name":"Drink Bar U Seby","amenity":"pub","addr:street":"Lipowa","addr:housenumber":"17"}],
 ["w477925812",51.842985,16.594449,{"name":"Olimp","amenity":"restaurant","cuisine":"regional","addr:street":"Węgierska","addr:housenumber":"2"}],
 ["w536653013",51.836277,16.583102,{"name":"Kuchnia Babci Halinki","amenity":"restaurant","cuisine":"polish","addr:street":"17 Stycznia","addr:housenumber":"64"}]

@@ -8,6 +8,6 @@
 ["n2777486325",49.742021,19.599815,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"Adama Mickiewicza","addr:housenumber":"7"}],
 ["n3988638725",49.739846,19.580898,{"name":"Kebab Ahmed","amenity":"fast_food"}],
 ["n3988687680",49.740178,19.582133,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00","addr:street":"Adama Mickiewicza","addr:housenumber":"29a"}],
-["n8972548681",49.738267,19.574744,{"name":"Restauracja Szafran","amenity":"restaurant"}],
+["n8972548681",49.738267,19.574744,{"name":"Restauracja Szafran","amenity":"restaurant","phone":"+48 33 874 14 87","addr:street":"Adama Mickiewicza"}],
 ["w375059364",49.740683,19.58803,{"name":"Restauracja Pełna Chata","amenity":"restaurant"}]
 ]

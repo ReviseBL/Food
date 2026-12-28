@@ -1,6 +1,6 @@
 [
 ["a340732680",54.197124,16.174904,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"06:00-24:00+","website":"https://mcdonalds.pl/restauracje/zachodniopomorskie/koszalin/koszalin-al-monte-cassino-26","addr:street":"Aleja Monte Cassino","addr:housenumber":"26"}],
-["a635855548",54.190675,16.181158,{"name":"Mozaika","amenity":"restaurant","website":"https://www.facebook.com/restauracjamozaikakoszalin/","addr:street":"Rynek Staromiejski","addr:housenumber":"14","outdoor_seating":"yes"}],
+["a635855548",54.190699,16.181169,{"name":"Mozaika","amenity":"restaurant","website":"https://www.facebook.com/restauracjamozaikakoszalin/","addr:street":"Rynek Staromiejski","addr:housenumber":"14","outdoor_seating":"yes"}],
 ["n10286095070",54.196056,16.18317,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
 ["n10286168683",54.184624,16.182637,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID01312-koszalin-ul-szeroka-20/"}],
 ["n10574652672",54.189839,16.181794,{"name":"Koci Miętka - Kocia Kawiarnia","amenity":"cafe","cuisine":"coffee_shop;sandwich;polish","opening_hours":"Mo-Th 10:00-19:00; Fr,Sa 10:00-20:00; Su 10:00-19:00","phone":"+48 537 178 947","website":"http://kocimietkakoszalin.pl","addr:street":"Zwycięstwa","addr:housenumber":"78","outdoor_seating":"no"}],
@@ -20,7 +20,6 @@
 ["n13426216379",54.190844,16.196523,{"name":"Dalien8","operator":"Beata Sadłowska","amenity":"fast_food","cuisine":"juice","opening_hours":"Mo-Fr 09:00-18:00, Sa-Su 11:00-19:00","phone":"+48 720 807 065","addr:street":"Jana Matejki","addr:housenumber":"5"}],
 ["n13467999164",54.190795,16.189459,{"name":"Klub Plastelina","amenity":"nightclub"}],
 ["n13647425775",54.187329,16.183681,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00"}],
-["n13647465500",54.187476,16.182349,{"name":"Chilli Kebab & Grill","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 10:00-24:00; Su 12:00-24:00"}],
 ["n13957150201",54.190712,16.171884,{"name":"Żabka","shop":"convenience","addr:street":"Dworcowa","addr:housenumber":"12"}],
 ["n14074973252",54.190476,16.192778,{"name":"El Jefe","amenity":"restaurant","cuisine":"mexican"}],
 ["n1880589769",54.188725,16.181333,{"name":"Il Buon Cafe","amenity":"cafe"}],
@@ -82,5 +81,5 @@
 ["n9007897687",54.184342,16.176893,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00"}],
 ["n9510587720",54.189957,16.172572,{"name":"Kosmos","amenity":"nightclub"}],
 ["w170366340",54.197124,16.174904,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"06:00-24:00+","website":"https://mcdonalds.pl/restauracje/zachodniopomorskie/koszalin/koszalin-al-monte-cassino-26","addr:street":"Aleja Monte Cassino","addr:housenumber":"26"}],
-["w317927774",54.190675,16.181158,{"name":"Mozaika","amenity":"restaurant","website":"https://www.facebook.com/restauracjamozaikakoszalin/","addr:street":"Rynek Staromiejski","addr:housenumber":"14","outdoor_seating":"yes"}]
+["w317927774",54.190699,16.181169,{"name":"Mozaika","amenity":"restaurant","website":"https://www.facebook.com/restauracjamozaikakoszalin/","addr:street":"Rynek Staromiejski","addr:housenumber":"14","outdoor_seating":"yes"}]
 ]

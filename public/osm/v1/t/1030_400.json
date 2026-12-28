@@ -1,7 +1,7 @@
 [
 ["a1225435486",51.53297,20.007644,{"name":"Pizzeria Trufla","amenity":"restaurant","cuisine":"italian;pizza","opening_hours":"Mo-Su 11:00-22:00","phone":"+48447243333","website":"https://pizzeriatrufla.pl/","addr:street":"Świętego Antoniego","addr:housenumber":"2A"}],
 ["a2528715618",51.544048,20.013386,{"name":"Galeria Alkoholi","shop":"alcohol","addr:street":"Warszawska","addr:housenumber":"94"}],
-["a483582298",51.520723,20.013239,{"name":"Małe Piwko","amenity":"bar","opening_hours":"Mo-Th 16:00-22:00 Fr-St 16:00-23:00","addr:street":"Wandy Panfil","addr:housenumber":"15a","brewery":"various"}],
+["a483582298",51.520723,20.013239,{"name":"Małe Piwko","amenity":"bar","opening_hours":"Mo-Th 16:00-22:00; Fr-Sa 16:00-23:00","addr:street":"Wandy Panfil","addr:housenumber":"15a","brewery":"various"}],
 ["a669840884",51.538397,20.017739,{"name":"Restauracja Advena","amenity":"restaurant","opening_hours":"Mo-Th 09:00-20:00; Fr 09:00-21:00; Sa 09:00-21:00; Su 10:00-20:00","addr:street":"Generała Stefana Grota-Roweckiego","addr:housenumber":"44"}],
 ["a688654854",51.534768,20.015526,{"name":"NAVI","amenity":"pub","phone":"+48 44 7244081","addr:street":"Konstytucji 3 Maja","addr:housenumber":"40","sport":"10pin"}],
 ["n11067226739",51.53119,20.004291,{"name":"CzaryMary","amenity":"restaurant","cuisine":"italian;pasta;pizza","phone":"+48 44 715 00 35"}],
@@ -58,7 +58,7 @@
 ["n9458190521",51.529415,20.019517,{"name":"Pizzeria New York DP","amenity":"restaurant","cuisine":"pizza"}],
 ["n9458338054",51.531449,20.004649,{"name":"Ministerstwo Śledzia i Wódki","amenity":"bar"}],
 ["w1264357809",51.544048,20.013386,{"name":"Galeria Alkoholi","shop":"alcohol","addr:street":"Warszawska","addr:housenumber":"94"}],
-["w241791149",51.520723,20.013239,{"name":"Małe Piwko","amenity":"bar","opening_hours":"Mo-Th 16:00-22:00 Fr-St 16:00-23:00","addr:street":"Wandy Panfil","addr:housenumber":"15a","brewery":"various"}],
+["w241791149",51.520723,20.013239,{"name":"Małe Piwko","amenity":"bar","opening_hours":"Mo-Th 16:00-22:00; Fr-Sa 16:00-23:00","addr:street":"Wandy Panfil","addr:housenumber":"15a","brewery":"various"}],
 ["w334920442",51.538397,20.017739,{"name":"Restauracja Advena","amenity":"restaurant","opening_hours":"Mo-Th 09:00-20:00; Fr 09:00-21:00; Sa 09:00-21:00; Su 10:00-20:00","addr:street":"Generała Stefana Grota-Roweckiego","addr:housenumber":"44"}],
 ["w344327427",51.534768,20.015526,{"name":"NAVI","amenity":"pub","phone":"+48 44 7244081","addr:street":"Konstytucji 3 Maja","addr:housenumber":"40","sport":"10pin"}],
 ["w612717743",51.53297,20.007644,{"name":"Pizzeria Trufla","amenity":"restaurant","cuisine":"italian;pizza","opening_hours":"Mo-Su 11:00-22:00","phone":"+48447243333","website":"https://pizzeriatrufla.pl/","addr:street":"Świętego Antoniego","addr:housenumber":"2A"}]

@@ -34,7 +34,7 @@
 ["n3448229007",54.176794,15.544097,{"name":"Jagoda","amenity":"cafe","shop":"confectionery","opening_hours":"PH off","phone":"+48 94 351 63 04","addr:street":"Jedności Narodowej","addr:housenumber":"50a"}],
 ["n3448229009",54.177045,15.543453,{"name":"Tawerna trawers","amenity":"pub","opening_hours":"Mo-Su 12:00-22:00","phone":"+48 94 35 173 66;+48 601 411 292","website":"http://www.tawernakolobrzeg.pl/","addr:street":"Jedności Narodowej","addr:housenumber":"51e","microbrewery":"yes"}],
 ["n3597346347",54.164048,15.501032,{"name":"Summer Bar","amenity":"restaurant","addr:street":"Nadmorska","addr:housenumber":"52","outdoor_seating":"yes"}],
-["n4221081944",54.162849,15.502123,{"name":"Obiadowo","amenity":"restaurant","addr:street":"Zielona","addr:housenumber":"18"}],
+["n4221081944",54.162849,15.502123,{"name":"Obiadowo","amenity":"restaurant","opening_hours":"Jun-Aug;Sep-May off","addr:street":"Zielona","addr:housenumber":"18"}],
 ["n4995303738",54.165917,15.500501,{"name":"Restauracja Plażowa","amenity":"restaurant"}],
 ["n4995303740",54.163959,15.500591,{"name":"Smażalnia Albatros","amenity":"bar"}],
 ["n5490320072",54.17741,15.542594,{"name":"Smażalnia ryb u Małachowskich","amenity":"fast_food","cuisine":"fish_and_chips;fish;fries","phone":"+48509586242","addr:street":"Jedności Narodowej","addr:housenumber":"49a","outdoor_seating":"yes"}],

@@ -2,7 +2,7 @@
 ["a491433118",52.6315,15.856383,{"name":"Kuźniak Młyn","amenity":"restaurant","website":"https://www.kuzniakmlyn.com.pl/","addr:housenumber":"52","addr:place":"Mierzyn"}],
 ["a792956696",52.627371,15.860676,{"name":"Chmielowa Buda","amenity":"fast_food"}],
 ["a826186614",52.603349,15.891124,{"name":"Gastrostrefa Express","amenity":"restaurant","cuisine":"burger;pizza;noodle","phone":"+48791160062","addr:street":"17 Stycznia","addr:housenumber":"22A"}],
-["n10107265520",52.603442,15.890192,{"name":"Medium Coeli pizzeria","amenity":"restaurant","cuisine":"pizza","opening_hours":"Ma-Su 11:00-23:00","phone":"+48957483500"}],
+["n10107265520",52.603442,15.890192,{"name":"Medium Coeli pizzeria","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Su 11:00-23:00","phone":"+48957483500"}],
 ["n10107265530",52.604167,15.894358,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID09890-miedzychod-ul-czynu-600-lecia-11/"}],
 ["n11184437902",52.605472,15.899213,{"name":"Swojskie Jadło - stołówka","amenity":"restaurant","opening_hours":"Mo-Fr 11:30-17:30","phone":"+48503520503"}],
 ["n11184437920",52.604498,15.898622,{"name":"Kawa&ArtCafe","operator":"Rafał Kaczmarek","amenity":"cafe"}],

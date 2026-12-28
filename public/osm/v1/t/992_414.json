@@ -26,7 +26,7 @@
 ["n12390484403",49.611914,20.701456,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00"}],
 ["n12595025179",49.616073,20.71062,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
 ["n12598119988",49.613742,20.701089,{"name":"PAPAROPUPI","amenity":"fast_food","cuisine":"pizza","opening_hours":"Mo off; Tu-Fr 12:00-20:00; Sa 14:00-20:00; Su off","phone":"+48736630723","addr:street":"Grodzka","addr:housenumber":"32","outdoor_seating":"yes"}],
-["n12603989774",49.629158,20.700674,{"name":"Jadłodajnia Pod Wierzbą","amenity":"restaurant","opening_hours":"Mo-Fr 09:00-18:00; Sa 09:00-17:00; Su 10:00-17:00","phone":"+48184410443","website":"http://www.podwierzbanowysacz.pl/","addr:street":"Ignacego Paderewskiego"}],
+["n12603989774",49.629158,20.700674,{"name":"Jadłodajnia Pod Wierzbą","amenity":"restaurant","opening_hours":"Mo-Fr 09:00-18:00; Sa 09:00-17:00; Su 10:00-17:00","phone":"+48 18 441 04 43","website":"http://www.podwierzbanowysacz.pl/","addr:street":"Ignacego Paderewskiego","addr:housenumber":"49"}],
 ["n13460854156",49.612957,20.710071,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00","website":"https://www.zabka.pl/znajdz-sklep/ID0D232-nowy-sacz-ul-krolowej-jadwigi-31/"}],
 ["n1832880134",49.614181,20.703376,{"name":"Cukiernia Sądecka","amenity":"cafe","addr:street":"Nawojowska","addr:housenumber":"1"}],
 ["n1834134333",49.621941,20.720526,{"name":"KFC","brand":"KFC","operator":"AmRest","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Sa 09:00-21:00; Su 10:00-21:00"}],

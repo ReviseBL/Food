@@ -5,13 +5,12 @@
 ["a525332028",52.988518,22.876908,{"name":"Kafejeto Palarnia kawy","amenity":"cafe","opening_hours":"Mo-Su 10:00-18:00","phone":"+48 500 114 846","website":"https://kafejeto.pl/","addr:street":"Bohaterów Westerplatte","addr:housenumber":"16"}],
 ["a525335422",52.9847,22.887483,{"name":"Sala bankietowa Gracja","amenity":"restaurant","addr:street":"Cmentarna","addr:housenumber":"40"}],
 ["a534514282",52.989887,22.882272,{"name":"Snack Bar","amenity":"pub","cuisine":"fast_food","addr:street":"Generała Władysława Sikorskiego","addr:housenumber":"17","outdoor_seating":"yes"}],
-["a535661596",52.989827,22.887843,{"name":"Młyn","amenity":"bar","shop":"yes","addr:street":"Cmentarna","addr:housenumber":"1"}],
 ["n12290233034",52.989473,22.887372,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Cmentarna","addr:housenumber":"2A"}],
 ["n12290368352",52.991758,22.885307,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID07976-lapy-ul-sikorskiego-13a/","addr:street":"Generała Władysława Sikorskiego","addr:housenumber":"13A"}],
 ["n1239169955",52.9923,22.88039,{"name":"Łapianka","amenity":"restaurant","cuisine":"regional","opening_hours":"Mo-Sa 11:00-21:00","phone":"+48 85 715 2726","website":"https://lapy.spolem.org.pl/?page=offer&idm=555","addr:street":"Nowy Rynek","addr:housenumber":"1"}],
-["n1248418285",52.984114,22.887761,{"name":"Alle pizza&burger","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Sa 11:00-21:30; Su 11:00-21:30","addr:street":"Cmentarna","addr:housenumber":"46"}],
 ["n14220029076",52.991696,22.885161,{"name":"BD king kebab","amenity":"fast_food","cuisine":"kebab","addr:street":"Generała Władysława Sikorskiego","addr:housenumber":"13B"}],
 ["n14220064129",52.990829,22.882355,{"name":"Gorący Trójkąt Pizza","amenity":"fast_food","cuisine":"pizza","website":"https://goracytrojkat.pl/","addr:street":"Plac Niepodległości","addr:housenumber":"7"}],
+["n14483799814",52.984049,22.887743,{"name":"ThaiLand Street Food","amenity":"restaurant","opening_hours":"Mo-Th 11:00-21:00; Fr, Sa 11:00-22:00"}],
 ["n2683367395",52.99108,22.882284,{"name":"Mania Alkoholi","shop":"alcohol","opening_hours":"Mo-Sa 08:00-00:00; Su 11:30-22:00","phone":"+48 793 008 136","addr:street":"Główna","addr:housenumber":"1"}],
 ["n2705693892",52.996608,22.89263,{"name":"Bar A. Sylpaczuk","amenity":"bar","addr:street":"Mostowa","addr:housenumber":"11A"}],
 ["n2809271443",52.995171,22.884475,{"name":"Sklep spozywczo-monopolowy","shop":"alcohol","addr:street":"Leśnikowska","addr:housenumber":"41"}],
@@ -29,6 +28,5 @@
 ["w262543687",52.992096,22.879079,{"name":"Wenecja. Sala bankietowa","amenity":"restaurant","addr:street":"Nowy Rynek","addr:housenumber":"7a"}],
 ["w262666014",52.988518,22.876908,{"name":"Kafejeto Palarnia kawy","amenity":"cafe","opening_hours":"Mo-Su 10:00-18:00","phone":"+48 500 114 846","website":"https://kafejeto.pl/","addr:street":"Bohaterów Westerplatte","addr:housenumber":"16"}],
 ["w262667711",52.9847,22.887483,{"name":"Sala bankietowa Gracja","amenity":"restaurant","addr:street":"Cmentarna","addr:housenumber":"40"}],
-["w267257141",52.989887,22.882272,{"name":"Snack Bar","amenity":"pub","cuisine":"fast_food","addr:street":"Generała Władysława Sikorskiego","addr:housenumber":"17","outdoor_seating":"yes"}],
-["w267830798",52.989827,22.887843,{"name":"Młyn","amenity":"bar","shop":"yes","addr:street":"Cmentarna","addr:housenumber":"1"}]
+["w267257141",52.989887,22.882272,{"name":"Snack Bar","amenity":"pub","cuisine":"fast_food","addr:street":"Generała Władysława Sikorskiego","addr:housenumber":"17","outdoor_seating":"yes"}]
 ]

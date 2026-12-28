@@ -7,7 +7,7 @@
 ["a440575488",52.749379,15.291235,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:housenumber":"17a","addr:place":"Wawrów"}],
 ["n12971708116",52.746585,15.254425,{"name":"AsiaBox Złoty tygrys","amenity":"restaurant","cuisine":"asian","phone":"+48 698 901 190","website":"https://asiabox.pl","addr:street":"Franciszka Walczaka","addr:housenumber":"23i"}],
 ["n14159857580",52.738584,15.252659,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/"}],
-["n3195568578",52.748967,15.25242,{"name":"Żabka","shop":"convenience"}],
+["n3195568578",52.748967,15.25242,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
 ["n5083796623",52.741754,15.254993,{"name":"Rożen Ta-ak","amenity":"restaurant","cuisine":"chicken","opening_hours":"Mo-Fr 09:00-19:00; Sa 09:00-18:00","outdoor_seating":"yes"}],
 ["n6854237761",52.748062,15.256389,{"name":"Sushi Madara","amenity":"restaurant","cuisine":"sushi","addr:street":"Franciszka Walczaka","addr:housenumber":"25A"}],
 ["n9180015313",52.743939,15.254064,{"name":"Świat Pierogów","amenity":"restaurant"}],

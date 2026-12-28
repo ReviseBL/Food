@@ -1,5 +1,9 @@
 [
-["n2481081070",49.906803,20.199461,{"name":"Zajazd \"Stakówka\"","amenity":"restaurant","cuisine":"polish","phone":"+48 12 251 41 02","website":"https://pl-pl.facebook.com/people/Zajazd-Stak%C3%B3wka/100063557562800/","addr:street":"Łapanowska","addr:housenumber":"19"}],
+["n14452315801",49.908514,20.197382,{"name":"Pizzeria Amici","amenity":"fast_food","cuisine":"pizza","opening_hours":"Fr-Su 12:00-22:00; Mo-Th 12:00-21:00","phone":"+48 888 473 036","addr:street":"Wiedeńska","addr:housenumber":"12"}],
+["n14453490601",49.909248,20.198312,{"name":"LODOlandia lodziarnia Gdów","amenity":"cafe","cuisine":"ice_cream","opening_hours":"Mo-Th, Sa 10:00-18:00; Fr 10:00-19:00","addr:street":"Krakowska","addr:housenumber":"8"}],
+["n14453495301",49.909302,20.198281,{"name":"TENDUR Kebab Bosphor Gdów","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 10:00-23:00; Su 12:00-23:00","phone":"+48 880 641 027","addr:street":"Krakowska","addr:housenumber":"8"}],
+["n14453599701",49.906407,20.197829,{"name":"Burgerovo","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Sa 11:00-21:00; Su 13:00-21:00","phone":"+48 600 495 995","website":"http://burgerovo.com","addr:street":"Młyńska"}],
+["n2481081070",49.906803,20.199461,{"name":"Zajazd \"Stakówka\"","amenity":"restaurant","cuisine":"polish","opening_hours":"Su-Mo, We-Th 10:00-20:00; Fr-Sa 10:00-23:00","phone":"+48 12 251 41 02","website":"https://pl-pl.facebook.com/people/Zajazd-Stak%C3%B3wka/100063557562800/","addr:street":"Łapanowska","addr:housenumber":"19"}],
 ["n3992469960",49.940568,20.172579,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
 ["n6581181108",49.90854,20.198244,{"name":"Shake","shop":"alcohol"}],
 ["n9577149389",49.908748,20.198217,{"name":"Kawiarnia \"Barbra\"","amenity":"cafe","cuisine":"ice_cream;fastfood;piwo","opening_hours":"Mo-Su 10:00-20:00","phone":"+48 12 250 07 75","addr:housenumber":"20","addr:place":"Rynek","outdoor_seating":"yes"}]

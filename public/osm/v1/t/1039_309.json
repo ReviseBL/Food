@@ -1,5 +1,6 @@
 [
 ["a1891803720",51.959456,15.49702,{"name":"Kuri  Kebab","amenity":"fast_food","cuisine":"kebab","phone":"+48 662 770 939","website":"https://kurikebab.pl/","addr:street":"Technologów","addr:housenumber":"1A"}],
+["a2731018230",51.950138,15.494682,{"name":"Świat Pierogów","amenity":"fast_food"}],
 ["a2731018236",51.950067,15.495218,{"name":"Sphinx","brand":"Sphinx","amenity":"restaurant","cuisine":"middle_eastern;steak"}],
 ["a2844662902",51.976396,15.488318,{"name":"\"Może kebsa?\" kebab Czarkowo","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 12:00-21:00","phone":"+48784059287","website":"https://www.facebook.com/kebabmozekebsa","addr:street":"Łężyca-Apartamentowa","addr:housenumber":"2"}],
 ["a476792726",51.9682,15.450022,{"name":"Pizzeria Magdalena","amenity":"fast_food"}],
@@ -13,6 +14,7 @@
 ["n5262806082",51.959219,15.497787,{"name":"Max","shop":"alcohol"}],
 ["n5869696081",51.952471,15.490013,{"name":"Nova Shusi","amenity":"fast_food","cuisine":"sushi","phone":"+48 451 076 427","website":"https://www.novasushi.pl/zielona-gora/","addr:street":"Zjednoczenia","addr:housenumber":"102"}],
 ["n7620532648",51.976644,15.487496,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 00:00-23:59","addr:street":"Łężyca-Geologów","addr:housenumber":"2"}],
+["w1365509115",51.950138,15.494682,{"name":"Świat Pierogów","amenity":"fast_food"}],
 ["w1365509118",51.950067,15.495218,{"name":"Sphinx","brand":"Sphinx","amenity":"restaurant","cuisine":"middle_eastern;steak"}],
 ["w1422331451",51.976396,15.488318,{"name":"\"Może kebsa?\" kebab Czarkowo","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 12:00-21:00","phone":"+48784059287","website":"https://www.facebook.com/kebabmozekebsa","addr:street":"Łężyca-Apartamentowa","addr:housenumber":"2"}],
 ["w238396363",51.9682,15.450022,{"name":"Pizzeria Magdalena","amenity":"fast_food"}],

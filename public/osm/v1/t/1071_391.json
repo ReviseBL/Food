@@ -1,5 +1,5 @@
 [
-["a2152905600",53.596557,19.576826,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 6:00-0:00","website":"https://mcdonalds.pl/restauracje/warminsko-mazurskie/ilawa/ilawa-ul-jana-pawla/","addr:street":"Aleja Jana Pawła II","addr:housenumber":"101","outdoor_seating":"yes"}],
+["a2152905600",53.596557,19.576826,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-00:00","website":"https://mcdonalds.pl/restauracje/warminsko-mazurskie/ilawa/ilawa-ul-jana-pawla/","addr:street":"Aleja Jana Pawła II","addr:housenumber":"101","outdoor_seating":"yes"}],
 ["a2704151510",53.594071,19.583491,{"name":"KFC","brand":"KFC","operator":"AmRest Sp. z o.o.","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 08:00-23:00","addr:street":"Ziemowita","addr:housenumber":"2"}],
 ["a464309584",53.598241,19.556783,{"name":"Port 110","amenity":"restaurant"}],
 ["a488074612",53.596282,19.56342,{"name":"Kanzan","amenity":"restaurant","cuisine":"asian","phone":"+48 880 111 543","addr:street":"Niepodległości","addr:housenumber":"3"}],
@@ -34,7 +34,7 @@
 ["n7494628490",53.596137,19.564762,{"name":"Kebab","amenity":"fast_food"}],
 ["n8946735223",53.589541,19.566248,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Fr 06:00-23:00; Su 09:00-21:00"}],
 ["n8946765301",53.584171,19.562171,{"name":"Żabka","brand":"Żabka","shop":"convenience","website":"https://www.zabka.pl/znajdz-sklep/ID02500-ilawa-ul-smolki-6b/"}],
-["w1076452800",53.596557,19.576826,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 6:00-0:00","website":"https://mcdonalds.pl/restauracje/warminsko-mazurskie/ilawa/ilawa-ul-jana-pawla/","addr:street":"Aleja Jana Pawła II","addr:housenumber":"101","outdoor_seating":"yes"}],
+["w1076452800",53.596557,19.576826,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 06:00-00:00","website":"https://mcdonalds.pl/restauracje/warminsko-mazurskie/ilawa/ilawa-ul-jana-pawla/","addr:street":"Aleja Jana Pawła II","addr:housenumber":"101","outdoor_seating":"yes"}],
 ["w1352075755",53.594071,19.583491,{"name":"KFC","brand":"KFC","operator":"AmRest Sp. z o.o.","amenity":"fast_food","cuisine":"chicken","opening_hours":"Mo-Su 08:00-23:00","addr:street":"Ziemowita","addr:housenumber":"2"}],
 ["w232154792",53.598241,19.556783,{"name":"Port 110","amenity":"restaurant"}],
 ["w244037306",53.596282,19.56342,{"name":"Kanzan","amenity":"restaurant","cuisine":"asian","phone":"+48 880 111 543","addr:street":"Niepodległości","addr:housenumber":"3"}],

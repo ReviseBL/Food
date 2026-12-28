@@ -5,7 +5,7 @@
 ["n1077326605",54.365746,16.679026,{"name":"Barokowa","amenity":"restaurant"}],
 ["n11485469712",54.364969,16.6794,{"name":"Bistro u Sylwii","amenity":"restaurant"}],
 ["n1644166894",54.360593,16.67792,{"name":"Stare Kino","amenity":"restaurant"}],
-["n2640286409",54.36498,16.68115,{"name":"Kebab 10","amenity":"fast_food","opening_hours":"Mo-Fr 12:00-20:30 Su 11:00-21:00","addr:street":"Gdańska","addr:housenumber":"10"}],
+["n2640286409",54.36498,16.68115,{"name":"Kebab 10","amenity":"fast_food","opening_hours":"Mo-Fr 12:00-20:30, Su 11:00-21:00","addr:street":"Gdańska","addr:housenumber":"10"}],
 ["n3581927757",54.354837,16.676138,{"name":"Venezia","amenity":"restaurant","cuisine":"pizza"}],
 ["n3581976700",54.364092,16.678751,{"name":"Bistro","amenity":"fast_food","cuisine":"regional"}],
 ["n3581976701",54.363057,16.678397,{"name":"Gofry Lody","amenity":"cafe","cuisine":"ice_cream"}],

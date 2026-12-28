@@ -1,6 +1,7 @@
 [
 ["a2623579124",51.209604,16.170182,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/dolnoslaskie/legnica/legnica-ul-wroclawska-22","addr:street":"Wrocławska","addr:housenumber":"22"}],
 ["a485640560",51.210236,16.15266,{"name":"7th Heaven","amenity":"nightclub","contact:phone":"+48 505 897 007","contact:website":"http://www.club-seven.pl/legnica","addr:street":"Kardynała Bolesława Kominka","addr:housenumber":"20"}],
+["a658229030",51.202477,16.19581,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"Marszałka Józefa Piłsudskiego","addr:housenumber":"70"}],
 ["a805979460",51.210059,16.192967,{"name":"Ha-Noi","amenity":"restaurant","cuisine":"vietnamese","addr:street":"Wrocławska","addr:housenumber":"168"}],
 ["n10051926427",51.209739,16.176314,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
 ["n10219705959",51.20706,16.157035,{"name":"Paradise Kebab","amenity":"fast_food","cuisine":"kebab","phone":"+48 500 797 026","addr:street":"Chojnowska","addr:housenumber":"21A"}],
@@ -40,7 +41,7 @@
 ["n12367469416",51.20765,16.161318,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
 ["n12410033140",51.210175,16.164513,{"name":"Pijalnia Wódki i Piwa","brand":"Pijalnia Wódki i Piwa","amenity":"bar","opening_hours":"Mo-Th 13:00-23:59; Fr-Sa 13:00-01:00; Su 15:00-23:30","phone":"+48530477774","addr:street":"Zamkowa","addr:housenumber":"8"}],
 ["n12419241185",51.20384,16.160776,{"name":"Pan-Da","amenity":"pub","mobile":"+48 695 112 184","addr:street":"Jaworzyńska","addr:housenumber":"10a/3"}],
-["n12420157862",51.207058,16.154531,{"name":"Domino's","brand":"Domino's","amenity":"fast_food","cuisine":"pizza","opening_hours":"Su-Th 11:00-23:00, Fr,Sa 11:00-24:00"}],
+["n12420157862",51.207094,16.15473,{"name":"Domino's","brand":"Domino's","amenity":"fast_food","cuisine":"pizza","opening_hours":"Su-Th 11:00-23:00, Fr,Sa 11:00-24:00"}],
 ["n12670442141",51.200607,16.159502,{"name":"Nogor Kebab","amenity":"fast_food","cuisine":"kebab","phone":"+48 534 817 907"}],
 ["n13186505268",51.217319,16.173377,{"name":"Stacja Gliwicka","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Fr 07:00-10:00, 13:00-22:00; Sa 08:00-10:00, 13:00-22:00; Su 08:00-10:00, 13:00-21:00","phone":"+48 663 753 249","website":"https://stacjagliwicka.pl/"}],
 ["n13196239459",51.209072,16.170577,{"name":"Floren","amenity":"restaurant"}],
@@ -109,5 +110,6 @@
 ["n9945227226",51.207839,16.162259,{"name":"Prawdziwe Lody","amenity":"cafe","addr:street":"Najświętszej Marii Panny","addr:housenumber":"1D"}],
 ["w1311789562",51.209604,16.170182,{"name":"McDonald's","brand":"McDonald's","amenity":"fast_food","cuisine":"burger","website":"https://mcdonalds.pl/restauracje/dolnoslaskie/legnica/legnica-ul-wroclawska-22","addr:street":"Wrocławska","addr:housenumber":"22"}],
 ["w242820280",51.210236,16.15266,{"name":"7th Heaven","amenity":"nightclub","contact:phone":"+48 505 897 007","contact:website":"http://www.club-seven.pl/legnica","addr:street":"Kardynała Bolesława Kominka","addr:housenumber":"20"}],
+["w329114515",51.202477,16.19581,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00","addr:street":"Marszałka Józefa Piłsudskiego","addr:housenumber":"70"}],
 ["w402989730",51.210059,16.192967,{"name":"Ha-Noi","amenity":"restaurant","cuisine":"vietnamese","addr:street":"Wrocławska","addr:housenumber":"168"}]
 ]

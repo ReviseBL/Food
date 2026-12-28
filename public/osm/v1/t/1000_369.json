@@ -3,7 +3,7 @@
 ["a338996242",50.013623,18.457281,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 08:00-22:00","addr:housenumber":"105","addr:place":"Osiedle XXX-lecia"}],
 ["a349043736",50.003361,18.472643,{"name":"McDonald's","brand":"McDonald's","operator":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 07:00-24:00","website":"https://mcdonalds.pl/restauracje/slaskie/wodzislaw-slaski/wodzislaw-slaski-ul-jastrzebska-2","addr:street":"Jastrzębska","addr:housenumber":"2"}],
 ["a350975754",50.002293,18.462019,{"name":"Wino Cafe","amenity":"cafe","addr:street":"Księżnej Konstancji","addr:housenumber":"2a"}],
-["a430225966",50.011108,18.458656,{"name":"Jahan Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 10:00-01:00 Su 11:00-01:00","addr:street":"Radlińska","addr:housenumber":"45C"}],
+["a430225966",50.011108,18.458656,{"name":"Jahan Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 10:00-01:00, Su 11:00-01:00","addr:street":"Radlińska","addr:housenumber":"45C"}],
 ["a743118232",50.045905,18.454914,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Księdza Kardynała Bolesława Kominka","addr:housenumber":"193"}],
 ["n1016344027",50.004517,18.468892,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Su 06:00-23:00"}],
 ["n1016344029",50.003637,18.469784,{"name":"Mini Ostrawa","amenity":"cafe","opening_hours":"Mo-Su 09:00-18:30"}],
@@ -77,6 +77,6 @@
 ["w169498121",50.013623,18.457281,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 08:00-22:00","addr:housenumber":"105","addr:place":"Osiedle XXX-lecia"}],
 ["w174521868",50.003361,18.472643,{"name":"McDonald's","brand":"McDonald's","operator":"McDonald's","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Su 07:00-24:00","website":"https://mcdonalds.pl/restauracje/slaskie/wodzislaw-slaski/wodzislaw-slaski-ul-jastrzebska-2","addr:street":"Jastrzębska","addr:housenumber":"2"}],
 ["w175487877",50.002293,18.462019,{"name":"Wino Cafe","amenity":"cafe","addr:street":"Księżnej Konstancji","addr:housenumber":"2a"}],
-["w215112983",50.011108,18.458656,{"name":"Jahan Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 10:00-01:00 Su 11:00-01:00","addr:street":"Radlińska","addr:housenumber":"45C"}],
+["w215112983",50.011108,18.458656,{"name":"Jahan Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Sa 10:00-01:00, Su 11:00-01:00","addr:street":"Radlińska","addr:housenumber":"45C"}],
 ["w371559116",50.045905,18.454914,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Księdza Kardynała Bolesława Kominka","addr:housenumber":"193"}]
 ]

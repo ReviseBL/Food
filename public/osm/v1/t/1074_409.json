@@ -28,7 +28,7 @@
 ["n4082779260",53.736049,20.476575,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 10:00-20:00","website":"https://www.zabka.pl/znajdz-sklep/ID04002-olsztyn-popieluszki-24-h4/"}],
 ["n4901687958",53.740501,20.493028,{"name":"Tandoor","amenity":"restaurant"}],
 ["n4901689685",53.740341,20.493576,{"name":"Jakubek - Muszle Św. Jakuba","amenity":"restaurant"}],
-["n4936812278",53.741331,20.49279,{"name":"Drewno i Ogień","amenity":"restaurant","cuisine":"pizza","website":"https://drewnoiogien.com/","addr:street":"Księdza Jana Hanowskiego","addr:housenumber":"16"}],
+["n4936812278",53.741331,20.49279,{"name":"Drewno i Ogień","amenity":"restaurant","cuisine":"pizza","addr:street":"Księdza Jana Hanowskiego","addr:housenumber":"16"}],
 ["n6547486659",53.724304,20.473523,{"name":"Vicolo Pizza & Caffe","amenity":"restaurant","cuisine":"pizza","phone":"+48 666 888 407","addr:street":"Stawigudzka","addr:housenumber":"7/i"}],
 ["n6547550655",53.724363,20.473751,{"name":"Oaza","shop":"alcohol"}],
 ["n8725541437",53.741712,20.494884,{"name":"STREET FOOD POINT, OLSZTYN","amenity":"fast_food","cuisine":"burger","opening_hours":"Mo-Sa 12:00-19:00","phone":"+48664666322","website":"https://www.facebook.com/streetfoodpointolsztyn/","addr:street":"Biskupa Tomasza Wilczyńskiego","addr:housenumber":"8"}],

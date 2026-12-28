@@ -12,6 +12,7 @@
 ["n14289480458",50.166174,18.904728,{"name":"Kebab Superior","amenity":"fast_food","cuisine":"kebab"}],
 ["n14289509752",50.167135,18.905455,{"name":"Kebab Inn","amenity":"fast_food","cuisine":"kebab"}],
 ["n14289517930",50.166106,18.904703,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-21:00"}],
+["n14491140968",50.167295,18.900411,{"name":"cieKawa","amenity":"cafe"}],
 ["n1717533066",50.17932,18.940727,{"name":"Pab Lewe","amenity":"pub","website":"http://www.pablewe.pl/"}],
 ["n1740232154",50.167862,18.905897,{"name":"Krakowskie Rondo","amenity":"bar","website":"http://www.krakowskierondo.pl","addr:street":"Krakowska","addr:housenumber":"14"}],
 ["n1740232194",50.169824,18.904677,{"name":"Smażalnia Ryb","amenity":"fast_food","cuisine":"fish","addr:street":"Rynek","addr:housenumber":"2"}],

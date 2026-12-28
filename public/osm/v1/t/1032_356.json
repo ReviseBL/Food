@@ -3,6 +3,7 @@
 ["a2860989874",51.645767,17.817875,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Księdza Jana Kompałły","addr:housenumber":"1a"}],
 ["a514215364",51.640061,17.812134,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Armii Krajowej","addr:housenumber":"17a"}],
 ["a609560986",51.645897,17.815384,{"name":"Rancho Ostrów - Karaoke & Pub","amenity":"pub","opening_hours":"Th-Sa 18:00-02:00","addr:street":"Wrocławska","addr:housenumber":"35/20","brewery":"guinness;various"}],
+["a662141410",51.648381,17.848775,{"name":"Bar&Rest.Zameczek","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Su 12:00-23:00","phone":"+48 606 428 879","website":"https://www.barandrestzameczek.pl/","addr:street":"Grabowska","addr:housenumber":"93","diet:vegetarian":"yes","outdoor_seating":"yes"}],
 ["a683742076",51.646201,17.832653,{"name":"Restauracja Seven","amenity":"restaurant","addr:street":"Stanisława Wyspiańskiego","addr:housenumber":"7"}],
 ["a782166314",51.645537,17.80792,{"name":"Piwiarnia u Bossmana","amenity":"pub","opening_hours":"Tu-Th 19:00-23:00; Fr-Sa 19:00-03:00","addr:street":"Odolanowska","addr:housenumber":"1","brewery":"primator;various"}],
 ["n10725408515",51.64024,17.83485,{"name":"Żabka","shop":"convenience"}],
@@ -35,7 +36,7 @@
 ["n4358925532",51.648956,17.809726,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Kolejowa","addr:housenumber":"30"}],
 ["n4358925533",51.648938,17.809943,{"name":"Da Grasso","amenity":"restaurant","addr:street":"Kolejowa","addr:housenumber":"28"}],
 ["n4361893623",51.648087,17.810656,{"name":"Grand Pizza","amenity":"restaurant"}],
-["n4361913991",51.649706,17.805772,{"name":"Semafor","amenity":"fast_food"}],
+["n4361913991",51.649706,17.805772,{"name":"Bar Semafor","amenity":"fast_food","cuisine":"polish","opening_hours":"08:00-15:00","phone":"+48 609 601 332","addr:street":"Dworcowa","addr:housenumber":"1"}],
 ["n4361918111",51.64715,17.806562,{"name":"Smażalnia ryb. Bar \"Ryba\"","amenity":"restaurant"}],
 ["n4361920280",51.642657,17.808234,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
 ["n4361922521",51.64543,17.80935,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
@@ -58,7 +59,7 @@
 ["n4586903316",51.648882,17.817098,{"name":"Zahir Kebab","amenity":"fast_food","addr:street":"Rynek","addr:housenumber":"10"}],
 ["n4586906038",51.648774,17.81794,{"name":"California Coffee","amenity":"cafe","addr:street":"Kościelna","addr:housenumber":"10"}],
 ["n4586913693",51.649699,17.819648,{"name":"A nóż widelec","amenity":"restaurant","addr:street":"Kaliska","addr:housenumber":"21"}],
-["n4586913787",51.649057,17.837938,{"name":"Restauracja Francuska Meriden-Pizzeria","amenity":"restaurant","addr:street":"Wincentego Witosa","addr:housenumber":"3"}],
+["n4586913787",51.649057,17.837938,{"name":"Restauracja Francuska Meriden-Pizzeria","amenity":"restaurant","opening_hours":"Tu-Th 13:00-22:00; Fr,Sa 13:00-23:00; Su 12:00-22:00; Mo off","addr:street":"Wincentego Witosa","addr:housenumber":"3"}],
 ["n4586935028",51.649968,17.816071,{"name":"Pub Komiks","amenity":"pub","addr:street":"Rynek","addr:housenumber":"29"}],
 ["n4586946448",51.648668,17.81201,{"name":"U Pasiiibrzucha","amenity":"restaurant","addr:street":"Kolejowa","addr:housenumber":"19"}],
 ["n4586949273",51.648697,17.814663,{"name":"Bistro Caprese","amenity":"restaurant","addr:street":"Kolejowa","addr:housenumber":"6"}],
@@ -82,6 +83,7 @@
 ["w1430494937",51.645767,17.817875,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Księdza Jana Kompałły","addr:housenumber":"1a"}],
 ["w257107682",51.640061,17.812134,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Armii Krajowej","addr:housenumber":"17a"}],
 ["w304780493",51.645897,17.815384,{"name":"Rancho Ostrów - Karaoke & Pub","amenity":"pub","opening_hours":"Th-Sa 18:00-02:00","addr:street":"Wrocławska","addr:housenumber":"35/20","brewery":"guinness;various"}],
+["w331070705",51.648381,17.848775,{"name":"Bar&Rest.Zameczek","amenity":"restaurant","cuisine":"polish","opening_hours":"Mo-Su 12:00-23:00","phone":"+48 606 428 879","website":"https://www.barandrestzameczek.pl/","addr:street":"Grabowska","addr:housenumber":"93","diet:vegetarian":"yes","outdoor_seating":"yes"}],
 ["w341871038",51.646201,17.832653,{"name":"Restauracja Seven","amenity":"restaurant","addr:street":"Stanisława Wyspiańskiego","addr:housenumber":"7"}],
 ["w391083157",51.645537,17.80792,{"name":"Piwiarnia u Bossmana","amenity":"pub","opening_hours":"Tu-Th 19:00-23:00; Fr-Sa 19:00-03:00","addr:street":"Odolanowska","addr:housenumber":"1","brewery":"primator;various"}]
 ]

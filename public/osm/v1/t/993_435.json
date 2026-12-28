@@ -1,7 +1,6 @@
 [
 ["a1010677486",49.669545,21.776772,{"name":"Kasztelan","amenity":"pub","addr:street":"Bieszczadzka","addr:housenumber":"53a","outdoor_seating":"yes"}],
 ["a1050109712",49.696132,21.75361,{"name":"Żabka","shop":"convenience","addr:street":"Kolejowa","addr:housenumber":"3"}],
-["a1050480056",49.690998,21.763265,{"name":"Beza","amenity":"cafe","addr:street":"Feliksa Czajkowskiego","addr:housenumber":"19"}],
 ["a1425402192",49.690304,21.756713,{"name":"Twist","amenity":"restaurant"}],
 ["a340181878",49.691629,21.764022,{"name":"Alcatraz","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Sa 09:30-22:30; Su 12:00-22:30","phone":"+48134322539","addr:street":"Feliksa Czajkowskiego","addr:housenumber":"4"}],
 ["a356259068",49.684275,21.758585,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
@@ -42,13 +41,13 @@
 ["n13060086063",49.67678,21.775474,{"name":"Domino's","brand":"Domino's","amenity":"fast_food","cuisine":"pizza"}],
 ["n13276320751",49.692591,21.766024,{"name":"Frytolandia","amenity":"fast_food"}],
 ["n13351564600",49.69104,21.768397,{"name":"Ez Kebab Pizza Royal","amenity":"fast_food","cuisine":"kebab;pizza","outdoor_seating":"no"}],
-["n13556288873",49.694783,21.764872,{"name":"Kajkacafe","amenity":"cafe"}],
 ["n13627009076",49.683682,21.772456,{"name":"Pub & Club Nafta","amenity":"nightclub"}],
 ["n13652930451",49.699279,21.76757,{"name":"Żabka","brand":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 09:00-22:00"}],
 ["n13917110675",49.692645,21.771419,{"name":"Chili Kebab","amenity":"fast_food","cuisine":"kebab"}],
 ["n14002890381",49.660124,21.757749,{"name":"Chlebak","amenity":"cafe","shop":"bakery"}],
 ["n14089158912",49.690736,21.76678,{"name":"Zapiekanki","amenity":"fast_food","cuisine":"sandwich"}],
 ["n14308017222",49.6852,21.77086,{"name":"Żabka","shop":"convenience"}],
+["n14446190563",49.686334,21.773056,{"name":"Piecyk Bistro","amenity":"restaurant"}],
 ["n1857902961",49.687114,21.75323,{"name":"Kurcze pieczone","amenity":"fast_food","website":"http://www.kurczepieczone.net/bary/skladowa/","addr:street":"Składowa","addr:housenumber":"1","outdoor_seating":"yes"}],
 ["n4447100089",49.68917,21.770629,{"name":"Piwiarnia","amenity":"restaurant"}],
 ["n4523796189",49.693033,21.765915,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
@@ -103,6 +102,5 @@
 ["w181068767",49.687551,21.759803,{"name":"Buda","amenity":"pub","addr:street":"Jagiellońska","addr:housenumber":"4","outdoor_seating":"yes"}],
 ["w505338743",49.669545,21.776772,{"name":"Kasztelan","amenity":"pub","addr:street":"Bieszczadzka","addr:housenumber":"53a","outdoor_seating":"yes"}],
 ["w525054856",49.696132,21.75361,{"name":"Żabka","shop":"convenience","addr:street":"Kolejowa","addr:housenumber":"3"}],
-["w525240028",49.690998,21.763265,{"name":"Beza","amenity":"cafe","addr:street":"Feliksa Czajkowskiego","addr:housenumber":"19"}],
 ["w712701096",49.690304,21.756713,{"name":"Twist","amenity":"restaurant"}]
 ]

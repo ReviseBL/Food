@@ -8,7 +8,7 @@
 ["n13078473319",52.708461,16.374694,{"name":"Kebab Mix","amenity":"fast_food","cuisine":"kebab"}],
 ["n13078473398",52.710902,16.392286,{"name":"Am Am","amenity":"fast_food","cuisine":"kebab"}],
 ["n13115365705",52.704609,16.380659,{"name":"Garden Barber=shop","amenity":"restaurant","cuisine":"barbecue"}],
-["n2603564960",52.707534,16.379764,{"name":"Nowa Borowianka","amenity":"restaurant","cuisine":"polska","opening_hours":"Mo-Th 10:30-22:30; Fr 10:30-24:00; Sa 10:30-24:00; Su 0:00-1:00;10:00-22:30","phone":"+48 508 963 084","addr:street":"Poznańska","addr:housenumber":"55"}],
+["n2603564960",52.707534,16.379764,{"name":"Nowa Borowianka","amenity":"restaurant","cuisine":"polska","opening_hours":"Mo-Th 10:30-22:30; Fr 10:30-24:00; Sa 10:30-24:00; Su 00:00-01:00; 10:00-22:30","phone":"+48 508 963 084","addr:street":"Poznańska","addr:housenumber":"55"}],
 ["n2606154938",52.710653,16.381257,{"name":"Więzienna","amenity":"restaurant","phone":"+48672545046","addr:street":"Adama Mickiewicza"}],
 ["n3134379128",52.7084,16.37494,{"name":"Pizzeria Laguna Wronki","amenity":"restaurant","cuisine":"pizza;burger;coffee_shop","opening_hours":"We-Fr 13:00-20:00; Sa-Su 13:00-22:00, Mo-Tu off","phone":"+48788 786 908","website":"https://www.facebook.com/people/Pizzeria-Laguna-Wronki/100075907809581/","addr:street":"Plac Wolności","addr:housenumber":"1"}],
 ["n3134380850",52.707809,16.380226,{"name":"Ratuszowa","amenity":"restaurant","cuisine":"regional;polish;pizza","opening_hours":"Mo-Th 12:00-21:00; Fr-Sa 12:00-23:00; Su 12:00-21:00","phone":"+48 533 805 505","addr:street":"Ratuszowa","addr:housenumber":"2"}],

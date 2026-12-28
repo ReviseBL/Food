@@ -3,7 +3,7 @@
 ["a244113280",49.608282,18.926805,{"name":"Wisełka","amenity":"fast_food","opening_hours":"Mo-Su 11:00-18:00","phone":"+48 33 855 37 88","website":"http://www.wiselka.ccm.pl","addr:street":"Czarna Wisełka","addr:housenumber":"1","outdoor_seating":"yes"}],
 ["a647605270",49.636232,18.933449,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Malinka","addr:housenumber":"49"}],
 ["a650045288",49.624152,18.932541,{"name":"Bar Drzewiónka","amenity":"fast_food"}],
-["a655463478",49.632309,18.930563,{"name":"Bistro Cieńkowskie","amenity":"restaurant"}],
+["a655463478",49.632311,18.930559,{"name":"Bistro Cieńkowskie","amenity":"restaurant"}],
 ["a662080236",49.604172,18.9021,{"name":"Karczma Kubalonka","amenity":"restaurant","phone":"+48 605 088 405","website":"https://www.kubalonka.pl/","addr:housenumber":"1277","addr:place":"Istebna"}],
 ["a959747006",49.624426,18.934457,{"name":"Ranczo Cieńków","amenity":"restaurant","outdoor_seating":"yes"}],
 ["a959747008",49.624132,18.932249,{"name":"Karczma Jedlowo","amenity":"restaurant","addr:street":"Cieńków","addr:housenumber":"12e"}],
@@ -17,7 +17,7 @@
 ["w122056640",49.608282,18.926805,{"name":"Wisełka","amenity":"fast_food","opening_hours":"Mo-Su 11:00-18:00","phone":"+48 33 855 37 88","website":"http://www.wiselka.ccm.pl","addr:street":"Czarna Wisełka","addr:housenumber":"1","outdoor_seating":"yes"}],
 ["w323802635",49.636232,18.933449,{"name":"Żabka","brand":"Żabka","shop":"convenience","addr:street":"Malinka","addr:housenumber":"49"}],
 ["w325022644",49.624152,18.932541,{"name":"Bar Drzewiónka","amenity":"fast_food"}],
-["w327731739",49.632309,18.930563,{"name":"Bistro Cieńkowskie","amenity":"restaurant"}],
+["w327731739",49.632311,18.930559,{"name":"Bistro Cieńkowskie","amenity":"restaurant"}],
 ["w331040118",49.604172,18.9021,{"name":"Karczma Kubalonka","amenity":"restaurant","phone":"+48 605 088 405","website":"https://www.kubalonka.pl/","addr:housenumber":"1277","addr:place":"Istebna"}],
 ["w479873503",49.624426,18.934457,{"name":"Ranczo Cieńków","amenity":"restaurant","outdoor_seating":"yes"}],
 ["w479873504",49.624132,18.932249,{"name":"Karczma Jedlowo","amenity":"restaurant","addr:street":"Cieńków","addr:housenumber":"12e"}]

@@ -1,5 +1,7 @@
 [
-["n11883436034",49.910252,20.207817,{"name":"Kebab U Pajdy","amenity":"fast_food","cuisine":"kebab"}],
+["n14453474101",49.91001,20.206957,{"name":"Destino Restobar Pizza","amenity":"fast_food","cuisine":"pizza","opening_hours":"Fr-Sa 11:00-22:00; Mo-Th 11:00-21:30; Su 12:00-21:30","phone":"+48 512 552 532","addr:street":"Bocheńska","addr:housenumber":"94"}],
+["n14453482901",49.908361,20.200885,{"name":"Żabka","shop":"convenience","opening_hours":"Mo-Sa 06:00-23:00; Su 11:00-21:00","phone":"+48 61 856 37 00","website":"http://zabka.pl","addr:street":"Bocheńska","addr:housenumber":"5"}],
+["n14453657903",49.911533,20.210883,{"name":"M Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Tu-Fr 11:00-21:00; Sa 12:00-21:00; Su 14:00-21:00","phone":"+48 886 345 557","website":"http://m-kebab.pl","addr:street":"Rondo Księdza Karola Wojtyły"}],
 ["n2348738983",49.900335,20.211094,{"name":"Szałas","amenity":"restaurant"}],
 ["n7741488180",49.911277,20.213279,{"name":"Oriza","amenity":"restaurant"}]
 ]

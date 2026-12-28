@@ -1,4 +1,5 @@
 [
-["n12466107477",49.735625,19.887908,{"name":"Restauracja Przystań Tokarnia Małopolska","amenity":"restaurant","opening_hours":"Mo-Th 10:00-20:00; Fr-Su 10:00-21:00","phone":"+48578603427"}],
-["n2609361873",49.73357,19.875755,{"name":"Cukiernia","amenity":"cafe"}]
+["n12466107477",49.735625,19.887908,{"name":"Przystań Tokarnia","amenity":"restaurant","opening_hours":"Mo-Th 10:00-20:00; Fr-Su 10:00-21:00","phone":"+48578603427"}],
+["n2609361873",49.73357,19.875755,{"name":"Cukiernia","amenity":"cafe"}],
+["n2609361876",49.736641,19.890676,{"name":"Żabka","brand":"Żabka","shop":"convenience"}]
 ]

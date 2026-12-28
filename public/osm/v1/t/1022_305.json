@@ -7,7 +7,6 @@
 ["a78673970",51.118744,15.279512,{"name":"KOKU Sushi","amenity":"restaurant"}],
 ["a794745984",51.119059,15.289372,{"name":"Bracka Cafe","amenity":"cafe","addr:street":"Bracka","addr:housenumber":"6"}],
 ["a815487106",51.104401,15.293498,{"name":"Golden Time","amenity":"restaurant"}],
-["n11819780182",51.112781,15.279517,{"name":"Żabka","shop":"supermarket"}],
 ["n12373027426",51.119012,15.286118,{"name":"MrPizza","amenity":"restaurant","cuisine":"pizza","opening_hours":"Mo-Th 12:00-22:00; Fr-Sa 12:00-23:00; Su 12:00-22:00","addr:street":"Bankowa","addr:housenumber":"9"}],
 ["n12388267286",51.11414,15.290384,{"name":"Carat Kebab","brand":"Carat Kebab","amenity":"fast_food","cuisine":"kebab","opening_hours":"Mo-Th 12:00-21:00; Fr-Sa 12:00-23:00; Su 12:00-21:00","phone":"+48 516 790 109","website":"https://www.caratkebab.pl/"}],
 ["n12725656433",51.124276,15.284734,{"name":"Leo Pizza","amenity":"fast_food","cuisine":"pizza"}],

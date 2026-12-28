@@ -10,7 +10,7 @@
 ["n12308385953",52.813521,17.217323,{"name":"Bistro Dobra Przerwa","amenity":"restaurant","opening_hours":"Mo-Fr 08:00-15:00"}],
 ["n12308385965",52.814878,17.217337,{"name":"Mexicana","amenity":"fast_food","cuisine":"pizza"}],
 ["n12308385981",52.815348,17.220279,{"name":"Żabka","brand":"Żabka","shop":"convenience"}],
-["n12308385983",52.815434,17.216969,{"name":"Kebabpoint","amenity":"fast_food","cuisine":"kebab;lebanese","opening_hours":"Su-Th 9:00-2:00; Fr-Sa 9:00-4:00","phone":"+48696799822"}],
+["n12308385983",52.815434,17.216969,{"name":"Kebabpoint","amenity":"fast_food","cuisine":"kebab;lebanese","opening_hours":"Su-Th 09:00-02:00; Fr-Sa 09:00-04:00","phone":"+48696799822"}],
 ["n12308385984",52.815944,17.215589,{"name":"Bestkebab","amenity":"fast_food","cuisine":"kebab","phone":"+48884946738"}],
 ["n12308385987",52.817347,17.212465,{"name":"NIWO","shop":"alcohol"}],
 ["n12308386039",52.8045,17.226768,{"name":"Minibar Jedzenie... Palce Lizać!","amenity":"restaurant"}],
